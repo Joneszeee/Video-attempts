@@ -1,0 +1,3288 @@
+{
+ "title": "Man City in League Two · Part 7",
+ "brand": "theo6k",
+ "accent": "#3FE0C5",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Man City in League Two, Part 7 · a football simulation",
+   "headline": "City or United? [48–48].",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#d6283b"
+    ],
+    "seed": 41
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.8,
+   "flashes": 12,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -2.4
+    ],
+    "tgt": [
+     0,
+     1.1,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -1.75
+    ],
+    "tgt": [
+     0,
+     1.1,
+     10
+    ]
+   },
+   "move": 4.8,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -0.62,
+     "z": 1.0,
+     "front": true,
+     "chest": true,
+     "label": "Man City",
+     "labelDelay": -0.45,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    },
+    {
+     "name": "",
+     "num": 7,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "x": 0.62,
+     "z": 1.0,
+     "front": true,
+     "chest": true,
+     "label": "Man United",
+     "labelDelay": -0.25
+    }
+   ],
+   "card": [
+    {
+     "type": "poll",
+     "y": 1560,
+     "delay": -2.0,
+     "question": "What will the result be?",
+     "clear": false,
+     "options": [
+      {
+       "label": "City win",
+       "color": "#6cabdd",
+       "fill": 0.48,
+       "pct": "48%"
+      },
+      {
+       "label": "Draw",
+       "color": "#9aa1ad",
+       "fill": 0.04,
+       "pct": "4%"
+      },
+      {
+       "label": "City lose",
+       "color": "#d6283b",
+       "fill": 0.48,
+       "pct": "48%"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "DEAD HEAT",
+     "at": "split it",
+     "lag": -0.15,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 92,
+     "y": 880,
+     "sub": "your derby poll · 29 votes"
+    }
+   ],
+   "speedlines": [
+    {
+     "t": 0.0,
+     "dur": 0.9,
+     "amount": 0.7
+    }
+   ],
+   "shake": [
+    {
+     "at": "split it",
+     "lag": -0.1,
+     "amount": 14
+    }
+   ],
+   "vo": "Man City or Man United? You couldn't split it. Forty-eight, forty-eight."
+  },
+  {
+   "kicker": "Matchday 6 · away",
+   "headline": "QPR away: [1–1].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#1d5ba4",
+     "#ffffff",
+     "#1d5ba4",
+     "#6cabdd"
+    ],
+    "seed": 17
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.75,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0.3,
+     1.5,
+     -3.6
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.2,
+     1.5,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "move": 4.0,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0,
+     "z": 0.6,
+     "front": true,
+     "chest": true,
+     "vanishAt": "No Haaland",
+     "vanishLag": 0.05,
+     "vanishDur": 1.4,
+     "pixelColor": "#6cabdd",
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "QPR",
+      "color": "#1d5ba4"
+     },
+     "away": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "score": [
+      1,
+      1
+     ],
+     "min": "MD6",
+     "from": [
+      0,
+      0
+     ],
+     "goalAt": "One–one",
+     "goalLag": 0.0
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 6",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    },
+    {
+     "type": "climb",
+     "y": 1230,
+     "w": 860,
+     "rowH": 70,
+     "at": "One–one",
+     "lag": 0.1,
+     "show": 6,
+     "stepDur": 0.7,
+     "title": "Championship · the top six",
+     "focus": "Manchester City",
+     "zones": [
+      {
+       "from": 1,
+       "to": 2,
+       "color": "#2ecc71"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "color": "#3FE0C5"
+      }
+     ],
+     "colors": {
+      "Manchester City": "#6cabdd",
+      "Manchester United": "#d6283b",
+      "Sunderland": "#d6283b",
+      "West Bromwich Albion": "#1c3f8a",
+      "MK Dons": "#e8e8ea",
+      "Crystal Palace": "#1b458f",
+      "Portsmouth": "#1d4fa8",
+      "Stockport County": "#1b4fb5",
+      "Blackburn Rovers": "#2d6cc0",
+      "West Ham United": "#7a263a",
+      "Birmingham City": "#1d4fa8",
+      "Southampton": "#d71920",
+      "Bristol City": "#d6283b",
+      "Norwich City": "#f7d117",
+      "Millwall": "#1c2c5b",
+      "Sheffield United": "#d6283b",
+      "Watford": "#f7d117",
+      "Wrexham": "#d6283b",
+      "Swansea City": "#ffffff",
+      "Queens Park Rangers": "#1d5ba4"
+     },
+     "clear": false,
+     "steps": [
+      {
+       "rows": [
+        [
+         1,
+         "West Bromwich Albion",
+         13
+        ],
+        [
+         2,
+         "Manchester City",
+         13
+        ],
+        [
+         3,
+         "Manchester United",
+         12
+        ],
+        [
+         4,
+         "Sunderland",
+         10
+        ],
+        [
+         5,
+         "MK Dons",
+         10
+        ],
+        [
+         6,
+         "Crystal Palace",
+         9
+        ]
+       ],
+       "label": "after MD5"
+      },
+      {
+       "at": "City go top",
+       "lag": -0.15,
+       "rows": [
+        [
+         1,
+         "Manchester City",
+         14
+        ],
+        [
+         2,
+         "West Bromwich Albion",
+         13
+        ],
+        [
+         3,
+         "Manchester United",
+         12
+        ],
+        [
+         4,
+         "Sunderland",
+         11
+        ],
+        [
+         5,
+         "Portsmouth",
+         11
+        ],
+        [
+         6,
+         "MK Dons",
+         11
+        ]
+       ],
+       "label": "MD6 · D 1–1 QPR"
+      }
+     ]
+    }
+   ],
+   "vo": "Matchday six, QPR away. No Haaland. One–one, and City go top."
+  },
+  {
+   "kicker": "Matchday 7 · Old Trafford",
+   "headline": "The derby. [No Haaland].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#d6283b"
+    ],
+    "seed": 41
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.6,
+   "focus": 0.4,
+   "flashes": 10,
+   "camFrom": {
+    "pos": [
+     -28,
+     24,
+     -36
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     20,
+     13,
+     -22
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [],
+   "hype": false,
+   "card": [
+    {
+     "type": "lineup",
+     "y": 1040,
+     "delay": 0.0,
+     "w": 640,
+     "title": "City · the XI · sim ratings",
+     "clear": false,
+     "instant": true,
+     "items": [
+      {
+       "name": "Haaland",
+       "x": 0.5,
+       "y": 0.12,
+       "color": "#22305f",
+       "ink": "#f1c453",
+       "ovr": 87,
+       "warnAt": "out again",
+       "warnLag": -0.25
+      },
+      {
+       "name": "Foden",
+       "x": 0.5,
+       "y": 0.32,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 79,
+       "warnAt": "Foden",
+       "warnLag": -0.2
+      },
+      {
+       "name": "Moylan",
+       "x": 0.18,
+       "y": 0.3,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 65
+      },
+      {
+       "name": "Bowen",
+       "x": 0.82,
+       "y": 0.3,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 72
+      },
+      {
+       "name": "Iroegbunam",
+       "x": 0.35,
+       "y": 0.5,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 71
+      },
+      {
+       "name": "Ward-Prowse",
+       "x": 0.65,
+       "y": 0.5,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 65
+      },
+      {
+       "name": "Lewis",
+       "x": 0.86,
+       "y": 0.66,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 76
+      },
+      {
+       "name": "O'Reilly",
+       "x": 0.14,
+       "y": 0.66,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 76
+      },
+      {
+       "name": "Watts",
+       "x": 0.36,
+       "y": 0.72,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 55
+      },
+      {
+       "name": "Scarr",
+       "x": 0.64,
+       "y": 0.72,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 54
+      },
+      {
+       "name": "McCracken",
+       "x": 0.5,
+       "y": 0.9,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 63
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "OUT",
+     "at": "out again",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1555,
+     "sub": "Haaland · not available",
+     "dx": -200,
+     "hideAt": "Foden",
+     "hideLag": -0.3
+    },
+    {
+     "type": "stamp",
+     "text": "OUT",
+     "at": "Foden",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1555,
+     "sub": "Foden too",
+     "dx": 200
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 7",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Then Old Trafford. Haaland's out again. And so is Foden."
+  },
+  {
+   "kicker": "Matchday 7 · Old Trafford · simulated",
+   "headline": "76 minutes: [Zirkzee].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#d6283b"
+    ],
+    "seed": 41
+   },
+   "accent": "#ff4d5e",
+   "camTrack": {
+    "player": 0,
+    "off": [
+     -2.2,
+     1.55,
+     -5.4
+    ],
+    "tgt": [
+     0.7,
+     1.0,
+     9.0
+    ],
+    "look": [
+     0.0,
+     1.0,
+     50.0
+    ],
+    "lookW": 0.3,
+    "smooth": 0.35,
+    "to": {
+     "at": "minutes: Zirkzee",
+     "lag": 0.25,
+     "dur": 0.8,
+     "off": [
+      -4.7,
+      1.3,
+      -2.1
+     ],
+     "tgt": [
+      0.0,
+      1.25,
+      0.0
+     ],
+     "lookW": 0.0
+    }
+   },
+   "hype": false,
+   "punch": [
+    {
+     "at": "minutes: Zirkzee",
+     "lag": -0.59,
+     "amount": 0.12,
+     "dur": 1.1,
+     "anchor": 0
+    }
+   ],
+   "shake": [
+    {
+     "at": "minutes: Zirkzee",
+     "lag": 0.0,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "minutes: Zirkzee",
+     "lag": -0.6,
+     "dur": 0.6,
+     "amount": 0.4
+    }
+   ],
+   "flashes": 12,
+   "confetti": false,
+   "players": [
+    {
+     "name": "ZIRKZEE",
+     "num": 11,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "foot": "right",
+     "dribble": true,
+     "dribbleUntil": 3.3,
+     "path": [
+      [
+       -7.5,
+       20.0
+      ],
+      [
+       -5.4,
+       26.0
+      ],
+      [
+       -3.4,
+       31.5
+      ],
+      [
+       -1.8,
+       34.2
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       -2.8,
+       35.4
+      ],
+      [
+       -5.9,
+       33.6
+      ],
+      [
+       -8.2,
+       32.0
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      2.6,
+      3.3,
+      4.65,
+      5.65,
+      6.65,
+      7.3500000000000005
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "frontT": 4.65,
+     "actions": [
+      {
+       "at": "minutes: Zirkzee",
+       "lag": -0.886,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "right"
+      },
+      {
+       "at": "minutes: Zirkzee",
+       "lag": 0.0,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#b07a55",
+     "hair": "#141010",
+     "hops": [
+      {
+       "at": "minutes: Zirkzee",
+       "lag": -2.05,
+       "dur": 0.5,
+       "height": 0.22
+      }
+     ],
+     "label": "Zirkzee",
+     "labelDelay": 0.2,
+     "labelUntilAt": "minutes: Zirkzee",
+     "labelUntilLag": 0.25
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2ecc71",
+      "shorts": "#111111",
+      "socks": "#2ecc71",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.15,
+       50.4
+      ],
+      [
+       0.15,
+       50.4
+      ]
+     ],
+     "pathT": [
+      0,
+      2.9,
+      3.75,
+      9.0
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "actions": [
+      {
+       "at": "minutes: Zirkzee",
+       "lag": -0.43,
+       "action": "dive",
+       "dir": -1
+      },
+      {
+       "at": "minutes: Zirkzee",
+       "lag": 1.55,
+       "action": "getup",
+       "dir": -1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "path": [
+      [
+       3.8,
+       37.8
+      ],
+      [
+       1.6,
+       34.8
+      ],
+      [
+       -0.6,
+       33.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.75,
+      2.55
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "action": "slide",
+     "dir": 1,
+     "actionAt": "minutes: Zirkzee",
+     "actionLag": -2.35,
+     "actionDur": 1.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "path": [
+      [
+       -4.7,
+       17.0
+      ],
+      [
+       -2.6,
+       23.0
+      ],
+      [
+       -0.6,
+       28.6
+      ],
+      [
+       0.9,
+       33.6
+      ],
+      [
+       1.5,
+       36.2
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      3.0,
+      3.6
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "minutes: Zirkzee",
+     "actionLag": -0.4
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "front": true,
+     "path": [
+      [
+       -2.6,
+       44.2
+      ],
+      [
+       -1.5,
+       43.4
+      ],
+      [
+       -0.9,
+       44.0
+      ]
+     ],
+     "pathT": [
+      0,
+      3.0,
+      3.9
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "minutes: Zirkzee",
+     "actionLag": -0.45,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       5.6,
+       19.0
+      ],
+      [
+       5.0,
+       29.0
+      ],
+      [
+       4.4,
+       37.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       1.0,
+       40.0
+      ],
+      [
+       -3.2,
+       37.4
+      ],
+      [
+       -6.4,
+       34.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.0,
+      3.4,
+      4.0,
+      4.6000000000000005,
+      5.65,
+      6.65,
+      7.3500000000000005
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "action": "celebrate",
+     "actionAt": "minutes: Zirkzee",
+     "actionLag": 2.95,
+     "frontT": 4.65
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "path": [
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -10.6,
+       29.0
+      ],
+      [
+       -9.6,
+       30.2
+      ],
+      [
+       -9.0,
+       30.8
+      ]
+     ],
+     "pathT": [
+      0,
+      4.6000000000000005,
+      5.550000000000001,
+      6.550000000000001,
+      7.3500000000000005
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -4.4,
+     "action": "celebrate",
+     "actionAt": "minutes: Zirkzee",
+     "actionLag": 2.95,
+     "frontT": 4.65
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "point": [
+      0.516,
+      0.11,
+      36.949
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -1.1,
+     "untilAt": "minutes: Zirkzee",
+     "untilLag": -0.55
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.55,
+     "points": [
+      [
+       0.516,
+       0.11,
+       36.949
+      ],
+      [
+       1.827,
+       0.9,
+       45.392
+      ],
+      [
+       2.9,
+       0.5,
+       52.3
+      ]
+     ],
+     "at": "minutes: Zirkzee",
+     "lag": -0.55,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MUN",
+      "color": "#d6283b"
+     },
+     "away": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "score": [
+      1,
+      0
+     ],
+     "min": "76'",
+     "from": [
+      0,
+      0
+     ],
+     "goalAt": "minutes: Zirkzee",
+     "goalLag": 0.25
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 7",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Same minute",
+     "lag": -0.1,
+     "cut": true,
+     "headline": "Same minute: [2–0].",
+     "camFrom": {
+      "pos": [
+       -9.5,
+       1.6,
+       43.5
+      ],
+      "tgt": [
+       0.4,
+       1.4,
+       49.5
+      ]
+     },
+     "camera": {
+      "pos": [
+       -8.6,
+       1.6,
+       44.2
+      ],
+      "tgt": [
+       0.4,
+       1.4,
+       49.7
+      ]
+     },
+     "move": 5.0,
+     "moveEase": "linear",
+     "hype": false,
+     "punch": [
+      {
+       "at": "again",
+       "lag": -0.4,
+       "amount": 0.12,
+       "dur": 1.2
+      }
+     ],
+     "shake": [
+      {
+       "at": "again",
+       "lag": -0.05,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "again",
+       "lag": -0.35,
+       "dur": 0.5,
+       "amount": 0.35
+      }
+     ],
+     "flashes": 14,
+     "players": [
+      {
+       "name": "ZIRKZEE",
+       "num": 11,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "path": [
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.9,
+         48.8
+        ],
+        [
+         0.9,
+         48.8
+        ]
+       ],
+       "pathT": [
+        0,
+        2.15,
+        2.8,
+        12.0
+       ],
+       "at": "again",
+       "lag": -3.45,
+       "hops": [
+        {
+         "at": "again",
+         "lag": -0.5,
+         "dur": 0.5,
+         "height": 0.35
+        }
+       ],
+       "actions": [
+        {
+         "at": "again",
+         "lag": -0.594,
+         "action": "kick",
+         "dur": 0.7,
+         "foot": "right"
+        },
+        {
+         "at": "again",
+         "lag": 0.4,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#b07a55",
+       "hair": "#141010",
+       "frontT": 3.85,
+       "label": "Zirkzee",
+       "labelDelay": 0.3,
+       "labelUntilAt": "again",
+       "labelUntilLag": 0.85
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#2ecc71",
+        "shorts": "#111111",
+        "socks": "#2ecc71",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ],
+        [
+         -0.5,
+         49.6
+        ],
+        [
+         -0.5,
+         49.6
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.95,
+        12.0
+       ],
+       "at": "again",
+       "lag": -3.45,
+       "hops": [
+        {
+         "at": "again",
+         "lag": -0.6,
+         "dur": 0.5,
+         "height": 0.28
+        }
+       ],
+       "actions": [
+        {
+         "at": "again",
+         "lag": -0.45,
+         "action": "fall",
+         "dir": 1
+        }
+       ],
+       "label": "McCracken",
+       "labelAt": "Same minute"
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "front": true,
+       "x": -2.7,
+       "z": 50.5,
+       "action": "idle"
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "front": true,
+       "x": 3.2,
+       "z": 47.0,
+       "action": "idle"
+      }
+     ],
+     "card": [
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 1.5,
+       "points": [
+        [
+         -8.5,
+         3.0,
+         44.0
+        ],
+        [
+         -3.6,
+         6.0,
+         47.2
+        ],
+        [
+         0.4,
+         1.0,
+         49.5
+        ]
+       ],
+       "at": "again",
+       "lag": -1.8,
+       "slowmo": false,
+       "flash": false
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.25,
+       "points": [
+        [
+         0.4,
+         1.0,
+         49.5
+        ],
+        [
+         0.3,
+         0.9,
+         51.0
+        ],
+        [
+         0.1,
+         0.8,
+         52.3
+        ]
+       ],
+       "at": "again",
+       "lag": -0.3,
+       "slowmo": false
+      },
+      {
+       "type": "scorebug",
+       "y": 560,
+       "delay": 0,
+       "home": {
+        "name": "MUN",
+        "color": "#d6283b"
+       },
+       "away": {
+        "name": "MCI",
+        "color": "#6cabdd"
+       },
+       "score": [
+        2,
+        0
+       ],
+       "min": "76'",
+       "from": [
+        1,
+        0
+       ],
+       "goalAt": "again",
+       "goalLag": 0.25
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Championship · matchday 7",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      },
+      {
+       "type": "stamp",
+       "text": "2–0",
+       "at": "Two–nil",
+       "lag": -0.15,
+       "color": "#ff4d5e",
+       "rot": -0.07,
+       "size": 110,
+       "y": 1560,
+       "sub": "Zirkzee 76' · 76' · simulated"
+      }
+     ]
+    }
+   ],
+   "vo": "Seventy-six minutes: Zirkzee. Same minute: Zirkzee again. Two–nil."
+  },
+  {
+   "kicker": "Your poll · the result",
+   "headline": "48% of you [called it].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#d6283b"
+    ],
+    "seed": 41
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.65,
+   "focus": 0.35,
+   "flashes": 16,
+   "camFrom": {
+    "pos": [
+     1.5,
+     1.7,
+     -6.5
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -1.2,
+     1.9,
+     -4.8
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 4.5,
+   "moveEase": "linear",
+   "hype": false,
+   "players": [
+    {
+     "name": "ZIRKZEE",
+     "num": 11,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": -1.3,
+     "z": 2.5,
+     "front": true,
+     "action": "celebrate",
+     "skin": "#b07a55",
+     "hair": "#141010"
+    },
+    {
+     "name": "",
+     "num": 7,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": 1.4,
+     "z": 3.4,
+     "front": true,
+     "action": "celebrate",
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    }
+   ],
+   "card": [
+    {
+     "type": "poll",
+     "y": 900,
+     "delay": -0.3,
+     "question": "What will the result be?",
+     "clear": false,
+     "hideAt": "City drop",
+     "hideLag": -0.25,
+     "options": [
+      {
+       "label": "City win",
+       "color": "#6cabdd",
+       "fill": 0.48,
+       "pct": "48%"
+      },
+      {
+       "label": "Draw",
+       "color": "#9aa1ad",
+       "fill": 0.04,
+       "pct": "4%"
+      },
+      {
+       "label": "City lose",
+       "color": "#d6283b",
+       "fill": 0.48,
+       "pct": "48%"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "YOU CALLED IT",
+     "at": "called it",
+     "lag": -0.15,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 80,
+     "y": 1300,
+     "sub": "City lose · 48%",
+     "hideAt": "City drop",
+     "hideLag": -0.25
+    },
+    {
+     "type": "climb",
+     "y": 1230,
+     "w": 860,
+     "rowH": 70,
+     "at": "City drop",
+     "lag": -0.2,
+     "show": 6,
+     "stepDur": 0.7,
+     "title": "Championship · the top six",
+     "focus": "Manchester City",
+     "zones": [
+      {
+       "from": 1,
+       "to": 2,
+       "color": "#2ecc71"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "color": "#3FE0C5"
+      }
+     ],
+     "colors": {
+      "Manchester City": "#6cabdd",
+      "Manchester United": "#d6283b",
+      "Sunderland": "#d6283b",
+      "West Bromwich Albion": "#1c3f8a",
+      "MK Dons": "#e8e8ea",
+      "Crystal Palace": "#1b458f",
+      "Portsmouth": "#1d4fa8",
+      "Stockport County": "#1b4fb5",
+      "Blackburn Rovers": "#2d6cc0",
+      "West Ham United": "#7a263a",
+      "Birmingham City": "#1d4fa8",
+      "Southampton": "#d71920",
+      "Bristol City": "#d6283b",
+      "Norwich City": "#f7d117",
+      "Millwall": "#1c2c5b",
+      "Sheffield United": "#d6283b",
+      "Watford": "#f7d117",
+      "Wrexham": "#d6283b",
+      "Swansea City": "#ffffff",
+      "Queens Park Rangers": "#1d5ba4"
+     },
+     "clear": false,
+     "steps": [
+      {
+       "rows": [
+        [
+         1,
+         "Manchester City",
+         14
+        ],
+        [
+         2,
+         "West Bromwich Albion",
+         13
+        ],
+        [
+         3,
+         "Manchester United",
+         12
+        ],
+        [
+         4,
+         "Sunderland",
+         11
+        ],
+        [
+         5,
+         "Portsmouth",
+         11
+        ],
+        [
+         6,
+         "MK Dons",
+         11
+        ]
+       ],
+       "label": "after MD6"
+      },
+      {
+       "at": "fourth",
+       "lag": -0.3,
+       "rows": [
+        [
+         1,
+         "Manchester United",
+         15
+        ],
+        [
+         2,
+         "West Bromwich Albion",
+         14
+        ],
+        [
+         3,
+         "Portsmouth",
+         14
+        ],
+        [
+         4,
+         "Manchester City",
+         14
+        ],
+        [
+         5,
+         "Sunderland",
+         12
+        ],
+        [
+         6,
+         "Crystal Palace",
+         12
+        ]
+       ],
+       "label": "MD7 · L 0–2 Man United"
+      }
+     ]
+    }
+   ],
+   "vo": "Forty-eight percent of you called it. City drop to fourth."
+  },
+  {
+   "kicker": "Matchdays 10–12",
+   "headline": "Then City [wobble].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#6cabdd"
+    ],
+    "seed": 27
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     1.5,
+     2.3,
+     60.5
+    ],
+    "tgt": [
+     0,
+     1.0,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     0.6,
+     2.1,
+     58.8
+    ],
+    "tgt": [
+     0,
+     1.0,
+     40
+    ]
+   },
+   "move": 6.5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#f7d117",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "x": 0,
+     "z": 51.4,
+     "pose": "keeper",
+     "actions": [
+      {
+       "action": "lunge",
+       "dir": 1,
+       "at": "scores four",
+       "lag": -0.35
+      },
+      {
+       "action": "lunge",
+       "dir": -1,
+       "at": "scores four",
+       "lag": 0.15
+      },
+      {
+       "action": "lunge",
+       "dir": 1,
+       "at": "scores four",
+       "lag": 0.65
+      },
+      {
+       "action": "dive",
+       "dir": -1,
+       "at": "scores four",
+       "lag": 1.15
+      }
+     ]
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "scores four",
+     "lag": -0.45,
+     "dur": 0.42,
+     "slowmo": false,
+     "points": [
+      [
+       0.96,
+       0.11,
+       38
+      ],
+      [
+       -0.48,
+       1.4,
+       46
+      ],
+      [
+       -2.4,
+       1.0,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "scores four",
+     "lag": 0.05,
+     "dur": 0.42,
+     "slowmo": false,
+     "points": [
+      [
+       -0.8800000000000001,
+       0.11,
+       38
+      ],
+      [
+       0.44000000000000006,
+       1.4,
+       46
+      ],
+      [
+       2.2,
+       1.6,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "scores four",
+     "lag": 0.55,
+     "dur": 0.42,
+     "slowmo": false,
+     "points": [
+      [
+       0.24,
+       0.11,
+       38
+      ],
+      [
+       -0.12,
+       1.4,
+       46
+      ],
+      [
+       -0.6,
+       0.5,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "scores four",
+     "lag": 1.05,
+     "dur": 0.42,
+     "slowmo": false,
+     "points": [
+      [
+       -1.1199999999999999,
+       0.11,
+       38
+      ],
+      [
+       0.5599999999999999,
+       1.4,
+       46
+      ],
+      [
+       2.8,
+       0.8,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchdays 10–12",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    },
+    {
+     "type": "stamp",
+     "text": "LOST 3–1",
+     "at": "Watford",
+     "lag": -0.15,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1420,
+     "sub": "matchday 10 · at Watford",
+     "hideAt": "scores four",
+     "hideLag": -0.6
+    },
+    {
+     "type": "big",
+     "at": "scores four",
+     "lag": -0.4,
+     "from": 0,
+     "value": 4,
+     "countDur": 1.6,
+     "label": "Haaland · at Lincoln · won 5–1",
+     "y": 1420,
+     "size": 170,
+     "hideAt": "MK Dons",
+     "hideLag": -0.3
+    },
+    {
+     "type": "stamp",
+     "text": "LOST 3–1",
+     "at": "MK Dons",
+     "lag": -0.15,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1420,
+     "sub": "matchday 12 · at home",
+     "hideAt": "Sixth",
+     "hideLag": -0.25
+    },
+    {
+     "type": "stamp",
+     "text": "6TH",
+     "at": "Sixth",
+     "lag": -0.15,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 120,
+     "y": 1420,
+     "sub": "after matchday 12"
+    }
+   ],
+   "shake": [
+    {
+     "at": "Watford",
+     "lag": 0.0,
+     "amount": 8
+    },
+    {
+     "at": "MK Dons",
+     "lag": 0.0,
+     "amount": 8
+    }
+   ],
+   "vo": "Then Watford beat them. Haaland scores four at Lincoln. MK Dons beat them too. Sixth."
+  },
+  {
+   "kicker": "Matchdays 13–23",
+   "headline": "Then City [stop losing].",
+   "cut": true,
+   "transition": "vhs",
+   "vhsLabel": "BUT",
+   "vhsDur": 1.0,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#2ecc71",
+   "lights": 0.85,
+   "focus": 0.3,
+   "flashes": 14,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -1.5,
+     1.6,
+     -6.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     1.4,
+     1.8,
+     -4.4
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 5.5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "BOWEN",
+     "num": 20,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -1.2,
+     "z": 2.8,
+     "front": true,
+     "action": "celebrate",
+     "actionAt": "stop losing",
+     "actionLag": 0.0,
+     "skin": "#f0c8a8",
+     "hair": "#4a3324"
+    },
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 1.3,
+     "z": 3.6,
+     "front": true,
+     "action": "celebrate",
+     "actionAt": "stop losing",
+     "actionLag": 0.2,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "streak",
+     "y": 930,
+     "n": 11,
+     "cols": 6,
+     "cell": 92,
+     "at": "Eleven games",
+     "lag": -0.5,
+     "fill": 1.3,
+     "title": "unbeaten since matchday 13",
+     "label": "games unbeaten",
+     "clear": false
+    },
+    {
+     "type": "form",
+     "y": 1530,
+     "w": 960,
+     "h": 300,
+     "at": "Eight wins",
+     "lag": -0.4,
+     "step": 0.08,
+     "results": "WDWDWWWWWDW",
+     "title": "matchdays 13–23",
+     "opps": [
+      "WHU",
+      "STO",
+      "SUN",
+      "WBA",
+      "MIL",
+      "BRC",
+      "WRE",
+      "SHU",
+      "BLA",
+      "BOL",
+      "CHA"
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchdays 13–23",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "But then City stop losing. Eleven games. Eight wins, three draws."
+  },
+  {
+   "kicker": "Halfway · after matchday 23",
+   "headline": "Halfway: [second].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "fans": true,
+   "flashes": 10,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     9.0,
+     1.6,
+     22.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     -7.0,
+     2.2,
+     24.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "move": 4.5,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "climb",
+     "y": 1080,
+     "w": 900,
+     "rowH": 72,
+     "delay": 0.0,
+     "show": 8,
+     "stepDur": 0.6,
+     "title": "Championship · the top eight",
+     "focus": "Manchester City",
+     "zones": [
+      {
+       "from": 1,
+       "to": 2,
+       "color": "#2ecc71"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "color": "#3FE0C5"
+      }
+     ],
+     "colors": {
+      "Manchester City": "#6cabdd",
+      "Manchester United": "#d6283b",
+      "Sunderland": "#d6283b",
+      "West Bromwich Albion": "#1c3f8a",
+      "MK Dons": "#e8e8ea",
+      "Crystal Palace": "#1b458f",
+      "Portsmouth": "#1d4fa8",
+      "Stockport County": "#1b4fb5",
+      "Blackburn Rovers": "#2d6cc0",
+      "West Ham United": "#7a263a",
+      "Birmingham City": "#1d4fa8",
+      "Southampton": "#d71920",
+      "Bristol City": "#d6283b",
+      "Norwich City": "#f7d117",
+      "Millwall": "#1c2c5b",
+      "Sheffield United": "#d6283b",
+      "Watford": "#f7d117",
+      "Wrexham": "#d6283b",
+      "Swansea City": "#ffffff",
+      "Queens Park Rangers": "#1d5ba4"
+     },
+     "clear": false,
+     "steps": [
+      {
+       "rows": [
+        [
+         1,
+         "Portsmouth",
+         26
+        ],
+        [
+         2,
+         "Stockport County",
+         26
+        ],
+        [
+         3,
+         "Manchester United",
+         21
+        ],
+        [
+         4,
+         "West Bromwich Albion",
+         21
+        ],
+        [
+         5,
+         "MK Dons",
+         21
+        ],
+        [
+         6,
+         "Manchester City",
+         21
+        ],
+        [
+         7,
+         "Crystal Palace",
+         21
+        ],
+        [
+         8,
+         "Blackburn Rovers",
+         20
+        ]
+       ],
+       "label": "MD12 · L 1–3 MK Dons"
+      },
+      {
+       "t": 0.6,
+       "rows": [
+        [
+         1,
+         "Stockport County",
+         36
+        ],
+        [
+         2,
+         "Manchester United",
+         34
+        ],
+        [
+         3,
+         "Manchester City",
+         32
+        ],
+        [
+         4,
+         "Portsmouth",
+         32
+        ],
+        [
+         5,
+         "Crystal Palace",
+         31
+        ],
+        [
+         6,
+         "West Bromwich Albion",
+         28
+        ],
+        [
+         7,
+         "Sunderland",
+         25
+        ],
+        [
+         8,
+         "MK Dons",
+         25
+        ]
+       ],
+       "label": "MD17 · W 1–0 Millwall"
+      },
+      {
+       "at": "second",
+       "lag": -0.3,
+       "rows": [
+        [
+         1,
+         "Manchester United",
+         49
+        ],
+        [
+         2,
+         "Manchester City",
+         48
+        ],
+        [
+         3,
+         "Portsmouth",
+         45
+        ],
+        [
+         4,
+         "West Bromwich Albion",
+         41
+        ],
+        [
+         5,
+         "Stockport County",
+         41
+        ],
+        [
+         6,
+         "Southampton",
+         37
+        ],
+        [
+         7,
+         "Sunderland",
+         36
+        ],
+        [
+         8,
+         "Crystal Palace",
+         36
+        ]
+       ],
+       "label": "MD23 · W 3–1 Charlton Athletic"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "−1",
+     "at": "One point behind",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 110,
+     "y": 1555,
+     "sub": "Man United 49 · Man City 48"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · halfway",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Halfway: second. One point behind United."
+  },
+  {
+   "kicker": "10,000 second halves simulated",
+   "headline": "Going up: [90%].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.5,
+   "focus": 0.3,
+   "camFrom": {
+    "pos": [
+     -26,
+     22,
+     -38
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     24,
+     14,
+     -22
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 7,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 4 · 10,000 runs",
+     "dur": 1.6,
+     "clear": false
+    },
+    {
+     "type": "odds",
+     "y": 1030,
+     "cell": 60,
+     "title": "City · chance of promotion",
+     "lit": 90,
+     "litStep": 0.016,
+     "litAt": "ninety percent chance",
+     "litLag": -0.35,
+     "label": "{n}%",
+     "clear": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "The title",
+     "lag": -0.15,
+     "cut": true,
+     "transition": "whip",
+     "whipDir": -1,
+     "headline": "The title: [United].",
+     "accent": "#ff4d5e",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#d6283b",
+       "#ffffff",
+       "#111111",
+       "#d6283b"
+      ],
+      "seed": 41
+     },
+     "lights": 0.6,
+     "focus": 0.3,
+     "hype": false,
+     "camFrom": {
+      "pos": [
+       -4.0,
+       2.4,
+       20.0
+      ],
+      "tgt": [
+       0,
+       1.2,
+       40
+      ]
+     },
+     "camera": {
+      "pos": [
+       4.0,
+       3.0,
+       22.0
+      ],
+      "tgt": [
+       0,
+       1.2,
+       40
+      ]
+     },
+     "move": 4,
+     "moveEase": "linear",
+     "players": [],
+     "card": [
+      {
+       "type": "coin",
+       "y": 1060,
+       "text": "90%",
+       "sub": "UNITED",
+       "label": "chance to win the league",
+       "landAt": "ninety percent.",
+       "landLag": -0.3,
+       "delay": 0.0,
+       "clear": false
+      },
+      {
+       "type": "stamp",
+       "text": "CITY 10%",
+       "at": "the favourites",
+       "lag": 0.1,
+       "color": "#6cabdd",
+       "rot": -0.07,
+       "size": 80,
+       "y": 1620,
+       "sub": "title odds · simulated"
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Season 4 · 10,000 runs",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "City now have a ninety percent chance to go up. The title? United are still the favourites: ninety percent."
+  },
+  {
+   "kicker": "The weak spot · the model",
+   "headline": "The weak spot: [centre-back].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.5,
+   "focus": 0.35,
+   "camFrom": {
+    "pos": [
+     30,
+     26,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -24,
+     20,
+     -34
+    ],
+    "tgt": [
+     0,
+     0,
+     5
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "lineup",
+     "y": 1060,
+     "delay": 0.0,
+     "w": 700,
+     "title": "City · the XI · sim ratings",
+     "clear": false,
+     "instant": true,
+     "items": [
+      {
+       "name": "Haaland",
+       "x": 0.5,
+       "y": 0.12,
+       "color": "#22305f",
+       "ink": "#f1c453",
+       "ovr": 87
+      },
+      {
+       "name": "Foden",
+       "x": 0.5,
+       "y": 0.32,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 79
+      },
+      {
+       "name": "Moylan",
+       "x": 0.18,
+       "y": 0.3,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 65
+      },
+      {
+       "name": "Bowen",
+       "x": 0.82,
+       "y": 0.3,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 72
+      },
+      {
+       "name": "Iroegbunam",
+       "x": 0.35,
+       "y": 0.5,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 71
+      },
+      {
+       "name": "Ward-Prowse",
+       "x": 0.65,
+       "y": 0.5,
+       "color": "#e4e8ee",
+       "ink": "#1c2430",
+       "ovr": 65
+      },
+      {
+       "name": "Lewis",
+       "x": 0.86,
+       "y": 0.66,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 76
+      },
+      {
+       "name": "O'Reilly",
+       "x": 0.14,
+       "y": 0.66,
+       "color": "#f1c453",
+       "ink": "#3a2a06",
+       "ovr": 76
+      },
+      {
+       "name": "Watts",
+       "x": 0.36,
+       "y": 0.72,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 55,
+       "warnAt": "centre-backs",
+       "warnLag": -0.35
+      },
+      {
+       "name": "Scarr",
+       "x": 0.64,
+       "y": 0.72,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 54,
+       "warnAt": "centre-backs",
+       "warnLag": -0.2
+      },
+      {
+       "name": "McCracken",
+       "x": 0.5,
+       "y": 0.9,
+       "color": "#d8a070",
+       "ink": "#2b1a0e",
+       "ovr": 63
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 4 · the January window",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "punch": [
+    {
+     "at": "centre-backs",
+     "lag": -0.2,
+     "amount": 0.1,
+     "dur": 1.2
+    }
+   ],
+   "vo": "The weak spot? The centre-backs."
+  },
+  {
+   "kicker": "Your vote · a centre-back for January",
+   "headline": "Option 1: [Mavropanos].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#7a263a",
+     "#1bb1e7",
+     "#ffffff",
+     "#7a263a"
+    ],
+    "seed": 35
+   },
+   "accent": "#3FE0C5",
+   "camFrom": {
+    "pos": [
+     -9.5,
+     1.6,
+     43.5
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -8.6,
+     1.6,
+     44.2
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.7
+    ]
+   },
+   "move": 5.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "seven league goals",
+     "lag": -0.55,
+     "amount": 0.12,
+     "dur": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": "seven league goals",
+     "lag": -0.2,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "seven league goals",
+     "lag": -0.5,
+     "dur": 0.5,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 14,
+   "players": [
+    {
+     "name": "MAVROPANOS",
+     "num": 15,
+     "kit": {
+      "shirt": "#7a263a",
+      "shorts": "#ffffff",
+      "socks": "#7a263a",
+      "text": "#1bb1e7"
+     },
+     "path": [
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.9,
+       48.8
+      ],
+      [
+       0.9,
+       48.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.15,
+      2.8,
+      12.0
+     ],
+     "at": "seven league goals",
+     "lag": -3.6,
+     "hops": [
+      {
+       "at": "seven league goals",
+       "lag": -0.65,
+       "dur": 0.5,
+       "height": 0.35
+      }
+     ],
+     "actions": [
+      {
+       "at": "seven league goals",
+       "lag": -0.744,
+       "action": "kick",
+       "dur": 0.7,
+       "foot": "right"
+      },
+      {
+       "at": "seven league goals",
+       "lag": 0.25,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#d9a988",
+     "hair": "#2a1d14",
+     "frontT": 3.85,
+     "label": "Mavropanos",
+     "labelDelay": 0.3,
+     "labelUntilAt": "seven league goals",
+     "labelUntilLag": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#f7d117",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.5,
+       49.6
+      ],
+      [
+       -0.5,
+       49.6
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.95,
+      12.0
+     ],
+     "at": "seven league goals",
+     "lag": -3.6,
+     "hops": [
+      {
+       "at": "seven league goals",
+       "lag": -0.75,
+       "dur": 0.5,
+       "height": 0.28
+      }
+     ],
+     "actions": [
+      {
+       "at": "seven league goals",
+       "lag": -0.6,
+       "action": "fall",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#222",
+      "shorts": "#222",
+      "socks": "#222",
+      "text": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "x": -2.7,
+     "z": 50.5,
+     "action": "idle"
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#222",
+      "shorts": "#222",
+      "socks": "#222",
+      "text": "#ffffff"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "front": true,
+     "x": 3.2,
+     "z": 47.0,
+     "action": "idle"
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 1.5,
+     "points": [
+      [
+       -8.5,
+       3.0,
+       44.0
+      ],
+      [
+       -3.6,
+       6.0,
+       47.2
+      ],
+      [
+       0.4,
+       1.0,
+       49.5
+      ]
+     ],
+     "at": "seven league goals",
+     "lag": -1.95,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.25,
+     "points": [
+      [
+       0.4,
+       1.0,
+       49.5
+      ],
+      [
+       0.3,
+       0.9,
+       51.0
+      ],
+      [
+       0.1,
+       0.8,
+       52.3
+      ]
+     ],
+     "at": "seven league goals",
+     "lag": -0.45,
+     "slowmo": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Real stats · ESPN · Championship",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    },
+    {
+     "type": "big",
+     "at": "seven league goals",
+     "lag": -0.1,
+     "from": 0,
+     "value": 7.0,
+     "countDur": 0.8,
+     "label": "league goals · as a centre-back",
+     "y": 1520,
+     "size": 160
+    }
+   ],
+   "vo": "So you pick one for January. Mavropanos: seven league goals this season, as a centre-back."
+  },
+  {
+   "kicker": "Your vote · a centre-back for January",
+   "headline": "Option 2: [Doyle].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.6,
+   "focus": 0.3,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.6,
+     -3.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.6,
+     -1.8
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "shirtflip",
+     "y": 820,
+     "delay": 0.0,
+     "size": 380,
+     "from": {
+      "color": "#6cabdd",
+      "color2": "#1c2c5b",
+      "name": "CITY ACADEMY"
+     },
+     "to": {
+      "color": "#d6283b",
+      "color2": "#ffffff",
+      "name": "DOYLE"
+     },
+     "flipAt": "own academy",
+     "flipLag": 0.2,
+     "clear": false,
+     "hideAt": "Jack Stephens",
+     "hideLag": -0.4
+    },
+    {
+     "type": "stamp",
+     "text": "WREXHAM",
+     "at": "own academy",
+     "lag": 0.5,
+     "color": "#d6283b",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1500,
+     "sub": "17 starts · age 23 · real",
+     "hideAt": "Jack Stephens",
+     "hideLag": -0.4
+    },
+    {
+     "type": "pcard",
+     "y": 900,
+     "w": 290,
+     "h": 400,
+     "shiftX": 0,
+     "side": "right",
+     "at": "Jack Stephens",
+     "lag": -0.2,
+     "player": {
+      "kit": {
+       "shirt": "#d71920",
+       "shorts": "#111111",
+       "socks": "#d71920",
+       "text": "#ffffff",
+       "stripes": [
+        "#d71920",
+        "#ffffff"
+       ]
+      },
+      "skin": "#f0c8a8",
+      "hair": "#6a4a2a",
+      "name": ""
+     },
+     "tag": "SOUTHAMPTON",
+     "caption": "Jack Stephens",
+     "stats": [
+      [
+       12,
+       "starts"
+      ],
+      [
+       9,
+       "conceded"
+      ]
+     ],
+     "statsNote": "real stats · Championship",
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "MODEL'S PICK",
+     "at": "model's pick",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 80,
+     "y": 1560,
+     "sub": "promotion 94% with him · 90% now"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Real stats · ESPN · Championship",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Jack Stephens",
+     "lag": -0.4,
+     "headline": "Option 3: [Stephens].",
+     "camFrom": {
+      "pos": [
+       0.6,
+       1.6,
+       -2.2
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "camera": {
+      "pos": [
+       -0.6,
+       1.6,
+       -1.4
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "move": 3,
+     "moveEase": "linear"
+    }
+   ],
+   "vo": "Callum Doyle, from City's own academy. Or Jack Stephens: the model's pick."
+  },
+  {
+   "kicker": "January · your vote",
+   "headline": "Who should City [sign]?",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.3,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.6,
+     -3.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.6,
+     -1.8
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "pcard",
+     "y": 980,
+     "w": 290,
+     "h": 400,
+     "shiftX": -335,
+     "side": "left",
+     "at": "Who should",
+     "lag": -0.6,
+     "player": {
+      "kit": {
+       "shirt": "#7a263a",
+       "shorts": "#ffffff",
+       "socks": "#7a263a",
+       "text": "#1bb1e7"
+      },
+      "skin": "#d9a988",
+      "hair": "#2a1d14",
+      "name": ""
+     },
+     "tag": "WEST HAM",
+     "caption": "Mavropanos",
+     "stats": [
+      [
+       7.0,
+       "goals"
+      ],
+      [
+       16,
+       "starts"
+      ]
+     ],
+     "statsNote": "real stats",
+     "clear": false
+    },
+    {
+     "type": "pcard",
+     "y": 980,
+     "w": 290,
+     "h": 400,
+     "shiftX": 0,
+     "side": "right",
+     "at": "Who should",
+     "lag": -0.45,
+     "player": {
+      "kit": {
+       "shirt": "#d6283b",
+       "shorts": "#ffffff",
+       "socks": "#d6283b",
+       "text": "#ffffff"
+      },
+      "skin": "#f0c8a8",
+      "hair": "#3a2a1a",
+      "name": ""
+     },
+     "tag": "WREXHAM",
+     "caption": "Callum Doyle",
+     "stats": [
+      [
+       17,
+       "starts"
+      ],
+      [
+       "CITY",
+       "academy"
+      ]
+     ],
+     "statsNote": "real stats",
+     "clear": false
+    },
+    {
+     "type": "pcard",
+     "y": 980,
+     "w": 290,
+     "h": 400,
+     "shiftX": 335,
+     "side": "right",
+     "at": "Who should",
+     "lag": -0.3,
+     "player": {
+      "kit": {
+       "shirt": "#d71920",
+       "shorts": "#111111",
+       "socks": "#d71920",
+       "text": "#ffffff",
+       "stripes": [
+        "#d71920",
+        "#ffffff"
+       ]
+      },
+      "skin": "#f0c8a8",
+      "hair": "#6a4a2a",
+      "name": ""
+     },
+     "tag": "SOUTHAMPTON",
+     "caption": "Jack Stephens",
+     "stats": [
+      [
+       12,
+       "starts"
+      ],
+      [
+       9,
+       "conceded"
+      ]
+     ],
+     "statsNote": "real stats",
+     "clear": false
+    },
+    {
+     "type": "poll",
+     "y": 1560,
+     "at": "Vote in the poll",
+     "lag": -0.5,
+     "question": "Who should City sign?",
+     "clear": false,
+     "options": [
+      {
+       "label": "Mavropanos",
+       "color": "#7a263a",
+       "fill": 0.34
+      },
+      {
+       "label": "Doyle",
+       "color": "#d6283b",
+       "fill": 0.33
+      },
+      {
+       "label": "Stephens",
+       "color": "#d71920",
+       "fill": 0.33
+      }
+     ]
+    }
+   ],
+   "vo": "Who should City sign? Vote in the poll."
+  }
+ ]
+}

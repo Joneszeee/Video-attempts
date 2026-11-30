@@ -158,3 +158,16 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
   All of it is said on screen as simulated.
 - **Odds after matchday 23: seed 9** (Part 6's after-odds seed), 10,000 runs of matchdays 24-46 + the play-offs (promotion = top two or the play-off winner), City with: the current XI; each centre-back candidate at CB2 (Scarr's slot) at his real club's Championship level; Pierce Charles in goal at QPR's level; and each candidate + Charles.
   The play-offs for the other clubs are already played in every run (the standing rule matters at the season's end, not here).
+- (30 Nov 2026, after `sim_c7.py`, before `squad7.py`) Draw order on seed 2037, so the stream is fully defined: City's goals matchday by matchday (6-23) exactly as `squad6.py` does it; then the derby's minutes (one uniform 1-90 per goal, sorted);
+  then the side order (shuffled); then United's scorers, one draw per United goal, weighted by ESPN's real Premier League goals this season (`p7_real.json`: Fernandes 4, Mbeumo 4, Dorgu, Tielemans, Cunha, Zirkzee, Šeško 1 each).
+  The derby result itself (sim_c7.py, seed 2034): **Man United 2-0 Man City, Haaland and Foden both unavailable** (the sim's own availability draws).
+
+## Part 7: what was run (30 Nov 2026)
+- `data/sim_c7.py` (seed 2034 stream; matchdays 1-5 reproduce `ep6.json` exactly) -> `ep7.json`: MD6 QPR 1-1 (no Haaland), **MD7 Man United 2-0 Man City (Haaland and Foden both out)**, MD8 Swansea 3-0, MD9 Palace 1-1, MD10 Watford 1-3 L, MD11 Lincoln 5-1 (Haaland 4),
+  MD12 MK Dons 1-3 L, MD13 West Ham 2-1, MD14 Stockport 0-0, MD15 Sunderland 2-1, MD16 West Brom 0-0, MD17 Millwall 1-0, MD18 Bristol City 3-0, MD19 Wrexham 3-0, MD20 Sheffield United 2-1, MD21 Blackburn 2-0, MD22 Bolton 1-1, MD23 Charlton 3-1.
+  **Halfway: Man United 1st 49, Man City 2nd 48 (W14 D6 L3, 38-17, 11 clean sheets, unbeaten in 11), Portsmouth 3rd 45.** Haaland 14 league goals in 18 games.
+- `data/squad7.py` (seed 2037): derby goals **Zirkzee 76', Zirkzee 76'** (two uniform minute draws landed on the same minute; kept). Season totals MD1-23: Haaland 14 G 4 A, Bowen 6 G 7 A, O'Reilly 5 G, Foden 4 G 5 A, Moylan 3, Ward-Prowse 3.
+- `data/odds_c7.py` (seed 9) -> `odds7.json`: from the MD23 table **City 90% promoted, 10% champions (United 90%)**; with a centre-back at CB2: Mavropanos 93.2% (title 13%), Doyle 93.1% (13%), Stephens 94.4% (15%). Pierce Charles at QPR's level: 89.4% (a slight downgrade: McCracken is rated at Bradford's level).
+- User (30 Nov 2026): **drop the keeper this time** (no pledge; @PAFCTom's comment is not used in Part 7). **Centre-back poll: Mavropanos, Doyle, Stephens.**
+- Real numbers (ESPN, 30 Nov 2026, `p7_real.json` + rosters): **Konstantinos Mavropanos** (West Ham, 28) 16 starts, **7 league goals** (6 headers; ESPN key events; FotMob's 5 was a 7 Nov snapshot, before his goals on 21 and 28 Nov); **Callum Doyle** (Wrexham, 23) 17 starts, 2 goals,
+  came through Man City's academy, sold to Wrexham in Aug 2025 (ESPN: about £7.5m, with a buyback option for City); **Jack Stephens** (Southampton, 29) 12 starts at centre-back, 9 goals conceded in those games (the fewest per game of the shortlist), the model's best pick.

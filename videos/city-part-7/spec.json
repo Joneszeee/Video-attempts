@@ -1093,7 +1093,7 @@
    "shots": [
     {
      "at": "Same minute",
-     "lag": -0.1,
+     "lag": 0.05,
      "cut": true,
      "headline": "Same minute: [2–0].",
      "camFrom": {
@@ -2628,334 +2628,323 @@
   },
   {
    "kicker": "Your vote · a centre-back for January",
-   "headline": "Option 1: [Mavropanos].",
-   "cut": true,
-   "transition": "whip",
-   "whipDir": -1,
+   "headline": "You pick: [January].",
    "scene": {
     "type": "stadium",
     "crowd": [
-     "#7a263a",
-     "#1bb1e7",
-     "#ffffff",
-     "#7a263a"
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
     ],
-    "seed": 35
+    "seed": 21
    },
    "accent": "#3FE0C5",
-   "camFrom": {
-    "pos": [
-     -9.5,
-     1.6,
-     43.5
-    ],
-    "tgt": [
-     0.4,
-     1.4,
-     49.5
-    ]
-   },
+   "lights": 0.5,
+   "focus": 0.35,
+   "hype": false,
    "camera": {
     "pos": [
-     -8.6,
-     1.6,
-     44.2
+     -30,
+     23,
+     -40
     ],
     "tgt": [
-     0.4,
-     1.4,
-     49.7
+     0,
+     0,
+     5
     ]
    },
-   "move": 5.0,
+   "move": 3,
    "moveEase": "linear",
-   "hype": false,
-   "punch": [
-    {
-     "at": "Mavropanos",
-     "lag": -0.35,
-     "amount": 0.12,
-     "dur": 1.2
-    }
-   ],
-   "shake": [
-    {
-     "at": "Mavropanos",
-     "lag": 0.0,
-     "amount": 14
-    }
-   ],
-   "speedlines": [
-    {
-     "at": "Mavropanos",
-     "lag": -0.3,
-     "dur": 0.5,
-     "amount": 0.35
-    }
-   ],
-   "flashes": 14,
-   "players": [
-    {
-     "name": "MAVROPANOS",
-     "num": 15,
-     "kit": {
-      "shirt": "#7a263a",
-      "shorts": "#ffffff",
-      "socks": "#7a263a",
-      "text": "#1bb1e7"
-     },
-     "path": [
-      [
-       0.8,
-       45.9
-      ],
-      [
-       0.8,
-       45.9
-      ],
-      [
-       0.9,
-       48.8
-      ],
-      [
-       0.9,
-       48.8
-      ]
-     ],
-     "pathT": [
-      0,
-      2.15,
-      2.8,
-      12.0
-     ],
-     "at": "Mavropanos",
-     "lag": -3.4,
-     "hops": [
-      {
-       "at": "Mavropanos",
-       "lag": -0.45,
-       "dur": 0.5,
-       "height": 0.35
-      }
-     ],
-     "actions": [
-      {
-       "at": "Mavropanos",
-       "lag": -0.544,
-       "action": "kick",
-       "dur": 0.7,
-       "foot": "right"
-      },
-      {
-       "at": "Mavropanos",
-       "lag": 0.45,
-       "loop": "celebrate"
-      }
-     ],
-     "skin": "#d9a988",
-     "hair": "#2a1d14",
-     "frontT": 3.85,
-     "label": "Mavropanos",
-     "labelDelay": 0.3,
-     "labelUntilAt": "Mavropanos",
-     "labelUntilLag": 0.9
-    },
-    {
-     "name": "",
-     "num": null,
-     "kit": {
-      "shirt": "#f7d117",
-      "shorts": "#111111",
-      "socks": "#f7d117",
-      "text": "#111111"
-     },
-     "skin": "#f0c8a8",
-     "hair": "#3a2a1a",
-     "gloves": "#f2f2f2",
-     "front": true,
-     "pose": "keeper",
-     "path": [
-      [
-       0.0,
-       52.0
-      ],
-      [
-       0.0,
-       52.0
-      ],
-      [
-       -0.5,
-       49.6
-      ],
-      [
-       -0.5,
-       49.6
-      ]
-     ],
-     "pathT": [
-      0,
-      1.0,
-      2.95,
-      12.0
-     ],
-     "at": "Mavropanos",
-     "lag": -3.4,
-     "hops": [
-      {
-       "at": "Mavropanos",
-       "lag": -0.55,
-       "dur": 0.5,
-       "height": 0.28
-      }
-     ],
-     "actions": [
-      {
-       "at": "Mavropanos",
-       "lag": -0.4,
-       "action": "fall",
-       "dir": 1
-      }
-     ]
-    },
-    {
-     "name": "",
-     "num": null,
-     "kit": {
-      "shirt": "#222",
-      "shorts": "#222",
-      "socks": "#222",
-      "text": "#ffffff"
-     },
-     "skin": "#e7b593",
-     "hair": "#141010",
-     "front": true,
-     "x": -2.7,
-     "z": 50.5,
-     "action": "idle"
-    },
-    {
-     "name": "",
-     "num": null,
-     "kit": {
-      "shirt": "#222",
-      "shorts": "#222",
-      "socks": "#222",
-      "text": "#ffffff"
-     },
-     "skin": "#8a5a3c",
-     "hair": "#141010",
-     "front": true,
-     "x": 3.2,
-     "z": 47.0,
-     "action": "idle"
-    }
-   ],
-   "card": [
-    {
-     "type": "ballpath",
-     "world": true,
-     "dur": 1.5,
-     "points": [
-      [
-       -8.5,
-       3.0,
-       44.0
-      ],
-      [
-       -3.6,
-       6.0,
-       47.2
-      ],
-      [
-       0.4,
-       1.0,
-       49.5
-      ]
-     ],
-     "at": "Mavropanos",
-     "lag": -1.75,
-     "slowmo": false,
-     "flash": false
-    },
-    {
-     "type": "ballpath",
-     "world": true,
-     "dur": 0.25,
-     "points": [
-      [
-       0.4,
-       1.0,
-       49.5
-      ],
-      [
-       0.3,
-       0.9,
-       51.0
-      ],
-      [
-       0.1,
-       0.8,
-       52.3
-      ]
-     ],
-     "at": "Mavropanos",
-     "lag": -0.25,
-     "slowmo": false
-    },
-    {
-     "type": "simhud",
-     "delay": 0,
-     "sub": "Real stats · ESPN · Championship",
-     "dur": 0,
-     "clear": false,
-     "counter": false
-    }
-   ],
+   "players": [],
+   "card": "same",
    "shots": [
     {
-     "at": "seven league goals",
-     "lag": -0.35,
+     "at": "Mavropanos",
+     "lag": -0.2,
      "cut": true,
      "transition": "whip",
-     "headline": "Mavropanos: [7 goals].",
-     "players": [],
-     "hype": false,
-     "lights": 0.65,
-     "focus": 0.3,
+     "whipDir": -1,
+     "headline": "Option 1: [Mavropanos].",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#7a263a",
+       "#1bb1e7",
+       "#ffffff",
+       "#7a263a"
+      ],
+      "seed": 35
+     },
+     "lights": 1,
+     "focus": 0,
      "camFrom": {
       "pos": [
-       0,
+       -9.5,
        1.6,
-       -3.0
+       43.5
       ],
       "tgt": [
-       0,
-       1.3,
-       10
+       0.4,
+       1.4,
+       49.5
       ]
      },
      "camera": {
       "pos": [
-       0.4,
+       -8.6,
        1.6,
-       -1.9
+       44.2
       ],
       "tgt": [
-       0,
-       1.3,
-       10
+       0.4,
+       1.4,
+       49.7
       ]
      },
-     "move": 3.5,
+     "move": 5.0,
      "moveEase": "linear",
+     "hype": false,
+     "punch": [
+      {
+       "at": "Mavropanos",
+       "lag": 0.0,
+       "amount": 0.12,
+       "dur": 1.2
+      }
+     ],
+     "shake": [
+      {
+       "at": "Mavropanos",
+       "lag": 0.35,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "Mavropanos",
+       "lag": 0.05,
+       "dur": 0.5,
+       "amount": 0.35
+      }
+     ],
+     "flashes": 14,
+     "players": [
+      {
+       "name": "MAVROPANOS",
+       "num": 15,
+       "kit": {
+        "shirt": "#7a263a",
+        "shorts": "#ffffff",
+        "socks": "#7a263a",
+        "text": "#1bb1e7"
+       },
+       "path": [
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.9,
+         48.8
+        ],
+        [
+         0.9,
+         48.8
+        ]
+       ],
+       "pathT": [
+        0,
+        2.15,
+        2.8,
+        12.0
+       ],
+       "at": "Mavropanos",
+       "lag": -3.05,
+       "hops": [
+        {
+         "at": "Mavropanos",
+         "lag": -0.1,
+         "dur": 0.5,
+         "height": 0.35
+        }
+       ],
+       "actions": [
+        {
+         "at": "Mavropanos",
+         "lag": -0.194,
+         "action": "kick",
+         "dur": 0.7,
+         "foot": "right"
+        },
+        {
+         "at": "Mavropanos",
+         "lag": 0.8,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#d9a988",
+       "hair": "#2a1d14",
+       "frontT": 3.85,
+       "label": "Mavropanos",
+       "labelDelay": 0.3,
+       "labelUntilAt": "Mavropanos",
+       "labelUntilLag": 1.25
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#f7d117",
+        "shorts": "#111111",
+        "socks": "#f7d117",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ],
+        [
+         -0.5,
+         49.6
+        ],
+        [
+         -0.5,
+         49.6
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.95,
+        12.0
+       ],
+       "at": "Mavropanos",
+       "lag": -3.05,
+       "hops": [
+        {
+         "at": "Mavropanos",
+         "lag": -0.2,
+         "dur": 0.5,
+         "height": 0.28
+        }
+       ],
+       "actions": [
+        {
+         "at": "Mavropanos",
+         "lag": -0.05,
+         "action": "fall",
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#222",
+        "shorts": "#222",
+        "socks": "#222",
+        "text": "#ffffff"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "front": true,
+       "x": -2.7,
+       "z": 50.5,
+       "action": "idle"
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#222",
+        "shorts": "#222",
+        "socks": "#222",
+        "text": "#ffffff"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "front": true,
+       "x": 3.2,
+       "z": 47.0,
+       "action": "idle"
+      }
+     ],
      "card": [
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 1.5,
+       "points": [
+        [
+         -8.5,
+         3.0,
+         44.0
+        ],
+        [
+         -3.6,
+         6.0,
+         47.2
+        ],
+        [
+         0.4,
+         1.0,
+         49.5
+        ]
+       ],
+       "at": "Mavropanos",
+       "lag": -1.4,
+       "slowmo": false,
+       "flash": false
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.25,
+       "points": [
+        [
+         0.4,
+         1.0,
+         49.5
+        ],
+        [
+         0.3,
+         0.9,
+         51.0
+        ],
+        [
+         0.1,
+         0.8,
+         52.3
+        ]
+       ],
+       "at": "Mavropanos",
+       "lag": 0.1,
+       "slowmo": false
+      },
       {
        "type": "pcard",
        "y": 900,
-       "w": 360,
-       "h": 500,
-       "shiftX": 0,
-       "side": "right",
+       "w": 300,
+       "h": 420,
+       "shiftX": -230,
+       "side": "left",
        "at": "seven league goals",
        "lag": -0.3,
        "player": {

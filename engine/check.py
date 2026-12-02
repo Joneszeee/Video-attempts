@@ -6,7 +6,7 @@
 Flags, in one report (out/check.txt) plus one contact sheet (out/check_sheet.jpg, a frame every 2 s with its time):
   - text cut off at a frame edge, and text from different owners colliding (headline v score bug, stamp v bubbles, a player's label...),
     from the engine's layout audit every 0.5 s; an issue only counts if it lasts at least 1 s (so fly-ins and transitions don't trip it);
-  - shots shorter than 2 s (user rule: no hard cut under about 2 s);
+  - shots shorter than 2 s, measured from hard cut to hard cut (user rule: no hard cut under about 2 s);
   - still moments: frames 1 s apart whose mean pixel difference is under 3 (needs --video).
 """
 import argparse
@@ -96,7 +96,11 @@ def main():
     lines.append(f'LAYOUT: {len(issues)} issue(s) lasting 1 s or more')
     for a0, b0, kind, owner, text in issues:
         lines.append(f'  {a0:5.1f}-{b0:5.1f}s  {kind:8s} {owner}: "{text}"')
-    short = [(i + 1, b['start'], b['dur']) for i, b in enumerate(beats) if b['dur'] < 2.0]
+    shots = []                                             # hard cut to hard cut: a beat that glides on without a cut (same scene) extends the shot before it
+    for b in beats:
+        if shots and b.get('cut') is False: shots[-1][2] += b['dur']
+        else: shots.append([len(shots) + 1, b['start'], b['dur']])
+    short = [(i, s0, round(d, 2)) for i, s0, d in shots if d < 2.0]
     lines.append(f'SHOTS: {len(short)} shorter than 2 s')
     for i, s, d in short:
         lines.append(f'  shot {i} at {s:.1f}s lasts {d:.2f}s')

@@ -110,7 +110,7 @@ pl, cards, camk, _ = goal_dribble("minutes: Zirkzee", MUN, GK_CITY, CITY, mate_k
 pl2, cards2, camk2 = goal_cross("again", MUN, GK_CITY, CITY, lag=-0.05, label="Zirkzee", scorer=dict(ZIRK), keeper_label="McCracken", keeper_label_at="Same minute")
 B.append({"kicker": "Matchday 7 · Old Trafford · simulated", "headline": "76 minutes: [Zirkzee].", "cut": True, "transition": "whip", "scene": S_UTD, "accent": RED, **camk, "players": pl,
   "card": cards + [bug(MUNB, MCI, [1, 0], "76'", [0, 0], "minutes: Zirkzee", 0.25), hud("Championship · matchday 7", counter=False)],
-  "shots": [{"at": "Same minute", "lag": -0.1, "cut": True, "headline": "Same minute: [2–0].", **camk2, "players": pl2,
+  "shots": [{"at": "Same minute", "lag": 0.05, "cut": True, "headline": "Same minute: [2–0].", **camk2, "players": pl2,
              "card": cards2 + [bug(MUNB, MCI, [2, 0], "76'", [1, 0], "again", 0.25), hud("Championship · matchday 7", counter=False),
                                stamp("2–0", "Two–nil", sub="Zirkzee 76' · 76' · simulated", color=RED, y=1560, size=110, lag=-0.15)]}]})
 
@@ -174,17 +174,16 @@ B.append({"kicker": "The weak spot · the model", "headline": "The weak spot: [c
   "punch": [{"at": "centre-backs", "lag": -0.2, "amount": 0.1, "dur": 1.2}]})
 
 # 11 Mavropanos: the header lands on his name (6 of his 7 are headers, ESPN), then a cut on "seven league goals" to his card and the counter (so the celebration never drags)
-pl3, cards3, camk3 = goal_cross("Mavropanos", WHU, LGK, kit("#222", "#222", "#222"), lag=0.0, label="Mavropanos", scorer=dict(name="MAVROPANOS", num=15, skin="#d9a988", hair="#2a1d14"))
+pl3, cards3, camk3 = goal_cross("Mavropanos", WHU, LGK, kit("#222", "#222", "#222"), lag=0.35, label="Mavropanos", scorer=dict(name="MAVROPANOS", num=15, skin="#d9a988", hair="#2a1d14"))
 def cand(name, tag, kt, sx, word, lag, stats, note, skin, hair, y=980, w=290, h=400):
     return {"type": "pcard", "y": y, "w": w, "h": h, "shiftX": sx, "side": "left" if sx < 0 else "right", "at": word, "lag": lag,
             "player": dict(kit=kt, skin=skin, hair=hair, name=""), "tag": tag, "caption": name, "stats": stats, "statsNote": note, "clear": False}
-B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 1: [Mavropanos].", "cut": True, "transition": "whip", "whipDir": -1, "scene": S_WHU, "accent": TEAL, **camk3, "players": pl3,
-  "card": cards3 + [hud("Real stats · ESPN · Championship", counter=False)],
-  "shots": [{"at": "seven league goals", "lag": -0.35, "cut": True, "transition": "whip", "headline": "Mavropanos: [7 goals].", "players": [], "hype": False, "lights": 0.65, "focus": 0.3,
-             "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0.4, 1.6, -1.9], "tgt": [0, 1.3, 10]}, "move": 3.5, "moveEase": "linear",
-             "card": [cand("Mavropanos", "WEST HAM", WHU, 0, "seven league goals", -0.3, [[MV['cb_starts'], "starts"], [6, "headers"]], "real stats · Championship", "#d9a988", "#2a1d14", y=900, w=360, h=500),
-                      {"type": "big", "at": "seven league goals", "lag": 0.0, "from": 0, "value": MV['g'], "countDur": 0.9, "label": "league goals · as a centre-back", "y": 1500, "size": 160},
-                      hud("Real stats · ESPN · Championship", counter=False)]}]})
+B.append({"kicker": "Your vote · a centre-back for January", "headline": "You pick: [January].", "scene": S_SIM, "accent": TEAL, "lights": 0.5, "focus": 0.35, "hype": False,
+  "camera": {"pos": [-30, 23, -40], "tgt": [0, 0, 5]}, "move": 3, "moveEase": "linear", "players": [], "card": "same",
+  "shots": [{"at": "Mavropanos", "lag": -0.2, "cut": True, "transition": "whip", "whipDir": -1, "headline": "Option 1: [Mavropanos].", "scene": S_WHU, "lights": 1, "focus": 0, **camk3, "players": pl3,
+             "card": cards3 + [cand("Mavropanos", "WEST HAM", WHU, -230, "seven league goals", -0.3, [[MV['cb_starts'], "starts"], [6, "headers"]], "real stats · Championship", "#d9a988", "#2a1d14", y=900, w=300, h=420),
+                               {"type": "big", "at": "seven league goals", "lag": 0.0, "from": 0, "value": MV['g'], "countDur": 0.9, "label": "league goals · as a centre-back", "y": 1500, "size": 160},
+                               hud("Real stats · ESPN · Championship", counter=False)]}]})
 
 # 12 Doyle: the shirt flips from City's academy to Wrexham on "own academy", then BUYBACK CLAUSE slams on "buyback" (ESPN: about £7.5m, with a buyback option for City)
 B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 2: [Callum Doyle].", "cut": True, "transition": "whip", "scene": S_ETI, "accent": TEAL, "lights": 0.6, "focus": 0.3, "hype": False,

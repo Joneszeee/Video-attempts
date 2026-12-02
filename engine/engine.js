@@ -5279,7 +5279,8 @@ window.loadSpec = async function (spec) {
 window.getInfo = () => ({
   duration: S.dur,
   events: S.events,
-  beats: S.beats.map(b => ({ start: b.start, dur: b.dur, headline: b.headline })),
+  beats: S.beats.map((b, i) => ({ start: b.start, dur: b.dur, headline: b.headline,   // cut: a hard cut starts here (a beat that glides on in the same scene is not a new shot)
+    cut: i === 0 || !!b.cut || !!b.transition || (b.scene != null && JSON.stringify(b.scene) !== JSON.stringify(S.beats[i - 1].sceneObj)) })),
   scenes: S.beats.map(b => b.sceneObj.type),
 });
 function beatIdx(t) {

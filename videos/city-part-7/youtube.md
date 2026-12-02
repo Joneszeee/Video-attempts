@@ -21,7 +21,7 @@ Man City Lost the Derby. Then Stopped Losing (Part 7)
 Man City in League Two, Part 7: Man City or Man United? You split it 48–48 in the derby poll 😳
 
 In our football simulation, City draw 1–1 at QPR without Haaland and go top. Then Old Trafford: Haaland and Foden both miss it, and Joshua Zirkzee scores twice in the 76th minute. United win 2–0, so 48% of you called it. City lose at Watford and at home to MK Dons (Haaland scores four at Lincoln in between) and drop to sixth, then go eleven games unbeaten: eight wins, three draws. Halfway: Man City second on 48 points, one behind Man United. Over 10,000 simulated second halves City go up 90% of the time, but United are still 90% favourites for the title.
-The weak spot is centre-back, so you pick the January signing: Konstantinos Mavropanos (West Ham, 7 league goals this season as a centre-back), Callum Doyle (Wrexham, from City's own academy) or Jack Stephens (Southampton, the model's pick). Real stats from ESPN.
+The weak spot is centre-back, so you pick the January signing: Konstantinos Mavropanos (West Ham, 7 league goals this season as a centre-back), Callum Doyle (Wrexham, from City's own academy; City kept a buyback clause) or Jack Stephens (Southampton, the model's pick). Real stats from ESPN.
 A simulation, not a real season (Man United stand in as a relegated club because they were in the real Premier League's bottom three). Parts 1 to 6 are on the channel.
 
 Who should City sign in January: Mavropanos, Doyle or Stephens? Comment your pick 👇

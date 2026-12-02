@@ -173,26 +173,37 @@ B.append({"kicker": "The weak spot · the model", "headline": "The weak spot: [c
            hud("Season 4 · the January window", counter=False)],
   "punch": [{"at": "centre-backs", "lag": -0.2, "amount": 0.1, "dur": 1.2}]})
 
-# 11 Mavropanos: a header at the far post in West Ham's claret (6 of his 7 are headers, ESPN), then his card with the real numbers
-pl3, cards3, camk3 = goal_cross("seven league goals", WHU, LGK, kit("#222", "#222", "#222"), lag=-0.2, label="Mavropanos", scorer=dict(name="MAVROPANOS", num=15, skin="#d9a988", hair="#2a1d14"))
-def cand(name, tag, kt, sx, word, lag, stats, note, skin, hair, y=980):
-    return {"type": "pcard", "y": y, "w": 290, "h": 400, "shiftX": sx, "side": "left" if sx < 0 else "right", "at": word, "lag": lag,
+# 11 Mavropanos: the header lands on his name (6 of his 7 are headers, ESPN), then a cut on "seven league goals" to his card and the counter (so the celebration never drags)
+pl3, cards3, camk3 = goal_cross("Mavropanos", WHU, LGK, kit("#222", "#222", "#222"), lag=0.0, label="Mavropanos", scorer=dict(name="MAVROPANOS", num=15, skin="#d9a988", hair="#2a1d14"))
+def cand(name, tag, kt, sx, word, lag, stats, note, skin, hair, y=980, w=290, h=400):
+    return {"type": "pcard", "y": y, "w": w, "h": h, "shiftX": sx, "side": "left" if sx < 0 else "right", "at": word, "lag": lag,
             "player": dict(kit=kt, skin=skin, hair=hair, name=""), "tag": tag, "caption": name, "stats": stats, "statsNote": note, "clear": False}
 B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 1: [Mavropanos].", "cut": True, "transition": "whip", "whipDir": -1, "scene": S_WHU, "accent": TEAL, **camk3, "players": pl3,
-  "card": cards3 + [hud("Real stats · ESPN · Championship", counter=False),
-                    {"type": "big", "at": "seven league goals", "lag": -0.1, "from": 0, "value": MV['g'], "countDur": 0.8, "label": "league goals · as a centre-back", "y": 1520, "size": 160}]})
+  "card": cards3 + [hud("Real stats · ESPN · Championship", counter=False)],
+  "shots": [{"at": "seven league goals", "lag": -0.35, "cut": True, "transition": "whip", "headline": "Mavropanos: [7 goals].", "players": [], "hype": False, "lights": 0.65, "focus": 0.3,
+             "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0.4, 1.6, -1.9], "tgt": [0, 1.3, 10]}, "move": 3.5, "moveEase": "linear",
+             "card": [cand("Mavropanos", "WEST HAM", WHU, 0, "seven league goals", -0.3, [[MV['cb_starts'], "starts"], [6, "headers"]], "real stats · Championship", "#d9a988", "#2a1d14", y=900, w=360, h=500),
+                      {"type": "big", "at": "seven league goals", "lag": 0.0, "from": 0, "value": MV['g'], "countDur": 0.9, "label": "league goals · as a centre-back", "y": 1500, "size": 160},
+                      hud("Real stats · ESPN · Championship", counter=False)]}]})
 
-# 12 Doyle (a shirt flip: City academy -> Wrexham) and Stephens (the model's pick, with what he adds to City's promotion odds)
-B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 2: [Doyle].", "cut": True, "transition": "whip", "scene": S_ETI, "accent": TEAL, "lights": 0.6, "focus": 0.3, "hype": False,
+# 12 Doyle: the shirt flips from City's academy to Wrexham on "own academy", then BUYBACK CLAUSE slams on "buyback" (ESPN: about £7.5m, with a buyback option for City)
+B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 2: [Callum Doyle].", "cut": True, "transition": "whip", "scene": S_ETI, "accent": TEAL, "lights": 0.6, "focus": 0.3, "hype": False,
   "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0, 1.6, -1.8], "tgt": [0, 1.3, 10]}, "move": 5, "moveEase": "linear", "players": [],
   "card": [{"type": "shirtflip", "y": 820, "delay": 0.0, "size": 380, "from": {"color": SKY, "color2": "#1c2c5b", "name": "CITY ACADEMY"}, "to": {"color": "#d6283b", "color2": "#ffffff", "name": "DOYLE"},
-            "flipAt": "own academy", "flipLag": 0.2, "clear": False, "hideAt": "Jack Stephens", "hideLag": -0.4},
-           stamp("WREXHAM", "own academy", sub=f"{DY['cb_starts']} starts · age {DY['age']} · real", color="#d6283b", y=1500, size=84, lag=0.5, hideAt="Jack Stephens", hideLag=-0.4),
-           cand("Jack Stephens", "SOUTHAMPTON", SOU, 0, "Jack Stephens", -0.2, [[ST['cb_starts'], "starts"], [ST['cb_against'], "conceded"]], "real stats · Championship", "#f0c8a8", "#6a4a2a", y=900),
-           stamp("MODEL'S PICK", "model's pick", sub=f"promotion {CB3['Stephens']:.0f}% with him · {pr}% now", color=GOLD, y=1560, size=80, lag=-0.1), hud("Real stats · ESPN · Championship", counter=False)],
-  "shots": [{"at": "Jack Stephens", "lag": -0.4, "headline": "Option 3: [Stephens].", "camFrom": {"pos": [0.6, 1.6, -2.2], "tgt": [0, 1.3, 10]}, "camera": {"pos": [-0.6, 1.6, -1.4], "tgt": [0, 1.3, 10]}, "move": 3, "moveEase": "linear"}]})
+            "flipAt": "own academy", "flipLag": -0.1, "clear": False},
+           stamp("WREXHAM", "own academy", sub=f"{DY['cb_starts']} starts · age {DY['age']} · real", color="#d6283b", y=1420, size=84, lag=0.3, hideAt="buyback", hideLag=-0.35),
+           stamp("BUYBACK CLAUSE", "buyback", sub="sold to Wrexham in 2025 · per ESPN", color=GOLD, y=1420, size=76, lag=-0.2),
+           hud("Real stats · ESPN · Championship", counter=False)],
+  "punch": [{"at": "buyback", "lag": -0.1, "amount": 0.08, "dur": 1.0}]})
 
-# 13 the question: the three cards side by side and the poll (no results: the poll is the user's to run)
+# 13 Stephens: his card, then the model's pick: City's promotion odds with him (the swing from now to with him)
+B.append({"kicker": "Your vote · a centre-back for January", "headline": "Option 3: [Jack Stephens].", "cut": True, "transition": "whip", "whipDir": -1, "scene": S_NIGHT, "accent": GOLD, "lights": 0.6, "focus": 0.3, "hype": False,
+  "camFrom": {"pos": [0.6, 1.6, -3.2], "tgt": [0, 1.3, 10]}, "camera": {"pos": [-0.6, 1.6, -1.8], "tgt": [0, 1.3, 10]}, "move": 4, "moveEase": "linear", "players": [],
+  "card": [cand("Jack Stephens", "SOUTHAMPTON", SOU, 0, "Jack Stephens", -0.5, [[ST['cb_starts'], "starts"], [ST['cb_against'], "conceded"]], "real stats · Championship", "#f0c8a8", "#6a4a2a", y=900, w=360, h=500),
+           stamp("MODEL'S PICK", "model's pick", sub=f"promotion {pr}% now · {CB3['Stephens']:.0f}% with him · simulated", color=GOLD, y=1440, size=80, lag=-0.1),
+           hud("Real stats · ESPN · Championship", counter=False)]})
+
+# 14 the question: the three cards side by side and the poll (no results: the poll is the user's to run)
 B.append({"kicker": "January · your vote", "headline": "Who should City [sign]?", "cut": True, "transition": "whip", "whipDir": -1, "scene": S_ETI, "accent": GOLD, "lights": 0.6, "focus": 0.3, "hype": False,
   "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0, 1.6, -1.8], "tgt": [0, 1.3, 10]}, "move": 4, "moveEase": "linear", "players": [],
   "card": [cand("Mavropanos", "WEST HAM", WHU, -335, "Who should", -0.6, [[MV['g'], "goals"], [MV['cb_starts'], "starts"]], "real stats", "#d9a988", "#2a1d14"),

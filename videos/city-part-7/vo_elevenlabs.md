@@ -25,7 +25,9 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 [upbeat] So you pick one for January. [impressed] Mavropanos: seven league goals this season, as a centre-back.
 
-[warm] Callum Doyle, from City's own academy. [curious] Or Jack Stephens: the model's pick.
+[warm] Callum Doyle, from City's own academy. [knowing] And City kept a buyback clause.
+
+[curious] Or Jack Stephens: the model's pick.
 
 [excited] Who should City sign? Vote in the poll.
 ```
@@ -36,5 +38,5 @@ Delivery notes
 - Line 4: the first "Zirkzee" is news, the second is disbelief. Hang on "Same minute…".
 - Line 6 is a rollercoaster: flat, then a lift on Haaland's four, then flat again on "Sixth."
 - Line 7 is the re-hook: slow and quiet on "But then City stop losing", then build.
-- Lines 11–12: three names, three different reasons; keep each name clear.
+- Lines 11–13: three names, three different reasons; keep each name clear. A small knowing smile on "buyback clause".
 - Last line: a real question, then a quick, friendly "Vote in the poll."

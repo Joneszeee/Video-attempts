@@ -500,7 +500,9 @@ CARDS.odometer = function (c, ct, cx, cy) {
     ctx.fillStyle = 'rgba(255,255,255,0.06)'; ctx.fillRect(x - dw / 2, -dh * 0.05, dw, 3);
     ctx.restore();
   }
-  if (c.label) { font(800, 30 * sc, 'Inter', '4px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillStyle = hit ? '#3a2606' : '#1b1e24'; ctx.fillText(c.label.toUpperCase(), 0, hh / 2 - 26 * sc); }
+  if (c.label) {   // the label sits on a dark pill under the housing (inside it, the digit window hid half of it)
+    font(800, Math.max(22, 28 * sc), 'Inter', '4px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const lw = ctx.measureText(c.label.toUpperCase()).width + 44, ly = hh / 2 + 34;
+    ctx.fillStyle = 'rgba(8,10,15,0.85)'; rrect(-lw / 2, ly - 24, lw, 48, 24); ctx.fill(); ctx.fillStyle = hit ? '#f1c453' : '#e6e8ec'; ctx.fillText(c.label.toUpperCase(), 0, ly + 1); }
   if (c.togo && c.target != null && !hit) {
     const left = Math.ceil(c.target - v - 1e-6), txt = c.togo.replace('{n}', String(left));
     ctx.save(); ctx.translate(hw / 2 - 40 * sc, -hh / 2 - 10 * sc); ctx.rotate(0.06); pill(txt, 0, 0, 30 * sc, '#d6283b', '#ffffff'); ctx.restore();

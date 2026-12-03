@@ -1,0 +1,2032 @@
+{
+ "title": "Ronaldo's 1,000th goal: the simulation",
+ "brand": "theo6k",
+ "accent": "#e9b949",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Ronaldo · the road to 1,000",
+   "headline": "Ronaldo is [13 goals] from 1,000.",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.9,
+   "flashes": 16,
+   "camFrom": {
+    "pos": [
+     -4.7,
+     2.2,
+     32
+    ],
+    "tgt": [
+     -0.68,
+     1.0,
+     52
+    ]
+   },
+   "camera": {
+    "pos": [
+     -4.1,
+     1.9,
+     34.7
+    ],
+    "tgt": [
+     -0.68,
+     1.0,
+     52
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "follow": 0.5,
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "x": -1.7,
+     "z": 41,
+     "action": "kick",
+     "actionAt": "goals from",
+     "actionLag": -0.55,
+     "actionDur": 0.8,
+     "after": "celebrate",
+     "runup": 1.6,
+     "skin": "#c99b7a",
+     "hair": "#141010",
+     "label": "Ronaldo",
+     "labelDelay": 0.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2ecc71",
+      "shorts": "#111111",
+      "socks": "#2ecc71",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "x": 0,
+     "z": 52.0,
+     "front": true,
+     "pose": "keeper",
+     "before": "ready",
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "goals from",
+     "actionLag": -0.10000000000000003
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "x": 0.19999999999999996,
+     "z": 44.4,
+     "front": true,
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "goals from",
+     "actionLag": -0.4,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "x": -2.16,
+     "z": 47.8,
+     "front": true
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "delay": 0,
+     "point": [
+      -1.48,
+      0.11,
+      41.45
+     ],
+     "untilAt": "goals from",
+     "untilLag": -0.21000000000000002
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "goals from",
+     "lag": -0.21000000000000002,
+     "dur": 0.5,
+     "slowmo": false,
+     "points": [
+      [
+       -1.48,
+       0.11,
+       41.45
+      ],
+      [
+       0.6100000000000001,
+       0.9,
+       46.875
+      ],
+      [
+       2.7,
+       0.9,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "odometer",
+     "id": "odo",
+     "y": 1560,
+     "from": 987,
+     "to": 1000,
+     "digits": 4,
+     "scale": 0.72,
+     "label": "career goals",
+     "clear": false,
+     "togo": "{n} TO GO",
+     "target": 1000,
+     "rollAt": "simulated",
+     "dur": 1.4
+    }
+   ],
+   "shots": [
+    {
+     "at": "We simulated",
+     "lag": -0.15,
+     "cut": true,
+     "hype": false,
+     "headline": "We [simulated] when it happens.",
+     "camFrom": {
+      "pos": [
+       0,
+       1.3,
+       -1.7
+      ],
+      "tgt": [
+       0,
+       1.35,
+       10
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       1.4,
+       -0.6
+      ],
+      "tgt": [
+       0,
+       1.35,
+       10
+      ]
+     },
+     "move": 3,
+     "moveEase": "linear",
+     "players": [
+      {
+       "name": "RONALDO",
+       "num": 7,
+       "kit": {
+        "shirt": "#f7d117",
+        "shorts": "#13306b",
+        "socks": "#f7d117",
+        "text": "#13306b"
+       },
+       "x": 0,
+       "z": 3.6,
+       "front": true,
+       "chest": true,
+       "action": "siu",
+       "actionDelay": 0.1,
+       "label": "Cristiano Ronaldo",
+       "labelDelay": 0.5,
+       "skin": "#c99b7a",
+       "hair": "#141010"
+      }
+     ],
+     "card": [
+      {
+       "type": "odometer",
+       "id": "odo",
+       "y": 1560,
+       "from": 987,
+       "to": 1000,
+       "digits": 4,
+       "scale": 0.72,
+       "label": "career goals",
+       "clear": false,
+       "togo": "{n} TO GO",
+       "target": 1000,
+       "rollAt": "simulated",
+       "dur": 1.4
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "SIMULATION",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ],
+     "glitch": [
+      {
+       "t": 0.0,
+       "dur": 0.35,
+       "amount": 1
+      }
+     ],
+     "shake": [
+      {
+       "t": 0.62,
+       "amount": 14
+      }
+     ],
+     "confetti": true,
+     "confettiAt": "when it happens"
+    }
+   ],
+   "vo": "Ronaldo is 13 goals from 1,000. We simulated when it happens."
+  },
+  {
+   "kicker": "Where the 987 came from",
+   "headline": "Five clubs. One country. [987].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.75,
+   "focus": 0.6,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     0,
+     40,
+     -70
+    ],
+    "tgt": [
+     0,
+     0,
+     0
+    ]
+   },
+   "camera": {
+    "pos": [
+     12,
+     24,
+     -36
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 8,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "route",
+     "y": 1120,
+     "w": 1000,
+     "h": 920,
+     "title": "Career goals",
+     "view": [
+      -24,
+      17,
+      54,
+      62
+     ],
+     "delay": 0,
+     "labelScale": 1.2,
+     "total": {
+      "label": "goals"
+     },
+     "stops": [
+      {
+       "name": "Sporting",
+       "sub": "Lisbon · 2002",
+       "lon": -9.14,
+       "lat": 38.72,
+       "value": 5,
+       "at": "Sporting",
+       "lag": 0.1,
+       "dy": 124,
+       "dx": -30
+      },
+      {
+       "name": "Man United",
+       "sub": "2 spells",
+       "lon": -2.24,
+       "lat": 53.48,
+       "value": 145,
+       "at": "Manchester United",
+       "lag": 0.1,
+       "dur": 0.8,
+       "dy": -62
+      },
+      {
+       "name": "Real Madrid",
+       "sub": "2009–18",
+       "lon": -3.7,
+       "lat": 40.42,
+       "value": 450,
+       "at": "Real Madrid",
+       "lag": 0.1,
+       "dur": 0.7,
+       "dy": 58,
+       "dx": 110
+      },
+      {
+       "name": "Juventus",
+       "sub": "2018–21",
+       "lon": 7.68,
+       "lat": 45.07,
+       "value": 101,
+       "at": "Juventus",
+       "lag": 0.1,
+       "dur": 0.7,
+       "dy": -62,
+       "dx": 30
+      },
+      {
+       "name": "",
+       "lon": -2.24,
+       "lat": 53.48,
+       "from": 3,
+       "pin": false,
+       "at": "Al Nassr",
+       "lag": -0.55,
+       "dur": 0.45
+      },
+      {
+       "name": "Al Nassr",
+       "sub": "Riyadh · 2023–",
+       "lon": 46.72,
+       "lat": 24.71,
+       "value": 140,
+       "at": "Al Nassr",
+       "lag": 0.1,
+       "dur": 1.1,
+       "dy": -64,
+       "dx": -60,
+       "from": 4
+      },
+      {
+       "name": "Portugal",
+       "sub": "2003–26",
+       "lon": -9.14,
+       "lat": 38.72,
+       "value": 146,
+       "at": "Portugal",
+       "lag": 0.1,
+       "dy": -64,
+       "dx": -20,
+       "color": "#c8102e",
+       "from": false
+      }
+     ]
+    }
+   ],
+   "vo": "Sporting, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal: 987 goals."
+  },
+  {
+   "kicker": "2026",
+   "headline": "The year he turned 41: [30 goals].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.7,
+   "focus": 0.4,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     -22,
+     20,
+     -24
+    ],
+    "tgt": [
+     0,
+     0,
+     20
+    ]
+   },
+   "camera": {
+    "pos": [
+     6,
+     5,
+     -2
+    ],
+    "tgt": [
+     0,
+     0,
+     24
+    ]
+   },
+   "move": 5.5,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "heatcal",
+     "y": 1150,
+     "w": 1000,
+     "title": "Ronaldo · 2026",
+     "from": "2026-01",
+     "months": 12,
+     "cols": 4,
+     "days": {
+      "2026-01-08": 1,
+      "2026-01-12": 1,
+      "2026-01-21": 1,
+      "2026-01-30": 1,
+      "2026-02-14": 1,
+      "2026-02-21": 2,
+      "2026-02-25": 1,
+      "2026-04-03": 2,
+      "2026-04-11": 1,
+      "2026-04-19": 1,
+      "2026-04-29": 1,
+      "2026-05-07": 1,
+      "2026-05-21": 2,
+      "2026-06-23": 2,
+      "2026-07-02": 1,
+      "2026-08-21": 1,
+      "2026-08-28": 1,
+      "2026-09-09": 1,
+      "2026-10-09": 1,
+      "2026-10-12": 1,
+      "2026-10-29": 3,
+      "2026-11-20": 1,
+      "2026-11-24": 1,
+      "2026-10-23": 1
+     },
+     "played": [
+      "2026-01-02",
+      "2026-01-08",
+      "2026-01-12",
+      "2026-01-17",
+      "2026-01-21",
+      "2026-01-26",
+      "2026-01-30",
+      "2026-02-14",
+      "2026-02-21",
+      "2026-02-25",
+      "2026-02-28",
+      "2026-04-03",
+      "2026-04-11",
+      "2026-04-15",
+      "2026-04-19",
+      "2026-04-22",
+      "2026-04-29",
+      "2026-05-03",
+      "2026-05-07",
+      "2026-05-12",
+      "2026-05-16",
+      "2026-05-21",
+      "2026-06-06",
+      "2026-06-10",
+      "2026-06-17",
+      "2026-06-23",
+      "2026-06-27",
+      "2026-07-02",
+      "2026-07-06",
+      "2026-08-21",
+      "2026-08-25",
+      "2026-08-28",
+      "2026-09-05",
+      "2026-09-09",
+      "2026-09-12",
+      "2026-09-15",
+      "2026-09-24",
+      "2026-10-09",
+      "2026-10-12",
+      "2026-10-20",
+      "2026-10-23",
+      "2026-10-29",
+      "2026-11-20",
+      "2026-11-24",
+      "2026-11-28"
+     ],
+     "sweepAt": "In 2026",
+     "sweep": 3.3,
+     "counter": {
+      "label": "{n} goals in 2026"
+     },
+     "mark": {
+      "date": "2026-10-23",
+      "label": "?",
+      "at": "he scored 30",
+      "lag": 0.35
+     },
+     "color": "#f7d117",
+     "delay": 0
+    }
+   ],
+   "vo": "In 2026, the year he turned 41, he scored 30."
+  },
+  {
+   "kicker": "The simulation",
+   "headline": "[26] games left. [10,000] runs.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.65,
+   "focus": 0.35,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     0,
+     6,
+     -30
+    ],
+    "tgt": [
+     0,
+     1,
+     20
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     3,
+     -14
+    ],
+    "tgt": [
+     0,
+     1,
+     20
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "tickets",
+     "y": 1080,
+     "delay": 0,
+     "at": "Al Nassr have",
+     "lag": 0.1,
+     "tickets": [
+      {
+       "comp": "AFC Champions League Elite",
+       "teams": "Al Nassr v Al Wasl",
+       "score": "? – ?",
+       "date": "27 Dec 2026",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Fayha v Al Nassr",
+       "score": "? – ?",
+       "date": "16 Dec 2026",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Nassr v Al Shabab",
+       "score": "? – ?",
+       "date": "12 Dec 2026",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "AFC Champions League Elite",
+       "teams": "Al-Gharafa v Al Nassr",
+       "score": "? – ?",
+       "date": "8 Dec 2026",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Nassr v Al Qadsiah",
+       "score": "? – ?",
+       "date": "4 Dec 2026",
+       "color": "#d9b310"
+      }
+     ],
+     "done": 5,
+     "count": "+ 21 more · 26 games",
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "26 scheduled games · undrawn knockouts left out",
+     "dur": 1.3,
+     "clear": false,
+     "runs": 10000,
+     "countAt": "10,000 times"
+    }
+   ],
+   "vo": "Al Nassr have 26 games scheduled. We played every one of them 10,000 times."
+  },
+  {
+   "kicker": "What goes in",
+   "headline": "Rate. Minutes. [Defences].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.9,
+   "flashes": 12,
+   "camTrack": {
+    "player": 0,
+    "off": [
+     -2.2,
+     1.55,
+     -5.4
+    ],
+    "tgt": [
+     0.7,
+     1.0,
+     9.0
+    ],
+    "look": [
+     0.0,
+     1.0,
+     50.0
+    ],
+    "lookW": 0.3,
+    "smooth": 0.35,
+    "to": {
+     "at": "leaky",
+     "lag": 0.25,
+     "dur": 0.8,
+     "off": [
+      -4.7,
+      1.3,
+      -2.1
+     ],
+     "tgt": [
+      0.0,
+      1.25,
+      0.0
+     ],
+     "lookW": 0.0
+    }
+   },
+   "hype": false,
+   "punch": [
+    {
+     "at": "leaky",
+     "lag": -0.59,
+     "amount": 0.12,
+     "dur": 1.1,
+     "anchor": 0
+    }
+   ],
+   "shake": [
+    {
+     "at": "leaky",
+     "lag": 0.0,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "leaky",
+     "lag": -0.6,
+     "dur": 0.6,
+     "amount": 0.4
+    }
+   ],
+   "confetti": false,
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "foot": "right",
+     "dribble": true,
+     "dribbleUntil": 3.3,
+     "path": [
+      [
+       -7.5,
+       20.0
+      ],
+      [
+       -5.4,
+       26.0
+      ],
+      [
+       -3.4,
+       31.5
+      ],
+      [
+       -1.8,
+       34.2
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       -2.8,
+       35.4
+      ],
+      [
+       -5.9,
+       33.6
+      ],
+      [
+       -8.2,
+       32.0
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      2.6,
+      3.3,
+      4.65,
+      5.65,
+      6.65,
+      7.3500000000000005
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "frontT": 4.65,
+     "actions": [
+      {
+       "at": "leaky",
+       "lag": -0.886,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "right"
+      },
+      {
+       "at": "leaky",
+       "lag": 0.0,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#c99b7a",
+     "hair": "#141010",
+     "hops": [
+      {
+       "at": "leaky",
+       "lag": -2.05,
+       "dur": 0.5,
+       "height": 0.22
+      }
+     ],
+     "label": "Ronaldo",
+     "labelDelay": 0.2,
+     "labelUntilAt": "leaky",
+     "labelUntilLag": 0.25
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2ecc71",
+      "shorts": "#111111",
+      "socks": "#2ecc71",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.15,
+       50.4
+      ],
+      [
+       0.15,
+       50.4
+      ]
+     ],
+     "pathT": [
+      0,
+      2.9,
+      3.75,
+      9.0
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "actions": [
+      {
+       "at": "leaky",
+       "lag": -0.43,
+       "action": "dive",
+       "dir": -1
+      },
+      {
+       "at": "leaky",
+       "lag": 1.55,
+       "action": "getup",
+       "dir": -1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "path": [
+      [
+       3.8,
+       37.8
+      ],
+      [
+       1.6,
+       34.8
+      ],
+      [
+       -0.6,
+       33.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.75,
+      2.55
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "action": "slide",
+     "dir": 1,
+     "actionAt": "leaky",
+     "actionLag": -2.35,
+     "actionDur": 1.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "path": [
+      [
+       -4.7,
+       17.0
+      ],
+      [
+       -2.6,
+       23.0
+      ],
+      [
+       -0.6,
+       28.6
+      ],
+      [
+       0.9,
+       33.6
+      ],
+      [
+       1.5,
+       36.2
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      3.0,
+      3.6
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "leaky",
+     "actionLag": -0.4
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "front": true,
+     "path": [
+      [
+       -2.6,
+       44.2
+      ],
+      [
+       -1.5,
+       43.4
+      ],
+      [
+       -0.9,
+       44.0
+      ]
+     ],
+     "pathT": [
+      0,
+      3.0,
+      3.9
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "leaky",
+     "actionLag": -0.45,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       5.6,
+       19.0
+      ],
+      [
+       5.0,
+       29.0
+      ],
+      [
+       4.4,
+       37.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       1.0,
+       40.0
+      ],
+      [
+       -3.2,
+       37.4
+      ],
+      [
+       -6.4,
+       34.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.0,
+      3.4,
+      4.0,
+      4.6000000000000005,
+      5.65,
+      6.65,
+      7.3500000000000005
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "action": "celebrate",
+     "actionAt": "leaky",
+     "actionLag": 2.95,
+     "frontT": 4.65
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "path": [
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -10.6,
+       29.0
+      ],
+      [
+       -9.6,
+       30.2
+      ],
+      [
+       -9.0,
+       30.8
+      ]
+     ],
+     "pathT": [
+      0,
+      4.6000000000000005,
+      5.550000000000001,
+      6.550000000000001,
+      7.3500000000000005
+     ],
+     "at": "leaky",
+     "lag": -4.4,
+     "action": "celebrate",
+     "actionAt": "leaky",
+     "actionLag": 2.95,
+     "frontT": 4.65
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "point": [
+      0.516,
+      0.11,
+      36.949
+     ],
+     "at": "leaky",
+     "lag": -1.1,
+     "untilAt": "leaky",
+     "untilLag": -0.55
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.55,
+     "points": [
+      [
+       0.516,
+       0.11,
+       36.949
+      ],
+      [
+       1.827,
+       0.9,
+       45.392
+      ],
+      [
+       2.9,
+       0.5,
+       52.3
+      ]
+     ],
+     "at": "leaky",
+     "lag": -0.55,
+     "slowmo": false
+    },
+    {
+     "type": "stack",
+     "y": 1640,
+     "size": 120,
+     "delay": 0,
+     "clear": false,
+     "items": [
+      {
+       "value": 0.7,
+       "decimals": 2,
+       "label": "club goals a game in 2026",
+       "at": "scoring rate",
+       "lag": -0.2
+      },
+      {
+       "value": 93,
+       "suffix": "%",
+       "label": "chance he plays a league game",
+       "at": "the chance he plays",
+       "lag": -0.1
+      },
+      {
+       "value": 2.25,
+       "decimals": 2,
+       "label": "Al Kholood let in a game: the most",
+       "at": "leaky",
+       "lag": -0.1,
+       "gold": true
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "the model",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "His scoring rate, the chance he plays, and how leaky each defence is."
+  },
+  {
+   "kicker": "23 October · Al Faisaly 1–3 Al Nassr",
+   "headline": "But one goal is [disputed].",
+   "cut": true,
+   "transition": "vhs",
+   "vhsLabel": "23 OCT",
+   "vhsDur": 1.2,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2b3446",
+     "#f4f4f2",
+     "#3a4458"
+    ],
+    "seed": 14,
+    "ground": "small",
+    "boards": [
+     "#f7d117",
+     "#13306b",
+     "#ffffff"
+    ]
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.85,
+   "camFrom": {
+    "pos": [
+     4.6,
+     2.2,
+     31.5
+    ],
+    "tgt": [
+     0.64,
+     1.0,
+     52
+    ]
+   },
+   "camera": {
+    "pos": [
+     4.0,
+     1.9,
+     34.2
+    ],
+    "tgt": [
+     0.64,
+     1.0,
+     52
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "follow": 0.5,
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "x": 1.6,
+     "z": 40.5,
+     "action": "kick",
+     "actionAt": "At Al Faisaly",
+     "actionLag": 0.1,
+     "actionDur": 0.8,
+     "after": "celebrate",
+     "runup": 1.6,
+     "skin": "#c99b7a",
+     "hair": "#141010",
+     "label": "Ronaldo",
+     "labelDelay": 0.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2ecc71",
+      "shorts": "#111111",
+      "socks": "#2ecc71",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "x": 0,
+     "z": 52.0,
+     "front": true,
+     "pose": "keeper",
+     "before": "ready",
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "At Al Faisaly",
+     "actionLag": 0.55
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "x": -0.2999999999999998,
+     "z": 43.9,
+     "front": true,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "At Al Faisaly",
+     "actionLag": 0.25,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "x": 2.08,
+     "z": 47.8,
+     "front": true
+    }
+   ],
+   "freezeAt": "the match data",
+   "freezeLag": -0.2,
+   "card": [
+    {
+     "type": "ball",
+     "delay": 0,
+     "point": [
+      1.82,
+      0.11,
+      40.95
+     ],
+     "untilAt": "At Al Faisaly",
+     "untilLag": 0.44000000000000006
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "At Al Faisaly",
+     "lag": 0.44000000000000006,
+     "dur": 0.5,
+     "slowmo": false,
+     "points": [
+      [
+       1.82,
+       0.11,
+       40.95
+      ],
+      [
+       -0.39,
+       0.9,
+       46.625
+      ],
+      [
+       -2.6,
+       0.7,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "varcheck",
+     "badge": "DATA",
+     "title": "49' · who scored?",
+     "y": 1330,
+     "w": 940,
+     "rowH": 84,
+     "verdictH": 190,
+     "source": "ESPN match data · Saudi Pro League · ESPN's tracker",
+     "at": "At Al Faisaly",
+     "lag": 0.3,
+     "clear": false,
+     "steps": [
+      {
+       "text": "The ball goes in",
+       "kind": "goal",
+       "at": "At Al Faisaly",
+       "lag": 0.5
+      },
+      {
+       "text": "Goal counts: Ronaldo, No. 982",
+       "kind": "goal",
+       "tag": "RONALDO",
+       "tagColor": "#e9b949",
+       "at": "October",
+       "lag": 0.0
+      },
+      {
+       "text": "ESPN match data: own goal, Girotto",
+       "kind": "ball",
+       "color": "#38a0ff",
+       "tag": "OWN GOAL",
+       "tagColor": "#ff4d5e",
+       "at": "own goal",
+       "lag": -0.4
+      }
+     ],
+     "verdict": {
+      "text": "DISPUTED",
+      "color": "#ff4d5e",
+      "at": "own goal",
+      "lag": 0.35,
+      "size": 110
+     }
+    }
+   ],
+   "vo": "But one goal is disputed. At Al Faisaly in October, the match data calls it an own goal."
+  },
+  {
+   "kicker": "Count it or not?",
+   "headline": "Without it: [14] to go.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.55,
+   "focus": 0.25,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     -10,
+     9,
+     -30
+    ],
+    "tgt": [
+     0,
+     0,
+     18
+    ]
+   },
+   "camera": {
+    "pos": [
+     6,
+     4,
+     -12
+    ],
+    "tgt": [
+     0,
+     0,
+     24
+    ]
+   },
+   "move": 7.5,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "odometer",
+     "y": 760,
+     "from": 987,
+     "to": 987,
+     "digits": 4,
+     "scale": 0.62,
+     "steps": [
+      {
+       "value": 986,
+       "at": "Without it",
+       "lag": 0.1,
+       "dur": 0.6
+      }
+     ],
+     "label": "without the disputed goal",
+     "togo": "{n} TO GO",
+     "target": 1000,
+     "delay": 0,
+     "clear": false
+    },
+    {
+     "type": "photofinish",
+     "y": 1360,
+     "w": 960,
+     "at": "his chance",
+     "lag": -0.3,
+     "dur": 2.6,
+     "decimals": 0,
+     "floor": 60,
+     "title": "Chance of 1,000 in the 26 games",
+     "clear": false,
+     "rows": [
+      {
+       "name": "Counting it (987)",
+       "value": 80,
+       "color": "#e9b949"
+      },
+      {
+       "name": "Not counting it (986)",
+       "value": 72,
+       "color": "#ff4d5e"
+      }
+     ],
+     "gap": "−8",
+     "gapAt": "72 percent",
+     "gapLag": 0.1
+    }
+   ],
+   "vo": "Without it, he needs 14, and his chance in those 26 games drops from 80 to 72 percent."
+  },
+  {
+   "kicker": "The answer · in our simulation",
+   "headline": "29 April 2027. [Al Kholood] away.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2b3446",
+     "#f4f4f2",
+     "#3a4458"
+    ],
+    "seed": 9,
+    "ground": "small",
+    "boards": [
+     "#f7d117",
+     "#13306b",
+     "#ffffff"
+    ]
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "focus": 0.35,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     -14,
+     22,
+     -30
+    ],
+    "tgt": [
+     0,
+     0,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     6,
+     10,
+     -16
+    ],
+    "tgt": [
+     0,
+     0,
+     14
+    ]
+   },
+   "move": 7,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "tickets",
+     "y": 980,
+     "delay": 0,
+     "clear": false,
+     "stampDx": 125,
+     "stampDy": 52,
+     "stampScale": 0.66,
+     "tickets": [
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Nassr v Al Ahli",
+       "score": "6.6%",
+       "date": "15 Apr 2027",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Nassr v Al Hazem",
+       "score": "7.5%",
+       "date": "6 May 2027",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Kholood v Al Nassr",
+       "score": "10.0%",
+       "date": "29 Apr 2027",
+       "color": "#d9b310",
+       "stamp": "MOST LIKELY",
+       "stampColor": "#c9930c"
+      }
+     ],
+     "done": 2,
+     "newAt": "Al Kholood",
+     "newLag": -0.3
+    },
+    {
+     "type": "odds",
+     "y": 1560,
+     "n": 100,
+     "cols": 20,
+     "cell": 34,
+     "lit": 10,
+     "litAt": "About one in ten",
+     "litLag": -0.2,
+     "litStep": 0.08,
+     "label": "{n} in 100 runs",
+     "delay": 0,
+     "color": "#f1c453",
+     "clear": false
+    }
+   ],
+   "vo": "So, the most likely game? The 29th of April, away at Al Kholood. About one in ten."
+  },
+  {
+   "kicker": "Al Kholood",
+   "headline": "The [leakiest] defence in the league.",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2b3446",
+     "#f4f4f2",
+     "#3a4458"
+    ],
+    "seed": 9,
+    "ground": "small",
+    "boards": [
+     "#f7d117",
+     "#13306b",
+     "#ffffff"
+    ]
+   },
+   "accent": "#e9b949",
+   "lights": 0.75,
+   "focus": 0.3,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     10,
+     12,
+     -22
+    ],
+    "tgt": [
+     0,
+     0,
+     14
+    ]
+   },
+   "camera": {
+    "pos": [
+     -4,
+     7,
+     -12
+    ],
+    "tgt": [
+     0,
+     0,
+     16
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "leak",
+     "y": 1150,
+     "value": 27,
+     "sub": "AL KHOLOOD",
+     "label": "conceded in 12 games: the most",
+     "dur": 1.8,
+     "delay": 0,
+     "color": "#ff4d5e"
+    }
+   ],
+   "shots": [
+    {
+     "at": "Six months",
+     "lag": -0.2,
+     "cut": true,
+     "hype": false,
+     "headline": "6 months to the day after his [hat-trick].",
+     "focus": 0,
+     "flashes": 18,
+     "camFrom": {
+      "pos": [
+       0,
+       1.3,
+       -1.8
+      ],
+      "tgt": [
+       0,
+       1.35,
+       10
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       1.4,
+       -0.7
+      ],
+      "tgt": [
+       0,
+       1.35,
+       10
+      ]
+     },
+     "move": 3,
+     "moveEase": "linear",
+     "players": [
+      {
+       "name": "RONALDO",
+       "num": 7,
+       "kit": {
+        "shirt": "#f7d117",
+        "shorts": "#13306b",
+        "socks": "#f7d117",
+        "text": "#13306b"
+       },
+       "x": 0,
+       "z": 3.6,
+       "front": true,
+       "chest": true,
+       "action": "siu",
+       "actionDelay": 0.15,
+       "label": "No. 1,000?",
+       "labelDelay": 0.4,
+       "skin": "#c99b7a",
+       "hair": "#141010"
+      }
+     ],
+     "card": [
+      {
+       "type": "odometer",
+       "id": "odo1000",
+       "y": 1500,
+       "from": 999,
+       "to": 1000,
+       "digits": 4,
+       "scale": 0.72,
+       "label": "goal 1,000 · simulated",
+       "clear": false,
+       "rollAt": "Six months",
+       "rollLag": 0.2,
+       "dur": 0.7,
+       "target": 1000
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "SIMULATION · 29 APR 2027",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ],
+     "shake": [
+      {
+       "t": 0.62,
+       "amount": 16
+      }
+     ],
+     "confetti": true,
+     "confettiAt": "hat-trick"
+    }
+   ],
+   "vo": "The leakiest defence in the league. Six months to the day after his hat-trick against them."
+  },
+  {
+   "kicker": "Second most likely",
+   "headline": "Al Faisaly. Yes, [them again].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.55,
+   "focus": 0,
+   "hype": false,
+   "flashes": 6,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     0.0
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.4,
+     0.8
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "move": 4.6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "x": -0.85,
+     "z": 4.2,
+     "front": true,
+     "pose": "fists",
+     "label": "Ronaldo",
+     "labelDelay": 0.3,
+     "skin": "#c99b7a",
+     "hair": "#141010"
+    },
+    {
+     "name": "",
+     "num": 4,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "x": 0.85,
+     "z": 4.2,
+     "front": true,
+     "label": "Al Faisaly",
+     "labelAt": "Al Faisaly",
+     "labelLag": 0.05,
+     "enter": "walk",
+     "fromX": 3.2,
+     "fromZ": 4.2,
+     "delay": 0.0,
+     "skin": "#b98563",
+     "hair": "#1a1410"
+    }
+   ],
+   "card": [
+    {
+     "type": "rank",
+     "y": 560,
+     "n": 2,
+     "name": "Al Faisaly",
+     "sub": "home · 22 Apr 2027 · 8.7%",
+     "at": "Second most likely",
+     "lag": -0.1
+    },
+    {
+     "type": "stamp",
+     "text": "THEM AGAIN",
+     "at": "them again",
+     "lag": -0.1,
+     "color": "#d6283b",
+     "rot": -0.08,
+     "size": 120,
+     "y": 1500
+    }
+   ],
+   "vo": "Second most likely? At home to Al Faisaly. Yes, them again."
+  },
+  {
+   "kicker": "Your guess",
+   "headline": "When does he hit [1,000]?",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#e9b949",
+   "lights": 0.85,
+   "flashes": 10,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.35,
+     -1.9
+    ],
+    "tgt": [
+     0,
+     1.35,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.4,
+     -1.0
+    ],
+    "tgt": [
+     0,
+     1.35,
+     10
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "x": 0,
+     "z": 3.6,
+     "front": true,
+     "chest": true,
+     "pose": "fists",
+     "label": "Cristiano Ronaldo",
+     "labelDelay": 0.2,
+     "skin": "#c99b7a",
+     "hair": "#141010"
+    }
+   ],
+   "card": [
+    {
+     "type": "odometer",
+     "id": "odo_end",
+     "y": 1560,
+     "from": 987,
+     "to": 987,
+     "digits": 4,
+     "scale": 0.72,
+     "label": "career goals",
+     "clear": false,
+     "togo": "{n} TO GO",
+     "target": 1000,
+     "delay": 0
+    },
+    {
+     "type": "comments",
+     "y": 1200,
+     "delay": 0.4,
+     "step": 0.7,
+     "items": [
+      {
+       "text": "Al Kholood away",
+       "x": -250,
+       "y": 830
+      },
+      {
+       "text": "Al Hilal, last day",
+       "x": 250,
+       "y": 760
+      },
+      {
+       "text": "Next season",
+       "x": -270,
+       "y": 690
+      },
+      {
+       "text": "Al Faisaly, obviously",
+       "x": 220,
+       "y": 620
+      }
+     ]
+    }
+   ],
+   "vo": "So when does Ronaldo hit 1,000? Guess the game in the comments."
+  }
+ ]
+}

@@ -1,0 +1,21 @@
+# Ronaldo's 1,000th goal: the simulation plan (fixed before running, 3 Dec 2026)
+
+**Question:** in which of Al Nassr's scheduled games does Cristiano Ronaldo score his 1,000th career goal, and how likely is each?
+
+**Count now (3 Dec 2026):** 987 (ESPN's goal tracker, after the penalty v Al Sadd on 24 Nov; the Saudi Pro League's site said 985 after the Al Kholood hat-trick on 29 Oct;
+no goal at Al Hazem on 28 Nov per ESPN's feed). One of them is disputed: on 23 Oct at Al Faisaly, ESPN's match data gives the goal to Andrei Girotto as an own goal,
+while the Saudi league's count includes it as Ronaldo's 982nd. So there are two targets: **13 more goals (987 count)** and **14 more (986 without it)**.
+
+**Games:** the 26 Al Nassr games ESPN has scheduled (`data/fixtures.json`): 21 Saudi Pro League (4 Dec 2026 to 28 May 2027), 4 AFC Champions League Elite league-stage games,
+1 King's Cup round of 16. Knockout games that are not scheduled yet (Champions League, King's Cup quarter-finals on) and Portugal games (none scheduled) are left out, and the video says so.
+
+**Model (all inputs from ESPN, `data/games.json`, `ksa_table.json`, `acl_table.json`):**
+- Ronaldo's scoring rate = his club goals per appearance in calendar 2026 (Saudi league, Champions League Two, Champions League Elite, King's Cup), the disputed goal excluded.
+- Opponent factor = the opponent's goals conceded per game this season, shrunk toward the competition's average with 5 games of the average, divided by that average
+  (Saudi league table for league and King's Cup games; the Champions League Elite table for Champions League games).
+- Chance he plays = his appearances / the team's games in that competition since his first game of 2026/27 (21 Aug), with a +1/+2 (Laplace) prior; the King's Cup uses the Champions League rate.
+- Goals in a game he plays ~ Poisson(rate x opponent factor). No home factor, no fatigue, no injuries beyond what the chance-to-play already holds.
+
+**Runs:** 10,000 simulated runs through the 26 games in date order, **seed 1000** (numpy default_rng). Both targets read from the same runs.
+**Output (`data/sim.json`):** for each game the chance the 1,000th goal comes in it, the chance it comes within the 26 games, the most likely game and its chance, the median game,
+and the same for the 986 count (how far the date moves).

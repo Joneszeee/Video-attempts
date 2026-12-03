@@ -2867,8 +2867,9 @@ CARDS.varcheck = function (c, ct, cx, cy) {
   ctx.lineWidth = 4; ctx.strokeStyle = '#38a0ff'; rrect(-w / 2, y0, w, h, 30); ctx.stroke(); ctx.shadowColor = 'transparent';
   ctx.save(); rrect(-w / 2, y0, w, h, 30); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,0.035)'; for (let yy = y0 + ((ct * 30) % 8); yy < y0 + h; yy += 8) ctx.fillRect(-w / 2, yy, w, 2); ctx.restore();   // scanlines
   // header: the VAR tag, the title, a blinking REVIEW dot
-  ctx.fillStyle = '#ffffff'; rrect(-w / 2 + 36, y0 + 34, 108, 60, 14); ctx.fill(); font(900, 40, 'Inter', '2px'); ctx.fillStyle = '#0a1f3a'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('VAR', -w / 2 + 90, y0 + 66);
-  font(700, 28, 'Mono', '4px'); ctx.fillStyle = '#9ec9ff'; ctx.textAlign = 'left'; ctx.fillText(String(c.title || 'REVIEW').toUpperCase(), -w / 2 + 164, y0 + 66);
+  const bdg = c.badge || 'VAR'; font(900, 40, 'Inter', '2px'); const bw = Math.max(108, ctx.measureText(bdg).width + 36);   // badge: 'VAR' by default; 'DATA' for a dispute that is not a referee's decision
+  ctx.fillStyle = '#ffffff'; rrect(-w / 2 + 36, y0 + 34, bw, 60, 14); ctx.fill(); ctx.fillStyle = '#0a1f3a'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(bdg, -w / 2 + 36 + bw / 2, y0 + 66);
+  font(700, 28, 'Mono', '4px'); ctx.fillStyle = '#9ec9ff'; ctx.textAlign = 'left'; ctx.fillText(String(c.title || 'REVIEW').toUpperCase(), -w / 2 + 56 + bw, y0 + 66);
   ctx.fillStyle = Math.sin(ct * 8) > 0 ? '#ff3b4a' : '#7a1c24'; ctx.beginPath(); ctx.arc(w / 2 - 50, y0 + 66, 12, 0, 7); ctx.fill();
   ctx.strokeStyle = 'rgba(56,160,255,0.35)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-w / 2 + 30, y0 + head - 14); ctx.lineTo(w / 2 - 30, y0 + head - 14); ctx.stroke();
   const colOf = st => st.color || (st.kind === 'whistle' ? '#f1c453' : st.kind === 'goal' ? '#2ecc71' : st.kind === 'foul' ? '#ff4d5e' : st.kind === 'card' ? '#f7d117' : '#38a0ff');
@@ -3946,7 +3947,7 @@ CARDS.shelf = function (c, ct, cx, cy) {
 CARDS.shelf.noSlide = true;
 
 // Tale of the tape (idea list): two names, bars sliding out from the middle for each stat; the bigger side wins the accent.
-// left/right: {name, color}, rows: [{label, left, right, t|at, fmt: "comma"}]
+// left/right: {name, color}, rows: [{label, left, right, t|at, suffix ("%"), fmt: "comma"}]
 CARDS.tape = function (c, ct, cx, cy) {
   const bw = c.w || 960, rows = c.rows, rh = c.rowH || 150, top = cy - (rows.length * rh) / 2;
   const a = eOut(pr(ct, 0, 0.4));
@@ -3968,9 +3969,9 @@ CARDS.tape = function (c, ct, cx, cy) {
     const f = v => (c.decimals ? v.toFixed(c.decimals) : c.comma === false ? String(Math.round(v)) : Math.round(v).toLocaleString('en-GB'));
     const vk = pr(ct, t0 + 0.2, 0.8);
     font(r.left >= r.right ? 900 : 700, 50, 'Inter', '-1px'); ctx.textAlign = 'left';
-    ctx.fillStyle = r.left >= r.right ? (c.win || '#f1c453') : '#cfd3da'; if (vk > 0) ctx.fillText(f(r.left * eOut(vk)), cx - bw / 2, y + 72);
+    ctx.fillStyle = r.left >= r.right ? (c.win || '#f1c453') : '#cfd3da'; if (vk > 0) ctx.fillText(f(r.left * eOut(vk)) + (r.suffix || ''), cx - bw / 2, y + 72);
     font(r.right > r.left ? 900 : 700, 50, 'Inter', '-1px'); ctx.textAlign = 'right';
-    ctx.fillStyle = r.right > r.left ? (c.win || '#f1c453') : '#cfd3da'; if (vk > 0) ctx.fillText(f(r.right * eOut(vk)), cx + bw / 2, y + 72);
+    ctx.fillStyle = r.right > r.left ? (c.win || '#f1c453') : '#cfd3da'; if (vk > 0) ctx.fillText(f(r.right * eOut(vk)) + (r.suffix || ''), cx + bw / 2, y + 72);
   });
   const capT = c.captionT != null ? c.captionT : c.captionAt;
   if (c.caption && capT != null && ct >= capT) {
@@ -4137,7 +4138,7 @@ CARDS.chalk = function (c, ct, cx, cy) {
 CARDS.chalk.noSlide = true;
 
 // Matchday tickets (idea list): a fanned stack of paper tickets, one per game, each stamped as it's named.
-// tickets: [{comp, teams, score, date, stamp, stampColor}], stamp text (e.g. "LOST"; per ticket or for all) + stampColor (default red) + stampDx (sideways offset, default 40; use 110 on a short ticket so a short word clears the team names), done/newAt like the tally.
+// tickets: [{comp, teams, score, date, stamp, stampColor}], stamp text (e.g. "LOST"; per ticket or for all) + stampColor (default red) + stampDx (sideways offset, default 40; use 110 on a short ticket so a short word clears the team names), stampDy (default 10; 55 = over the score row), stampScale, done/newAt like the tally.
 CARDS.tickets = function (c, ct, cx, cy) {
   const T = c.tickets, n = T.length, tw = c.tw || 560, th = c.th || 210, a = eOut(pr(ct, 0, 0.4));
   const shown = (c.done || 0) + (c.newT != null && ct >= c.newT ? 1 : 0);
@@ -4162,7 +4163,7 @@ CARDS.tickets = function (c, ct, cx, cy) {
     if (stp && k >= 1) {
       const sk = isNew ? pr(ct, c.newT + 0.45, 0.2) : 1;
       if (sk > 0) {
-        ctx.save(); ctx.translate(c.stampDx != null ? c.stampDx : 40, 10); ctx.rotate(-0.18); ctx.scale(lerp(2, 1, eOut(sk)), lerp(2, 1, eOut(sk))); ctx.globalAlpha *= 0.88;
+        const ssc = c.stampScale || 1; ctx.save(); ctx.translate(c.stampDx != null ? c.stampDx : 40, c.stampDy != null ? c.stampDy : 10); ctx.rotate(-0.18); ctx.scale(ssc * lerp(2, 1, eOut(sk)), ssc * lerp(2, 1, eOut(sk))); ctx.globalAlpha *= 0.88;
         font(900, 64, 'Inter', '4px'); const sw = ctx.measureText(stp).width + 40;
         ctx.strokeStyle = stc; ctx.lineWidth = 7; rrect(-sw / 2, -44, sw, 88, 10); ctx.stroke();
         ctx.fillStyle = stc; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(stp, 0, 4);

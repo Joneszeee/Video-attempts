@@ -1,0 +1,1493 @@
+[
+ {
+  "id": "755908",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-08-29",
+  "name": "Al Nassr at Al Taawoun",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Taawoun",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "5",
+  "goals": [
+   {
+    "min": "54'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 54'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "755921",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-09-14",
+  "name": "Al Kholood at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Kholood",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756472",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-09-17",
+  "name": "Istiklol at Al Nassr",
+  "stage": "Group Stage",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Istiklol",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "755930",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-09-20",
+  "name": "Al Riyadh at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al Riyadh",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "33'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 33'"
+   },
+   {
+    "min": "76'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 76'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "736485",
+  "lg": "ksa.kings.cup",
+  "team": 817,
+  "date": "2025-09-23",
+  "name": "Al Nassr at Jeddah",
+  "stage": "Round of 32",
+  "home": "Jeddah",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "8'",
+    "text": "Faisal Othman (Jeddah) Own Goal at 8'"
+   }
+  ],
+  "played": "bench"
+ },
+ {
+  "id": "755936",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-09-26",
+  "name": "Al Nassr at Al Ittihad",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Ittihad",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "35'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 35'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756489",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-10-01",
+  "name": "Al Nassr at Al-Zawraa",
+  "stage": "Group Stage",
+  "home": "Al-Zawraa",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "755945",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-10-18",
+  "name": "Al Fateh at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al Fateh",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "60'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 60'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756502",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-10-22",
+  "name": "Al Nassr at FC GOA",
+  "stage": "Group Stage",
+  "home": "FC GOA",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "755957",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-10-25",
+  "name": "Al Nassr at Al Hazem",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Hazem",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "88'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 88'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "759167",
+  "lg": "ksa.kings.cup",
+  "team": 817,
+  "date": "2025-10-28",
+  "name": "Al Ittihad at Al Nassr",
+  "stage": "Round of 16",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Ittihad",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "755966",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-11-01",
+  "name": "Al Fayha at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Fayha",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "37'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 37'"
+   },
+   {
+    "min": "90'+14'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 104'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756523",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-11-05",
+  "name": "FC GOA at Al Nassr",
+  "stage": "Group Stage",
+  "home": "Al Nassr",
+  "hs": "4",
+  "away": "FC GOA",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "755971",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-11-08",
+  "name": "Al Nassr at Neom SC",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Neom SC",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [
+   {
+    "min": "65'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 65'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "755979",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-11-23",
+  "name": "Al Khaleej at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "4",
+  "away": "Al Khaleej",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "90'+6'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 96'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756535",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-11-26",
+  "name": "Al Nassr at Istiklol",
+  "stage": "Group Stage",
+  "home": "Istiklol",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756554",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2025-12-24",
+  "name": "Al-Zawraa at Al Nassr",
+  "stage": "Group Stage",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al-Zawraa",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "755996",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-12-27",
+  "name": "Al Okhdood at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "3",
+  "away": "Al Okhdood",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "31'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 31'"
+   },
+   {
+    "min": "45'+3'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 48'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756006",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2025-12-30",
+  "name": "Al Nassr at Al Ettifaq",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Ettifaq",
+  "hs": "2",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "67'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 67'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756015",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-02",
+  "name": "Al Nassr at Al Ahli",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Ahli",
+  "hs": "3",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756023",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-08",
+  "name": "Al Qadsiah at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Qadsiah",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "81'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 81'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756036",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-12",
+  "name": "Al Nassr at Al Hilal",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Hilal",
+  "hs": "3",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "42'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 42'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756044",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-17",
+  "name": "Al Shabab at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "3",
+  "away": "Al Shabab",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "2'",
+    "text": "Saad Balobaid (Al Shabab) Own Goal at 2'"
+   },
+   {
+    "min": "31'",
+    "text": "Mohamed Simakan (Al Nassr) Own Goal at 31'"
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "756049",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-21",
+  "name": "Al Nassr at Damac",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Damac",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "50'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 50'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756062",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-26",
+  "name": "Al Taawoun at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Taawoun",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "45'",
+    "text": "Mohammed Al Dossari (Al Taawoun) Own Goal at 45'"
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "756067",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-01-30",
+  "name": "Al Nassr at Al Kholood",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Kholood",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [
+   {
+    "min": "47'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 47'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756081",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-02",
+  "name": "Al Nassr at Al Riyadh",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Riyadh",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756091",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-06",
+  "name": "Al Ittihad at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Ittihad",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401845421",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2026-02-11",
+  "name": "Al Nassr at Arkadag FK",
+  "stage": "Round of 16",
+  "home": "Arkadag FK",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756100",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-14",
+  "name": "Al Nassr at Al Fateh",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Fateh",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "18'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 18'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401845430",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2026-02-18",
+  "name": "Arkadag FK at Al Nassr",
+  "stage": "Round of 16",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Arkadag FK",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756107",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-21",
+  "name": "Al Hazem at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "4",
+  "away": "Al Hazem",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "13'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 13'"
+   },
+   {
+    "min": "79'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 79'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "755987",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-25",
+  "name": "Al Nassr at Al Najma",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Najma",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "5",
+  "goals": [
+   {
+    "min": "7'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 7'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756116",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-02-28",
+  "name": "Al Nassr at Al Fayha",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Fayha",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "45'+2'",
+    "text": "Abdulelah Al-Amri (Al Nassr) Own Goal at 47'"
+   },
+   {
+    "min": "80'",
+    "text": "Orlando Mosquera (Al Fayha) Own Goal at 80'"
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "756126",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-03-07",
+  "name": "Neom SC at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Neom SC",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756131",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-03-14",
+  "name": "Al Nassr at Al Khaleej",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Khaleej",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "5",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "762263",
+  "lg": "fifa.friendly",
+  "team": 482,
+  "date": "2026-03-29",
+  "name": "Portugal at Mexico",
+  "stage": "2026 International Friendly",
+  "home": "Mexico",
+  "hs": "0",
+  "away": "Portugal",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "762259",
+  "lg": "fifa.friendly",
+  "team": 482,
+  "date": "2026-03-31",
+  "name": "Portugal at United States",
+  "stage": "2026 International Friendly",
+  "home": "United States",
+  "hs": "0",
+  "away": "Portugal",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "756138",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-04-03",
+  "name": "Al Najma at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al Najma",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "56'",
+    "type": "Penalty - Scored",
+    "text": "Cristiano Ronaldo (Al Nassr) Penalty - Scored at 56'"
+   },
+   {
+    "min": "73'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 73'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756147",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-04-11",
+  "name": "Al Nassr at Al Okhdood",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Okhdood",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "2",
+  "goals": [
+   {
+    "min": "15'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 15'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756160",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-04-15",
+  "name": "Al Ettifaq at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Ettifaq",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401861758",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2026-04-19",
+  "name": "Al Nassr at Al Wasl",
+  "stage": "Quarterfinals",
+  "home": "Al Wasl",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [
+   {
+    "min": "11'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 11'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401861874",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2026-04-22",
+  "name": "Al Ahli SC at Al Nassr",
+  "stage": "Semifinals",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al Ahli SC",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756173",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-04-29",
+  "name": "Al Ahli at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Ahli",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "76'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 76'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756178",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-05-03",
+  "name": "Al Nassr at Al Qadsiah",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Qadsiah",
+  "hs": "3",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756196",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-05-07",
+  "name": "Al Nassr at Al Shabab",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Shabab",
+  "hs": "2",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [
+   {
+    "min": "75'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 75'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756183",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-05-12",
+  "name": "Al Hilal at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Hilal",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "90'+8'",
+    "text": "Bento (Al Nassr) Own Goal at 98'"
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "401861938",
+  "lg": "afc.cup",
+  "team": 817,
+  "date": "2026-05-16",
+  "name": "Gamba Osaka at Al Nassr",
+  "stage": "Final",
+  "home": "Al Nassr",
+  "hs": "0",
+  "away": "Gamba Osaka",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "756205",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-05-21",
+  "name": "Damac at Al Nassr",
+  "stage": "2025-26 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "4",
+  "away": "Damac",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "63'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 63'"
+   },
+   {
+    "min": "81'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 81'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401862883",
+  "lg": "fifa.friendly",
+  "team": 482,
+  "date": "2026-06-06",
+  "name": "Chile at Portugal",
+  "stage": "2026 International Friendly",
+  "home": "Portugal",
+  "hs": "2",
+  "away": "Chile",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401867372",
+  "lg": "fifa.friendly",
+  "team": 482,
+  "date": "2026-06-10",
+  "name": "Nigeria at Portugal",
+  "stage": "2026 International Friendly",
+  "home": "Portugal",
+  "hs": "2",
+  "away": "Nigeria",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "760435",
+  "lg": "fifa.world",
+  "team": 482,
+  "date": "2026-06-17",
+  "name": "Congo DR at Portugal",
+  "stage": "Group Stage",
+  "home": "Portugal",
+  "hs": "1",
+  "away": "Congo DR",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "760461",
+  "lg": "fifa.world",
+  "team": 482,
+  "date": "2026-06-23",
+  "name": "Uzbekistan at Portugal",
+  "stage": "Group Stage",
+  "home": "Portugal",
+  "hs": "5",
+  "away": "Uzbekistan",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "6'",
+    "type": "Goal - Volley",
+    "text": "Goal! Portugal 1, Uzbekistan 0. Cristiano Ronaldo (Portugal) right footed shot from the centre of the box to the bottom right corner. Assisted by João Cancelo with a cross."
+   },
+   {
+    "min": "39'",
+    "type": "Goal",
+    "text": "Goal! Portugal 3, Uzbekistan 0. Cristiano Ronaldo (Portugal) right footed shot from the right side of the box to the bottom left corner. Assisted by Bruno Fernandes with a through ball following a fast break."
+   }
+  ],
+  "own_goals": [
+   {
+    "min": "60'",
+    "text": "Own Goal by Abduvokhid Nematov, Uzbekistan. Portugal 4, Uzbekistan 0."
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "760481",
+  "lg": "fifa.world",
+  "team": 482,
+  "date": "2026-06-27",
+  "name": "Portugal at Colombia",
+  "stage": "Group Stage",
+  "home": "Colombia",
+  "hs": "0",
+  "away": "Portugal",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "760496",
+  "lg": "fifa.world",
+  "team": 482,
+  "date": "2026-07-02",
+  "name": "Croatia at Portugal",
+  "stage": "Round of 32",
+  "home": "Portugal",
+  "hs": "2",
+  "away": "Croatia",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "68'",
+    "type": "Penalty - Scored",
+    "text": "Goal! Portugal 1, Croatia 1. Cristiano Ronaldo (Portugal) converts the penalty with a right footed shot to the centre of the goal."
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "760506",
+  "lg": "fifa.world",
+  "team": 482,
+  "date": "2026-07-06",
+  "name": "Spain at Portugal",
+  "stage": "Round of 16",
+  "home": "Portugal",
+  "hs": "0",
+  "away": "Spain",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900402",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-08-15",
+  "name": "Al Fateh at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "3",
+  "away": "Al Fateh",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401873749",
+  "lg": "ksa.kings.cup",
+  "team": 817,
+  "date": "2026-08-18",
+  "name": "Al Nassr at Al Diriyah",
+  "stage": "Round of 32",
+  "home": "Al Diriyah",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401900400",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-08-21",
+  "name": "Al Nassr at Al Riyadh",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Riyadh",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "4",
+  "goals": [
+   {
+    "min": "83'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 83'"
+   }
+  ],
+  "own_goals": [],
+  "played": "sub"
+ },
+ {
+  "id": "401900388",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-08-25",
+  "name": "Al Nassr at Al Ettifaq",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Ettifaq",
+  "hs": "2",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900381",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-08-28",
+  "name": "Al Taawoun at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Taawoun",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "50'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 50'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900366",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-09-05",
+  "name": "Al Nassr at Al Ittihad",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Ittihad",
+  "hs": "2",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900357",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-09-09",
+  "name": "Abha at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Abha",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "22'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 22'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900921",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-09-12",
+  "name": "Al Nassr at Al Khaleej",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Khaleej",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401912656",
+  "lg": "afc.champions",
+  "team": 817,
+  "date": "2026-09-15",
+  "name": "Al Nassr at Al Ain",
+  "stage": "League Stage",
+  "home": "Al Ain",
+  "hs": "4",
+  "away": "Al Nassr",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401861044",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-09-24",
+  "name": "Wales at Portugal",
+  "stage": "League Phase",
+  "home": "Portugal",
+  "hs": "1",
+  "away": "Wales",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401861073",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-09-27",
+  "name": "Portugal at Norway",
+  "stage": "League Phase",
+  "home": "Norway",
+  "hs": "1",
+  "away": "Portugal",
+  "as_": "2",
+  "goals": [],
+  "own_goals": [],
+  "played": "bench"
+ },
+ {
+  "id": "401861096",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-10-01",
+  "name": "Portugal at Denmark",
+  "stage": "League Phase",
+  "home": "Denmark",
+  "hs": "2",
+  "away": "Portugal",
+  "as_": "4",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401861126",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-10-04",
+  "name": "Norway at Portugal",
+  "stage": "League Phase",
+  "home": "Portugal",
+  "hs": "2",
+  "away": "Norway",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401900907",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-10-09",
+  "name": "Al Diriyah at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "3",
+  "away": "Al Diriyah",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "23'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 23'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401912627",
+  "lg": "afc.champions",
+  "team": 817,
+  "date": "2026-10-12",
+  "name": "Neftchi Fergana at Al Nassr",
+  "stage": "League Stage",
+  "home": "Al Nassr",
+  "hs": "3",
+  "away": "Neftchi Fergana",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "42'",
+    "type": "Goal",
+    "text": "Goal! Al Nassr 2, Neftchi 0. Cristiano Ronaldo (Al Nassr) right footed shot from the right side of the six yard box to the bottom right corner. Assisted by Aiman Yahya."
+   }
+  ],
+  "own_goals": [
+   {
+    "min": "78'",
+    "text": "Own Goal by Anvarjon G'ofurov, Neftchi. Al Nassr 3, Neftchi 1."
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "401900446",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-10-20",
+  "name": "Neom SC at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Neom SC",
+  "as_": "0",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900444",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-10-23",
+  "name": "Al Nassr at Al Faisaly",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Faisaly",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "49'",
+    "text": "Andrei Girotto (Al Faisaly) Own Goal at 49'"
+   }
+  ],
+  "played": "start"
+ },
+ {
+  "id": "401900881",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-10-29",
+  "name": "Al Kholood at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "5",
+  "away": "Al Kholood",
+  "as_": "3",
+  "goals": [
+   {
+    "min": "66'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 66'"
+   },
+   {
+    "min": "72'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 72'"
+   },
+   {
+    "min": "81'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 81'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401912631",
+  "lg": "afc.champions",
+  "team": 817,
+  "date": "2026-11-02",
+  "name": "Al Nassr at Pakhtakor",
+  "stage": "League Stage",
+  "home": "Pakhtakor",
+  "hs": "2",
+  "away": "Al Nassr",
+  "as_": "6",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401861167",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-11-14",
+  "name": "Denmark at Portugal",
+  "stage": "League Phase",
+  "home": "Portugal",
+  "hs": "1",
+  "away": "Denmark",
+  "as_": "4",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401861189",
+  "lg": "uefa.nations",
+  "team": 482,
+  "date": "2026-11-17",
+  "name": "Portugal at Wales",
+  "stage": "League Phase",
+  "home": "Wales",
+  "hs": "2",
+  "away": "Portugal",
+  "as_": "3",
+  "goals": [],
+  "own_goals": [],
+  "played": null
+ },
+ {
+  "id": "401900905",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-11-20",
+  "name": "Al Nassr at Al Ahli",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Ahli",
+  "hs": "3",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "14'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 14'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401912584",
+  "lg": "afc.champions",
+  "team": 817,
+  "date": "2026-11-24",
+  "name": "Al Sadd at Al Nassr",
+  "stage": "League Stage",
+  "home": "Al Nassr",
+  "hs": "2",
+  "away": "Al Sadd",
+  "as_": "1",
+  "goals": [
+   {
+    "min": "13'",
+    "type": "Penalty - Scored",
+    "text": "Goal! Al Nassr 1, Al Sadd 0. Cristiano Ronaldo (Al Nassr) converts the penalty with a right footed shot to the top left corner."
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
+ },
+ {
+  "id": "401900442",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-11-28",
+  "name": "Al Nassr at Al Hazem",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Hazem",
+  "hs": "0",
+  "away": "Al Nassr",
+  "as_": "1",
+  "goals": [],
+  "own_goals": [],
+  "played": "start"
+ }
+]

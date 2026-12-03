@@ -1,0 +1,1089 @@
+{
+ "title": "Man United relegation: the simulation",
+ "brand": "theo6k",
+ "accent": "#ff4d5e",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Man United · the simulation",
+   "headline": "Man United go down in [2 of 3] seasons.",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.55,
+   "flashes": 6,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     0,
+     7,
+     -24
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     5,
+     -12
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "move": 4.5,
+   "moveEase": "linear",
+   "focus": 0.25,
+   "card": [
+    {
+     "type": "trapdoor",
+     "y": 1150,
+     "scale": 1.9,
+     "delay": -0.6,
+     "clear": false,
+     "items": [
+      {
+       "name": "Man United",
+       "badge": {
+        "colors": [
+         "#da291c",
+         "#111111",
+         "#f7d117"
+        ],
+        "text": "MU",
+        "style": "band"
+       },
+       "at": "go down",
+       "lag": -0.05,
+       "tag": "67% OF SEASONS"
+      }
+     ]
+    },
+    {
+     "type": "odds",
+     "y": 1655,
+     "n": 100,
+     "cols": 20,
+     "cell": 34,
+     "lit": 67,
+     "litAt": "two of every three",
+     "litLag": 0.1,
+     "litStep": 0.016,
+     "label": "{n} in 100 seasons",
+     "color": "#ff4d5e",
+     "offColor": "#3a3f4a",
+     "delay": 0,
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "simulation",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shake": [
+    {
+     "at": "go down",
+     "lag": 0.25,
+     "amount": 18
+    }
+   ],
+   "vo": "Manchester United go down in two of every three seasons we simulated."
+  },
+  {
+   "kicker": "Premier League 2026/27",
+   "headline": "13 games. 1 win. [19th].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.5,
+   "focus": 0.45,
+   "camFrom": {
+    "pos": [
+     -6,
+     2.2,
+     -10
+    ],
+    "tgt": [
+     0,
+     1.2,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     2,
+     1.8,
+     -5
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": 8,
+     "kit": {
+      "shirt": "#da291c",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": 0.6,
+     "z": 8,
+     "pose": "idle",
+     "path": [
+      [
+       0.6,
+       8
+      ],
+      [
+       1.6,
+       14
+      ]
+     ],
+     "pathDur": 8
+    }
+   ],
+   "card": [
+    {
+     "type": "form",
+     "y": 700,
+     "w": 980,
+     "results": "LWDLDDDLLDLLL",
+     "opps": [
+      "HUL",
+      "IPS",
+      "EVE",
+      "MCI",
+      "FUL",
+      "TOT",
+      "LEE",
+      "BOU",
+      "CHE",
+      "AVL",
+      "LIV",
+      "BRE",
+      "NEW"
+     ],
+     "title": "Man United · league results",
+     "step": 0.1,
+     "startT": 0.2,
+     "winAt": "One win",
+     "winLabel": "30 AUG · 5–2",
+     "bracket": {
+      "from": 2,
+      "to": 12,
+      "label": "11 WITHOUT A WIN"
+     },
+     "bracketAt": "none in the last eleven",
+     "clear": false
+    },
+    {
+     "type": "table",
+     "y": 1400,
+     "at": "Nineteenth",
+     "lag": -0.4,
+     "label": "The bottom five",
+     "clear": false,
+     "rows": [
+      {
+       "pos": 16,
+       "name": "Ipswich Town",
+       "pts": 12,
+       "highlight": false,
+       "color": "#5a6170"
+      },
+      {
+       "pos": 17,
+       "name": "Fulham",
+       "pts": 11,
+       "highlight": false,
+       "color": "#5a6170"
+      },
+      {
+       "pos": 18,
+       "name": "Sunderland",
+       "pts": 9,
+       "highlight": false,
+       "color": "#5a6170"
+      },
+      {
+       "pos": 19,
+       "name": "Manchester United",
+       "pts": 8,
+       "highlight": true,
+       "color": "#da291c"
+      },
+      {
+       "pos": 20,
+       "name": "Crystal Palace",
+       "pts": 7,
+       "highlight": false,
+       "color": "#5a6170"
+      }
+     ]
+    }
+   ],
+   "vo": "Thirteen games. One win, and none in the last eleven. Nineteenth, on eight points."
+  },
+  {
+   "kicker": "The manager",
+   "headline": "Carrick out. [Pochettino] in.",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.7,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -1.2,
+     1.6,
+     -4.2
+    ],
+    "tgt": [
+     0.3,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.6,
+     1.5,
+     -3.0
+    ],
+    "tgt": [
+     0.3,
+     1.3,
+     4
+    ]
+   },
+   "move": 3.2,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "x": 1.15,
+     "z": 1.6,
+     "front": true,
+     "label": "Pochettino",
+     "labelAt": "Pochettino",
+     "enter": "walk",
+     "fromX": 2.7,
+     "fromZ": 1.6,
+     "delay": 0.0,
+     "outfit": "suit",
+     "suitColor": "#1b2230",
+     "tie": "#7a1420",
+     "skin": "#e2b08c",
+     "hair": "#9c9a96"
+    }
+   ],
+   "card": [
+    {
+     "type": "subboard",
+     "y": 1200,
+     "dx": -235,
+     "out": {
+      "num": "",
+      "name": "CARRICK"
+     },
+     "in": {
+      "num": "",
+      "name": "POCHETTINO"
+     },
+     "swapAt": "Pochettino",
+     "swapLag": -0.1,
+     "w": 520,
+     "delay": 0,
+     "clear": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "has lost all three",
+     "lag": -0.2,
+     "cut": true,
+     "headline": "3 games. [3 defeats].",
+     "lights": 0.5,
+     "camFrom": {
+      "pos": [
+       0,
+       1.55,
+       -2.6
+      ],
+      "tgt": [
+       0,
+       1.35,
+       6
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       1.5,
+       -1.7
+      ],
+      "tgt": [
+       0,
+       1.35,
+       6
+      ]
+     },
+     "move": 5,
+     "moveEase": "linear",
+     "players": [
+      {
+       "name": "",
+       "num": null,
+       "x": 0,
+       "z": 1.2,
+       "front": true,
+       "label": "Pochettino",
+       "labelDelay": 0.1,
+       "labelUntilAt": "1921",
+       "labelUntilLag": -0.3,
+       "outfit": "suit",
+       "suitColor": "#1b2230",
+       "tie": "#7a1420",
+       "skin": "#e2b08c",
+       "hair": "#9c9a96"
+      }
+     ],
+     "card": [
+      {
+       "type": "tally",
+       "y": 1520,
+       "title": "Pochettino's league games",
+       "r": 54,
+       "gap": 34,
+       "delay": 0,
+       "clear": false,
+       "items": [
+        {
+         "mark": "x",
+         "label": "LIV 4–0",
+         "at": "all three",
+         "lag": -0.25
+        },
+        {
+         "mark": "x",
+         "label": "BRE 0–4",
+         "at": "all three",
+         "lag": 0.05
+        },
+        {
+         "mark": "x",
+         "label": "NEW 2–1",
+         "at": "games since",
+         "lag": 0.0
+        }
+       ]
+      },
+      {
+       "type": "stamp",
+       "text": "FIRST SINCE 1921",
+       "at": "1921",
+       "lag": -0.2,
+       "color": "#ff4d5e",
+       "rot": -0.06,
+       "size": 84,
+       "y": 640,
+       "sub": "per ESPN · John Chapman"
+      }
+     ]
+    }
+   ],
+   "vo": "Carrick was sacked in November. Pochettino has lost all three games since. The last United manager to start like that? John Chapman, in 1921."
+  },
+  {
+   "kicker": "The model",
+   "headline": "This season's results. [Nothing else].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.55,
+     -1.4
+    ],
+    "tgt": [
+     0,
+     1.35,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.5,
+     -0.6
+    ],
+    "tgt": [
+     0,
+     1.35,
+     6
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "x": 0,
+     "z": 1.8,
+     "front": true,
+     "label": "the new manager?",
+     "labelAt": "new manager",
+     "labelLag": -0.3,
+     "vanishAt": "new manager",
+     "vanishLag": 0.1,
+     "vanishDur": 1.5,
+     "pixelColor": "#e9b949",
+     "outfit": "suit",
+     "suitColor": "#1b2230",
+     "tie": "#7a1420",
+     "skin": "#e2b08c",
+     "hair": "#9c9a96"
+    }
+   ],
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "the model · 130 games of 2026/27",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "glitch": [
+    {
+     "at": "doesn't know",
+     "lag": -0.1,
+     "dur": 0.35,
+     "amount": 1
+    }
+   ],
+   "vo": "Our model only knows this season's results. It doesn't know about the new manager."
+  },
+  {
+   "kicker": "The simulation",
+   "headline": "We played it [10,000] times.",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.55,
+   "focus": 0.35,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     -16,
+     30,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     10,
+     10,
+     -16
+    ],
+    "tgt": [
+     0,
+     0,
+     16
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "plinko",
+     "y": 1060,
+     "w": 960,
+     "h": 1080,
+     "dist": {
+      "18": 21,
+      "19": 27,
+      "20": 19,
+      "11": 0,
+      "12": 0,
+      "13": 1,
+      "14": 3,
+      "15": 6,
+      "16": 9,
+      "17": 14
+     },
+     "positions": [
+      11,
+      20
+     ],
+     "firstLabel": "1–11",
+     "n": 100,
+     "each": "1 ball = 100 seasons",
+     "title": "Where Man United finish",
+     "startAt": "We played",
+     "startLag": 0.1,
+     "dur": 3.4,
+     "delay": 0,
+     "clear": false,
+     "zone": {
+      "from": 18,
+      "to": 20,
+      "label": "relegated",
+      "color": "#ff4d5e"
+     },
+     "count": {
+      "label": "relegated"
+     },
+     "stamp": {
+      "text": "19TH",
+      "sub": "MOST LIKELY",
+      "color": "#ff4d5e"
+     },
+     "stampAt": "nineteenth",
+     "stampLag": -0.1
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "season form only",
+     "dur": 1.6,
+     "clear": false,
+     "runs": 10000,
+     "countAt": "10,000 times"
+    }
+   ],
+   "vo": "We played the 25 games left, 10,000 times. Their most likely finish: nineteenth."
+  },
+  {
+   "kicker": "The safety line",
+   "headline": "What keeps them [up]?",
+   "cut": true,
+   "transition": "shatter",
+   "shatterPoint": [
+    540,
+    1000
+   ],
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.25,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     14,
+     5,
+     -22
+    ],
+    "tgt": [
+     0,
+     1,
+     20
+    ]
+   },
+   "camera": {
+    "pos": [
+     -10,
+     1.8,
+     -4
+    ],
+    "tgt": [
+     0,
+     1,
+     28
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "ladder",
+     "y": 1110,
+     "w": 900,
+     "h": 1000,
+     "max": 36,
+     "step": 4,
+     "maxLabel": "SAFETY LINE · 36 PTS",
+     "at": "what keeps them up",
+     "lag": -0.2,
+     "clear": false,
+     "items": [
+      {
+       "name": "Now",
+       "value": 8,
+       "color": "#ff4d5e",
+       "note": "28 SHORT",
+       "at": "They have",
+       "lag": -0.1,
+       "dur": 0.7
+      },
+      {
+       "name": "Model's forecast",
+       "value": 32,
+       "color": "#f1c453",
+       "note": "4 SHORT",
+       "at": "The model expects",
+       "lag": 0.0,
+       "dur": 1.0
+      }
+     ]
+    }
+   ],
+   "vo": "So what keeps them up? About 36 points. They have 8. The model expects 32."
+  },
+  {
+   "kicker": "The pace",
+   "headline": "So far: [0.62] points a game.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     1.0,
+     1.6,
+     -3.0
+    ],
+    "tgt": [
+     0,
+     1.0,
+     12
+    ]
+   },
+   "camera": {
+    "pos": [
+     0.6,
+     1.5,
+     -1.2
+    ],
+    "tgt": [
+     0,
+     1.0,
+     12
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": 10,
+     "kit": {
+      "shirt": "#da291c",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": 0.3,
+     "z": 9,
+     "front": true,
+     "path": [
+      [
+       0.3,
+       9
+      ],
+      [
+       0.15,
+       3.4
+      ]
+     ],
+     "pathDur": 6.2,
+     "dribble": true
+    },
+    {
+     "name": "",
+     "num": 4,
+     "kit": {
+      "shirt": "#6cc4ee",
+      "shorts": "#ffffff",
+      "socks": "#6cc4ee",
+      "text": "#0b2340"
+     },
+     "x": -1.5,
+     "z": 10.4,
+     "path": [
+      [
+       -1.5,
+       10.4
+      ],
+      [
+       -0.95,
+       4.6
+      ]
+     ],
+     "pathDur": 6.2
+    }
+   ],
+   "card": [
+    {
+     "type": "swing",
+     "y": 1470,
+     "w": 900,
+     "leftHead": "so far",
+     "rightHead": "needed",
+     "delay": 0,
+     "clear": false,
+     "rows": [
+      {
+       "label": "points per game",
+       "from": 0.62,
+       "to": 1.12,
+       "decimals": 2,
+       "good": false,
+       "at": "So far",
+       "lag": -0.1,
+       "toAt": "1.12",
+       "toLag": 0.2
+      }
+     ]
+    }
+   ],
+   "vo": "So far, they've taken 0.62 points a game. To reach 36, they need 1.12."
+  },
+  {
+   "kicker": "Man United v Coventry · Old Trafford",
+   "headline": "Saturday: [Coventry].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#e9b949",
+   "lights": 0.85,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -2.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": 10,
+     "kit": {
+      "shirt": "#da291c",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": 0,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "action": "celebrate",
+     "actionAt": "Win",
+     "actionLag": 0.0
+    }
+   ],
+   "split": {
+    "scene": {
+     "type": "stadium",
+     "crowd": [
+      "#da291c",
+      "#ffffff",
+      "#1a1a1a",
+      "#da291c"
+     ],
+     "seed": 23
+    },
+    "lights": 0.45,
+    "at": "Lose",
+    "camFrom": {
+     "pos": [
+      0,
+      1.45,
+      -2.6
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "camera": {
+     "pos": [
+      0,
+      1.45,
+      -2.0
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "players": [
+     {
+      "name": "",
+      "num": 10,
+      "kit": {
+       "shirt": "#da291c",
+       "shorts": "#ffffff",
+       "socks": "#111111",
+       "text": "#ffffff"
+      },
+      "x": 0,
+      "z": 0,
+      "front": true,
+      "chest": true,
+      "action": "despair",
+      "actionAt": "it's",
+      "actionLag": -0.2
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "stamp",
+     "text": "58%",
+     "at": "falls to",
+     "lag": 0.3,
+     "color": "#3fe08a",
+     "rot": -0.05,
+     "size": 120,
+     "y": 1520,
+     "sub": "IF THEY WIN",
+     "dx": -270
+    },
+    {
+     "type": "stamp",
+     "text": "76%",
+     "at": "it's",
+     "lag": 0.2,
+     "color": "#ff4d5e",
+     "rot": 0.05,
+     "size": 120,
+     "y": 1520,
+     "sub": "IF THEY LOSE",
+     "dx": 270
+    }
+   ],
+   "vo": "Saturday, Coventry at home. Win, and it falls to 58 percent. Lose, and it's 76."
+  },
+  {
+   "kicker": "Your call",
+   "headline": "Are United [going down]?",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#da291c",
+     "#ffffff",
+     "#1a1a1a",
+     "#da291c"
+    ],
+    "seed": 19
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.5,
+   "flashes": 8,
+   "players": [],
+   "focus": 0.2,
+   "camFrom": {
+    "pos": [
+     0,
+     5,
+     -12
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     4,
+     -6
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "trapdoor",
+     "y": 1000,
+     "scale": 1.5,
+     "delay": 0,
+     "clear": false,
+     "items": [
+      {
+       "name": "Man United",
+       "badge": {
+        "colors": [
+         "#da291c",
+         "#111111",
+         "#f7d117"
+        ],
+        "text": "MU",
+        "style": "band"
+       },
+       "stay": true,
+       "glow": false,
+       "rattle": 6,
+       "at": "going down",
+       "lag": -0.3,
+       "tag": "?",
+       "tagColor": "#4a5160"
+      }
+     ]
+    },
+    {
+     "type": "poll",
+     "y": 1560,
+     "w": 720,
+     "at": "Yes or no",
+     "lag": -0.2,
+     "question": "Will United go down?",
+     "options": [
+      {
+       "label": "Yes",
+       "color": "#d6283b",
+       "fill": 0.02
+      },
+      {
+       "label": "No",
+       "color": "#2a56c6",
+       "fill": 0.02
+      }
+     ]
+    }
+   ],
+   "vo": "So, are Manchester United going down? Yes or no in the comments."
+  }
+ ]
+}

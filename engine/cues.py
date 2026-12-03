@@ -274,6 +274,8 @@ def _resolve_beat(b, rel):
             for it in c.get('items') or c.get('rows') or []:
                 if 'at' in it:
                     it['t'] = round(max(0, rel(it.pop('at')) + it.pop('lag', 0) - base), 3)
+                if 'toAt' in it:   # swing: the second number counts up to land on its own word
+                    it['toT'] = round(max(0, rel(it.pop('toAt')) + it.pop('toLag', 0) - base), 3)
         if c.get('type') in ('shelf', 'tape'):
             for it in c.get('items') or c.get('rows') or []:
                 if 'at' in it:

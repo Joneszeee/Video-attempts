@@ -557,6 +557,10 @@ Built so far from the idea list (reuse them):
   - Built for `videos/ronaldo-1000`: `tape` rows take `suffix` ("%"); `varcheck` takes `badge` (default "VAR"; "DATA" for a dispute that is not a referee's decision, e.g. a goal the match data gives as an own goal);
     `tickets` take `stampDy` (55 = over the score row) and `stampScale` so a long stamp ("MOST LIKELY") clears the team names; the odometer's `label` now sits on a pill under the housing.
     A `photofinish` race is a good way to show two chances side by side ("80% counted, 72% not"): `floor` about 60 leaves room for the gap pill, keep `gap` short ("−8").
+  - Built for `videos/united-relegation`: rig action **`despair`** (both hands go to his head, knees soften, and he holds it: a defeat; use it in a split screen, where `fall` drops him out of the frame);
+    `swing` takes `leftHead`/`rightHead` (column heads on dark pills, e.g. "so far" / "needed") and per-row `toAt` (the second number shows "?" until it counts on that word);
+    `trapdoor` items take `rattle` (seconds a `stay` item keeps shaking: "will it hold?") and `glow: false`; the plinko's bin labels now clear its live % counter.
+    **A plinko or odds grid must show the same % the voice says:** pass whole balls per place, with the relegation bins summing to the rounded % (`balls()` in `videos/united-relegation/gen.py`, largest remainder).
 
 From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not rules: mix them with the Story Gaffer look.
 - **Word-by-word captions:** spec-level `"captions": true` swaps the headline for live captions of the VO, word by word from the real voice

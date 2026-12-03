@@ -691,6 +691,10 @@ const ACTIONS = {
     [0.3, { L: [-0.45, 0.6], R: [0.2, 0.3], AL: [-1.3, 0.3], AR: [1.5, 0.3], rot: 0.55, hy: 0.04, px: 0.15 }],
     [0.7, { L: [-0.2, 0.25], R: [0.25, 0.4], AL: [Math.PI - 0.45, 0.1], AR: [Math.PI + 0.25, 0.1], rot: 1.35, hy: 0.36, px: 0.45 }],
     [1.0, { L: [-0.1, 0.15], R: [0.2, 0.3], AL: [Math.PI - 0.3, 0.2], AR: [Math.PI + 0.15, 0.2], rot: 1.52, hy: 0.43, px: 0.55 }]] },
+  despair: { dur: 0.9, keys: [   // a defeat: both hands go to his head, knees soften, and he stays like that (built for videos/united-relegation; no lean: on a front-facing player lean tilts him sideways)
+    [0.0, { L: [-0.06, 0], R: [0.06, 0], AL: [-0.16, 0.25], AR: [0.16, 0.25] }],
+    [0.45, { L: [-0.08, 0.05], R: [0.08, 0.05], AL: [-2.35, 2.25], AR: [2.35, 2.25] }],
+    [1.0, { L: [-0.1, 0.22], R: [0.1, 0.22], AL: [-2.3, 2.35], AR: [2.3, 2.35], hy: 0.04 }]] },
   slide: { dur: 1.1, keys: [   // sliding tackle: drop, lean back, leading leg out, skid along the grass, then settle
     [0.0, { L: [-0.15, 0.4], R: [0.25, 0.5], AL: [-0.5, 0.6], AR: [0.5, 0.6], lean: 0.15, hy: 0.04 }],
     [0.2, { L: [0.5, 0.9], R: [1.2, 0.1], AL: [-1.9, 0.3], AR: [1.0, 0.5], rot: 0.55, hy: 0.18, px: 0.1 }],
@@ -2311,7 +2315,7 @@ CARDS.fates = function (c, ct, cx, cy) {
 CARDS.fates.noSlide = true;
 
 // Trapdoor: club shields stand on a stage floor; on its word the doors under one swing open and it drops out of sight.
-// {type: "trapdoor", items: [{name, badge, t|at, stay: true (the doors rattle but hold, a green glow)}]}
+// {type: "trapdoor", items: [{name, badge, t|at, stay: true (the doors rattle but hold, a green glow), rattle (s the doors and shield keep shaking, default 0.5), glow: false (no green glow: an open question), tag, tagColor}]}
 CARDS.trapdoor = function (c, ct, cx, cy) {
   const I = c.items, n = I.length, sp = Math.min(330, 900 / n), k = eOut(pr(ct, 0, 0.4)), fw = sp * n + 80;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy); ctx.scale(c.scale || 1, c.scale || 1);
@@ -2319,10 +2323,10 @@ CARDS.trapdoor = function (c, ct, cx, cy) {
   I.forEach((it, i) => {
     const x = (i - (n - 1) / 2) * sp, t = it.t != null ? it.t : 0.8, a = ct - t, dw = 110, open = it.stay ? 0 : ease(pr(ct, t, 0.25));
     ctx.fillStyle = '#05060a'; ctx.fillRect(x - dw, 0, 2 * dw, 46);
-    for (const sd of [-1, 1]) { ctx.save(); ctx.translate(x + sd * dw, 4); ctx.rotate(sd * (-open * 1.35 + (it.stay && a > 0 && a < 0.5 ? Math.sin(a * 40) * 0.05 : 0))); ctx.fillStyle = '#6b4f38'; ctx.fillRect(sd > 0 ? -dw + 2 : 0, -4, dw - 2, 16); ctx.restore(); }
-    const fall = it.stay || a < 0.12 ? 0 : (a - 0.12) * (a - 0.12) * 2600, wob = a > -0.5 && a < 0 ? Math.sin(ct * 40) * 4 : 0, bob = Math.sin(ct * 2.4 + i) * 4;
+    for (const sd of [-1, 1]) { ctx.save(); ctx.translate(x + sd * dw, 4); ctx.rotate(sd * (-open * 1.35 + (it.stay && a > 0 && a < (it.rattle || 0.5) ? Math.sin(a * 40) * 0.05 : 0))); ctx.fillStyle = '#6b4f38'; ctx.fillRect(sd > 0 ? -dw + 2 : 0, -4, dw - 2, 16); ctx.restore(); }
+    const fall = it.stay || a < 0.12 ? 0 : (a - 0.12) * (a - 0.12) * 2600, wob = (a > -0.5 && a < 0) || (it.stay && a > 0 && a < (it.rattle || 0)) ? Math.sin(ct * 40) * 4 : 0, bob = Math.sin(ct * 2.4 + i) * 4;
     if (fall < 900) { ctx.save(); ctx.beginPath(); ctx.rect(-600, -700, 1200, 700 + (fall > 0 ? 46 : 0)); if (fall > 0) ctx.clip();
-      if (it.stay && a > 0) { const g = ctx.createRadialGradient(x, -150, 0, x, -150, 220); g.addColorStop(0, 'rgba(46,204,113,0.5)'); g.addColorStop(1, 'rgba(46,204,113,0)'); ctx.fillStyle = g; ctx.fillRect(x - 220, -370, 440, 440); }
+      if (it.stay && a > 0 && it.glow !== false) { const g = ctx.createRadialGradient(x, -150, 0, x, -150, 220); g.addColorStop(0, 'rgba(46,204,113,0.5)'); g.addColorStop(1, 'rgba(46,204,113,0)'); ctx.fillStyle = g; ctx.fillRect(x - 220, -370, 440, 440); }
       ctx.translate(x + wob, -150 + bob + fall); ctx.rotate(fall > 0 ? Math.min(0.5, fall / 900) * (i % 2 ? 1 : -1) : 0); drawBadge(0, 0, 230, it.badge);
       ctx.restore(); }
     font(800, 34, 'Inter'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; const tw = ctx.measureText(it.name).width + 40;
@@ -3636,15 +3640,19 @@ CARDS.xg = function (c, ct, cx, cy) {
 CARDS.xg.noSlide = true;
 
 // Before / after swing: each row shows a stat from the first half crossing over to the second (numbers count, an arrow draws).
-// rows: [{label, from, to, t, decimals, good}], title.
+// rows: [{label, from, to, t, toT|toAt (the second number lands then), decimals, good}], title, leftHead / rightHead (column heads, default "1st half" / "2nd half"; e.g. "so far" / "needed").
 CARDS.swing = function (c, ct, cx, cy) {
   ctx.save(); const fz = 1 + 0.02 * ct; ctx.translate(cx, cy + Math.sin(ct * 1.2) * 6); ctx.scale(fz, fz); ctx.translate(-cx, -cy);   // gentle float + push
   const rows = c.rows, rh = c.rowH || 170, w = c.w || 900, top = cy - rows.length * rh / 2;
   if (c.title) { font(600, 24, 'Mono', '6px'); ctx.fillStyle = '#9aa3b2'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), cx, top - 24); }
-  font(600, 20, 'Mono', '5px'); ctx.fillStyle = '#6f7785'; ctx.textAlign = 'center';
-  ctx.fillText('1ST HALF', cx - w * 0.28, top + 8); ctx.fillText('2ND HALF', cx + w * 0.28, top + 8);
+  font(800, 26, 'Mono', '5px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';   // column heads on dark pills (they were too faint to read over a bright pitch)
+  [[c.leftHead || '1ST HALF', -1], [c.rightHead || '2ND HALF', 1]].forEach(([h, sd]) => {
+    const tx = String(h).toUpperCase(), hw = ctx.measureText(tx).width + 34, hx = cx + sd * w * 0.28;
+    ctx.fillStyle = 'rgba(12,14,20,0.82)'; rrect(hx - hw / 2, top - 12, hw, 40, 20); ctx.fill();
+    ctx.fillStyle = '#d7dde6'; ctx.fillText(tx, hx, top + 8); });
+  ctx.textBaseline = 'alphabetic';
   rows.forEach((r, i) => {
-    const t0 = r.t != null ? r.t : 0.2 + i * 0.6, a = eOut(pr(ct, t0, 0.35)), k = ease(pr(ct, t0 + 0.35, 1.0));
+    const t0 = r.t != null ? r.t : 0.2 + i * 0.6, a = eOut(pr(ct, t0, 0.35)), k = r.toT != null ? ease(pr(ct, r.toT - 0.9, 0.9)) : ease(pr(ct, t0 + 0.35, 1.0));   // toT: the count lands on that moment
     if (a <= 0) return;
     const y = top + 30 + i * rh + rh / 2, d = r.decimals || 0, good = r.good !== false;
     ctx.save(); ctx.globalAlpha *= a; ctx.translate((1 - a) * 80, 0);
@@ -3654,7 +3662,7 @@ CARDS.swing = function (c, ct, cx, cy) {
     ctx.fillStyle = '#8a92a0'; ctx.fillText(Number(r.from).toFixed(d), cx - w * 0.28, y + 48);
     const v = lerp(r.from, r.to, k); ctx.fillStyle = k >= 1 ? (good ? '#3fe08a' : '#ff4d5e') : '#ffffff';
     if (k >= 1) { ctx.shadowColor = ctx.fillStyle; ctx.shadowBlur = 18 + 12 * Math.sin(ct * 4 + i); }
-    ctx.fillText(v.toFixed(d), cx + w * 0.28, y + 48); ctx.shadowBlur = 0;
+    ctx.fillText(r.toT != null && ct < r.toT - 0.9 ? '?' : v.toFixed(d), cx + w * 0.28, y + 48); ctx.shadowBlur = 0;   // with toT the target stays a '?' until it starts counting
     const x0 = cx - w * 0.1, x1 = lerp(x0, cx + w * 0.1, k);   // the arrow draws across
     ctx.strokeStyle = '#f1c453'; ctx.lineWidth = 7; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(x0, y + 20); ctx.lineTo(x1, y + 20); ctx.stroke();
     if (k > 0.05) { ctx.fillStyle = '#f1c453'; ctx.beginPath(); ctx.moveTo(x1 + 14, y + 20); ctx.lineTo(x1 - 6, y + 6); ctx.lineTo(x1 - 6, y + 34); ctx.fill(); }

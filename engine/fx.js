@@ -221,7 +221,7 @@ CARDS.plinko = function (c, ct, cx, cy) {
   const P = plinkoPlan(c), w = c.w || 940, h = c.h || 1160, a = eOut(pr(ct, 0, 0.4));
   if (a <= 0) return;
   const t0 = c.startT != null ? c.startT : 0.5, st = c.step || 0.06, bw = (w - 60) / P.nb, x0 = cx - (w - 60) / 2, top = cy - h / 2;
-  const pegTop = top + 150, rh = Math.min(48, (h * 0.46) / P.rows), binTop = pegTop + P.rows * rh + 40, binBot = top + h - 120, binH = binBot - binTop;
+  const pegTop = top + 150, rh = Math.min(48, (h * 0.46) / P.rows), binTop = pegTop + P.rows * rh + 40, binBot = top + h - (c.zone && c.count !== false ? 175 : 120), binH = binBot - binTop;   // room for the bin labels above the live counter
   const zone = c.zone, inZone = i => zone && P.lo + i >= zone.from && P.lo + i <= zone.to, zc = (zone && zone.color) || '#ff4d5e';
   const maxC = Math.max(...P.cnt), perRow = 3, br = Math.min(bw / 7.2, binH / Math.ceil(maxC / perRow) / 2.1);
   ctx.save(); ctx.globalAlpha *= a; ctx.translate(0, (1 - a) * 50);

@@ -875,10 +875,11 @@ function rigBody(u, p, t, walking, c) {
   if (ps.armsFront && !p.front) drawRigArms();
   ctx.fillStyle = c.shirt;
   ctx.beginPath(); ctx.moveTo(-u * 0.16, -u * 0.32); ctx.lineTo(u * 0.16, -u * 0.32); ctx.lineTo(u * 0.135, -u * 0.03); ctx.lineTo(-u * 0.135, -u * 0.03); ctx.closePath(); ctx.fill();
-  if (c.k.stripes || c.k.checks || c.k.hoops) {
+  if (c.k.stripes || c.k.checks || c.k.hoops || c.k.band) {
     ctx.save(); ctx.clip();
     const sq = u * 0.045;
-    if (c.k.stripes) for (let i = -4; i <= 4; i++) { ctx.fillStyle = c.k.stripes[(i + 8) % 2]; ctx.fillRect(i * sq - sq / 2, -u * 0.33, sq, u * 0.31); }
+    if (c.k.band) { const bw = u * 0.075; ctx.fillStyle = c.k.band[1] || '#ffffff'; ctx.fillRect(-bw / 2 - u * 0.012, -u * 0.33, bw + u * 0.024, u * 0.31); ctx.fillStyle = c.k.band[0]; ctx.fillRect(-bw / 2, -u * 0.33, bw, u * 0.31); }   // centre band (PSG)
+    else if (c.k.stripes) for (let i = -4; i <= 4; i++) { ctx.fillStyle = c.k.stripes[(i + 8) % 2]; ctx.fillRect(i * sq - sq / 2, -u * 0.33, sq, u * 0.31); }
     else if (c.k.hoops) for (let r = 0; r < 6; r++) { ctx.fillStyle = c.k.hoops[r % 2]; ctx.fillRect(-u * 0.2, -u * 0.33 + r * u * 0.055, u * 0.4, u * 0.055); }
     else for (let r = 0; r < 8; r++) for (let cc = -4; cc <= 4; cc++) { ctx.fillStyle = c.k.checks[(r + cc + 16) % 2]; ctx.fillRect(cc * sq - sq / 2, -u * 0.33 + r * sq, sq, sq); }
     ctx.restore();
@@ -987,11 +988,13 @@ function drawPlayer(x, y, u, p, t, walk, alpha) {
     ctx.fillStyle = shade(suitC, 0.4);
     for (const by of [-0.6, -0.55]) { ctx.beginPath(); ctx.arc(0, by * u, u * 0.007, 0, 7); ctx.fill(); }
   }
-  if (!suit && (k.stripes || k.checks || k.hoops)) {
+  if (!suit && (k.stripes || k.checks || k.hoops || k.band)) {
     ctx.save();
     ctx.clip();
     const sq = u * 0.045;
-    if (k.stripes) {
+    if (k.band) {   // a vertical centre band with thin edges (PSG's Hechter stripe): band: [colour, edge]
+      const bw = u * 0.075; ctx.fillStyle = k.band[1] || '#ffffff'; ctx.fillRect(-bw / 2 - u * 0.012, -u * 0.83, bw + u * 0.024, u * 0.31); ctx.fillStyle = k.band[0]; ctx.fillRect(-bw / 2, -u * 0.83, bw, u * 0.31);
+    } else if (k.stripes) {
       for (let i = -4; i <= 4; i++) { ctx.fillStyle = k.stripes[(i + 8) % 2]; ctx.fillRect(i * sq - sq / 2, -u * 0.83, sq, u * 0.31); }
     } else if (k.hoops) {   // horizontal bands (QPR)
       for (let r = 0; r < 6; r++) { ctx.fillStyle = k.hoops[r % 2]; ctx.fillRect(-u * 0.2, -u * 0.83 + r * u * 0.055, u * 0.4, u * 0.055); }
@@ -5163,6 +5166,7 @@ function cardEvents(c) {
     case 'ruler': (c.markers || []).forEach((m, i) => ev.push({ t: 0.8 + i * 0.5, type: 'pop' })); if (c.bracket) ev.push({ t: 0.8 + (c.markers || []).length * 0.5, type: 'swipe' }); break;
     case 'trophies': c.items.forEach((it, i) => ev.push({ t: 0.2 + (c.rise || 0.9) + i * (c.stagger != null ? c.stagger : 0.5), type: 'impact' })); break;
     case 'meter': ticks(0.4, (c.countDur || 2.2) * 0.85); ev.push({ t: 0.4 + (c.countDur || 2.2), type: 'impact' }); break;
+    default: if (CARDS[c.type] && CARDS[c.type].events) ev.push(...CARDS[c.type].events(c)); break;   // cards defined in fx.js carry their own cues
     case 'dots': {
       const n = c.states ? c.states.length : c.n;
       // pre-filled dots make no sound, and a long row of dots is a short roll of pops (at most ~1.4s), never a long drumbeat
@@ -5252,6 +5256,8 @@ window.loadSpec = async function (spec) {
     for (const p of b.punch || []) S.events.push({ t: b.start + p.t, type: 'whoosh' });
     if (b.freeze != null) S.events.push({ t: b.start + b.freeze, type: 'impact' });
     for (const g of b.glitch || []) S.events.push({ t: b.start + (g.t || 0), type: 'glitch' });
+    if (b.transition === 'shatter' && i > 0) S.events.push({ t: b.start, type: 'glass' });
+    if (b.transition === 'tv') { const tv = b.tv || {}, d = tv.dur || 1.0, t0 = tv.diveT != null ? tv.diveT : Math.max(0.4, b.dur - d - 0.2); S.events.push({ t: b.start + t0, type: 'whoosh' }, { t: b.start + t0 + d * 0.85, type: 'pop' }); }
     for (const p of b.playersArr || []) {   // a player breaking into pixels (or building back up)
       if (p.vanishDelay != null && b.playersStart + p.vanishDelay >= b.start) S.events.push({ t: b.playersStart + p.vanishDelay, type: 'glitch' }, { t: b.playersStart + p.vanishDelay + 0.3, type: 'swish' });
       if (p.appearDelay != null && b.playersStart + p.appearDelay >= b.start) S.events.push({ t: b.playersStart + p.appearDelay, type: 'glitch' }, { t: b.playersStart + p.appearDelay + 1.1, type: 'pop' });
@@ -5409,6 +5415,7 @@ function whipPan(lt, dir) {
 }
 function renderAt(t) {
   const i = beatIdx(t), b = S.beats[i], lt = t - b.start, next = S.beats[i + 1];
+  if (b.transition === 'shatter' && i > 0 && lt < SHATTER_DUR && !b._oldFrame) shatterPrep(i);   // the previous picture, kept to break into shards (fx.js)
   const scene = b.sceneObj;
   ctx.save();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -5477,6 +5484,7 @@ function renderAt(t) {
   if (b.transition === 'polaroid' && lt < 1.2) polaroid(lt, b.polaroidLabel);
   if (b.transition === 'vhs') vhsRewind(lt, b.vhsLabel, b.vhsDur || 1.6);
   if (b.transition === 'whip') whipPan(lt, b.whipDir);
+  if (b.transition === 'tv') tvFX(b, lt);   // a living-room TV, then the camera dives through the screen (fx.js)
   const blend = (key, def) => {
     const p = S.beats[i - 1], cur = b[key] != null ? b[key] : def;
     const from = p && !b.cut && p[key] != null ? p[key] : (p && !b.cut ? def : cur);
@@ -5554,6 +5562,7 @@ function renderAt(t) {
   else if (b.headline) drawHeadline(b.headline, hChanged ? lt : 99, hOut != null && hOut >= 0 ? hOut : null, b.accent, i === 0 && b.hookWords ? t : null);
   S.owner = 'outro';
   if (S.outro && t >= S.outro.start) drawOutro(t - S.outro.start);
+  if (b.transition === 'shatter') shatterFX(b, lt);   // shards of the old picture fall away over the new frame (fx.js)
 
   ctx.restore();
 }

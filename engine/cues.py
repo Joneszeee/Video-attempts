@@ -170,6 +170,18 @@ def _cards(b):
     return [x for x in (c if isinstance(c, list) else [c]) if isinstance(x, dict)]
 
 
+GENERIC = ('plinko', 'route', 'heatcal', 'odometer')
+
+
+def _generic(c, rel, base):
+    for key in [k for k in c if k.endswith('At') and isinstance(c[k], str)]:
+        c[key[:-2] + 'T'] = round(max(0, rel(c.pop(key)) + c.pop(key[:-2] + 'Lag', 0) - base), 3)
+    for v in list(c.values()):
+        for it in (v if isinstance(v, list) else [v] if isinstance(v, dict) else []):
+            if isinstance(it, dict) and isinstance(it.get('at'), str):
+                it['t'] = round(max(0, rel(it.pop('at')) + it.pop('lag', 0) - base), 3)
+
+
 def _resolve_beat(b, rel):
     for c in _cards(b):
         if 'at' in c:
@@ -287,6 +299,8 @@ def _resolve_beat(b, rel):
                     sh['t'] = round(max(0, rel(sh.pop('at')) - base), 3)
             if isinstance(c.get('blockedAt'), str):
                 c['blockedT'] = round(max(0, rel(c.pop('blockedAt')) - base), 3)
+        if c.get('type') in GENERIC:  # newer cards: every "...At" phrase -> "...T", and "at" inside any list or dict -> "t" (relative to the card)
+            _generic(c, rel, base)
         if c.get('type') == 'pen':
             base = c.get('delay', 0.3)
             for s in c['strokes']:
@@ -329,6 +343,9 @@ def _resolve_beat(b, rel):
                 p['actionDelay'] = round(rel(p.pop('actionAt')) + p.pop('actionLag', 0), 3)
     if isinstance(b.get('confettiAt'), str):
         b['confettiDelay'] = round(rel(b.pop('confettiAt')), 3)
+    tv = b.get('tv')
+    if isinstance(tv, dict) and isinstance(tv.get('diveAt'), str):  # dive-into-a-TV transition: the camera flies through the screen on a word
+        tv['diveT'] = round(rel(tv.pop('diveAt')) + tv.pop('diveLag', 0), 3)
     if isinstance(b.get('freezeAt'), str):
         b['freeze'] = round(rel(b.pop('freezeAt')) + b.pop('freezeLag', 0), 3)
     ct = b.get('camTrack')

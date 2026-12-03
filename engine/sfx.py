@@ -102,6 +102,21 @@ def thud(gain=0.4):
     return x / np.abs(x).max() * gain
 
 
+def glass(gain=0.5):
+    # a pane breaking: a sharp crack, a bright shatter of noise and a scatter of high tinkles as the shards land
+    r = np.random.default_rng(8)
+    n = int(1.3 * SR); t = np.arange(n) / SR
+    crack = lowpass(r.standard_normal(n), 9000) * np.exp(-t * 40) * 1.6
+    hiss = (r.standard_normal(n) - lowpass(r.standard_normal(n), 2500)) * np.exp(-t * 7) * 0.5
+    x = crack + hiss
+    for _ in range(26):
+        t0 = r.uniform(0.05, 1.0); f = r.uniform(3000, 7500); i0 = int(t0 * SR); L = int(0.09 * SR)
+        if i0 + L < n:
+            tt = np.arange(L) / SR
+            x[i0:i0 + L] += np.sin(2 * np.pi * f * tt) * np.exp(-tt * 60) * r.uniform(0.15, 0.45) * (1 - t0)
+    return x / np.abs(x).max() * gain
+
+
 def crowd(dur=4.0, gain=0.35):
     n = int(dur * SR)
     x = lowpass(rng.standard_normal(n), 1400)
@@ -135,6 +150,7 @@ def main():
         'glitch': glitch,
         'whistle': whistle,
         'thud': thud,
+        'glass': glass,
     }
     for e in data['events']:
         if e['type'] not in cache:

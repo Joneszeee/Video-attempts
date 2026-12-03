@@ -1,0 +1,1629 @@
+{
+ "title": "Neymar v Mbappé: then Messi arrived",
+ "brand": "theo6k",
+ "accent": "#3FE0C5",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Neymar v Mbappé",
+   "headline": "Neymar and Mbappé were [best friends]. Then [Messi] arrived.",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "flashes": 10,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.4,
+     -3.5
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.35,
+     -2.9
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 3.6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "NEYMAR JR",
+     "num": 10,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": -0.62,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "actions": [
+      {
+       "loop": "celebrate",
+       "delay": -0.3
+      },
+      {
+       "loop": "idle",
+       "at": "Messi",
+       "lag": 0.15
+      }
+     ],
+     "label": "NEYMAR",
+     "labelDelay": -0.45,
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    },
+    {
+     "name": "MBAPPÉ",
+     "num": 7,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0.62,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "actions": [
+      {
+       "loop": "celebrate",
+       "delay": -0.65
+      },
+      {
+       "loop": "idle",
+       "at": "Messi",
+       "lag": 0.25
+      }
+     ],
+     "label": "MBAPPÉ",
+     "labelDelay": -0.25,
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    },
+    {
+     "name": "MESSI",
+     "num": 30,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0,
+     "z": 2.2,
+     "front": true,
+     "enter": "walk",
+     "fromX": 3.8,
+     "fromZ": 3.2,
+     "walkDur": 1.1,
+     "at": "Messi",
+     "lag": -0.8,
+     "label": "MESSI",
+     "labelAt": "Messi",
+     "skin": "#e9bd9a",
+     "hair": "#5a3a22",
+     "foot": "left"
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "Messi",
+     "lag": -0.1,
+     "dur": 0.8,
+     "amount": 0.6
+    }
+   ],
+   "punch": [
+    {
+     "at": "Messi",
+     "amount": 0.12,
+     "dur": 1.2,
+     "y": 900
+    }
+   ],
+   "crackAt": "arrived",
+   "crackLag": 0.15,
+   "vo": "Neymar and Mbappé were best friends. Then Messi arrived."
+  },
+  {
+   "kicker": "This week · Brazilian TV",
+   "headline": "Neymar [tells the story].",
+   "cut": true,
+   "transition": "tv",
+   "shatter": true,
+   "shatterPoint": [
+    540,
+    960
+   ],
+   "tv": {
+    "diveAt": "the story",
+    "diveLag": -0.25,
+    "dur": 0.95,
+    "chyron": "NEYMAR",
+    "sub": "BRAZILIAN TV · DEC 2026",
+    "bug": "TV",
+    "player": {
+     "outfit": "suit",
+     "suitColor": "#15171c",
+     "tie": "#15171c",
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    }
+   },
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "lights": 0.9,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     0,
+     34,
+     -46
+    ],
+    "tgt": [
+     0,
+     0,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     30,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     8
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "vo": "This week, on Brazilian TV, Neymar told the story."
+  },
+  {
+   "kicker": "Summer 2017",
+   "headline": "[€222m] for Neymar. Then Mbappé.",
+   "focus": 0.55,
+   "lights": 0.8,
+   "camera": {
+    "pos": [
+     -8,
+     20,
+     -28
+    ],
+    "tgt": [
+     0,
+     0,
+     8
+    ]
+   },
+   "move": 9,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "route",
+     "y": 1130,
+     "w": 1000,
+     "h": 880,
+     "title": "Two transfers, one club",
+     "view": [
+      -3.5,
+      39.2,
+      11.5,
+      50.6
+     ],
+     "delay": 0,
+     "stops": [
+      {
+       "name": "Barcelona",
+       "sub": "Neymar",
+       "lon": 2.17,
+       "lat": 41.39,
+       "from": false,
+       "at": "2017",
+       "lag": 0.1,
+       "dy": 70,
+       "color": "#a50044"
+      },
+      {
+       "name": "Paris",
+       "lon": 2.35,
+       "lat": 48.86,
+       "from": 0,
+       "at": "222 million",
+       "lag": 0.2,
+       "dur": 2.3,
+       "value": 222,
+       "prefix": "€",
+       "suffix": "M",
+       "color": "#d6283b",
+       "dy": -72
+      },
+      {
+       "name": "Monaco",
+       "sub": "Mbappé",
+       "lon": 7.42,
+       "lat": 43.74,
+       "from": false,
+       "at": "Then Mbappé",
+       "lag": 0.0,
+       "dy": 70,
+       "color": "#e3263b",
+       "dx": 30
+      },
+      {
+       "name": "Paris",
+       "lon": 2.35,
+       "lat": 48.86,
+       "from": 2,
+       "pin": false,
+       "at": "from Monaco",
+       "lag": 0.9,
+       "dur": 1.6,
+       "line": "#3FE0C5"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "WORLD RECORD",
+     "at": "world-record",
+     "lag": 0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1680
+    }
+   ],
+   "vo": "2017. PSG sign Neymar for a world-record 222 million euros. Then Mbappé, from Monaco."
+  },
+  {
+   "kicker": "August 2021",
+   "headline": "Messi joins. They [grow apart].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "lights": 0.9,
+   "flashes": 12,
+   "focus": 0,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.5,
+     -4.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -3.4
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "MESSI",
+     "num": 30,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0,
+     "z": 0,
+     "front": true,
+     "enter": "walk",
+     "fromZ": 7,
+     "walkDur": 1.4,
+     "at": "Messi joins",
+     "lag": -0.6,
+     "label": "MESSI",
+     "labelAt": "Messi joins",
+     "skin": "#e9bd9a",
+     "hair": "#5a3a22",
+     "foot": "left"
+    },
+    {
+     "name": "NEYMAR JR",
+     "num": 10,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": -0.85,
+     "z": 1.6,
+     "front": true,
+     "path": [
+      [
+       -0.85,
+       1.6
+      ],
+      [
+       -1.95,
+       1.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.6
+     ],
+     "pathAt": "grew apart",
+     "pathLag": -0.35,
+     "label": "NEYMAR",
+     "labelDelay": 0.2,
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    },
+    {
+     "name": "MBAPPÉ",
+     "num": 7,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0.85,
+     "z": 1.6,
+     "front": true,
+     "path": [
+      [
+       0.85,
+       1.6
+      ],
+      [
+       1.95,
+       1.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.6
+     ],
+     "pathAt": "grew apart",
+     "pathLag": -0.35,
+     "label": "MBAPPÉ",
+     "labelDelay": 0.35,
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    }
+   ],
+   "card": [
+    {
+     "type": "crown",
+     "on": 0,
+     "at": "Messi joins",
+     "lag": 0.5
+    }
+   ],
+   "vo": "In 2021, Messi joins. Neymar says that's when he and Mbappé grew apart."
+  },
+  {
+   "kicker": "PSG v Montpellier · Aug 2022",
+   "headline": "23': Mbappé's penalty… [saved].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.95,
+   "camFrom": {
+    "pos": [
+     -4.2,
+     3.7,
+     31.4
+    ],
+    "tgt": [
+     0.0,
+     0.8,
+     48.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -3.8,
+     3.5,
+     32.6
+    ],
+    "tgt": [
+     0.0,
+     0.8,
+     48.5
+    ]
+   },
+   "move": 7.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "saved",
+     "lag": -0.64,
+     "amount": 0.22,
+     "dur": 1.4,
+     "x": 495,
+     "y": 1090
+    }
+   ],
+   "shake": [
+    {
+     "at": "saved",
+     "lag": -0.1,
+     "amount": 9
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "saved",
+     "lag": -0.65,
+     "dur": 0.6,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 12,
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "foot": "right",
+     "path": [
+      [
+       -1.0,
+       39.2
+      ],
+      [
+       -1.0,
+       39.2
+      ],
+      [
+       -0.34,
+       40.9
+      ],
+      [
+       -0.34,
+       40.9
+      ]
+     ],
+     "pathT": [
+      0,
+      1.914,
+      2.764,
+      12.0
+     ],
+     "at": "saved",
+     "lag": -3.7,
+     "actions": [
+      {
+       "at": "saved",
+       "lag": -0.936,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "right"
+      }
+     ],
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "label": "Mbappé",
+     "labelDelay": 0.25,
+     "labelUntilAt": "saved",
+     "labelUntilLag": 0.8
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#f7d117",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.5,
+       52.0
+      ],
+      [
+       0.6,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ]
+     ],
+     "pathT": [
+      0,
+      0.9,
+      1.9,
+      2.8,
+      12.0
+     ],
+     "at": "saved",
+     "lag": -3.7,
+     "actions": [
+      {
+       "at": "saved",
+       "lag": -0.765,
+       "action": "dive",
+       "dir": 1
+      },
+      {
+       "at": "saved",
+       "lag": 1.1,
+       "action": "getup",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#111111",
+      "text": "#111111"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       1.4,
+       42.6
+      ],
+      [
+       5.6,
+       40.4
+      ],
+      [
+       5.6,
+       40.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.9,
+      12.0
+     ],
+     "delay": 0.1
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "point": [
+      0.0,
+      0.11,
+      41.5
+     ],
+     "at": "saved",
+     "lag": -3.3,
+     "untilAt": "saved",
+     "untilLag": -0.6
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.5,
+     "points": [
+      [
+       0.0,
+       0.11,
+       41.5
+      ],
+      [
+       0.625,
+       0.4,
+       46.5
+      ],
+      [
+       1.25,
+       0.95,
+       52.0
+      ]
+     ],
+     "at": "saved",
+     "lag": -0.6,
+     "slowmo": false,
+     "flash": false,
+     "saveBy": 1
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "PSG",
+      "color": "#2a56c6"
+     },
+     "away": {
+      "name": "MHSC",
+      "color": "#f47b20"
+     },
+     "score": [
+      0,
+      0
+     ],
+     "min": "23'"
+    },
+    {
+     "type": "sound",
+     "name": "whistle",
+     "at": "win a penalty",
+     "lag": -0.05
+    },
+    {
+     "type": "pentrack",
+     "y": 1625,
+     "delay": 0.0,
+     "title": "Penalties",
+     "h": 340,
+     "clear": false,
+     "items": [
+      {
+       "who": "Mbappé",
+       "min": "23'",
+       "state": "miss",
+       "result": "SAVED",
+       "at": "saved",
+       "lag": -0.05
+      },
+      {
+       "who": "",
+       "min": "",
+       "state": "empty",
+       "result": ""
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "SAVED",
+     "at": "saved",
+     "lag": -0.02,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 104,
+     "y": 800
+    }
+   ],
+   "vo": "August 2022. PSG win a penalty. Mbappé takes it… saved."
+  },
+  {
+   "kicker": "PSG v Montpellier · Aug 2022",
+   "headline": "43': [Neymar] takes it. Goal.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "camFrom": {
+    "pos": [
+     4.2,
+     3.7,
+     31.4
+    ],
+    "tgt": [
+     0.0,
+     0.8,
+     48.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     3.8,
+     3.5,
+     32.6
+    ],
+    "tgt": [
+     0.0,
+     0.8,
+     48.5
+    ]
+   },
+   "move": 7.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "Goal",
+     "lag": -0.59,
+     "amount": 0.22,
+     "dur": 1.4,
+     "x": 585,
+     "y": 1090
+    }
+   ],
+   "shake": [
+    {
+     "at": "Goal",
+     "lag": -0.05,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "Goal",
+     "lag": -0.6,
+     "dur": 0.6,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 12,
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "foot": "right",
+     "path": [
+      [
+       1.0,
+       39.2
+      ],
+      [
+       1.0,
+       39.2
+      ],
+      [
+       0.34,
+       40.9
+      ],
+      [
+       0.34,
+       40.9
+      ]
+     ],
+     "pathT": [
+      0,
+      1.914,
+      2.764,
+      12.0
+     ],
+     "at": "Goal",
+     "lag": -3.65,
+     "actions": [
+      {
+       "at": "Goal",
+       "lag": -0.886,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "right"
+      },
+      {
+       "at": "Goal",
+       "lag": 0.2,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#c48b64",
+     "hair": "#2a1a10",
+     "frontT": 3.8,
+     "label": "Neymar",
+     "labelDelay": 0.25,
+     "labelUntilAt": "Goal",
+     "labelUntilLag": 0.85
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#f7d117",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.5,
+       52.0
+      ],
+      [
+       0.6,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ]
+     ],
+     "pathT": [
+      0,
+      0.9,
+      1.9,
+      2.8,
+      12.0
+     ],
+     "at": "Goal",
+     "lag": -3.65,
+     "actions": [
+      {
+       "at": "Goal",
+       "lag": -0.45,
+       "action": "dive",
+       "dir": 1
+      },
+      {
+       "at": "Goal",
+       "lag": 1.65,
+       "action": "getup",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#111111",
+      "text": "#111111"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       -1.4,
+       42.6
+      ],
+      [
+       -5.6,
+       40.4
+      ],
+      [
+       -5.6,
+       40.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.9,
+      12.0
+     ],
+     "delay": 0.1
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "point": [
+      0.0,
+      0.11,
+      41.5
+     ],
+     "at": "Goal",
+     "lag": -3.25,
+     "untilAt": "Goal",
+     "untilLag": -0.55
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.5,
+     "points": [
+      [
+       0.0,
+       0.11,
+       41.5
+      ],
+      [
+       -1.45,
+       0.518,
+       46.5
+      ],
+      [
+       -2.9,
+       0.42,
+       52.3
+      ]
+     ],
+     "at": "Goal",
+     "lag": -0.55,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "PSG",
+      "color": "#2a56c6"
+     },
+     "away": {
+      "name": "MHSC",
+      "color": "#f47b20"
+     },
+     "score": [
+      2,
+      0
+     ],
+     "min": "43'",
+     "from": [
+      1,
+      0
+     ],
+     "goalAt": "Goal",
+     "goalLag": 0.15
+    },
+    {
+     "type": "clock",
+     "from": 23,
+     "to": 43,
+     "dur": 1.3,
+     "y": 1010,
+     "delay": 0.0,
+     "scale": 0.8,
+     "hideAt": "This time",
+     "hideLag": 0.1,
+     "events": [
+      {
+       "min": 39,
+       "text": "39' own goal · 1–0"
+      },
+      {
+       "min": 42,
+       "text": "42' another penalty"
+      }
+     ]
+    },
+    {
+     "type": "pentrack",
+     "y": 1625,
+     "delay": 0.0,
+     "title": "Penalties",
+     "h": 340,
+     "clear": false,
+     "items": [
+      {
+       "who": "Mbappé",
+       "min": "23'",
+       "state": "miss",
+       "result": "SAVED"
+      },
+      {
+       "who": "Neymar",
+       "min": "43'",
+       "state": "hit",
+       "result": "GOAL",
+       "at": "Goal",
+       "lag": 0.0
+      }
+     ]
+    }
+   ],
+   "confetti": true,
+   "confettiAt": "Goal",
+   "vo": "Twenty minutes later, another penalty. This time, Neymar takes it. Goal."
+  },
+  {
+   "kicker": "Neymar · Brazilian TV, Dec 2026",
+   "headline": "They argued over [penalties].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.7,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.4,
+     -2.9
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.4,
+     -2.4
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 6.5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "NEYMAR JR",
+     "num": 10,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "label": "NEYMAR",
+     "labelDelay": 0.1,
+     "labelUntilAt": "leaving PSG",
+     "labelUntilLag": -0.3,
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    }
+   ],
+   "split": {
+    "scene": {
+     "type": "stadium",
+     "crowd": [
+      "#0b1f4b",
+      "#d6283b",
+      "#ffffff"
+     ],
+     "seed": 33
+    },
+    "lights": 0.7,
+    "camFrom": {
+     "pos": [
+      0,
+      1.4,
+      -2.9
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "camera": {
+     "pos": [
+      0,
+      1.4,
+      -2.4
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "players": [
+     {
+      "name": "MBAPPÉ",
+      "num": 7,
+      "kit": {
+       "shirt": "#0b1f4b",
+       "shorts": "#0b1f4b",
+       "socks": "#0b1f4b",
+       "text": "#ffffff",
+       "band": [
+        "#d6283b",
+        "#ffffff"
+       ]
+      },
+      "x": 0,
+      "z": 0,
+      "front": true,
+      "chest": true,
+      "label": "MBAPPÉ",
+      "labelDelay": 0.25,
+      "labelUntilAt": "leaving PSG",
+      "labelUntilLag": -0.3,
+      "skin": "#8a5a3c",
+      "hair": "#141010"
+     }
+    ]
+   },
+   "focus": 0.35,
+   "card": [
+    {
+     "type": "flytext",
+     "text": "PENALTIES",
+     "at": "penalties",
+     "lag": -0.25,
+     "y": 1560,
+     "size": 120,
+     "color": "#ff4d5e",
+     "endScale": 0.9
+    },
+    {
+     "type": "newspaper",
+     "at": "leaving PSG",
+     "lag": -0.3,
+     "y": 1150,
+     "spin": 1.3,
+     "scale": 0.92,
+     "masthead": "THE MATCHDAY POST",
+     "dateline": "DECEMBER 2026",
+     "headline": "“My departure from PSG\nhad a little to do\nwith Mbappé, yes”",
+     "sub": "Neymar on Brazilian TV (translated)",
+     "color": "#d6283b"
+    }
+   ],
+   "vo": "Neymar says they argued over penalties. And that leaving PSG had a little to do with Mbappé."
+  },
+  {
+   "kicker": "January 2025 · a podcast",
+   "headline": "“When Messi arrived, I think he got a little [jealous].”",
+   "cut": true,
+   "transition": "vhs",
+   "vhsLabel": "2025",
+   "vhsDur": 1.3,
+   "accent": "#7ee081",
+   "scene": {
+    "type": "booth",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "screenLeft": [
+     "PODCAST",
+     "JAN 2025"
+    ],
+    "screenRight": [
+     "NEYMAR",
+     "ON MBAPPÉ"
+    ]
+   },
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#1d1f26",
+      "shorts": "#1d1f26",
+      "socks": "#1d1f26",
+      "text": "#ffffff"
+     },
+     "sx": 0.5,
+     "scale": 0.95,
+     "headset": true,
+     "label": "NEYMAR",
+     "labelDelay": 0.4,
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    }
+   ],
+   "card": [
+    {
+     "type": "flytext",
+     "text": "JEALOUS",
+     "at": "jealous",
+     "lag": -0.15,
+     "y": 1640,
+     "size": 150,
+     "color": "#7ee081",
+     "endScale": 0.85
+    }
+   ],
+   "vo": "But he'd already hinted why. In 2025 he said: \"When Messi arrived, I think he got a little jealous.\""
+  },
+  {
+   "kicker": "How it ended",
+   "headline": "Messi, Neymar: [2023]. Mbappé: [2024].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0b1f4b",
+     "#d6283b",
+     "#ffffff"
+    ],
+    "seed": 21
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.65,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     2.1,
+     -3.8
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     2.4,
+     -3.1
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "MESSI",
+     "num": 30,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": -0.9,
+     "z": 1.5,
+     "path": [
+      [
+       -0.9,
+       1.5
+      ],
+      [
+       -5.5,
+       13
+      ]
+     ],
+     "pathT": [
+      0,
+      4.5
+     ],
+     "pathAt": "Messi and Neymar",
+     "pathLag": 0.3,
+     "label": "MESSI · 2023",
+     "labelAt": "Messi and Neymar",
+     "skin": "#e9bd9a",
+     "hair": "#5a3a22",
+     "foot": "left"
+    },
+    {
+     "name": "NEYMAR JR",
+     "num": 10,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0.9,
+     "z": 1.5,
+     "path": [
+      [
+       0.9,
+       1.5
+      ],
+      [
+       5.5,
+       13
+      ]
+     ],
+     "pathT": [
+      0,
+      4.5
+     ],
+     "pathAt": "Messi and Neymar",
+     "pathLag": 0.45,
+     "label": "NEYMAR · 2023",
+     "labelAt": "Neymar left",
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    },
+    {
+     "name": "MBAPPÉ",
+     "num": 7,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "x": 0,
+     "z": 0.2,
+     "path": [
+      [
+       0,
+       0.2
+      ],
+      [
+       0.4,
+       12
+      ]
+     ],
+     "pathT": [
+      0,
+      4.0
+     ],
+     "pathAt": "Mbappé went",
+     "pathLag": 0.2,
+     "label": "MBAPPÉ · 2024 · MADRID",
+     "labelAt": "Mbappé went",
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    }
+   ],
+   "vo": "Messi and Neymar left in 2023. Mbappé went to Madrid a year later."
+  },
+  {
+   "kicker": "You decide",
+   "headline": "Who was [wrong]?",
+   "cut": true,
+   "transition": "shatter",
+   "shatterPoint": [
+    540,
+    1000
+   ],
+   "scene": {
+    "type": "stage"
+   },
+   "accent": "#e9b949",
+   "zoomFrom": 1.0,
+   "zoom": 1.07,
+   "players": [
+    {
+     "name": "NEYMAR JR",
+     "num": 10,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "front": true,
+     "sx": 0.25,
+     "sy": 1270,
+     "scale": 0.95,
+     "label": "NEYMAR",
+     "labelAt": "Neymar",
+     "skin": "#c48b64",
+     "hair": "#2a1a10"
+    },
+    {
+     "name": "MESSI",
+     "num": 30,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "front": true,
+     "sx": 0.5,
+     "sy": 1200,
+     "scale": 0.9,
+     "label": "MESSI",
+     "labelAt": "Messi's arrival",
+     "skin": "#e9bd9a",
+     "hair": "#5a3a22",
+     "foot": "left"
+    },
+    {
+     "name": "MBAPPÉ",
+     "num": 7,
+     "kit": {
+      "shirt": "#0b1f4b",
+      "shorts": "#0b1f4b",
+      "socks": "#0b1f4b",
+      "text": "#ffffff",
+      "band": [
+       "#d6283b",
+       "#ffffff"
+      ]
+     },
+     "front": true,
+     "sx": 0.75,
+     "sy": 1270,
+     "scale": 0.95,
+     "label": "MBAPPÉ",
+     "labelAt": "Mbappé",
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    }
+   ],
+   "card": [
+    {
+     "type": "poll",
+     "y": 1530,
+     "w": 720,
+     "at": "who was wrong",
+     "lag": -0.1,
+     "question": "Who was wrong?",
+     "options": [
+      {
+       "label": "Neymar",
+       "color": "#2a56c6",
+       "fill": 0.02
+      },
+      {
+       "label": "Mbappé",
+       "color": "#d6283b",
+       "fill": 0.02
+      },
+      {
+       "label": "Messi's arrival",
+       "color": "#f1c453",
+       "fill": 0.02
+      }
+     ]
+    }
+   ],
+   "vo": "So who was wrong? Neymar, Mbappé… or Messi's arrival?"
+  }
+ ]
+}

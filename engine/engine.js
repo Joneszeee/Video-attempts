@@ -5256,7 +5256,8 @@ window.loadSpec = async function (spec) {
     for (const p of b.punch || []) S.events.push({ t: b.start + p.t, type: 'whoosh' });
     if (b.freeze != null) S.events.push({ t: b.start + b.freeze, type: 'impact' });
     for (const g of b.glitch || []) S.events.push({ t: b.start + (g.t || 0), type: 'glitch' });
-    if (b.transition === 'shatter' && i > 0) S.events.push({ t: b.start, type: 'glass' });
+    if ((b.transition === 'shatter' || b.shatter) && i > 0) S.events.push({ t: b.start, type: 'glass' });
+    if (b.crackT != null) S.events.push({ t: b.start + b.crackT, type: 'impact' });
     if (b.transition === 'tv') { const tv = b.tv || {}, d = tv.dur || 1.0, t0 = tv.diveT != null ? tv.diveT : Math.max(0.4, b.dur - d - 0.2); S.events.push({ t: b.start + t0, type: 'whoosh' }, { t: b.start + t0 + d * 0.85, type: 'pop' }); }
     for (const p of b.playersArr || []) {   // a player breaking into pixels (or building back up)
       if (p.vanishDelay != null && b.playersStart + p.vanishDelay >= b.start) S.events.push({ t: b.playersStart + p.vanishDelay, type: 'glitch' }, { t: b.playersStart + p.vanishDelay + 0.3, type: 'swish' });
@@ -5387,7 +5388,7 @@ let splitA = null, splitB = null;
 function drawSplit(b, ts, lts, lt) {
   const sp = b.split;
   if (!splitA) { splitA = document.createElement('canvas'); splitB = document.createElement('canvas'); for (const c of [splitA, splitB]) { c.width = W; c.height = H; } }
-  const ax = splitA.getContext('2d'), bx = splitB.getContext('2d');
+  const ax = splitA.getContext('2d'), bx = splitB.getContext('2d'), AL = S.auditList, nA = AL ? AL.length : 0;   // text drawn so far = the left half's labels
   ax.clearRect(0, 0, W, H); ax.drawImage(cv, 0, 0);
   const to = camPreset(sp.camera), from = camPreset(sp.camFrom || sp.camera), k = pr(lts, 0, sp.move || b.dur);
   const cam = mkCam(lerp3(from.pos, to.pos, k), lerp3(from.tgt, to.tgt, k));
@@ -5397,6 +5398,10 @@ function drawSplit(b, ts, lts, lt) {
   if (sp.lights != null && sp.lights < 1) { ctx.fillStyle = `rgba(4,6,10,${(1 - sp.lights) * 0.8})`; ctx.fillRect(0, 0, W, H); }
   bx.clearRect(0, 0, W, H); bx.drawImage(cv, 0, 0);
   const inK = sp.t != null ? eOut(pr(lt, sp.t, 0.45)) : 1, lean = sp.lean != null ? sp.lean : 70, mid = lerp(W + lean + 10, W / 2, inK);
+  if (AL) {   // the audit saw both halves' labels where they were drawn, before each half is shifted into place: move them with their half
+    const dA = lerp(0, -W / 4, inK), dB = mid - W / 2 + W / 4;
+    AL.forEach((e, j) => { const d = j < nA ? dA : dB; e.x0 += d; e.x1 += d; });
+  }
   ctx.clearRect(0, 0, W, H);
   ctx.save(); ctx.translate(lerp(0, -W / 4, inK), 0); ctx.drawImage(splitA, 0, 0); ctx.restore();
   ctx.save(); ctx.beginPath(); ctx.moveTo(mid + lean, 0); ctx.lineTo(W, 0); ctx.lineTo(W, H); ctx.lineTo(mid - lean, H); ctx.closePath(); ctx.clip();
@@ -5415,7 +5420,7 @@ function whipPan(lt, dir) {
 }
 function renderAt(t) {
   const i = beatIdx(t), b = S.beats[i], lt = t - b.start, next = S.beats[i + 1];
-  if (b.transition === 'shatter' && i > 0 && lt < SHATTER_DUR && !b._oldFrame) shatterPrep(i);   // the previous picture, kept to break into shards (fx.js)
+  if ((b.transition === 'shatter' || b.shatter) && i > 0 && lt < SHATTER_DUR && !b._oldFrame) shatterPrep(i);   // the previous picture, kept to break into shards (fx.js)
   const scene = b.sceneObj;
   ctx.save();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -5562,7 +5567,8 @@ function renderAt(t) {
   else if (b.headline) drawHeadline(b.headline, hChanged ? lt : 99, hOut != null && hOut >= 0 ? hOut : null, b.accent, i === 0 && b.hookWords ? t : null);
   S.owner = 'outro';
   if (S.outro && t >= S.outro.start) drawOutro(t - S.outro.start);
-  if (b.transition === 'shatter') shatterFX(b, lt);   // shards of the old picture fall away over the new frame (fx.js)
+  if (b.crackT != null && lt >= b.crackT) crackFX(b, i, lt - b.crackT);   // the picture cracks on a word, before a shatter into the next beat (fx.js)
+  if (b.transition === 'shatter' || b.shatter) shatterFX(b, lt);   // shards of the old picture fall away over the new frame (fx.js)
 
   ctx.restore();
 }

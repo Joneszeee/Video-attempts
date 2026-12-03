@@ -538,6 +538,23 @@ Built so far from the idea list (reuse them):
 - **Tale of the tape:** the `tape` card. Two names (`left`/`right: {name, color}`), and for each of `rows: [{label, left, right, at, floor}]` bars slide out
   from the middle while the numbers count; the bigger side turns gold. `caption` + `captionAt` adds a pill underneath. Use `floor` to exaggerate small gaps.
 
+- **Dec 2026 visuals** (user picked them; `engine/fx.js`, loaded after engine.js; test spec `videos/_test-newfx`; first used in `videos/neymar-mbappe`):
+  - **Glass shatter transition:** beat `"transition": "shatter"` (+ `shatterPoint: [x, y]`, `shatterSeed`), or `"shatter": true` next to another transition (e.g. `tv`). The previous beat's
+    last clean frame cracks from the point, then breaks into shards that fly out and fall, revealing the new beat; `glass` sfx. **`crackAt`** (+ `crackLag`) on the beat *before* cracks the
+    picture on a word (from the next beat's `shatterPoint`), so the shatter breaks a pane that is already cracked (the Neymar hook: the picture cracks on "arrived"). A thumbnail can use `crackT`.
+  - **Dive into a TV:** beat `"transition": "tv", "tv": {diveAt|diveT (+ diveLag), dur (1.0), chyron, sub, bug, player (the guest's look, drawn chest-up; `outfit: "suit"`), studio: [c1, c2], show: "talk"|"scene"}`:
+    a dark living room (lamp, sideboard, plant, two viewers' heads), the TV shows a drawn interview, the room pushes in, and on the word the camera flies through the screen into the beat's own scene.
+    Give that beat no cards (they would sit over the room) and let the next beat carry on in the same scene.
+  - **Plinko of simulated seasons:** the `plinko` card. Balls drop through a peg board into finishing-position bins: `dist: {pos: pct}`, `positions: [lo, hi]`, `n` (100), `each` ("1 ball = 100 seasons"),
+    `startAt`, `dur`, `zone: {from, to, label, color}` (balls landing there turn red), `count: {label}` (live % in the zone), `stamp: {text, sub, color}` + `stampAt`, `firstLabel`, `title`.
+  - **Route map:** the `route` card. A dot-matrix world map (`engine/worldmap.js`, Natural Earth land, rebuilt by `engine/make_worldmap.py`); gold arcs fly from stop to stop with a ball at the head,
+    pins pop with chips: `stops: [{name, sub, lon, lat, value, prefix, suffix, badge, color, at, dur, dx, dy, bend, from (index of the stop the arc starts from; false = a pin with no arc), pin: false (arc only), line}]`,
+    `view: [lon0, lat0, lon1, lat1]`, `total: {label, prefix, suffix}`, `labelScale` (1.25), `title`. Two transfers into one city = two pins with `from: false` and two arcs into the same place.
+  - **Heat-map calendar:** the `heatcal` card. Months of day squares light up by goals per day as a sweep passes: `from: "2026-01"`, `months`, `days: {date: n}`, `played`, `sweepAt`, `counter: {label: "{n} goals in 2026"}`, `mark: {date, label, at}`, `ghost`.
+  - **Odometer:** the `odometer` card. Mechanical digit wheels roll with a real carry from `from` to `to` (`rollAt`, `dur`, or `steps: [{value, at}]`), `target` (gold housing, confetti and a flash when it lands), `togo: "{n} TO GO"`, `label`.
+  - Also: `kit.band: [colour, edge]` = a PSG-style centre band; players take **`pathAt`** (+ `pathLag`): he stands at his route's first point and sets off on the word (`pathT` counts from that word);
+    split-screen players take `labelUntilAt`; the check now places split-screen labels in their own half; the new cards resolve every `...At` phrase and every `at` inside their lists by themselves (`cues.py` GENERIC).
+
 From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not rules: mix them with the Story Gaffer look.
 - **Word-by-word captions:** spec-level `"captions": true` swaps the headline for live captions of the VO, word by word from the real voice
   timing, showing the current phrase only (`captionMax` words, default 5). Names and numbers get a blue selection box automatically;

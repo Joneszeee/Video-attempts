@@ -325,6 +325,10 @@ def _resolve_beat(b, rel):
         for a in p.get('actions') or []:  # several actions on one player (a keeper's lunges, dive and get-up): each can start on a word
             if 'at' in a:
                 a['delay'] = round(rel(a.pop('at')) + a.pop('lag', 0), 3)
+        if 'pathAt' in p and p.get('path') and p.get('pathT'):  # he stands at the route's first point, then sets off on a word (pathT = seconds after that word)
+            w = max(0.01, rel(p.pop('pathAt')) + p.pop('pathLag', 0) - p.get('delay', 0))
+            p['path'] = [p['path'][0]] + p['path']
+            p['pathT'] = [0] + [round(w + t, 3) for t in p['pathT']]
         if 'turnAt' in p:  # he turns to face the camera on a word (a scorer wheeling away)
             p['frontT'] = round(rel(p.pop('turnAt')) + p.pop('turnLag', 0) - p.get('delay', 0), 3)
         for key, out in (('vanishAt', 'vanishDelay'), ('appearAt', 'appearDelay')):  # the player breaks into pixels / builds back up on a word
@@ -339,6 +343,8 @@ def _resolve_beat(b, rel):
                 p['delay'] = round(rel(p.pop('at')) + p.pop('lag', 0), 3)
             if 'labelAt' in p:
                 p['labelDelay'] = rel(p.pop('labelAt'))
+            if 'labelUntilAt' in p:
+                p['labelUntil'] = round(rel(p.pop('labelUntilAt')) + p.pop('labelUntilLag', 0), 3)
             if 'actionAt' in p:
                 p['actionDelay'] = round(rel(p.pop('actionAt')) + p.pop('actionLag', 0), 3)
     if isinstance(b.get('confettiAt'), str):
@@ -346,6 +352,8 @@ def _resolve_beat(b, rel):
     tv = b.get('tv')
     if isinstance(tv, dict) and isinstance(tv.get('diveAt'), str):  # dive-into-a-TV transition: the camera flies through the screen on a word
         tv['diveT'] = round(rel(tv.pop('diveAt')) + tv.pop('diveLag', 0), 3)
+    if isinstance(b.get('crackAt'), str):  # the picture cracks on a word (before a shatter into the next beat)
+        b['crackT'] = round(rel(b.pop('crackAt')) + b.pop('crackLag', 0), 3)
     if isinstance(b.get('freezeAt'), str):
         b['freeze'] = round(rel(b.pop('freezeAt')) + b.pop('freezeLag', 0), 3)
     ct = b.get('camTrack')

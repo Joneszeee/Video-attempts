@@ -75,6 +75,27 @@ function shatterFX(b, lt) {
   ctx.restore();
 }
 
+// Beat "crackAt": "phrase" (+ crackLag): the picture cracks from the next beat's shatterPoint on the word (a few cracks race out and stay), so the
+// shatter into the next beat (transition "shatter", or "shatter": true next to another transition) breaks a pane that is already cracked.
+function crackFX(b, i, u) {
+  const nb = S.beats[i + 1] || b;   // no next beat (a thumbnail): crack along this beat's own shatterPoint
+  const G = shatterShards(nb), P = G.P, rmax = 120 + 520 * eOut(pr(u, 0, 0.35)) + 40 * u;
+  ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none';
+  ctx.strokeStyle = 'rgba(255,255,255,0.92)'; ctx.shadowColor = 'rgba(0,0,0,0.7)'; ctx.shadowBlur = 5; ctx.lineCap = 'round'; ctx.lineJoin = 'round';
+  for (let j = 0; j < G.A.length; j++) {   // radial cracks, every other one shorter
+    const lim = rmax * (j % 2 ? 0.55 : 1); ctx.lineWidth = j % 2 ? 2 : 3; ctx.beginPath(); ctx.moveTo(P[0], P[1]); let last = P;
+    for (let k = 1; k < G.V.length; k++) { const q = G.V[k][j], d = Math.hypot(q[0] - P[0], q[1] - P[1]);
+      if (d > lim) { const f = (lim - Math.hypot(last[0] - P[0], last[1] - P[1])) / Math.max(1, d - Math.hypot(last[0] - P[0], last[1] - P[1])); ctx.lineTo(last[0] + (q[0] - last[0]) * clamp(f, 0, 1), last[1] + (q[1] - last[1]) * clamp(f, 0, 1)); break; }
+      ctx.lineTo(q[0], q[1]); last = q; }
+    ctx.stroke();
+  }
+  ctx.lineWidth = 2;   // the first ring of the web
+  for (let k = 1; k < 3; k++) { if (G.radii[k] > rmax * 0.8) break; ctx.beginPath(); for (let j = 0; j <= G.A.length; j++) { const q = G.V[k][j % G.A.length]; j ? ctx.lineTo(q[0], q[1]) : ctx.moveTo(q[0], q[1]); } ctx.stroke(); }
+  const fl = 1 - pr(u, 0, 0.14);
+  if (fl > 0) { const g = ctx.createRadialGradient(P[0], P[1], 0, P[0], P[1], 300); g.addColorStop(0, `rgba(255,255,255,${0.8 * fl})`); g.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = g; ctx.fillRect(0, 0, W, H); }
+  ctx.restore();
+}
+
 // ---------- dive-into-a-TV transition ----------
 // Beat "transition": "tv", "tv": {diveAt|diveT (default near the end), dur (1.0), show: "talk" (a drawn TV interview) | "scene" (the beat's own scene),
 // player (look of the guest, drawn chest-up), chyron (name strip), sub (second line), bug (channel tag, top corner), studio: [c1, c2] (backdrop)}.
@@ -145,7 +166,7 @@ function tvFX(b, lt) {
   if (!tvSceneC) tvSceneC = fxCanvas(W, H);
   const sx = tvSceneC.getContext('2d'); sx.clearRect(0, 0, W, H); sx.drawImage(cv, 0, 0);   // the beat's scene, rendered underneath
   const k = pr(lt, t0, d), kk = eIn(k) * 0.85 + ease(k) * 0.15;
-  const zEnd = Math.max(H / TV.h, W / TV.w) * 1.002, z0 = 1 + 0.045 * Math.min(lt, t0) / Math.max(0.5, t0), z = lerp(z0, zEnd, kk), cyz = lerp(TV.cy, H / 2, kk);
+  const zEnd = Math.max(H / TV.h, W / TV.w) * 1.002, z0 = 1 + 0.13 * ease(Math.min(lt, t0) / Math.max(0.5, t0)), z = lerp(z0, zEnd, kk), cyz = lerp(TV.cy, H / 2, kk);
   ctx.save(); ctx.setTransform(1, 0, 0, 1, 0, 0); ctx.globalAlpha = 1; ctx.filter = 'none';
   ctx.translate(W / 2, cyz); ctx.scale(z, z); ctx.translate(-TV.cx, -TV.cy);
   tvRoom(lt);
@@ -315,13 +336,14 @@ CARDS.route = function (c, ct, cx, cy) {
   let total = 0, head = null;
   stops.forEach((st, i) => {
     const arr = T[i], d = st.dur || 0.8;
-    if (i > 0) {
-      const p0 = [X(stops[i - 1].lon), Y(stops[i - 1].lat)], p1 = [X(st.lon), Y(st.lat)], k = ease(pr(ct, arr - d, d));
+    const fi = st.from === false ? -1 : st.from != null ? st.from : i - 1;
+    if (fi >= 0) {
+      const p0 = [X(stops[fi].lon), Y(stops[fi].lat)], p1 = [X(st.lon), Y(st.lat)], k = ease(pr(ct, arr - d, d));
       if (k > 0) {
         const mxp = (p0[0] + p1[0]) / 2, myp = (p0[1] + p1[1]) / 2, L = Math.hypot(p1[0] - p0[0], p1[1] - p0[1]) || 1, nx = -(p1[1] - p0[1]) / L, ny = (p1[0] - p0[0]) / L;
         const bend = (st.bend != null ? st.bend : 0.28) * L * (ny > 0 ? -1 : 1), q = [mxp + nx * bend, myp + ny * bend];
         const pt = u => [(1 - u) ** 2 * p0[0] + 2 * (1 - u) * u * q[0] + u * u * p1[0], (1 - u) ** 2 * p0[1] + 2 * (1 - u) * u * q[1] + u * u * p1[1]];
-        ctx.save(); ctx.strokeStyle = lineC; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.shadowColor = lineC; ctx.shadowBlur = 16; ctx.setLineDash([2, 14]);
+        const lc2 = st.line || lineC; ctx.save(); ctx.strokeStyle = lc2; ctx.lineWidth = 6; ctx.lineCap = 'round'; ctx.shadowColor = lc2; ctx.shadowBlur = 16; ctx.setLineDash([2, 14]);
         ctx.beginPath(); for (let u = 0; u <= k + 1e-6; u += 0.02) { const p = pt(Math.min(u, k)); u ? ctx.lineTo(p[0], p[1]) : ctx.moveTo(p[0], p[1]); } ctx.stroke(); ctx.restore();
         if (k < 1) head = pt(k);
       }
@@ -329,16 +351,17 @@ CARDS.route = function (c, ct, cx, cy) {
   });
   // pins + labels
   stops.forEach((st, i) => {
-    const arr = T[i], k = eBack(pr(ct, arr, 0.35)); if (k <= 0) return;
+    const arr = T[i], k = eBack(pr(ct, arr, 0.35)); if (k <= 0 || st.pin === false) return;
     if (ct >= arr) total += st.value || 0;
     const x = X(st.lon), y = Y(st.lat), col = st.color || lineC, rp = pr(ct, arr, 0.8);
     if (ct >= arr && rp < 1) { ctx.strokeStyle = rgba('#ffffff', 0.7 * (1 - rp)); ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(x, y, 14 + rp * 70, 0, 7); ctx.stroke(); }
     ctx.save(); ctx.translate(x, y); ctx.scale(k, k);
     ctx.fillStyle = col; ctx.strokeStyle = '#fff'; ctx.lineWidth = 4; ctx.beginPath(); ctx.arc(0, 0, 13, 0, 7); ctx.fill(); ctx.stroke();
-    const lx = st.dx != null ? st.dx : 0, ly = st.dy != null ? st.dy : -58;
+    const ls = c.labelScale || 1.25; ctx.scale(ls, ls);   // the chips read on a phone (labelScale: 1 = the old size)
+    const lx = (st.dx != null ? st.dx : 0) / ls, ly = (st.dy != null ? st.dy : -58) / ls;
     if (st.badge) drawBadge(lx - 84, ly, 62, st.badge);
     font(900, 30, 'Inter'); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
-    const name = st.name || '', vtxt = st.value != null ? (st.prefix != null ? st.prefix : '+') + st.value : '';
+    const name = st.name || '', vtxt = st.value != null ? (st.prefix != null ? st.prefix : '+') + st.value + (st.suffix || '') : '';
     const nw = ctx.measureText(name).width; font(900, 34, 'Inter'); const vw = vtxt ? ctx.measureText(vtxt).width + 18 : 0, bw = Math.max(nw, 60) + vw + 34;
     const bx = lx - (st.badge ? 46 : bw / 2);
     ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(bx, ly - 30, bw, 60, 16); ctx.fill();
@@ -360,7 +383,7 @@ CARDS.route = function (c, ct, cx, cy) {
   ctx.restore();
 };
 CARDS.route.noSlide = true;
-CARDS.route.events = c => { const ev = [{ t: 0.05, type: 'whoosh' }]; (c.stops || []).forEach((st, i) => { const t = st.t != null ? st.t : 0.6 + i * 1.1; if (i) ev.push({ t: t - (st.dur || 0.8), type: 'swish' }); ev.push({ t, type: 'pop' }); }); return ev; };
+CARDS.route.events = c => { const ev = [{ t: 0.05, type: 'whoosh' }]; (c.stops || []).forEach((st, i) => { const t = st.t != null ? st.t : 0.6 + i * 1.1; if (st.from === false || (st.from == null && !i)) { ev.push({ t, type: 'pop' }); return; } if (i) ev.push({ t: t - (st.dur || 0.8), type: 'swish' }); ev.push({ t, type: 'pop' }); }); return ev; };
 
 // ---------- heat-map calendar ----------
 // {type: "heatcal", from: "2026-01" (first month), months: 12, days: {"2026-03-14": 2, ...} (goals that day), played: [dates] (match days, outlined),

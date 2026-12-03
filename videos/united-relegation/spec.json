@@ -222,15 +222,15 @@
      "rows": [
       {
        "pos": 16,
-       "name": "Ipswich Town",
+       "name": "Fulham",
        "pts": 12,
        "highlight": false,
        "color": "#5a6170"
       },
       {
        "pos": 17,
-       "name": "Fulham",
-       "pts": 11,
+       "name": "Ipswich Town",
+       "pts": 12,
        "highlight": false,
        "color": "#5a6170"
       },
@@ -580,9 +580,9 @@
      "w": 960,
      "h": 1080,
      "dist": {
-      "18": 21,
+      "18": 20,
       "19": 27,
-      "20": 19,
+      "20": 20,
       "11": 0,
       "12": 0,
       "13": 1,
@@ -962,7 +962,7 @@
    "card": [
     {
      "type": "stamp",
-     "text": "58%",
+     "text": "59%",
      "at": "falls to",
      "lag": 0.3,
      "color": "#3fe08a",
@@ -985,7 +985,7 @@
      "dx": 270
     }
    ],
-   "vo": "Saturday, Coventry at home. Win, and it falls to 58 percent. Lose, and it's 76."
+   "vo": "Saturday, Coventry at home. Win, and it falls to 59 percent. Lose, and it's 76."
   },
   {
    "kicker": "Your call",

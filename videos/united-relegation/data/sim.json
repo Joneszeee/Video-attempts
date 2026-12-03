@@ -1,0 +1,344 @@
+{
+ "seed": 1878,
+ "runs": 10000,
+ "results": 130,
+ "fixtures_left": 250,
+ "c": 0.1165,
+ "home": 0.2627,
+ "ratings": {
+  "AFC Bournemouth": {
+   "att": 0.1326,
+   "def": 0.1209,
+   "gd_per_game": 0.328
+  },
+  "Arsenal": {
+   "att": 0.1589,
+   "def": 0.4362,
+   "gd_per_game": 0.674
+  },
+  "Aston Villa": {
+   "att": 0.0668,
+   "def": -0.1511,
+   "gd_per_game": -0.12
+  },
+  "Brentford": {
+   "att": 0.3747,
+   "def": 0.261,
+   "gd_per_game": 0.877
+  },
+  "Brighton & Hove Albion": {
+   "att": 0.354,
+   "def": 0.4448,
+   "gd_per_game": 1.004
+  },
+  "Chelsea": {
+   "att": 0.3219,
+   "def": -0.341,
+   "gd_per_game": -0.034
+  },
+  "Coventry City": {
+   "att": -0.1102,
+   "def": -0.3451,
+   "gd_per_game": -0.662
+  },
+  "Crystal Palace": {
+   "att": -0.0892,
+   "def": -0.553,
+   "gd_per_game": -1.055
+  },
+  "Everton": {
+   "att": -0.2505,
+   "def": 0.0497,
+   "gd_per_game": -0.222
+  },
+  "Fulham": {
+   "att": -0.3222,
+   "def": 0.0566,
+   "gd_per_game": -0.282
+  },
+  "Hull City": {
+   "att": -0.1009,
+   "def": 0.1657,
+   "gd_per_game": 0.073
+  },
+  "Ipswich Town": {
+   "att": -0.0371,
+   "def": -0.4277,
+   "gd_per_game": -0.73
+  },
+  "Leeds United": {
+   "att": -0.0571,
+   "def": 0.3836,
+   "gd_per_game": 0.337
+  },
+  "Liverpool": {
+   "att": 0.1366,
+   "def": 0.2715,
+   "gd_per_game": 0.492
+  },
+  "Manchester City": {
+   "att": 0.3093,
+   "def": 0.0202,
+   "gd_per_game": 0.49
+  },
+  "Manchester United": {
+   "att": -0.076,
+   "def": -0.4302,
+   "gd_per_game": -0.782
+  },
+  "Newcastle United": {
+   "att": 0.0511,
+   "def": -0.1244,
+   "gd_per_game": -0.103
+  },
+  "Nottingham Forest": {
+   "att": -0.2205,
+   "def": 0.0201,
+   "gd_per_game": -0.228
+  },
+  "Sunderland": {
+   "att": -0.4045,
+   "def": -0.0854,
+   "gd_per_game": -0.541
+  },
+  "Tottenham Hotspur": {
+   "att": -0.2378,
+   "def": 0.2276,
+   "gd_per_game": -0.01
+  }
+ },
+ "table_now": [
+  {
+   "team": "Arsenal",
+   "played": 13,
+   "pts": 30,
+   "gd": 10,
+   "gf": 20
+  },
+  {
+   "team": "Manchester City",
+   "played": 13,
+   "pts": 26,
+   "gd": 10,
+   "gf": 26
+  },
+  {
+   "team": "Liverpool",
+   "played": 13,
+   "pts": 25,
+   "gd": 9,
+   "gf": 21
+  },
+  {
+   "team": "Brighton & Hove Albion",
+   "played": 13,
+   "pts": 23,
+   "gd": 16,
+   "gf": 26
+  },
+  {
+   "team": "AFC Bournemouth",
+   "played": 13,
+   "pts": 22,
+   "gd": 5,
+   "gf": 20
+  },
+  {
+   "team": "Brentford",
+   "played": 13,
+   "pts": 21,
+   "gd": 13,
+   "gf": 25
+  },
+  {
+   "team": "Leeds United",
+   "played": 13,
+   "pts": 20,
+   "gd": 6,
+   "gf": 17
+  },
+  {
+   "team": "Tottenham Hotspur",
+   "played": 13,
+   "pts": 19,
+   "gd": 3,
+   "gf": 15
+  },
+  {
+   "team": "Chelsea",
+   "played": 13,
+   "pts": 19,
+   "gd": 0,
+   "gf": 24
+  },
+  {
+   "team": "Newcastle United",
+   "played": 13,
+   "pts": 19,
+   "gd": -1,
+   "gf": 18
+  },
+  {
+   "team": "Hull City",
+   "played": 13,
+   "pts": 18,
+   "gd": 3,
+   "gf": 17
+  },
+  {
+   "team": "Aston Villa",
+   "played": 13,
+   "pts": 18,
+   "gd": -2,
+   "gf": 18
+  },
+  {
+   "team": "Everton",
+   "played": 13,
+   "pts": 17,
+   "gd": -3,
+   "gf": 14
+  },
+  {
+   "team": "Coventry City",
+   "played": 13,
+   "pts": 15,
+   "gd": -9,
+   "gf": 15
+  },
+  {
+   "team": "Nottingham Forest",
+   "played": 13,
+   "pts": 13,
+   "gd": -5,
+   "gf": 13
+  },
+  {
+   "team": "Fulham",
+   "played": 13,
+   "pts": 12,
+   "gd": -3,
+   "gf": 13
+  },
+  {
+   "team": "Ipswich Town",
+   "played": 13,
+   "pts": 12,
+   "gd": -9,
+   "gf": 17
+  },
+  {
+   "team": "Sunderland",
+   "played": 13,
+   "pts": 9,
+   "gd": -12,
+   "gf": 9
+  },
+  {
+   "team": "Manchester United",
+   "played": 13,
+   "pts": 8,
+   "gd": -14,
+   "gf": 15
+  },
+  {
+   "team": "Crystal Palace",
+   "played": 13,
+   "pts": 7,
+   "gd": -17,
+   "gf": 15
+  }
+ ],
+ "united": {
+  "p_down": 0.6677,
+  "dist": {
+   "1": 0.0,
+   "2": 0.0,
+   "3": 0.0,
+   "4": 0.0,
+   "5": 0.0,
+   "6": 0.0,
+   "7": 0.0,
+   "8": 0.02,
+   "9": 0.01,
+   "10": 0.06,
+   "11": 0.25,
+   "12": 0.44,
+   "13": 1.07,
+   "14": 2.66,
+   "15": 5.56,
+   "16": 9.47,
+   "17": 13.69,
+   "18": 19.86,
+   "19": 27.07,
+   "20": 19.84
+  },
+  "pts_now": 8,
+  "games_left": 25,
+  "exp_final_pts": 31.94,
+  "exp_pts_left": 23.94,
+  "median_final_pts": 32,
+  "p_bottom": 0.1984,
+  "p_top_half": 0.0009,
+  "stay_if": {
+   "19": 0.0,
+   "20": 0.0,
+   "21": 0.0,
+   "22": 0.0,
+   "23": 0.0,
+   "24": 0.0,
+   "25": 0.0,
+   "26": 0.0,
+   "27": 0.0,
+   "28": 0.006,
+   "29": 0.022,
+   "30": 0.037,
+   "31": 0.089,
+   "32": 0.179,
+   "33": 0.26,
+   "34": 0.373,
+   "35": 0.54,
+   "36": 0.683,
+   "37": 0.792,
+   "38": 0.868,
+   "39": 0.955,
+   "40": 0.981,
+   "41": 0.995,
+   "42": 1.0,
+   "43": 1.0,
+   "44": 1.0,
+   "45": 1.0
+  },
+  "most_likely_pos": 19
+ },
+ "safety": {
+  "median_17th": 36,
+  "p10_17th": 32,
+  "p90_17th": 39,
+  "median_18th": 33,
+  "united_need": 28
+ },
+ "next": {
+  "date": "2026-12-05T15:00Z",
+  "home": "Manchester United",
+  "away": "Coventry City",
+  "opp": "Coventry City",
+  "at_home": true,
+  "p_win": 0.4701,
+  "p_down_if_win": 0.5903,
+  "p_draw": 0.216,
+  "p_down_if_draw": 0.6981,
+  "p_loss": 0.3139,
+  "p_down_if_loss": 0.7627
+ },
+ "down_with": {
+  "Crystal Palace": 0.9052,
+  "Manchester United": 0.6677,
+  "Ipswich Town": 0.4974,
+  "Sunderland": 0.4337,
+  "Coventry City": 0.2464,
+  "Fulham": 0.1626,
+  "Nottingham Forest": 0.0506,
+  "Everton": 0.0232
+ }
+}

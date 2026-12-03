@@ -17,7 +17,7 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 [serious] So far, they've taken 0.62 points a game. To reach 36, they need 1.12.
 
-[tense] Saturday, Coventry at home. Win, and it falls to 58 percent. [ominous] Lose, and it's 76.
+[tense] Saturday, Coventry at home. Win, and it falls to 59 percent. [ominous] Lose, and it's 76.
 
 [provocative] So, are Manchester United going down? Yes or no in the comments.
 ```
@@ -30,6 +30,6 @@ Delivery notes
 - Line 5: "10,000 times" builds; "nineteenth" drops.
 - Line 6 is the re-hook: a question to the viewer, then three clean numbers with a beat between them.
 - Line 7: steady; make "0.62" and "1.12" sound like a big gap ("nought point six two", "one point one two").
-- Line 8: tension: Saturday matters. Lighter on "falls to 58 percent", dark on "Lose, and it's 76."
+- Line 8: tension: Saturday matters. Lighter on "falls to 59 percent", dark on "Lose, and it's 76."
 - Line 9: a real question to the viewer; rise on "going down?" and say "Yes or no in the comments" straight to camera.
 - Pronunciation: Pochettino = "potch-eh-TEE-no", Carrick = "KARR-ick", Coventry = "KOV-en-tree".

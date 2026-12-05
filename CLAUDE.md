@@ -586,6 +586,7 @@ From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not
 - Formation chalk-lines: a 4-4-2 drawn on the pitch that rearranges into a new shape.
 - A stopwatch or speed-gun readout for fastest goals or sprints.
 - ~~A league-table climb~~ (built: the `climb` card).
+- A tilted full-pitch tactics board in the Half Space style (FORMAT.md Reference 7): 3D pucks with the position on them, unit lines, a shaded block, a red trigger ring, a gold "chapter" tag, yellow highlighter captions.
 
 ## spec.json
 ```jsonc

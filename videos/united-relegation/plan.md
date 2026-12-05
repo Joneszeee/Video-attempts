@@ -25,3 +25,7 @@ then sorts the table by points, goal difference, goals scored (Premier League ru
 - P(United relegated) split by their simulated result in the next game (Man United v Coventry City, 5 Dec 2026): after a win, a draw and a defeat (added before the official run).
 
 **Dev runs** (checking the code) use seed 7 only; the numbers in the video come from seed 1878.
+
+**Update, 5 Dec 2026, 14:16 UTC (written before Man United v Coventry kicks off at 15:00 UTC):** the video's line 8 ("Win, and it falls to 59 percent. Lose, and it's 76.") is only true
+before this game. If the video is posted after it, the run is repeated with that result added (131 results, 249 fixtures, 24 United games left), with the same model and the same
+**seed 1878**, and line 8 reports the result and the new figure instead of the win/lose split. Every other line is re-checked against the new run before the final.

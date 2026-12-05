@@ -94,3 +94,17 @@ A different creator. These are tips to borrow, not a template.
 - **The team colour tints the top gradient** (red for Liverpool) behind the captions.
 - **Calm pacing.** One idea per shot and the camera keeps drifting, but nothing is frantic. The detail comes from the drawing, not from effects.
 - Built from it: `captions`, `tactic`, `stack` and `shotmap` (see CLAUDE.md). Demo: `videos/_test-statbolt`.
+
+## Reference 7: Half Space ("Watford found Klopp's hidden weakness", TikTok screenshot, Dec 2026)
+A tactics explainer (Watford 3–0 Liverpool, 2020). 21.6K likes, 48 comments, **1,153 saves, 596 shares**: explainers get saved and sent far more than they get comments.
+- **The hook is a secret:** an underdog "found" a famous manager's "hidden weakness". The caption names the match, and TikTok shows "watford vs liverpool 3 0" as a search link under it, so the match name brings in search traffic.
+- **A tilted full pitch:** seen from above one goal at a slight angle (the far end narrower), with both keepers in their goals. It looks 3D but reads like a diagram.
+- **Chunky player pucks:** 3D discs with drop shadows. The position goes on the puck in heavy italic caps (CB, CDM, LW) and the name above it in white caps with a dark outline. The two teams are told apart by puck colour (white v black), not numbers.
+  A few key players get a round portrait with a small coloured position badge (we would use our drawn heads: never real photos).
+- **The shape is drawn:** each of the defending team's units (back four, midfield) is joined by thin glowing lines, and a translucent blue box shades the "block". "A tight block" is visible at a glance.
+- **The trigger:** one opponent ringed in red; the pass he is forced into drawn as a dashed arrow with the ball in flight (with a motion trail), and the pressing runs as dashed arrows.
+- **A chapter tag, top left:** a small series logo + "HALF SPACE", then the concept in big gold italic caps ("TRIGGER"). The explainer is a run of named ideas, so the viewer learns a word in each section.
+- **Captions sit low** (about two-thirds down), in big rounded heavy type, word by word, with the key words on **yellow highlighter boxes** ("one", "trigger").
+- **For us:** tactical claims need a source (a match report or data), and a simulation has no tactics. So on a sim video, use this look only for what is true: the line-up, the model's ratings, where a new signing slots in, the weak slots.
+  Ideas to build: a tilted-pitch tactics board with pucks, unit lines, a shaded block and a red trigger ring; a "chapter" tag; yellow highlighter captions as a variant of `captions`.
+

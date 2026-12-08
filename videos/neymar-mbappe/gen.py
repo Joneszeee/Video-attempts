@@ -33,7 +33,7 @@ assert any(m == "22'" and 'VAR Decision: Penalty Paris Saint Germain' in t for m
 assert any(m == "42'" and 'Penalty conceded by Falaye Sacko' in t for m, t in CM)                       # the second penalty
 roster = [p['athlete']['displayName'] for r in SM['rosters'] if r['team']['displayName'] == 'Paris Saint-Germain' for p in r['roster'] if p.get('starter')]
 assert {'Lionel Messi', 'Neymar', 'Kylian Mbappé'} <= set(roster), roster                              # all three started
-assert len(VO) == 10
+assert len(VO) == 11 and VO[-1] == 'Follow for more.'
 
 # ---- looks ----
 PSG = kit('#0b1f4b', '#0b1f4b', '#0b1f4b', band=['#d6283b', '#ffffff'])

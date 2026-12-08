@@ -22,6 +22,8 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 [reflective] Messi and Neymar left in 2023. Mbappé went to Madrid a year later.
 
 [provocative] So who was wrong? Neymar, Mbappé… or Messi's arrival?
+
+[warm] Follow for more.
 ```
 
 Delivery notes
@@ -32,4 +34,5 @@ Delivery notes
 - Line 6: "This time, Neymar takes it" slowly, a beat of silence, then "Goal." short.
 - Line 8 is the re-hook: quieter and slower; read the quote as a quote, a touch softer, with weight on "jealous".
 - Line 10: a real question to the viewer; rise on "Messi's arrival?" and stop.
+- Line 11 plays over the end screen: short, friendly and quick, "Follow for more." (no "football stories": the screen says that).
 - Pronunciation: Mbappé = "em-ba-PAY", Neymar = "nay-MAR".

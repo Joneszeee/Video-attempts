@@ -23,3 +23,7 @@ and the same for the 986 count (how far the date moves).
 **Update, 8 Dec 2026 (written before re-running):** Ronaldo scored against Al Qadsiah on 4 Dec (1–0, 61', ESPN's feed), so the count is **988** and the video was not yet posted.
 The run is repeated on ESPN's data as of 8 Dec: the same model, the same **seed 1000**, the games still scheduled (25 if nothing else changed), and the targets become
 **12 more goals (988 count)** and **13 more (987 without the disputed goal)**. Every line of the script is re-checked against the new run.
+
+**Update, 8 Dec 2026, 18:10 UTC (written before re-running):** Al-Gharafa 1–3 Al Nassr (AFC Champions League Elite, 8 Dec): Ronaldo started and did not score (ESPN's feed: own goal, Félix, Al Ghamdi).
+The count stays **988**. The run is repeated on ESPN's data as of this evening: the same model, the same **seed 1000**, the games still scheduled (24 if nothing else changed: 20 Saudi league,
+3 Champions League Elite, 1 King's Cup), the same targets (**12 more goals, 988 count; 13 more, 987 count**). His scoring rate and chance to play now include the Al-Gharafa game. Every line of the script is re-checked against the new run.

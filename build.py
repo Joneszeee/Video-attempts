@@ -104,9 +104,15 @@ def trim_lead(vo, outdir):
     return out
 
 
+OUTRO_LEAD = 0.35   # the end screen starts this long before the "Follow for more." line, so the brand card lands on the words
+
+
 def align(spec, vo_path):
-    """Set each beat's duration so beat i starts just before VO line i."""
-    n = len(spec['beats'])
+    """Set each beat's duration so beat i starts just before VO line i.
+    With spec "outroVo" (the user's standing rule: every video ends on "Follow for more." over the end screen) the voiceover has one more line than
+    there are beats: the last beat ends just before that line and the end screen runs from there to the end of the voice."""
+    nb = len(spec['beats'])
+    n = nb + (1 if spec.get('outroVo') else 0)
     total = audio_duration(vo_path)
     side = Path(str(vo_path) + '.beats.json')  # written by engine/tts.py: exact line start times
     if side.exists():
@@ -118,14 +124,20 @@ def align(spec, vo_path):
         starts = pause_starts(vo_path, total, n)
         line_starts = [0.0] + [s - VO_DELAY + 0.12 for s in starts[1:]]
     end = VO_DELAY + total + 0.6
+    if spec.get('outroVo'):
+        o0 = starts[nb] - OUTRO_LEAD
+        starts = starts[:nb] + [o0]
+        spec['outroDur'] = round(max(1.8, end - o0), 3)
+        spec['tail'] = 0
     for i, b in enumerate(spec['beats']):
-        b['duration'] = round((starts[i + 1] if i + 1 < n else end) - starts[i], 3)
-    spec['tail'] = 0.6
+        b['duration'] = round((starts[i + 1] if i + 1 < len(starts) else end) - starts[i], 3)
+    if not spec.get('outroVo'):
+        spec['tail'] = 0.6
     print('beat starts (s):', ', '.join(f'{s:.2f}' for s in starts))
     # where each line is actually spoken, plus the pauses inside it (sentence breaks), for word-synced cues
     sil = cues.silences(vo_path)
     return [(VO_DELAY + a, VO_DELAY + e, [(VO_DELAY + p, VO_DELAY + q) for p, q in sil if a < p and q < e])
-            for a, e in cues.line_spans(vo_path, line_starts, total)]
+            for a, e in cues.line_spans(vo_path, line_starts, total)][:nb]
 
 
 def pause_starts(vo_path, total, n):
@@ -176,6 +188,9 @@ def main():
         speech = align(spec, a.vo)
     for b in spec['beats']:  # no voiceover yet: estimate from the words
         b.setdefault('duration', round(max(2.4, len(b.get('vo', '').split()) / 2.7 + 0.7), 3))
+    if spec.get('outroVo') and speech is None and not spec.get('timings'):
+        spec.setdefault('outroDur', round(max(1.8, len(spec['outroVo'].split()) / 2.7 + 1.0), 3))
+        spec.setdefault('tail', 0.4)
     t, starts = 0.0, []
     for b in spec['beats']:
         starts.append(t)

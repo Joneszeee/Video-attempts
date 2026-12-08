@@ -15,7 +15,7 @@ SIM = json.load(open(D + 'sim.json'))
 KSA = {r['team']: r for r in json.load(open(D + 'ksa_table.json'))}
 FX = SIM['games']
 A, B_ = SIM['988 count'], SIM['987 count']
-assert len(VO) == 11
+assert len(VO) == 12 and VO[-1] == 'Follow for more.'   # 11 beats + the end-screen line
 
 # ---- facts, asserted ----
 NOW = 988

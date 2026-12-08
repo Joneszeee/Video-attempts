@@ -5234,6 +5234,7 @@ window.loadSpec = async function (spec) {
   S.dur = t;
   S.events = [];
   if (S.outro) S.events.push({ t: S.outro.start, type: 'swipe' }, { t: S.outro.start + 0.45, type: 'pop' });
+  if (S.outro && spec.outroVo) S.events.push({ t: S.outro.start + 1.15, type: 'tick' });
   S.beats.forEach((b, i) => {
     if (i > 0 && (b.cut || b.headline !== S.beats[i - 1].headline)) S.events.push({ t: Math.max(0, b.start - 0.12), type: b.cut ? 'whoosh' : 'swish' });
     for (const it of b.cards) {
@@ -5609,6 +5610,19 @@ function drawOutro(ot) {
   font(500, 22, 'Mono', '6px'); ctx.fillStyle = '#9aa1ad';
   ctx.fillText((S.spec.outroText || 'Follow for more football stories').toUpperCase(), W / 2, y + 72);
   ctx.fillStyle = S.accent; ctx.fillRect(W / 2 - 40 * a, y + 100, 80 * a, 3);
+  // spec "outroVo" (the voice says "Follow for more." here): a follow button pops up with the words and gets tapped
+  if (S.spec.outroVo) {
+    const pk = eBack(pr(ot, 0.45, 0.4)), tap = pr(ot, 1.1, 0.25), done = ot >= 1.22, sc = pk * (1 - 0.08 * Math.sin(Math.PI * tap));
+    if (pk > 0) {
+      ctx.save(); ctx.translate(W / 2, y + 190); ctx.scale(sc, sc); ctx.globalAlpha = Math.min(1, pk * 1.5);
+      const label = done ? '\u2713  FOLLOWING' : '+  FOLLOW'; font(800, 40, 'Inter', '2px'); const bw = ctx.measureText(label).width + 90;
+      ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 8;
+      rrect(-bw / 2, -42, bw, 84, 42); ctx.fillStyle = done ? '#1b2029' : S.accent; ctx.fill(); ctx.shadowColor = 'transparent';
+      if (done) { ctx.strokeStyle = S.accent; ctx.lineWidth = 3; ctx.stroke(); }
+      ctx.fillStyle = done ? '#f4f2ec' : '#0d1016'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, 0, 3);
+      ctx.restore();
+    }
+  }
   ctx.restore();
 }
 

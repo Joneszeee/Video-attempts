@@ -41,11 +41,20 @@ def start(folder):
     return folder, lines
 
 
+OUTRO_LINE = 'Follow for more.'   # user's standing rule (Dec 2026): every video's voiceover ends on this line, said as the end screen comes up
+
+
 def save(folder, beats, lines, title, accent=TEAL, **spec):
     for b, v in zip(beats, lines):
         b["vo"] = v
-    assert len(beats) == len(lines), f'{len(beats)} beats but {len(lines)} VO lines'
+    outro = None
+    if len(lines) == len(beats) + 1:
+        assert lines[-1] == OUTRO_LINE, f'one VO line more than beats, but the last line is {lines[-1]!r}, not {OUTRO_LINE!r}'
+        outro = lines[-1]
+    assert len(beats) + (1 if outro else 0) == len(lines), f'{len(beats)} beats but {len(lines)} VO lines'
     out = {"title": title, "brand": "theo6k", "accent": accent, "voSpeed": 1.08, "beats": beats}
+    if outro:
+        out["outroVo"] = outro
     out.update(spec)
     json.dump(out, open(folder + 'spec.json', 'w'), indent=1, ensure_ascii=False)
     print("ok", len(beats), "beats")

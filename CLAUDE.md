@@ -168,6 +168,9 @@ Football version of its rules:
 
 **End screen.** It's automatic: about 1.8s after the last line, the final shot softly blurs and darkens and a small brand card fades in
 ("theo6k · follow for more football stories"). Keep it subtle and short. Optional spec keys: `"outroText"`, `"outroDur"`, `"outro": false`.
+**The voice says "Follow for more." on the end screen (user, 8 Dec 2026: every video from now on).** Put `Follow for more.` as the last line of `vo.txt` (one line more than
+there are beats) and in `vo_elevenlabs.md` (`[warm] Follow for more.`). `lib.save()` turns it into the spec's `"outroVo"`; `build.py` then ends the last beat 0.35 s before that line
+and runs the end screen until the voice ends, so the brand card lands on the words, and a "+ FOLLOW" button pops up and gets tapped ("✓ FOLLOWING"). First used in `videos/ronaldo-1000` and `videos/city-part-8`.
 
 ## What the channel's analytics say (Nov 2026; re-check as data comes in)
 - Every Short stalls at 1–2.5k views because **only ~50% of viewers stay past the swipe** (Shorts need roughly 60–70%+ to get pushed).

@@ -24,6 +24,8 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 [intrigued] Just behind, by four runs in 10,000: Al Kholood away, a week later. [slowly] Six months to the day after his hat-trick against them.
 
 [provocative] So when does Ronaldo hit 1,000? Guess the game in the comments.
+
+[warm] Follow for more.
 ```
 
 Delivery notes
@@ -37,4 +39,5 @@ Delivery notes
 - Line 9: a wry smile on "Yes, them again." (it's the club from the disputed goal), then lighter on "About one in eleven".
 - Line 10: "by four runs in 10,000" almost in a whisper (it's that close); slow down on "six months to the day", it is the neat coincidence.
 - Line 11: a real question to the viewer; rise on "1,000?" and say "Guess the game in the comments" directly.
+- Line 12 plays over the end screen: short, friendly and quick, "Follow for more." (no "football stories": the screen says that).
 - Pronunciation: Al Nassr = "al NASS-er", Al Faisaly = "al FYE-sa-lee", Al Kholood = "al kho-LOOD", Juventus = "you-VEN-tus".

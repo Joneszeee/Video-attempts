@@ -29,3 +29,7 @@ then sorts the table by points, goal difference, goals scored (Premier League ru
 **Update, 5 Dec 2026, 14:16 UTC (written before Man United v Coventry kicks off at 15:00 UTC):** the video's line 8 ("Win, and it falls to 59 percent. Lose, and it's 76.") is only true
 before this game. If the video is posted after it, the run is repeated with that result added (131 results, 249 fixtures, 24 United games left), with the same model and the same
 **seed 1878**, and line 8 reports the result and the new figure instead of the win/lose split. Every other line is re-checked against the new run before the final.
+
+**Update, 8 Dec 2026 (before re-running):** United beat Coventry 3–1 on 5 Dec, and the other nine games of matchweek 14 have been played too, so the repeat run uses every result
+up to 8 Dec (140 results, 240 fixtures, 24 United games left) rather than only United's game, so the table on screen is today's. Same model, same **seed 1878**. The script is rewritten
+around the new numbers (the hook, the form, Pochettino's first win, the next game), and every line is asserted against the new run.

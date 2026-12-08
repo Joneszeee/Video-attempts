@@ -19,3 +19,7 @@ while the Saudi league's count includes it as Ronaldo's 982nd. So there are two 
 **Runs:** 10,000 simulated runs through the 26 games in date order, **seed 1000** (numpy default_rng). Both targets read from the same runs.
 **Output (`data/sim.json`):** for each game the chance the 1,000th goal comes in it, the chance it comes within the 26 games, the most likely game and its chance, the median game,
 and the same for the 986 count (how far the date moves).
+
+**Update, 8 Dec 2026 (written before re-running):** Ronaldo scored against Al Qadsiah on 4 Dec (1–0, 61', ESPN's feed), so the count is **988** and the video was not yet posted.
+The run is repeated on ESPN's data as of 8 Dec: the same model, the same **seed 1000**, the games still scheduled (25 if nothing else changed), and the targets become
+**12 more goals (988 count)** and **13 more (987 without the disputed goal)**. Every line of the script is re-checked against the new run.

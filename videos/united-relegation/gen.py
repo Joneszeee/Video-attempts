@@ -1,6 +1,6 @@
-"""Man United go down in two of every three seasons we simulated. (standalone, Dec 2026)
+"""Man United finally won. They still go down in 56% of the seasons we simulated. (standalone, Dec 2026; rewritten 8 Dec after the 3-1 win over Coventry)
 Data: data/fetch.py (ESPN: every 2026/27 Premier League result, the 250 fixtures left, the table; the Brentford and Newcastle match reports), data/sim.py (plan.md:
-season form only, 10,000 runs, seed 1878) -> data/sim.json. Pochettino's record start (only the second United manager to lose his first three league games, the first since
+season form only, 10,000 runs, seed 1878; re-run on 8 Dec with all 140 results) -> data/sim.json. Pochettino's record start (only the second United manager to lose his first three league games, the first since
 John Chapman in 1921) is ESPN's match report of Newcastle 2-1 Man United (summary_newcastle.json, ESPN Global Research), credited on screen. Carrick's sacking (12 Nov 2026):
 Al Jazeera, The National, Sky (videos/pochettino-debut/research.md)."""
 import json
@@ -29,32 +29,33 @@ U = 'Manchester United'
 mine = [r for r in R if U in r[2:4]]
 res = ''.join('W' if (r[4] > r[5]) == (r[2] == U) and r[4] != r[5] else 'D' if r[4] == r[5] else 'L' for r in mine)
 OPP = {'Hull City': 'HUL', 'Ipswich Town': 'IPS', 'Everton': 'EVE', 'Manchester City': 'MCI', 'Fulham': 'FUL', 'Tottenham Hotspur': 'TOT', 'Leeds United': 'LEE', 'AFC Bournemouth': 'BOU',
-       'Chelsea': 'CHE', 'Aston Villa': 'AVL', 'Liverpool': 'LIV', 'Brentford': 'BRE', 'Newcastle United': 'NEW'}
+       'Chelsea': 'CHE', 'Aston Villa': 'AVL', 'Liverpool': 'LIV', 'Brentford': 'BRE', 'Newcastle United': 'NEW', 'Coventry City': 'COV'}
 opps = [OPP[r[3] if r[2] == U else r[2]] for r in mine]
-assert len(mine) == 13 and res.count('W') == 1 and res == 'LWDLDDDLLDLLL', res                       # "Thirteen games. One win"
-assert res[2:] == 'D' * 0 + res[2:] and 'W' not in res[2:] and len(res[2:]) == 11                     # "none in the last eleven"
+assert len(mine) == 14 and res.count('W') == 2 and res == 'LWDLDDDLLDLLLW', res                      # "Fourteen games. Two wins"
+assert res[1] == 'W' and res[-1] == 'W' and 'W' not in res[2:-1] and len(res[2:-1]) == 11              # "with eleven winless games in between"
 win = mine[res.index('W')]; assert win[1][:10] == '2026-08-30' and (win[4], win[5]) == (5, 2)
+cov = mine[-1]; assert cov[1][:10] == '2026-12-05' and (cov[2], cov[3], cov[4], cov[5]) == (U, 'Coventry City', 3, 1)   # "Then they beat Coventry, three-one"
 UT = S['united']; SA = S['safety']; NX = S['next']
 tab = S['table_now']; pos_now = [r['team'] for r in tab].index(U) + 1
-assert pos_now == 19 and UT['pts_now'] == 8 and (DEV or all(r['played'] == 13 for r in tab))                  # "Nineteenth, on eight points"
-p3 = mine[-3:]; assert [(r[2], r[3], r[4], r[5]) for r in p3] == [('Liverpool', U, 4, 0), (U, 'Brentford', 0, 4), ('Newcastle United', U, 2, 1)]   # "lost all three games since"
+assert pos_now == 19 and UT['pts_now'] == 11 and (DEV or all(r['played'] == 14 for r in tab))                 # "Nineteenth, on eleven points"
+p3 = mine[-4:-1]; assert [(r[2], r[3], r[4], r[5]) for r in p3] == [('Liverpool', U, 4, 0), (U, 'Brentford', 0, 4), ('Newcastle United', U, 2, 1)]   # "Pochettino lost his first three"
 assert 'only the second Man United manager in history to lose their first three league games in charge, and the first since John Chapman in 1921' in STORY   # "John Chapman, in 1921"
-assert S['runs'] == 10000 and (DEV or (S['fixtures_left'] == 250 and S['results'] == 130)) and UT['games_left'] == 25                          # "the 25 games left, 10,000 times"
+assert S['runs'] == 10000 and (DEV or (S['fixtures_left'] == 240 and S['results'] == 140)) and UT['games_left'] == 24 and 'the 24 games left, 10,000 times' in VO[4]
 pdown = UT['p_down']; PCT = round(pdown * 100)
-PHRASE = 'two of every three' if 0.645 <= pdown < 0.69 else None
-assert PHRASE and PHRASE in VO[0], (pdown, VO[0])                                                     # hook
+assert VO[0].startswith('Manchester United finally won.') and f'still go down in {PCT} percent' in VO[0], (pdown, VO[0])   # hook
 assert UT['most_likely_pos'] == 19 and 'nineteenth' in VO[4]                                          # "most likely finish: nineteenth"
 LINE, EXP = SA['median_17th'], round(UT['exp_final_pts'])
 assert f'About {LINE} points' in VO[5] and f'They have {UT["pts_now"]}' in VO[5] and f'expects {EXP}' in VO[5]
-PPG, NEED = round(UT['pts_now'] / 13, 2), round((LINE - UT['pts_now']) / 25, 2)
+PPG, NEED = round(UT['pts_now'] / 14, 2), round((LINE - UT['pts_now']) / UT['games_left'], 2)
 assert f'{PPG:.2f}'[1:] in VO[6] and f'To reach {LINE}, they need {NEED:.2f}' in VO[6], (PPG, NEED)  # "0.62 points a game ... 1.12"
 WIN, LOSS = round(NX['p_down_if_win'] * 100), round(NX['p_down_if_loss'] * 100)
-assert NX['opp'] == 'Coventry City' and NX['at_home'] and NX['date'].startswith('2026-12-05')           # "Saturday, Coventry at home"
+assert NX['opp'] == 'Crystal Palace' and not NX['at_home'] and NX['date'].startswith('2026-12-13') and tab[-1]['team'] == 'Crystal Palace'   # "Next: Crystal Palace away, bottom of the league"
+assert 'Next: Crystal Palace away, bottom of the league.' in VO[7]
 assert f'falls to {WIN} percent' in VO[7] and f"it's {LOSS}." in VO[7]
 
 # ---- looks ----
 UTD = kit('#da291c', '#ffffff', '#111111', text='#ffffff')
-COV = kit('#6cc4ee', '#ffffff', '#6cc4ee', text='#0b2340')
+PAL = kit('#1b458f', '#1b458f', '#1b458f', text='#ffffff', stripes=['#c4122e', '#1b458f'])
 POCH = dict(outfit='suit', suitColor='#1b2230', tie='#7a1420', skin='#e2b08c', hair='#9c9a96')
 CROWD = ['#da291c', '#ffffff', '#1a1a1a', '#da291c']
 OT = stadium(CROWD, seed=19)
@@ -78,21 +79,22 @@ def balls(dist, lo, hi, zone, n_zone, n=100):
 
 # 1 HOOK (pattern: result first, pain). Frame 0: the United shield wobbling on a trapdoor at a dark Old Trafford, the headline readable; on "go down" the doors open and it
 # drops (RELEGATED · 67% OF SEASONS); then 100 squares light red, 67 of them
-B.append({'kicker': KICK, 'headline': f'Man United go down in [2 of 3] seasons.', 'hookWords': True, 'scene': OT, 'accent': RED, 'lights': 0.55, 'flashes': 6, 'players': [],
+B.append({'kicker': KICK, 'headline': f'United won. Still down in [{PCT}%] of seasons.', 'hookWords': True, 'scene': OT, 'accent': RED, 'lights': 0.55, 'flashes': 6, 'players': [],
   'camFrom': {'pos': [0, 7, -24], 'tgt': [0, 4, 40]}, 'camera': {'pos': [0, 5, -12], 'tgt': [0, 4, 40]}, 'move': 4.5, 'moveEase': 'linear', 'focus': 0.25,
-  'card': [{'type': 'trapdoor', 'y': 1150, 'scale': 1.9, 'delay': -0.6, 'clear': False, 'items': [{'name': 'Man United', 'badge': SHIELD, 'at': 'go down', 'lag': -0.05, 'tag': f'{PCT}% OF SEASONS'}]},
-           {'type': 'odds', 'y': 1655, 'n': 100, 'cols': 20, 'cell': 34, 'lit': PCT, 'litAt': 'two of every three', 'litLag': 0.1, 'litStep': 0.016, 'label': '{n} in 100 seasons',
+  'card': [{'type': 'trapdoor', 'y': 1210, 'scale': 1.7, 'delay': -0.6, 'clear': False, 'items': [{'name': 'Man United', 'badge': SHIELD, 'at': 'go down', 'lag': -0.05, 'tag': f'{PCT}% OF SEASONS'}]},
+           {'type': 'odds', 'y': 1655, 'n': 100, 'cols': 20, 'cell': 34, 'lit': PCT, 'litAt': f'{PCT} percent', 'litLag': 0.1, 'litStep': 0.016, 'label': '{n} in 100 seasons',
             'color': '#ff4d5e', 'offColor': '#3a3f4a', 'delay': 0, 'clear': False},
+           stamp('WON 3–1', at='finally won', lag=-0.45, sub='v Coventry', y=560, size=54, color='#3fe08a', dx=272, rot=0.08),
            hud('simulation', counter=False)],
   'shake': [{'at': 'go down', 'lag': 0.25, 'amount': 18}]})
 
 # 2 the season so far: the form strip (one W ringed, a bracket over the eleven without a win) and the bottom of the table
 bottom = tab[15:20]
-B.append({'kicker': 'Premier League 2026/27', 'headline': '13 games. 1 win. [19th].', 'cut': True, 'transition': 'whip', 'scene': OT, 'accent': RED, 'lights': 0.5, 'focus': 0.45,
+B.append({'kicker': 'Premier League 2026/27', 'headline': '14 games. 2 wins. [19th].', 'cut': True, 'transition': 'whip', 'scene': OT, 'accent': RED, 'lights': 0.5, 'focus': 0.45,
   'camFrom': {'pos': [-6, 2.2, -10], 'tgt': [0, 1.2, 6]}, 'camera': {'pos': [2, 1.8, -5], 'tgt': [0, 1.2, 8]}, 'move': 5, 'moveEase': 'linear',
   'players': [P(kit=UTD, num=8, x=0.6, z=8, pose='idle', path=[[0.6, 8], [1.6, 14]], pathDur=8)],
   'card': [{'type': 'form', 'y': 700, 'w': 980, 'results': res, 'opps': opps, 'title': 'Man United · league results', 'step': 0.1, 'startT': 0.2,
-            'winAt': 'One win', 'winLabel': '30 AUG · 5–2', 'bracket': {'from': 2, 'to': 12, 'label': '11 WITHOUT A WIN'}, 'bracketAt': 'none in the last eleven', 'clear': False},
+            'winAt': 'Two wins', 'winLabel': '5 DEC · 3–1', 'bracket': {'from': 2, 'to': 12, 'label': '11 WITHOUT A WIN'}, 'bracketAt': 'eleven winless', 'clear': False},
            {'type': 'table', 'y': 1400, 'at': 'Nineteenth', 'lag': -0.4, 'label': 'The bottom five', 'clear': False,
             'rows': [{'pos': 16 + i, 'name': r['team'].replace('Nottingham Forest', "Nott'm Forest"), 'pts': r['pts'], 'highlight': r['team'] == U, 'color': '#da291c' if r['team'] == U else '#5a6170'} for i, r in enumerate(bottom)]}]})
 
@@ -101,12 +103,12 @@ B.append({'kicker': 'The manager', 'headline': 'Carrick out. [Pochettino] in.', 
   'camFrom': {'pos': [-1.2, 1.6, -4.2], 'tgt': [0.3, 1.3, 4]}, 'camera': {'pos': [-0.6, 1.5, -3.0], 'tgt': [0.3, 1.3, 4]}, 'move': 3.2, 'moveEase': 'linear',
   'players': [P(x=1.15, z=1.6, front=True, label='Pochettino', labelAt='Pochettino', enter='walk', fromX=2.7, fromZ=1.6, delay=0.0, **POCH)],
   'card': [{'type': 'subboard', 'y': 1200, 'dx': -235, 'out': {'num': '', 'name': 'CARRICK'}, 'in': {'num': '', 'name': 'POCHETTINO'}, 'swapAt': 'Pochettino', 'swapLag': -0.1, 'w': 520, 'delay': 0, 'clear': False}],
-  'shots': [{'at': 'has lost all three', 'lag': -0.2, 'cut': True, 'headline': '3 games. [3 defeats].', 'lights': 0.5,
+  'shots': [{'at': 'lost his first three', 'lag': -0.2, 'cut': True, 'headline': 'First 3 games: [3 defeats].', 'lights': 0.5,
              'camFrom': {'pos': [0, 1.55, -2.6], 'tgt': [0, 1.35, 6]}, 'camera': {'pos': [0, 1.5, -1.7], 'tgt': [0, 1.35, 6]}, 'move': 5, 'moveEase': 'linear',
              'players': [P(x=0, z=1.2, front=True, label='Pochettino', labelDelay=0.1, labelUntilAt='1921', labelUntilLag=-0.3, **POCH)],
              'card': [{'type': 'tally', 'y': 1520, 'title': "Pochettino's league games", 'r': 54, 'gap': 34, 'delay': 0, 'clear': False,
-                       'items': [{'mark': 'x', 'label': 'LIV 4–0', 'at': 'all three', 'lag': -0.25}, {'mark': 'x', 'label': 'BRE 0–4', 'at': 'all three', 'lag': 0.05},
-                                 {'mark': 'x', 'label': 'NEW 2–1', 'at': 'games since', 'lag': 0.0}]},
+                       'items': [{'mark': 'x', 'label': 'LIV 4–0', 'at': 'first three', 'lag': -0.25}, {'mark': 'x', 'label': 'BRE 0–4', 'at': 'first three', 'lag': 0.05},
+                                 {'mark': 'x', 'label': 'NEW 2–1', 'at': 'first three', 'lag': 0.35}, {'mark': 'check', 'label': 'COV 3–1', 'at': 'beat Coventry', 'lag': 0.0}]},
                       stamp('FIRST SINCE 1921', at='1921', lag=-0.2, sub='per ESPN · John Chapman', y=640, size=84, rot=-0.06)]}]})
 
 # 4 the honest caveat: the model only knows this season's results; Pochettino glitches and breaks into pixels on "the new manager"
@@ -126,8 +128,8 @@ B.append({'kicker': 'The simulation', 'headline': 'We played it [10,000] times.'
            hud('season form only', runs=10000, countAt='10,000 times', dur=1.6)]})
 
 # 6 RE-HOOK (pattern break: the picture shatters): the safety line, about 36; a ladder with United now (8) and the model's forecast (32), both short of it
-B.append({'kicker': 'The safety line', 'headline': 'What keeps them [up]?', 'cut': True, 'transition': 'shatter', 'shatterPoint': [540, 1000], 'scene': OT, 'accent': GOLD, 'lights': 0.6, 'focus': 0.25, 'players': [],
-  'camFrom': {'pos': [14, 5, -22], 'tgt': [0, 1, 20]}, 'camera': {'pos': [-10, 1.8, -4], 'tgt': [0, 1, 28]}, 'move': 6, 'moveEase': 'linear',
+B.append({'kicker': 'The safety line', 'headline': 'What keeps them [up]?', 'cut': True, 'transition': 'shatter', 'shatterPoint': [540, 1000], 'scene': OT, 'accent': GOLD, 'lights': 0.6, 'focus': 0.1, 'players': [],
+  'camFrom': {'pos': [18, 7, -26], 'tgt': [0, 1, 20]}, 'camera': {'pos': [-12, 1.8, -4], 'tgt': [0, 1, 28]}, 'move': 5, 'moveEase': 'linear',
   'card': [{'type': 'ladder', 'y': 1110, 'w': 900, 'h': 1000, 'max': LINE, 'step': 4, 'maxLabel': f'SAFETY LINE · {LINE} PTS', 'at': 'what keeps them up', 'lag': -0.2, 'clear': False,
             'items': [{'name': 'Now', 'value': UT['pts_now'], 'color': '#ff4d5e', 'note': f"{LINE - UT['pts_now']} SHORT", 'at': 'They have', 'lag': -0.1, 'dur': 0.7},
                       {'name': "Model's forecast", 'value': EXP, 'color': '#f1c453', 'note': f'{LINE - EXP} SHORT', 'at': 'The model expects', 'lag': 0.0, 'dur': 1.0}]}]})
@@ -136,17 +138,19 @@ B.append({'kicker': 'The safety line', 'headline': 'What keeps them [up]?', 'cut
 B.append({'kicker': 'The pace', 'headline': f'So far: [{PPG:.2f}] points a game.', 'cut': True, 'transition': 'whip', 'scene': OT, 'accent': GOLD, 'lights': 0.8, 'hype': False,
   'camFrom': {'pos': [1.0, 1.6, -3.0], 'tgt': [0, 1.0, 12]}, 'camera': {'pos': [0.6, 1.5, -1.2], 'tgt': [0, 1.0, 12]}, 'move': 6, 'moveEase': 'linear',
   'players': [P(kit=UTD, num=10, x=0.3, z=9, front=True, path=[[0.3, 9], [0.15, 3.4]], pathDur=6.2, dribble=True),
-              P(kit=COV, num=4, x=-1.5, z=10.4, path=[[-1.5, 10.4], [-0.95, 4.6]], pathDur=6.2)],
+              P(kit=PAL, num=4, x=-1.5, z=10.4, path=[[-1.5, 10.4], [-0.95, 4.6]], pathDur=6.2)],
   'card': [{'type': 'swing', 'y': 1470, 'w': 900, 'leftHead': 'so far', 'rightHead': 'needed', 'delay': 0, 'clear': False,
             'rows': [{'label': 'points per game', 'from': PPG, 'to': NEED, 'decimals': 2, 'good': False, 'at': 'So far', 'lag': -0.1, 'toAt': f'{NEED:.2f}', 'toLag': 0.2}]}]})
 
 # 8 SPLIT: Saturday's game decides a lot. Left: a United win (he celebrates) and the chance falls; right: a defeat (he goes down) and it rises
-B.append({'kicker': 'Man United v Coventry · Old Trafford', 'headline': 'Saturday: [Coventry].', 'cut': True, 'transition': 'whip', 'whipDir': -1, 'scene': OT, 'accent': GOLD, 'lights': 0.85, 'hype': False,
+B.append({'kicker': 'Crystal Palace v Man United · Sun 13 Dec', 'headline': 'Next: [Crystal Palace].', 'cut': True, 'transition': 'whip', 'whipDir': -1, 'scene': OT, 'accent': GOLD, 'lights': 0.85, 'hype': False,
   'camFrom': {'pos': [0, 1.45, -2.6], 'tgt': [0, 1.3, 4]}, 'camera': {'pos': [0, 1.45, -2.0], 'tgt': [0, 1.3, 4]}, 'move': 6, 'moveEase': 'linear',
   'players': [P(kit=UTD, num=10, x=0, z=0, front=True, chest=True, action='celebrate', actionAt='Win', actionLag=0.0)],
   'split': {'scene': stadium(CROWD, seed=23), 'lights': 0.45, 'at': 'Lose', 'camFrom': {'pos': [0, 1.45, -2.6], 'tgt': [0, 1.3, 4]}, 'camera': {'pos': [0, 1.45, -2.0], 'tgt': [0, 1.3, 4]},
             'players': [P(kit=UTD, num=10, x=0, z=0, front=True, chest=True, action='despair', actionAt="it's", actionLag=-0.2)]},
-  'card': [stamp(f'{WIN}%', at='falls to', lag=0.3, sub='IF THEY WIN', y=1520, size=120, color='#3fe08a', dx=-270, rot=-0.05),
+  'card': [{'type': 'table', 'y': 1480, 'at': 'Crystal Palace away', 'lag': -0.1, 'hideAt': 'Win', 'hideLag': -0.1, 'label': 'The bottom two', 'clear': False,
+            'rows': [{'pos': 19 + i, 'name': r['team'], 'pts': r['pts'], 'highlight': r['team'] == U, 'color': '#da291c' if r['team'] == U else '#1b458f'} for i, r in enumerate(tab[18:20])]},
+           stamp(f'{WIN}%', at='falls to', lag=0.3, sub='IF THEY WIN', y=1520, size=120, color='#3fe08a', dx=-270, rot=-0.05),
            stamp(f'{LOSS}%', at="it's", lag=0.2, sub='IF THEY LOSE', y=1520, size=120, color='#ff4d5e', dx=270, rot=0.05)]})
 
 # 9 the question (comment trigger): the shield back on the trapdoor, rattling; the doors hold for now ("?")

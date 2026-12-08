@@ -5,7 +5,7 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 ```
 [intrigued] Neymar and Mbappé were best friends. [ominous] Then Messi arrived.
 
-[conspiratorial] This week, on Brazilian TV, Neymar told the story.
+[conspiratorial] Last week, on Brazilian TV, Neymar told the story.
 
 [matter-of-fact] 2017. PSG sign Neymar for a world-record 222 million euros. [upbeat] Then Mbappé, from Monaco.
 

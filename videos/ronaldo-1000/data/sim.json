@@ -1,12 +1,12 @@
 {
- "now": 987,
- "rate": 0.703,
- "apps26": 37,
- "goals26": 26,
+ "now": 988,
+ "rate": 0.711,
+ "apps26": 38,
+ "goals26": 27,
  "p_play_league": [
-  0.9285714285714286,
-  12,
-  12
+  0.9333333333333333,
+  13,
+  13
  ],
  "p_play_cups": [
   0.6666666666666666,
@@ -17,19 +17,6 @@
  "seed": 1000,
  "games": [
   {
-   "id": "401900441",
-   "lg": "ksa.1",
-   "date": "2026-12-04T17:30",
-   "home": "Al Nassr",
-   "away": "Al Qadsiah",
-   "stage": "2026-27 Saudi Pro League",
-   "opp": "Al Qadsiah",
-   "at_home": true,
-   "factor": 0.727,
-   "p": 0.929,
-   "lam": 0.511
-  },
-  {
    "id": "401912567",
    "lg": "afc.champions",
    "date": "2026-12-08T16:00",
@@ -38,9 +25,9 @@
    "stage": "League Stage",
    "opp": "Al-Gharafa",
    "at_home": false,
-   "factor": 1.317,
+   "factor": 1.298,
    "p": 0.667,
-   "lam": 0.925
+   "lam": 0.922
   },
   {
    "id": "401900858",
@@ -51,9 +38,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Shabab",
    "at_home": true,
-   "factor": 0.84,
-   "p": 0.929,
-   "lam": 0.59
+   "factor": 0.832,
+   "p": 0.933,
+   "lam": 0.591
   },
   {
    "id": "401900852",
@@ -64,9 +51,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Fayha",
    "at_home": false,
-   "factor": 1.102,
-   "p": 0.929,
-   "lam": 0.774
+   "factor": 1.068,
+   "p": 0.933,
+   "lam": 0.759
   },
   {
    "id": "401912622",
@@ -77,9 +64,9 @@
    "stage": "League Stage",
    "opp": "Al Wasl",
    "at_home": true,
-   "factor": 1.184,
+   "factor": 1.175,
    "p": 0.667,
-   "lam": 0.832
+   "lam": 0.835
   },
   {
    "id": "401900840",
@@ -90,9 +77,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Hilal",
    "at_home": true,
-   "factor": 0.652,
-   "p": 0.929,
-   "lam": 0.458
+   "factor": 0.647,
+   "p": 0.933,
+   "lam": 0.46
   },
   {
    "id": "401900836",
@@ -103,9 +90,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Fateh",
    "at_home": false,
-   "factor": 1.214,
-   "p": 0.929,
-   "lam": 0.853
+   "factor": 1.243,
+   "p": 0.933,
+   "lam": 0.883
   },
   {
    "id": "401913951",
@@ -116,9 +103,9 @@
    "stage": "Round of 16",
    "opp": "Al Kholood",
    "at_home": true,
-   "factor": 1.365,
+   "factor": 1.278,
    "p": 0.667,
-   "lam": 0.959
+   "lam": 0.908
   },
   {
    "id": "401900826",
@@ -129,9 +116,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Riyadh",
    "at_home": true,
-   "factor": 1.325,
-   "p": 0.929,
-   "lam": 0.931
+   "factor": 1.46,
+   "p": 0.933,
+   "lam": 1.037
   },
   {
    "id": "401900431",
@@ -142,8 +129,8 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Ettifaq",
    "at_home": true,
-   "factor": 1.008,
-   "p": 0.929,
+   "factor": 0.998,
+   "p": 0.933,
    "lam": 0.709
   },
   {
@@ -155,9 +142,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Taawoun",
    "at_home": false,
-   "factor": 1.115,
-   "p": 0.929,
-   "lam": 0.783
+   "factor": 1.103,
+   "p": 0.933,
+   "lam": 0.784
   },
   {
    "id": "401912562",
@@ -168,9 +155,9 @@
    "stage": "League Stage",
    "opp": "Al-Shamal",
    "at_home": true,
-   "factor": 0.814,
+   "factor": 0.901,
    "p": 0.667,
-   "lam": 0.572
+   "lam": 0.64
   },
   {
    "id": "401912553",
@@ -181,7 +168,7 @@
    "stage": "League Stage",
    "opp": "Shabab Al Ahli",
    "at_home": false,
-   "factor": 1.003,
+   "factor": 0.991,
    "p": 0.667,
    "lam": 0.704
   },
@@ -194,9 +181,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Ittihad",
    "at_home": true,
-   "factor": 0.73,
-   "p": 0.929,
-   "lam": 0.513
+   "factor": 0.758,
+   "p": 0.933,
+   "lam": 0.539
   },
   {
    "id": "401900801",
@@ -207,9 +194,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Abha",
    "at_home": false,
-   "factor": 1.102,
-   "p": 0.929,
-   "lam": 0.774
+   "factor": 1.068,
+   "p": 0.933,
+   "lam": 0.759
   },
   {
    "id": "401900789",
@@ -220,9 +207,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Khaleej",
    "at_home": true,
-   "factor": 1.065,
-   "p": 0.929,
-   "lam": 0.748
+   "factor": 1.068,
+   "p": 0.933,
+   "lam": 0.759
   },
   {
    "id": "401900422",
@@ -233,9 +220,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Diriyah",
    "at_home": false,
-   "factor": 0.902,
-   "p": 0.929,
-   "lam": 0.634
+   "factor": 0.893,
+   "p": 0.933,
+   "lam": 0.635
   },
   {
    "id": "401900776",
@@ -246,9 +233,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Ahli",
    "at_home": true,
-   "factor": 1.065,
-   "p": 0.929,
-   "lam": 0.748
+   "factor": 1.033,
+   "p": 0.933,
+   "lam": 0.734
   },
   {
    "id": "401900766",
@@ -259,9 +246,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Neom SC",
    "at_home": false,
-   "factor": 0.69,
-   "p": 0.929,
-   "lam": 0.485
+   "factor": 0.753,
+   "p": 0.933,
+   "lam": 0.535
   },
   {
    "id": "401900761",
@@ -272,9 +259,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Faisaly",
    "at_home": true,
-   "factor": 1.252,
-   "p": 0.929,
-   "lam": 0.88
+   "factor": 1.243,
+   "p": 0.933,
+   "lam": 0.883
   },
   {
    "id": "401900752",
@@ -285,9 +272,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Kholood",
    "at_home": false,
-   "factor": 1.365,
-   "p": 0.929,
-   "lam": 0.959
+   "factor": 1.278,
+   "p": 0.933,
+   "lam": 0.908
   },
   {
    "id": "401900417",
@@ -298,9 +285,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Hazem",
    "at_home": true,
-   "factor": 1.065,
-   "p": 0.929,
-   "lam": 0.748
+   "factor": 1.068,
+   "p": 0.933,
+   "lam": 0.759
   },
   {
    "id": "401900416",
@@ -311,9 +298,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Qadsiah",
    "at_home": false,
-   "factor": 0.727,
-   "p": 0.929,
-   "lam": 0.511
+   "factor": 0.718,
+   "p": 0.933,
+   "lam": 0.51
   },
   {
    "id": "401900414",
@@ -324,9 +311,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Shabab",
    "at_home": false,
-   "factor": 0.84,
-   "p": 0.929,
-   "lam": 0.59
+   "factor": 0.832,
+   "p": 0.933,
+   "lam": 0.591
   },
   {
    "id": "401900722",
@@ -337,9 +324,9 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Fayha",
    "at_home": true,
-   "factor": 1.102,
-   "p": 0.929,
-   "lam": 0.774
+   "factor": 1.068,
+   "p": 0.933,
+   "lam": 0.759
   },
   {
    "id": "401900715",
@@ -350,12 +337,47 @@
    "stage": "2026-27 Saudi Pro League",
    "opp": "Al Hilal",
    "at_home": false,
-   "factor": 0.652,
-   "p": 0.929,
-   "lam": 0.458
+   "factor": 0.647,
+   "p": 0.933,
+   "lam": 0.46
   }
  ],
- "expected_goals_26": 15.99,
+ "expected_goals_26": 15.76,
+ "988 count": {
+  "need": 12,
+  "probs": [
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0,
+   0.0012,
+   0.0025,
+   0.0084,
+   0.0134,
+   0.0224,
+   0.0211,
+   0.0262,
+   0.0341,
+   0.0585,
+   0.0623,
+   0.063,
+   0.0801,
+   0.0559,
+   0.0927,
+   0.0901,
+   0.064,
+   0.0418,
+   0.0378,
+   0.0495,
+   0.023
+  ],
+  "within": 0.848,
+  "best": 18,
+  "best_p": 0.0927,
+  "median_game": 18,
+  "by_end_2026": 0.0
+ },
  "987 count": {
   "need": 13,
   "probs": [
@@ -364,68 +386,31 @@
    0.0,
    0.0,
    0.0,
-   0.0,
-   0.0003,
-   0.0015,
-   0.0056,
-   0.0078,
-   0.0169,
-   0.0129,
-   0.021,
-   0.027,
-   0.0468,
-   0.0568,
-   0.0527,
-   0.0656,
-   0.0492,
-   0.0871,
-   0.0998,
-   0.0746,
-   0.0422,
-   0.0472,
-   0.0565,
-   0.0291
-  ],
-  "within": 0.8006,
-  "best": 20,
-  "best_p": 0.0998,
-  "median_game": 20,
-  "by_end_2026": 0.0
- },
- "986 count": {
-  "need": 14,
-  "probs": [
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
-   0.0,
    0.0001,
-   0.0004,
-   0.0022,
+   0.001,
    0.0038,
-   0.0097,
-   0.0079,
-   0.0121,
-   0.0162,
-   0.0324,
-   0.0446,
-   0.0442,
-   0.0564,
-   0.0403,
-   0.078,
-   0.0905,
-   0.0782,
-   0.0498,
+   0.0076,
+   0.0122,
+   0.0115,
+   0.017,
+   0.0237,
+   0.0452,
+   0.0501,
+   0.0496,
+   0.0659,
    0.0534,
-   0.064,
-   0.0363
+   0.0892,
+   0.0918,
+   0.0749,
+   0.0457,
+   0.0465,
+   0.0609,
+   0.0304
   ],
-  "within": 0.7205,
-  "best": 20,
-  "best_p": 0.0905,
-  "median_game": 21,
+  "within": 0.7805,
+  "best": 19,
+  "best_p": 0.0918,
+  "median_game": 19,
   "by_end_2026": 0.0
  }
 }

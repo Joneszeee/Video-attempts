@@ -145,33 +145,33 @@
  },
  {
   "team": "Al Hilal",
-  "gp": 5.0,
-  "gf": 9.0,
+  "gp": 6.0,
+  "gf": 10.0,
   "ga": 6.0,
-  "pts": 10.0,
+  "pts": 13.0,
   "group": "West Region"
  },
  {
   "team": "Al Ittihad",
-  "gp": 5.0,
-  "gf": 7.0,
-  "ga": 8.0,
+  "gp": 6.0,
+  "gf": 9.0,
+  "ga": 12.0,
   "pts": 7.0,
   "group": "West Region"
  },
  {
   "team": "Pakhtakor",
-  "gp": 5.0,
-  "gf": 4.0,
-  "ga": 11.0,
-  "pts": 2.0,
+  "gp": 6.0,
+  "gf": 7.0,
+  "ga": 13.0,
+  "pts": 5.0,
   "group": "West Region"
  },
  {
   "team": "Al Ain",
-  "gp": 5.0,
+  "gp": 6.0,
   "gf": 15.0,
-  "ga": 4.0,
+  "ga": 5.0,
   "pts": 13.0,
   "group": "West Region"
  },
@@ -185,26 +185,26 @@
  },
  {
   "team": "Al Sadd",
-  "gp": 5.0,
-  "gf": 2.0,
-  "ga": 8.0,
-  "pts": 2.0,
+  "gp": 6.0,
+  "gf": 8.0,
+  "ga": 9.0,
+  "pts": 5.0,
   "group": "West Region"
  },
  {
   "team": "Esteghlal FC",
-  "gp": 5.0,
-  "gf": 7.0,
-  "ga": 4.0,
-  "pts": 10.0,
+  "gp": 6.0,
+  "gf": 8.0,
+  "ga": 5.0,
+  "pts": 11.0,
   "group": "West Region"
  },
  {
   "team": "Neftchi Fergana",
-  "gp": 5.0,
-  "gf": 7.0,
-  "ga": 9.0,
-  "pts": 5.0,
+  "gp": 6.0,
+  "gf": 8.0,
+  "ga": 10.0,
+  "pts": 6.0,
   "group": "West Region"
  },
  {
@@ -217,42 +217,42 @@
  },
  {
   "team": "Al Wasl",
-  "gp": 4.0,
-  "gf": 11.0,
-  "ga": 9.0,
-  "pts": 6.0,
+  "gp": 5.0,
+  "gf": 15.0,
+  "ga": 11.0,
+  "pts": 9.0,
   "group": "West Region"
  },
  {
   "team": "Tractor",
-  "gp": 5.0,
-  "gf": 4.0,
-  "ga": 10.0,
+  "gp": 6.0,
+  "gf": 6.0,
+  "ga": 13.0,
   "pts": 2.0,
   "group": "West Region"
  },
  {
   "team": "Al-Quwa Al-Jawiya",
-  "gp": 5.0,
-  "gf": 7.0,
-  "ga": 10.0,
+  "gp": 6.0,
+  "gf": 8.0,
+  "ga": 16.0,
   "pts": 6.0,
   "group": "West Region"
  },
  {
   "team": "Al-Shamal",
-  "gp": 5.0,
-  "gf": 7.0,
-  "ga": 5.0,
+  "gp": 6.0,
+  "gf": 9.0,
+  "ga": 8.0,
   "pts": 8.0,
   "group": "West Region"
  },
  {
   "team": "Al Qadsiah",
-  "gp": 5.0,
-  "gf": 14.0,
-  "ga": 4.0,
-  "pts": 11.0,
+  "gp": 6.0,
+  "gf": 17.0,
+  "ga": 6.0,
+  "pts": 14.0,
   "group": "West Region"
  }
 ]

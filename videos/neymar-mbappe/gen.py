@@ -59,7 +59,7 @@ B.append({'kicker': KICK, 'headline': 'Neymar and Mbappé were [best friends]. T
   'crackAt': 'arrived', 'crackLag': 0.15})
 
 # 2 the news: the cracked picture shatters, behind it a living room with Neymar on Brazilian TV; on "the story" the camera dives through the screen into PSG's ground in 2017
-B.append({'kicker': 'This week · Brazilian TV', 'headline': 'Neymar [tells the story].', 'cut': True, 'transition': 'tv', 'shatter': True, 'shatterPoint': [540, 960],
+B.append({'kicker': 'Last week · Brazilian TV', 'headline': 'Neymar [tells the story].', 'cut': True, 'transition': 'tv', 'shatter': True, 'shatterPoint': [540, 960],
   'tv': {'diveAt': 'the story', 'diveLag': -0.25, 'dur': 0.95, 'chyron': 'NEYMAR', 'sub': 'BRAZILIAN TV · DEC 2026', 'bug': 'TV',
          'player': {'outfit': 'suit', 'suitColor': '#15171c', 'tie': '#15171c', **NEY}},
   'scene': PARC, 'lights': 0.9, 'players': [], 'camFrom': {'pos': [0, 34, -46], 'tgt': [0, 0, 8]}, 'camera': {'pos': [0, 30, -40], 'tgt': [0, 0, 8]}, 'move': 4, 'moveEase': 'linear'})

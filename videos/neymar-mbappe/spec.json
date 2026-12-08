@@ -164,7 +164,7 @@
    "vo": "Neymar and Mbappé were best friends. Then Messi arrived."
   },
   {
-   "kicker": "This week · Brazilian TV",
+   "kicker": "Last week · Brazilian TV",
    "headline": "Neymar [tells the story].",
    "cut": true,
    "transition": "tv",
@@ -225,7 +225,7 @@
    },
    "move": 4,
    "moveEase": "linear",
-   "vo": "This week, on Brazilian TV, Neymar told the story."
+   "vo": "Last week, on Brazilian TV, Neymar told the story."
   },
   {
    "kicker": "Summer 2017",

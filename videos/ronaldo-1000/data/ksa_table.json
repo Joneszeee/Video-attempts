@@ -8,42 +8,42 @@
   "group": "Saudi Pro League"
  },
  {
-  "team": "Al Qadsiah",
-  "gp": 13.0,
-  "gf": 34.0,
-  "ga": 12.0,
-  "pts": 31.0,
+  "team": "Al Nassr",
+  "gp": 14.0,
+  "gf": 31.0,
+  "ga": 14.0,
+  "pts": 34.0,
   "group": "Saudi Pro League"
  },
  {
-  "team": "Al Nassr",
-  "gp": 13.0,
-  "gf": 30.0,
-  "ga": 14.0,
+  "team": "Al Qadsiah",
+  "gp": 14.0,
+  "gf": 34.0,
+  "ga": 13.0,
   "pts": 31.0,
   "group": "Saudi Pro League"
  },
  {
   "team": "Al Ahli",
-  "gp": 13.0,
-  "gf": 34.0,
-  "ga": 21.0,
-  "pts": 27.0,
+  "gp": 14.0,
+  "gf": 36.0,
+  "ga": 22.0,
+  "pts": 30.0,
   "group": "Saudi Pro League"
  },
  {
   "team": "Al Ittihad",
-  "gp": 12.0,
-  "gf": 22.0,
-  "ga": 11.0,
-  "pts": 27.0,
+  "gp": 13.0,
+  "gf": 24.0,
+  "ga": 13.0,
+  "pts": 28.0,
   "group": "Saudi Pro League"
  },
  {
   "team": "Neom SC",
-  "gp": 13.0,
-  "gf": 18.0,
-  "ga": 11.0,
+  "gp": 14.0,
+  "gf": 19.0,
+  "ga": 14.0,
   "pts": 22.0,
   "group": "Saudi Pro League"
  },
@@ -64,6 +64,22 @@
   "group": "Saudi Pro League"
  },
  {
+  "team": "Al Kholood",
+  "gp": 14.0,
+  "gf": 23.0,
+  "ga": 29.0,
+  "pts": 19.0,
+  "group": "Saudi Pro League"
+ },
+ {
+  "team": "Al Khaleej",
+  "gp": 14.0,
+  "gf": 17.0,
+  "ga": 23.0,
+  "pts": 16.0,
+  "group": "Saudi Pro League"
+ },
+ {
   "team": "Al Diriyah",
   "gp": 14.0,
   "gf": 12.0,
@@ -72,58 +88,42 @@
   "group": "Saudi Pro League"
  },
  {
-  "team": "Al Khaleej",
-  "gp": 13.0,
-  "gf": 15.0,
-  "ga": 21.0,
-  "pts": 15.0,
-  "group": "Saudi Pro League"
- },
- {
-  "team": "Al Kholood",
-  "gp": 12.0,
-  "gf": 19.0,
-  "ga": 27.0,
-  "pts": 15.0,
-  "group": "Saudi Pro League"
- },
- {
-  "team": "Al Riyadh",
-  "gp": 12.0,
-  "gf": 11.0,
-  "ga": 26.0,
-  "pts": 12.0,
-  "group": "Saudi Pro League"
- },
- {
   "team": "Al Fayha",
-  "gp": 13.0,
-  "gf": 16.0,
-  "ga": 22.0,
-  "pts": 11.0,
-  "group": "Saudi Pro League"
- },
- {
-  "team": "Al Faisaly",
-  "gp": 13.0,
-  "gf": 15.0,
-  "ga": 26.0,
-  "pts": 11.0,
+  "gp": 14.0,
+  "gf": 19.0,
+  "ga": 23.0,
+  "pts": 14.0,
   "group": "Saudi Pro League"
  },
  {
   "team": "Al Hazem",
+  "gp": 14.0,
+  "gf": 20.0,
+  "ga": 23.0,
+  "pts": 13.0,
+  "group": "Saudi Pro League"
+ },
+ {
+  "team": "Al Riyadh",
   "gp": 13.0,
-  "gf": 14.0,
-  "ga": 21.0,
-  "pts": 10.0,
+  "gf": 13.0,
+  "ga": 32.0,
+  "pts": 12.0,
+  "group": "Saudi Pro League"
+ },
+ {
+  "team": "Al Faisaly",
+  "gp": 14.0,
+  "gf": 16.0,
+  "ga": 28.0,
+  "pts": 11.0,
   "group": "Saudi Pro League"
  },
  {
   "team": "Al Fateh",
-  "gp": 13.0,
-  "gf": 11.0,
-  "ga": 25.0,
+  "gp": 14.0,
+  "gf": 12.0,
+  "ga": 28.0,
   "pts": 9.0,
   "group": "Saudi Pro League"
  },
@@ -137,10 +137,10 @@
  },
  {
   "team": "Abha",
-  "gp": 13.0,
-  "gf": 8.0,
-  "ga": 22.0,
-  "pts": 3.0,
+  "gp": 14.0,
+  "gf": 9.0,
+  "ga": 23.0,
+  "pts": 4.0,
   "group": "Saudi Pro League"
  }
 ]

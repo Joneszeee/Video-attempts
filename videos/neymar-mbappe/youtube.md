@@ -19,7 +19,7 @@ Neymar v Mbappé: The Penalty That Broke PSG
 
 ## Description
 ```
-Neymar and Mbappé were best friends. Then Messi arrived 😳 This week, on Brazilian TV, Neymar told his side of the story.
+Neymar and Mbappé were best friends. Then Messi arrived 😳 Last week, on Brazilian TV, Neymar told his side of the story.
 
 PSG signed Neymar from Barcelona in 2017 for a world-record €222 million, then Mbappé from Monaco. Messi joined in 2021, and Neymar says that's when he and Mbappé grew apart. In August 2022, against Montpellier, Mbappé's penalty was saved in the 23rd minute; twenty minutes later PSG won another one and Neymar took it and scored. Neymar now says they argued over penalties, and that his exit from PSG "had a little to do with Mbappé". He had already hinted why in 2025: "When Messi arrived, I think he got a little jealous." Messi and Neymar left PSG in 2023; Mbappé joined Real Madrid a year later.
 

@@ -1489,5 +1489,26 @@
   "goals": [],
   "own_goals": [],
   "played": "start"
+ },
+ {
+  "id": "401900441",
+  "lg": "ksa.1",
+  "team": 817,
+  "date": "2026-12-04",
+  "name": "Al Qadsiah at Al Nassr",
+  "stage": "2026-27 Saudi Pro League",
+  "home": "Al Nassr",
+  "hs": "1",
+  "away": "Al Qadsiah",
+  "as_": "0",
+  "goals": [
+   {
+    "min": "61'",
+    "type": "Goal",
+    "text": "Cristiano Ronaldo (Al Nassr) Goal at 61'"
+   }
+  ],
+  "own_goals": [],
+  "played": "start"
  }
 ]

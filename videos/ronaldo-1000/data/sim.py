@@ -7,16 +7,17 @@ G = json.load(open(D + 'games.json'))
 FX = json.load(open(D + 'fixtures.json'))
 KSA = {r['team']: r for r in json.load(open(D + 'ksa_table.json'))}
 ACL = {r['team']: r for r in json.load(open(D + 'acl_table.json')) if r['gp']}
-NOW, TARGETS = 987, {'987 count': 13, '986 count': 14}
+NOW, TARGETS = 988, {'988 count': 12, '987 count': 13}   # plan.md update of 8 Dec (was 987: 13 and 14)
 
-# the count: 987 after 24 Nov (ESPN's tracker); ESPN's own match data for 2026/27 (from 21 Aug) adds up to 976 + 10 goals + the disputed own goal = 987
+# the count: 987 after 24 Nov (ESPN's tracker), 988 after Al Qadsiah (4 Dec, 61'); ESPN's own match data for 2026/27 (from 21 Aug) adds up to 976 + 11 goals + the disputed own goal = 988
 club = [g for g in G if g['team'] == 817]
 season = [g for g in club if g['date'] >= '2026-08-01']
-assert sum(len(g['goals']) for g in season) == 10
+assert sum(len(g['goals']) for g in season) == 11
+q = [g for g in season if g['date'] == '2026-12-04'][0]; assert q['name'] == 'Al Qadsiah at Al Nassr' and len(q['goals']) == 1   # the 988th
 disp = [g for g in season if g['date'] == '2026-10-23'][0]
 assert not disp['goals'] and 'Andrei Girotto (Al Faisaly) Own Goal' in disp['own_goals'][0]['text']   # the disputed one (the Saudi league counts it)
 assert [g for g in season if g['date'] == '2026-11-28'][0]['goals'] == []                            # no goal at Al Hazem since the 987th
-assert len(FX) == 26 and sum(f['lg'] == 'ksa.1' for f in FX) == 21 and sum(f['lg'] == 'afc.champions' for f in FX) == 4 and sum(f['lg'] == 'ksa.kings.cup' for f in FX) == 1
+assert len(FX) == 25 and sum(f['lg'] == 'ksa.1' for f in FX) == 20 and sum(f['lg'] == 'afc.champions' for f in FX) == 4 and sum(f['lg'] == 'ksa.kings.cup' for f in FX) == 1
 
 # scoring rate: club goals per appearance in calendar 2026
 apps26 = [g for g in club if g['date'] >= '2026-01-01' and g['played'] in ('start', 'sub')]
@@ -62,9 +63,9 @@ for name, need in TARGETS.items():
     out[name] = {'need': need, 'probs': [round(p, 4) for p in probs], 'within': round(within, 4), 'best': best, 'best_p': round(probs[best], 4),
                  'median_game': med, 'by_end_2026': round(float(sum(p for p, g in zip(probs, games) if g['date'] < '2027')), 4)}
 json.dump(out, open(D + 'sim.json', 'w'), indent=1, ensure_ascii=False)
-print('rate', round(rate, 3), f'({goals26} in {len(apps26)} apps)', 'p_play league', pl_l, 'cups', pl_c, 'E[goals in 26]', out['expected_goals_26'])
+print('rate', round(rate, 3), f'({goals26} in {len(apps26)} apps)', 'p_play league', pl_l, 'cups', pl_c, f'E[goals in {len(games)}]', out['expected_goals_26'])
 for name in TARGETS:
     o = out[name]
-    print(name, 'within 26:', o['within'], 'best:', games[o['best']]['date'][:10], games[o['best']]['opp'], o['best_p'], 'median game:', o['median_game'], games[o['median_game']]['date'][:10] if o['median_game'] < 26 else 'beyond')
+    print(name, f'within {len(games)}:', o['within'], 'best:', games[o['best']]['date'][:10], games[o['best']]['opp'], o['best_p'], 'median game:', o['median_game'], games[o['median_game']]['date'][:10] if o['median_game'] < len(games) else 'beyond')
 for i, g in enumerate(games):
-    print(i, g['date'][:10], g['lg'][:8].ljust(8), ('v ' if g['at_home'] else '@ ') + g['opp'][:16].ljust(16), g['factor'], g['p'], g['lam'], out['987 count']['probs'][i], out['986 count']['probs'][i])
+    print(i, g['date'][:10], g['lg'][:8].ljust(8), ('v ' if g['at_home'] else '@ ') + g['opp'][:16].ljust(16), g['factor'], g['p'], g['lam'], out['988 count']['probs'][i], out['987 count']['probs'][i])

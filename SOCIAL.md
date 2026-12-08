@@ -895,12 +895,12 @@ TikTok poll to attach: "Who was wrong?" Neymar / Mbappé / Messi's arrival.
 
 ## TikTok
 ```
-Neymar and Mbappé were best friends. Then Messi arrived 😳 This week Neymar told Brazilian TV they grew apart, argued over penalties, and that his PSG exit "had a little to do with Mbappé". Who was wrong? Vote in the poll 👆 #neymar #mbappe #messi #psg #footballtiktok
+Neymar and Mbappé were best friends. Then Messi arrived 😳 Last week Neymar told Brazilian TV they grew apart, argued over penalties, and that his PSG exit "had a little to do with Mbappé". Who was wrong? Vote in the poll 👆 #neymar #mbappe #messi #psg #footballtiktok
 ```
 
 ## Instagram
 ```
-Neymar and Mbappé were best friends. Then Messi arrived 😳 This week, on Brazilian TV, Neymar told his side of the PSG story.
+Neymar and Mbappé were best friends. Then Messi arrived 😳 Last week, on Brazilian TV, Neymar told his side of the PSG story.
 
 PSG signed Neymar for a world-record €222 million in 2017, then Mbappé from Monaco. Messi joined in 2021, and Neymar says that's when he and Mbappé grew apart. In August 2022 against Montpellier, Mbappé's penalty was saved; twenty minutes later Neymar took the next one and scored. Neymar now says they argued over penalties and that leaving PSG "had a little to do with Mbappé". In 2025 he had already said: "When Messi arrived, I think he got a little jealous." Messi and Neymar left in 2023, Mbappé went to Real Madrid a year later.
 
@@ -934,21 +934,21 @@ Follow @theo6k for more football stories in under a minute.
 #ronaldo #cristianoronaldo #cr7 #alnassr #football
 ```
 
-# Man United go down in 2 of 3 seasons we simulated: TikTok and Instagram
+# Man United finally won. They still go down in 56% of seasons we simulated: TikTok and Instagram
 
 ## TikTok
 ```
-Man United go down in 2 of 3 seasons we simulated 😳 19th on 8 points, one win in 13. We played the 25 games left 10,000 times: they need about 36 points, the model expects 32. Are United going down? Yes or no 👇 #manutd #manchesterunited #premierleague #pochettino #footballtiktok
+Man United finally won, and they still go down in 56% of the seasons we simulated 😳 19th on 11 points after 14 games. We played the 24 games left 10,000 times: they need about 36 points, the model expects 34. Are United going down? Yes or no 👇 #manutd #manchesterunited #premierleague #pochettino #footballtiktok
 ```
 
 ## Instagram
 ```
-Man United go down in 2 of 3 seasons we simulated. Manchester United's relegation odds: 67% 😳
+Man United finally won. They still go down in 56% of the seasons we simulated 😳
 
-Manchester United are 19th on 8 points after 13 games, with one win and none in the last eleven. Pochettino has lost all three games since Carrick was sacked in November; ESPN says the last United manager to start like that was John Chapman, in 1921. We played the 25 games left 10,000 times on this season's form (the model doesn't know about the new manager). Most likely finish: 19th. They need about 36 points to stay up, and the model expects 32. Saturday's game against Coventry matters: win and it falls to 59%, lose and it's 76%.
+Manchester United beat Coventry 3–1, their first win in twelve, but they are still 19th on 11 points after 14 games. Pochettino lost his first three after Carrick was sacked in November; ESPN says the last United manager to start like that was John Chapman, in 1921. We played the 24 games left 10,000 times on this season's form (the model doesn't know about the new manager). Most likely finish: still 19th. They need about 36 points to stay up, and the model expects 34. Next is Crystal Palace away, bottom of the league: win and it falls to 44%, lose and it's 63%.
 
 Are Manchester United going down? Yes or no in the comments 👇
-Send this to a United fan who still thinks they're fine 🔴
+Send this to a United fan who thinks one win fixes everything 🔴
 
 Follow @theo6k for more football stories in under a minute.
 

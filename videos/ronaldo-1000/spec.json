@@ -6,7 +6,7 @@
  "beats": [
   {
    "kicker": "Ronaldo · the road to 1,000",
-   "headline": "Ronaldo is [13 goals] from 1,000.",
+   "headline": "Ronaldo is [12 goals] from 1,000.",
    "hookWords": true,
    "scene": {
     "type": "stadium",
@@ -170,7 +170,7 @@
      "type": "odometer",
      "id": "odo",
      "y": 1560,
-     "from": 987,
+     "from": 988,
      "to": 1000,
      "digits": 4,
      "scale": 0.72,
@@ -242,7 +242,7 @@
        "type": "odometer",
        "id": "odo",
        "y": 1560,
-       "from": 987,
+       "from": 988,
        "to": 1000,
        "digits": 4,
        "scale": 0.72,
@@ -279,11 +279,11 @@
      "confettiAt": "when it happens"
     }
    ],
-   "vo": "Ronaldo is 13 goals from 1,000. We simulated when it happens."
+   "vo": "Ronaldo is 12 goals from 1,000. We simulated when it happens."
   },
   {
-   "kicker": "Where the 987 came from",
-   "headline": "Five clubs. One country. [987].",
+   "kicker": "Where the 988 came from",
+   "headline": "Five clubs. One country. [988].",
    "cut": true,
    "transition": "whip",
    "scene": {
@@ -406,7 +406,7 @@
        "sub": "Riyadh · 2023–",
        "lon": 46.72,
        "lat": 24.71,
-       "value": 140,
+       "value": 141,
        "at": "Al Nassr",
        "lag": 0.1,
        "dur": 1.1,
@@ -430,11 +430,11 @@
      ]
     }
    ],
-   "vo": "Sporting, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal: 987 goals."
+   "vo": "Sporting, Manchester United, Real Madrid, Juventus, Al Nassr and Portugal: 988 goals."
   },
   {
    "kicker": "2026",
-   "headline": "The year he turned 41: [30 goals].",
+   "headline": "The year he turned 41: [31 goals].",
    "cut": true,
    "transition": "whip",
    "whipDir": -1,
@@ -511,6 +511,7 @@
       "2026-10-29": 3,
       "2026-11-20": 1,
       "2026-11-24": 1,
+      "2026-12-04": 1,
       "2026-10-23": 1
      },
      "played": [
@@ -558,7 +559,9 @@
       "2026-10-29",
       "2026-11-20",
       "2026-11-24",
-      "2026-11-28"
+      "2026-11-28",
+      "2026-12-04",
+      "2026-12-08"
      ],
      "sweepAt": "In 2026",
      "sweep": 3.3,
@@ -568,18 +571,18 @@
      "mark": {
       "date": "2026-10-23",
       "label": "?",
-      "at": "he scored 30",
+      "at": "he scored 31",
       "lag": 0.35
      },
      "color": "#f7d117",
      "delay": 0
     }
    ],
-   "vo": "In 2026, the year he turned 41, he scored 30."
+   "vo": "In 2026, the year he turned 41, he scored 31."
   },
   {
    "kicker": "The simulation",
-   "headline": "[26] games left. [10,000] runs.",
+   "headline": "[24] games left. [10,000] runs.",
    "cut": true,
    "transition": "whip",
    "scene": {
@@ -631,6 +634,20 @@
      "lag": 0.1,
      "tickets": [
       {
+       "comp": "Saudi Pro League",
+       "teams": "Al Fateh v Al Nassr",
+       "score": "? – ?",
+       "date": "7 Jan 2027",
+       "color": "#d9b310"
+      },
+      {
+       "comp": "Saudi Pro League",
+       "teams": "Al Nassr v Al Hilal",
+       "score": "? – ?",
+       "date": "1 Jan 2027",
+       "color": "#d9b310"
+      },
+      {
        "comp": "AFC Champions League Elite",
        "teams": "Al Nassr v Al Wasl",
        "score": "? – ?",
@@ -650,37 +667,23 @@
        "score": "? – ?",
        "date": "12 Dec 2026",
        "color": "#d9b310"
-      },
-      {
-       "comp": "AFC Champions League Elite",
-       "teams": "Al-Gharafa v Al Nassr",
-       "score": "? – ?",
-       "date": "8 Dec 2026",
-       "color": "#d9b310"
-      },
-      {
-       "comp": "Saudi Pro League",
-       "teams": "Al Nassr v Al Qadsiah",
-       "score": "? – ?",
-       "date": "4 Dec 2026",
-       "color": "#d9b310"
       }
      ],
      "done": 5,
-     "count": "+ 21 more · 26 games",
+     "count": "+ 19 more · 24 games",
      "clear": false
     },
     {
      "type": "simhud",
      "delay": 0,
-     "sub": "26 scheduled games · undrawn knockouts left out",
+     "sub": "24 scheduled games · undrawn knockouts left out",
      "dur": 1.3,
      "clear": false,
      "runs": 10000,
      "countAt": "10,000 times"
     }
    ],
-   "vo": "Al Nassr have 26 games scheduled. We played every one of them 10,000 times."
+   "vo": "Al Nassr have 24 games scheduled. We played every one of them 10,000 times."
   },
   {
    "kicker": "What goes in",
@@ -1192,7 +1195,7 @@
      "clear": false,
      "items": [
       {
-       "value": 0.7,
+       "value": 0.69,
        "decimals": 2,
        "label": "club goals a game in 2026",
        "at": "scoring rate",
@@ -1206,9 +1209,9 @@
        "lag": -0.1
       },
       {
-       "value": 2.25,
+       "value": 2.46,
        "decimals": 2,
-       "label": "Al Kholood let in a game: the most",
+       "label": "Al Riyadh let in a game: the most",
        "at": "leaky",
        "lag": -0.1,
        "gold": true
@@ -1447,7 +1450,7 @@
   },
   {
    "kicker": "Count it or not?",
-   "headline": "Without it: [14] to go.",
+   "headline": "Without it: [13] to go.",
    "cut": true,
    "transition": "whip",
    "scene": {
@@ -1494,13 +1497,13 @@
     {
      "type": "odometer",
      "y": 760,
-     "from": 987,
-     "to": 987,
+     "from": 988,
+     "to": 988,
      "digits": 4,
      "scale": 0.62,
      "steps": [
       {
-       "value": 986,
+       "value": 987,
        "at": "Without it",
        "lag": 0.1,
        "dur": 0.6
@@ -1521,46 +1524,41 @@
      "dur": 2.6,
      "decimals": 0,
      "floor": 60,
-     "title": "Chance of 1,000 in the 26 games",
+     "title": "Chance of 1,000 in the 24 games",
      "clear": false,
      "rows": [
       {
-       "name": "Counting it (987)",
+       "name": "Counting it (988)",
        "value": 80,
        "color": "#e9b949"
       },
       {
-       "name": "Not counting it (986)",
-       "value": 72,
+       "name": "Not counting it (987)",
+       "value": 71,
        "color": "#ff4d5e"
       }
      ],
-     "gap": "−8",
-     "gapAt": "72 percent",
+     "gap": "−9",
+     "gapAt": "71 percent",
      "gapLag": 0.1
     }
    ],
-   "vo": "Without it, he needs 14, and his chance in those 26 games drops from 80 to 72 percent."
+   "vo": "Without it, he needs 13, and his chance in those 24 games drops from 80 to 71 percent."
   },
   {
    "kicker": "The answer · in our simulation",
-   "headline": "29 April 2027. [Al Kholood] away.",
+   "headline": "22 April 2027. [Al Faisaly] at home.",
    "cut": true,
    "transition": "whip",
    "scene": {
     "type": "stadium",
     "crowd": [
-     "#2b3446",
-     "#f4f4f2",
-     "#3a4458"
-    ],
-    "seed": 9,
-    "ground": "small",
-    "boards": [
      "#f7d117",
      "#13306b",
+     "#f7d117",
      "#ffffff"
-    ]
+    ],
+    "seed": 27
    },
    "accent": "#e9b949",
    "lights": 0.8,
@@ -1595,7 +1593,7 @@
    "card": [
     {
      "type": "tickets",
-     "y": 980,
+     "y": 1040,
      "delay": 0,
      "clear": false,
      "stampDx": 125,
@@ -1605,55 +1603,157 @@
       {
        "comp": "Saudi Pro League",
        "teams": "Al Nassr v Al Ahli",
-       "score": "6.6%",
+       "score": "6.7%",
        "date": "15 Apr 2027",
        "color": "#d9b310"
       },
       {
        "comp": "Saudi Pro League",
        "teams": "Al Nassr v Al Hazem",
-       "score": "7.5%",
+       "score": "7.4%",
        "date": "6 May 2027",
        "color": "#d9b310"
       },
       {
        "comp": "Saudi Pro League",
-       "teams": "Al Kholood v Al Nassr",
-       "score": "10.0%",
-       "date": "29 Apr 2027",
+       "teams": "Al Nassr v Al Faisaly",
+       "score": "9.1%",
+       "date": "22 Apr 2027",
        "color": "#d9b310",
        "stamp": "MOST LIKELY",
        "stampColor": "#c9930c"
       }
      ],
      "done": 2,
-     "newAt": "Al Kholood",
+     "newAt": "Al Faisaly",
      "newLag": -0.3
+    }
+   ],
+   "vo": "So, the most likely game? The 22nd of April, at home to Al Faisaly."
+  },
+  {
+   "kicker": "The most likely game",
+   "headline": "Al Faisaly. Yes, [them again].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#f7d117",
+     "#13306b",
+     "#f7d117",
+     "#ffffff"
+    ],
+    "seed": 27
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.6,
+   "focus": 0,
+   "hype": false,
+   "flashes": 6,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     0.0
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.4,
+     0.9
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "RONALDO",
+     "num": 7,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#13306b",
+      "socks": "#f7d117",
+      "text": "#13306b"
+     },
+     "x": -0.85,
+     "z": 4.2,
+     "front": true,
+     "pose": "fists",
+     "label": "Ronaldo",
+     "labelDelay": 0.2,
+     "skin": "#c99b7a",
+     "hair": "#141010"
+    },
+    {
+     "name": "",
+     "num": 4,
+     "kit": {
+      "shirt": "#f4f4f2",
+      "shorts": "#1d2230",
+      "socks": "#f4f4f2",
+      "text": "#1d2230"
+     },
+     "x": 0.85,
+     "z": 4.2,
+     "front": true,
+     "label": "Al Faisaly",
+     "labelDelay": 0.3,
+     "enter": "walk",
+     "fromX": 3.2,
+     "fromZ": 4.2,
+     "delay": 0.0,
+     "skin": "#b98563",
+     "hair": "#1a1410"
+    }
+   ],
+   "card": [
+    {
+     "type": "stamp",
+     "text": "THEM AGAIN",
+     "at": "them again",
+     "lag": -0.1,
+     "color": "#d6283b",
+     "rot": -0.08,
+     "size": 120,
+     "y": 1330
     },
     {
      "type": "odds",
-     "y": 1560,
+     "y": 1610,
      "n": 100,
      "cols": 20,
      "cell": 34,
-     "lit": 10,
-     "litAt": "About one in ten",
+     "lit": 9,
+     "litAt": "one in eleven",
      "litLag": -0.2,
-     "litStep": 0.08,
+     "litStep": 0.07,
      "label": "{n} in 100 runs",
-     "delay": 0,
+     "at": "About one in eleven",
+     "lag": -0.35,
      "color": "#f1c453",
      "clear": false
     }
    ],
-   "vo": "So, the most likely game? The 29th of April, away at Al Kholood. About one in ten."
+   "vo": "Yes, them again. About one in eleven."
   },
   {
-   "kicker": "Al Kholood",
-   "headline": "The [leakiest] defence in the league.",
+   "kicker": "Second most likely",
+   "headline": "Just behind: [Al Kholood] away.",
    "cut": true,
    "transition": "whip",
-   "whipDir": -1,
    "scene": {
     "type": "stadium",
     "crowd": [
@@ -1676,8 +1776,8 @@
    "camFrom": {
     "pos": [
      10,
-     12,
-     -22
+     14,
+     -24
     ],
     "tgt": [
      0,
@@ -1688,8 +1788,8 @@
    "camera": {
     "pos": [
      -4,
-     7,
-     -12
+     8,
+     -13
     ],
     "tgt": [
      0,
@@ -1701,14 +1801,37 @@
    "moveEase": "linear",
    "card": [
     {
-     "type": "leak",
-     "y": 1150,
-     "value": 27,
-     "sub": "AL KHOLOOD",
-     "label": "conceded in 12 games: the most",
-     "dur": 1.8,
-     "delay": 0,
-     "color": "#ff4d5e"
+     "type": "scales",
+     "y": 980,
+     "at": "Just behind",
+     "lag": -0.2,
+     "tilt": 0.035,
+     "clear": false,
+     "left": {
+      "name": "Al Faisaly",
+      "value": 909,
+      "color": "#f4f4f2",
+      "text": "#1d2230",
+      "sub": "909 runs"
+     },
+     "right": {
+      "name": "Al Kholood",
+      "value": 905,
+      "color": "#3a4458",
+      "text": "#ffffff",
+      "sub": "905 runs"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "4 RUNS",
+     "at": "four runs",
+     "lag": 0.0,
+     "color": "#e9b949",
+     "rot": -0.05,
+     "size": 110,
+     "y": 1540,
+     "sub": "the gap in 10,000 seasons"
     }
    ],
    "shots": [
@@ -1716,10 +1839,24 @@
      "at": "Six months",
      "lag": -0.2,
      "cut": true,
+     "transition": "polaroid",
+     "polaroidLabel": "29 Oct 2026",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#f7d117",
+       "#13306b",
+       "#f7d117",
+       "#ffffff"
+      ],
+      "seed": 27
+     },
      "hype": false,
+     "kicker": "29 October 2026 · Al Nassr v Al Kholood",
      "headline": "6 months to the day after his [hat-trick].",
      "focus": 0,
      "flashes": 18,
+     "lights": 0.9,
      "camFrom": {
       "pos": [
        0,
@@ -1744,7 +1881,7 @@
        10
       ]
      },
-     "move": 3,
+     "move": 3.5,
      "moveEase": "linear",
      "players": [
       {
@@ -1761,160 +1898,39 @@
        "front": true,
        "chest": true,
        "action": "siu",
-       "actionDelay": 0.15,
-       "label": "No. 1,000?",
-       "labelDelay": 0.4,
+       "actionAt": "hat-trick",
+       "actionLag": -0.3,
+       "label": "Ronaldo",
+       "labelDelay": 0.3,
        "skin": "#c99b7a",
        "hair": "#141010"
       }
      ],
      "card": [
       {
-       "type": "odometer",
-       "id": "odo1000",
-       "y": 1500,
-       "from": 999,
-       "to": 1000,
-       "digits": 4,
-       "scale": 0.72,
-       "label": "goal 1,000 · simulated",
-       "clear": false,
-       "rollAt": "Six months",
-       "rollLag": 0.2,
-       "dur": 0.7,
-       "target": 1000
-      },
-      {
-       "type": "simhud",
-       "delay": 0,
-       "sub": "SIMULATION · 29 APR 2027",
-       "dur": 0,
-       "clear": false,
-       "counter": false
+       "type": "balls",
+       "y": 1680,
+       "n": 3,
+       "r": 48,
+       "step": 0.28,
+       "at": "hat-trick",
+       "lag": -0.5,
+       "label": "hat-trick v Al Kholood · 29 Oct 2026",
+       "clear": false
       }
      ],
      "shake": [
       {
-       "t": 0.62,
-       "amount": 16
+       "at": "hat-trick",
+       "lag": 0.2,
+       "amount": 12
       }
      ],
      "confetti": true,
      "confettiAt": "hat-trick"
     }
    ],
-   "vo": "The leakiest defence in the league. Six months to the day after his hat-trick against them."
-  },
-  {
-   "kicker": "Second most likely",
-   "headline": "Al Faisaly. Yes, [them again].",
-   "cut": true,
-   "transition": "whip",
-   "scene": {
-    "type": "stadium",
-    "crowd": [
-     "#f7d117",
-     "#13306b",
-     "#f7d117",
-     "#ffffff"
-    ],
-    "seed": 27
-   },
-   "accent": "#ff4d5e",
-   "lights": 0.55,
-   "focus": 0,
-   "hype": false,
-   "flashes": 6,
-   "camFrom": {
-    "pos": [
-     0,
-     1.45,
-     0.0
-    ],
-    "tgt": [
-     0,
-     1.25,
-     10
-    ]
-   },
-   "camera": {
-    "pos": [
-     0,
-     1.4,
-     0.8
-    ],
-    "tgt": [
-     0,
-     1.25,
-     10
-    ]
-   },
-   "move": 4.6,
-   "moveEase": "linear",
-   "players": [
-    {
-     "name": "RONALDO",
-     "num": 7,
-     "kit": {
-      "shirt": "#f7d117",
-      "shorts": "#13306b",
-      "socks": "#f7d117",
-      "text": "#13306b"
-     },
-     "x": -0.85,
-     "z": 4.2,
-     "front": true,
-     "pose": "fists",
-     "label": "Ronaldo",
-     "labelDelay": 0.3,
-     "skin": "#c99b7a",
-     "hair": "#141010"
-    },
-    {
-     "name": "",
-     "num": 4,
-     "kit": {
-      "shirt": "#f4f4f2",
-      "shorts": "#1d2230",
-      "socks": "#f4f4f2",
-      "text": "#1d2230"
-     },
-     "x": 0.85,
-     "z": 4.2,
-     "front": true,
-     "label": "Al Faisaly",
-     "labelAt": "Al Faisaly",
-     "labelLag": 0.05,
-     "enter": "walk",
-     "fromX": 3.2,
-     "fromZ": 4.2,
-     "delay": 0.0,
-     "skin": "#b98563",
-     "hair": "#1a1410"
-    }
-   ],
-   "card": [
-    {
-     "type": "rank",
-     "y": 560,
-     "n": 2,
-     "name": "Al Faisaly",
-     "sub": "home · 22 Apr 2027 · 8.7%",
-     "at": "Second most likely",
-     "lag": -0.1
-    },
-    {
-     "type": "stamp",
-     "text": "THEM AGAIN",
-     "at": "them again",
-     "lag": -0.1,
-     "color": "#d6283b",
-     "rot": -0.08,
-     "size": 120,
-     "y": 1500
-    }
-   ],
-   "vo": "Second most likely? At home to Al Faisaly. Yes, them again."
+   "vo": "Just behind, by four runs in 10,000: Al Kholood away, a week later. Six months to the day after his hat-trick against them."
   },
   {
    "kicker": "Your guess",
@@ -1987,8 +2003,8 @@
      "type": "odometer",
      "id": "odo_end",
      "y": 1560,
-     "from": 987,
-     "to": 987,
+     "from": 988,
+     "to": 988,
      "digits": 4,
      "scale": 0.72,
      "label": "career goals",

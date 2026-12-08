@@ -4387,7 +4387,8 @@ CARDS.scales = function (c, ct, cx, cy) {
     { let fs = 34; font(800, fs, 'Inter'); const nw = ctx.measureText(o.name.toUpperCase()).width; if (nw > 180) font(800, Math.max(16, fs * 180 / nw), 'Inter'); }   // the name always fits the plate
     ctx.fillStyle = /^#|^rgb/.test(o.text || '') ? o.text : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillText(o.name.toUpperCase(), px, py + drop - 64);
-    font(700, 26, 'Mono', '2px'); ctx.fillText(o.sub != null ? String(o.sub).toUpperCase() : Math.round(o.value * eOut(pr(ct, 0.3, 1.2))).toLocaleString('en-GB') + ' PTS', px, py + drop - 30);
+    { const sub = o.sub != null ? String(o.sub).toUpperCase() : Math.round(o.value * eOut(pr(ct, 0.3, 1.2))).toLocaleString('en-GB') + ' PTS';   // the sub line also shrinks to fit the plate
+      font(700, 26, 'Mono', '2px'); const sw = ctx.measureText(sub).width; if (sw > 184) font(700, Math.max(14, 26 * 184 / sw), 'Mono', '1px'); ctx.fillText(sub, px, py + drop - 30); }
   }
   ctx.restore();
 };

@@ -27,3 +27,9 @@ The run is repeated on ESPN's data as of 8 Dec: the same model, the same **seed 
 **Update, 8 Dec 2026, 18:10 UTC (written before re-running):** Al-Gharafa 1–3 Al Nassr (AFC Champions League Elite, 8 Dec): Ronaldo started and did not score (ESPN's feed: own goal, Félix, Al Ghamdi).
 The count stays **988**. The run is repeated on ESPN's data as of this evening: the same model, the same **seed 1000**, the games still scheduled (24 if nothing else changed: 20 Saudi league,
 3 Champions League Elite, 1 King's Cup), the same targets (**12 more goals, 988 count; 13 more, 987 count**). His scoring rate and chance to play now include the Al-Gharafa game. Every line of the script is re-checked against the new run.
+
+**What the 8 Dec run says (seed 1000, 24 games, `data/sim.json`):** 988 count: 80% (0.7985) within the 24 games; the most likely game is **22 Apr 2027, Al Nassr v Al Faisaly (909 runs in 10,000)**,
+then 29 Apr at Al Kholood (905: four runs behind, so the two are level within the noise; the video says "just behind, by four runs in 10,000"), then 6 May v Al Hazem (740).
+987 count (without the disputed goal): 71% (0.7094), most likely 29 Apr at Al Kholood (876). Scoring rate 0.69 club goals a game in 2026 (27 in 39), chance of playing a league game 93%.
+**Changed in the script:** the leakiest defence is now **Al Riyadh** (32 conceded in 13, 2.46 a game; Al Kholood 2.07 is second), so the Al Kholood line no longer says "leakiest";
+the stack in beat 5 names Al Riyadh. 2026 goals: 31 (the disputed one included). The video holds until **Al Nassr v Al Shabab on 12 Dec**: post before then, or re-run after it.

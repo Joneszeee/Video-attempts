@@ -86,8 +86,8 @@
     {
      "type": "odometer",
      "y": 1530,
-     "from": 987,
-     "to": 987,
+     "from": 988,
+     "to": 988,
      "digits": 4,
      "scale": 0.8,
      "togo": "{n} TO GO",

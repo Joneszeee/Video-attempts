@@ -676,3 +676,6 @@ Card types (`pos`: top | mid | center | low, or `y` in px):
 - `build.py`: VO alignment, render, SFX and final mux. Outputs go to `videos/<slug>/out/` (gitignored).
 - `engine/posts.py`: checks a video's `youtube.md` and `social.md` against the platform rules in step 5.
 - `videos/<slug>/data/fetch.py` (match videos): pulls ESPN's feed into `data/*.json`; `gen.py` asserts on it.
+- **TikTok cover (user, 8 Dec 2026: "make sure this fits as a TikTok thumbnail"):** TikTok's profile grid shows only a centred ~3:4 crop of the 9:16 cover (y 240–1680 of 1920) with a view count
+  bottom-left (most guides; TikTok publishes no number, some say a centred square). So every video also gets `thumbnail_tiktok.jpg`: the same picture with everything that matters between y ~330 and ~1580
+  and nothing important bottom-left (`thumb/gen.py` writes `thumb/tiktok/spec.json` too; examples `videos/ronaldo-1000`, `videos/city-part-8`). A stamp over a busy crowd takes `plate: 0.85` (its dark backing, default 0.55).

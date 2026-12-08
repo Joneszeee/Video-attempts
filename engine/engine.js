@@ -2083,12 +2083,13 @@ CARDS.stamp = function (c, ct, cx, cy) {
   ctx.globalAlpha *= Math.min(1, k * 1.6);
   font(900, size, 'Inter', '6px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   const tw = ctx.measureText(c.text).width + 70, th = size * 1.25;
-  ctx.fillStyle = 'rgba(8,10,15,0.55)'; rrect(-tw / 2, -th / 2, tw, th, 18); ctx.fill();   // dark backing so the stamp reads on any background
+  const plate = c.plate != null ? c.plate : 0.55;   // backing opacity: raise it (0.85) over a busy crowd
+  ctx.fillStyle = `rgba(8,10,15,${plate})`; rrect(-tw / 2, -th / 2, tw, th, 18); ctx.fill();   // dark backing so the stamp reads on any background
   ctx.strokeStyle = col; ctx.lineWidth = 10; rrect(-tw / 2, -th / 2, tw, th, 18); ctx.stroke();
   ctx.lineWidth = 3; rrect(-tw / 2 + 14, -th / 2 + 14, tw - 28, th - 28, 10); ctx.stroke();
   ctx.fillStyle = col; ctx.fillText(c.text, 0, 6);
   if (c.sub) { font(800, size * 0.22, 'Mono', '4px'); const sw = ctx.measureText(c.sub.toUpperCase()).width + size * 0.3, sy = th / 2 + size * 0.28;
-    ctx.fillStyle = 'rgba(8,10,15,0.6)'; rrect(-sw / 2, sy - size * 0.18, sw, size * 0.36, size * 0.18); ctx.fill();
+    ctx.fillStyle = `rgba(8,10,15,${Math.max(0.6, plate)})`; rrect(-sw / 2, sy - size * 0.18, sw, size * 0.36, size * 0.18); ctx.fill();
     ctx.fillStyle = col; ctx.fillText(c.sub.toUpperCase(), 0, sy); }
   ctx.restore();   // no ink-speckle texture (user: it punched black holes through the frame and looked mouldy)
 };

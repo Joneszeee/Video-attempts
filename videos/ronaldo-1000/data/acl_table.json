@@ -137,10 +137,10 @@
  },
  {
   "team": "Al Nassr",
-  "gp": 4.0,
-  "gf": 11.0,
-  "ga": 8.0,
-  "pts": 9.0,
+  "gp": 5.0,
+  "gf": 14.0,
+  "ga": 9.0,
+  "pts": 12.0,
   "group": "West Region"
  },
  {
@@ -177,9 +177,9 @@
  },
  {
   "team": "Al-Gharafa",
-  "gp": 5.0,
-  "gf": 4.0,
-  "ga": 13.0,
+  "gp": 6.0,
+  "gf": 5.0,
+  "ga": 16.0,
   "pts": 0.0,
   "group": "West Region"
  },

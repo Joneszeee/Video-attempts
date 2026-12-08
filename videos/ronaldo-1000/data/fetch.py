@@ -25,6 +25,17 @@ for lg, team, season in SCHED:
             continue
         events[e['id']] = {'id': e['id'], 'lg': lg, 'team': team, 'date': e['date'][:10], 'name': e['name'], 'stage': (e.get('seasonType') or {}).get('name')}
 
+# ESPN's team schedules can lag behind the match itself: a fixture whose kick-off has passed counts as played when its own match summary says it is completed
+import datetime
+NOW_UTC = datetime.datetime.utcnow().strftime('%Y-%m-%dT%H:%M')
+for lg in ('ksa.1', 'afc.champions', 'ksa.kings.cup'):
+    for e in get(f'{B}/{lg}/teams/817/schedule?fixture=true').get('events', []):
+        if e['id'] in events or e['date'][:16] > NOW_UTC:
+            continue
+        st = get(f"{B}/{lg}/summary?event={e['id']}")['header']['competitions'][0]['status']['type']
+        if st.get('completed'):
+            events[e['id']] = {'id': e['id'], 'lg': lg, 'team': 817, 'date': e['date'][:10], 'name': e['name'], 'stage': (e.get('seasonType') or {}).get('name')}
+
 
 def ronaldo(ev):
     s = get(f"{B}/{ev['lg']}/summary?event={ev['id']}")
@@ -57,6 +68,8 @@ for lg in ('ksa.1', 'afc.champions', 'ksa.kings.cup'):
     for e in get(f'{B}/{lg}/teams/817/schedule?fixture=true').get('events', []):
         c = e['competitions'][0]
         t = {x['homeAway']: x['team']['displayName'] for x in c['competitors']}
+        if e['id'] in events:   # already played (see above)
+            continue
         fx.append({'id': e['id'], 'lg': lg, 'date': e['date'][:16], 'home': t['home'], 'away': t['away'], 'stage': (e.get('seasonType') or {}).get('name')})
 json.dump(sorted(fx, key=lambda f: f['date']), open(D + 'fixtures.json', 'w'), indent=1, ensure_ascii=False)
 

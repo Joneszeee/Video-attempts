@@ -17,7 +17,8 @@ q = [g for g in season if g['date'] == '2026-12-04'][0]; assert q['name'] == 'Al
 disp = [g for g in season if g['date'] == '2026-10-23'][0]
 assert not disp['goals'] and 'Andrei Girotto (Al Faisaly) Own Goal' in disp['own_goals'][0]['text']   # the disputed one (the Saudi league counts it)
 assert [g for g in season if g['date'] == '2026-11-28'][0]['goals'] == []                            # no goal at Al Hazem since the 987th
-assert len(FX) == 25 and sum(f['lg'] == 'ksa.1' for f in FX) == 20 and sum(f['lg'] == 'afc.champions' for f in FX) == 4 and sum(f['lg'] == 'ksa.kings.cup' for f in FX) == 1
+gh = [g for g in season if g['date'] == '2026-12-08'][0]; assert gh['name'] == 'Al Nassr at Al-Gharafa' and gh['played'] == 'start' and gh['goals'] == []   # plan.md, 8 Dec evening: started, no goal
+assert len(FX) == 24 and sum(f['lg'] == 'ksa.1' for f in FX) == 20 and sum(f['lg'] == 'afc.champions' for f in FX) == 3 and sum(f['lg'] == 'ksa.kings.cup' for f in FX) == 1
 
 # scoring rate: club goals per appearance in calendar 2026
 apps26 = [g for g in club if g['date'] >= '2026-01-01' and g['played'] in ('start', 'sub')]

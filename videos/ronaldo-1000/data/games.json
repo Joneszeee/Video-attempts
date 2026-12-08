@@ -1510,5 +1510,25 @@
   ],
   "own_goals": [],
   "played": "start"
+ },
+ {
+  "id": "401912567",
+  "lg": "afc.champions",
+  "team": 817,
+  "date": "2026-12-08",
+  "name": "Al Nassr at Al-Gharafa",
+  "stage": "League Stage",
+  "home": "Al-Gharafa",
+  "hs": "1",
+  "away": "Al Nassr",
+  "as_": "3",
+  "goals": [],
+  "own_goals": [
+   {
+    "min": "50'",
+    "text": "Own Goal by Amro Surag, Al Gharafa. Al Gharafa 0, Al Nassr 1."
+   }
+  ],
+  "played": "start"
  }
 ]

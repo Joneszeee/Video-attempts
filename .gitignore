@@ -3,3 +3,5 @@ __pycache__/
 node_modules/
 videos/**/out/
 videos/**/thumb_real/photo_*.jpg
+# Local secrets written by `elevenlabs onboard`
+/.env

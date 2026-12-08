@@ -73,7 +73,7 @@ B = []
 pl, cards, camk = goal('goals from', -1.7, 41, -1, NASSR, [2.7, 0.9, 52.3], -1, GK_GREEN, OPP, lag=-0.55, label='Ronaldo', num=7, name='RONALDO', **RON)
 B.append({'kicker': KICK, 'headline': 'Ronaldo is [12 goals] from 1,000.', 'hookWords': True, 'scene': HOME, 'accent': GOLD, 'lights': 0.9, 'flashes': 16, **camk, 'players': pl,
   'card': cards + [ODO(togo='{n} TO GO', target=1000, rollAt='simulated', dur=1.4, to=1000)],
-  'shots': [{'at': 'We simulated', 'lag': -0.15, 'cut': True, 'hype': False, 'headline': 'We [simulated] when it happens.',
+  'shots': [{'at': 'We simulated', 'lag': -0.45, 'cut': True, 'hype': False, 'headline': 'We [simulated] when it happens.',
              'camFrom': {'pos': [0, 1.3, -1.7], 'tgt': [0, 1.35, 10]}, 'camera': {'pos': [0, 1.4, -0.6], 'tgt': [0, 1.35, 10]}, 'move': 3, 'moveEase': 'linear',
              'players': [P(kit=NASSR, num=7, name='RONALDO', x=0, z=3.6, front=True, chest=True, action='siu', actionDelay=0.1, label='Cristiano Ronaldo', labelDelay=0.5, **RON)],
              'card': [ODO(togo='{n} TO GO', target=1000, rollAt='simulated', dur=1.4, to=1000), hud('SIMULATION', counter=False)],

@@ -1,0 +1,3536 @@
+{
+ "title": "Man City in League Two · Part 8",
+ "brand": "theo6k",
+ "accent": "#e9b949",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Man City in League Two, Part 8 · a football simulation",
+   "headline": "United: [84%] favourites. City won the league.",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.85,
+   "flashes": 14,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -2.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "action": "celebrate",
+     "actionAt": "City won",
+     "actionLag": -0.05,
+     "label": "Man City",
+     "labelDelay": -0.45,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "split": {
+    "scene": {
+     "type": "stadium",
+     "crowd": [
+      "#d6283b",
+      "#ffffff",
+      "#111111",
+      "#d6283b"
+     ],
+     "seed": 41
+    },
+    "lights": 0.6,
+    "camFrom": {
+     "pos": [
+      0,
+      1.45,
+      -2.6
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "camera": {
+     "pos": [
+      0,
+      1.45,
+      -2.0
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "players": [
+     {
+      "name": "",
+      "num": 7,
+      "kit": {
+       "shirt": "#d6283b",
+       "shorts": "#ffffff",
+       "socks": "#111111",
+       "text": "#ffffff"
+      },
+      "x": 0,
+      "z": 0,
+      "front": true,
+      "chest": true,
+      "action": "despair",
+      "actionAt": "City won",
+      "actionLag": 0.1,
+      "label": "Man United",
+      "labelDelay": -0.25,
+      "skin": "#8a5a3c",
+      "hair": "#141010"
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "stamp",
+     "text": "84%",
+     "sub": "title odds · sim",
+     "delay": -1.1,
+     "color": "#ff4d5e",
+     "dx": 270,
+     "y": 1500,
+     "size": 120,
+     "rot": 0.05,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "CHAMPIONS",
+     "at": "City won",
+     "lag": -0.05,
+     "color": "#e9b949",
+     "rot": -0.05,
+     "size": 64,
+     "y": 1500,
+     "sub": "season 4",
+     "dx": -270
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "simulation",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "confetti": true,
+   "confettiAt": "City won",
+   "speedlines": [
+    {
+     "t": 0.0,
+     "dur": 0.9,
+     "amount": 0.7
+    }
+   ],
+   "shake": [
+    {
+     "at": "City won",
+     "lag": 0.0,
+     "amount": 16
+    }
+   ],
+   "vo": "Man United were eighty-four percent favourites. Man City won the league."
+  },
+  {
+   "kicker": "Man City in League Two, Part 8 · Championship",
+   "headline": "Halfway: City [second].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.35,
+   "camFrom": {
+    "pos": [
+     -26,
+     22,
+     -38
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     22,
+     14,
+     -24
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [],
+   "hype": false,
+   "card": [
+    {
+     "type": "scales",
+     "y": 1000,
+     "at": "At halfway",
+     "lag": -0.3,
+     "tilt": 0.14,
+     "clear": false,
+     "left": {
+      "name": "Man United",
+      "value": 49,
+      "color": "#d6283b",
+      "text": "#ffffff"
+     },
+     "right": {
+      "name": "Man City",
+      "value": 48,
+      "color": "#6cabdd",
+      "text": "#1c2c5b"
+     }
+    },
+    {
+     "type": "stamp",
+     "text": "−1",
+     "at": "one point behind",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 100,
+     "y": 1540,
+     "sub": "after matchday 23"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · halfway",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "A football simulation, Part eight. At halfway, City were second, one point behind United."
+  },
+  {
+   "kicker": "Your poll · a centre-back for January",
+   "headline": "Your vote: [3–3].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.8,
+   "flashes": 8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.5,
+     -3.6
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.5,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.25,
+     10
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "MAVROPANOS",
+     "num": 15,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -0.7,
+     "z": 1.3,
+     "front": true,
+     "enter": "walk",
+     "fromZ": 6.5,
+     "at": "signed both",
+     "lag": -0.7,
+     "label": "Mavropanos",
+     "labelAt": "signed both",
+     "labelLag": 0.2,
+     "skin": "#d9a988",
+     "hair": "#2a1d14"
+    },
+    {
+     "name": "DOYLE",
+     "num": 5,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0.7,
+     "z": 1.3,
+     "front": true,
+     "enter": "walk",
+     "fromZ": 7.0,
+     "at": "signed both",
+     "lag": -0.55,
+     "label": "Doyle",
+     "labelAt": "signed both",
+     "labelLag": 0.35,
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a"
+    }
+   ],
+   "card": [
+    {
+     "type": "poll",
+     "y": 1000,
+     "delay": -0.2,
+     "question": "Who should City sign?",
+     "clear": false,
+     "hideAt": "So City",
+     "hideLag": -0.1,
+     "options": [
+      {
+       "label": "Mavropanos",
+       "color": "#7a263a",
+       "fill": 0.5,
+       "pct": "50%"
+      },
+      {
+       "label": "Callum Doyle",
+       "color": "#d6283b",
+       "fill": 0.5,
+       "pct": "50%"
+      },
+      {
+       "label": "Jack Stephens",
+       "color": "#9aa1ad",
+       "fill": 0.0,
+       "pct": "0%"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "TIED",
+     "at": "tied",
+     "lag": -0.05,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 100,
+     "y": 1420,
+     "sub": "3 votes each · 6 votes",
+     "hideAt": "So City",
+     "hideLag": -0.1
+    },
+    {
+     "type": "stamp",
+     "text": "SIGNED BOTH",
+     "at": "signed both",
+     "lag": 0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 84,
+     "y": 1540,
+     "sub": "January · simulated"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 4 · the January window",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Your centre-back vote tied, three each. So City signed both."
+  },
+  {
+   "kicker": "The January signings",
+   "headline": "The signings: [both].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.65,
+   "focus": 0.4,
+   "flashes": 8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     1.2,
+     1.6,
+     -3.6
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.8,
+     1.6,
+     -2.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "move": 7,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "scard",
+     "y": 1090,
+     "name": "Mavropanos",
+     "pos": "CB",
+     "ovr": 61,
+     "rarity": "bronze",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "name": "",
+      "num": null,
+      "skin": "#d9a988",
+      "hair": "#2a1d14"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "rows": [
+      {
+       "label": "West Ham · this season",
+       "cells": [
+        [
+         7.0,
+         "league goals"
+        ],
+        [
+         17,
+         "starts"
+        ]
+       ]
+      }
+     ],
+     "foot": "sim rating · real stats (ESPN)",
+     "entry": "left",
+     "dx": -235,
+     "scale": 0.8,
+     "ribbon": "Fan pick",
+     "at": "Mavropanos",
+     "lag": -0.15,
+     "clear": false,
+     "tilt": -0.05
+    },
+    {
+     "type": "scard",
+     "y": 1090,
+     "name": "Doyle",
+     "pos": "CB",
+     "ovr": 61,
+     "rarity": "bronze",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "name": "",
+      "num": null,
+      "skin": "#f0c8a8",
+      "hair": "#3a2a1a"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "rows": [
+      {
+       "label": "Wrexham · this season",
+       "cells": [
+        [
+         18,
+         "starts"
+        ],
+        [
+         2.0,
+         "goals"
+        ]
+       ]
+      }
+     ],
+     "foot": "sim rating · real stats (ESPN)",
+     "entry": "right",
+     "dx": 235,
+     "scale": 0.8,
+     "ribbon": "Fan pick",
+     "at": "Callum Doyle",
+     "lag": -0.15,
+     "clear": false,
+     "tilt": 0.05,
+     "seed": 17
+    },
+    {
+     "type": "stamp",
+     "text": "BUYBACK",
+     "at": "buyback clause",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 70,
+     "y": 1530,
+     "sub": "City's option when they sold him in 2025 · per ESPN"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 4 · the January window",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Mavropanos: seven league goals for West Ham this season. And Callum Doyle, back from Wrexham on the buyback clause."
+  },
+  {
+   "kicker": "10,000 second halves simulated",
+   "headline": "Still [United's] title.",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.5,
+   "focus": 0.35,
+   "players": [],
+   "camFrom": {
+    "pos": [
+     -16,
+     30,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     10,
+     10,
+     -16
+    ],
+    "tgt": [
+     0,
+     0,
+     16
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "plinko",
+     "y": 1060,
+     "w": 960,
+     "h": 1080,
+     "dist": {
+      "1": 15,
+      "2": 76,
+      "3": 7,
+      "4": 2,
+      "5": 0,
+      "6": 0
+     },
+     "positions": [
+      1,
+      6
+     ],
+     "n": 100,
+     "each": "1 ball = 100 seasons",
+     "title": "Where Man City finish · with both",
+     "startAt": "The model",
+     "startLag": 0.0,
+     "dur": 3.0,
+     "delay": 0,
+     "clear": false,
+     "zone": {
+      "from": 1,
+      "to": 1,
+      "label": "title",
+      "color": "#e9b949"
+     },
+     "count": {
+      "label": "title"
+     },
+     "stamp": {
+      "text": "15%",
+      "sub": "CITY'S TITLE CHANCE",
+      "color": "#e9b949"
+     },
+     "stampAt": "Fifteen percent",
+     "stampLag": -0.1
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "season form only",
+     "dur": 1.4,
+     "clear": false,
+     "runs": 10000,
+     "countAt": "The model"
+    }
+   ],
+   "vo": "The model still made United favourites. City's title chance? Fifteen percent."
+  },
+  {
+   "kicker": "Matchday 24 · Cardiff away · simulated",
+   "headline": "Doyle's debut: [two goals].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#0a5aa8",
+     "#ffffff",
+     "#0a5aa8",
+     "#6cabdd"
+    ],
+    "seed": 13
+   },
+   "accent": "#2ecc71",
+   "camFrom": {
+    "pos": [
+     -9.5,
+     1.6,
+     43.5
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -8.6,
+     1.6,
+     44.2
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.7
+    ]
+   },
+   "move": 5.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "two goals",
+     "lag": -0.35,
+     "amount": 0.12,
+     "dur": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": "two goals",
+     "lag": 0.0,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "two goals",
+     "lag": -0.3,
+     "dur": 0.5,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 14,
+   "players": [
+    {
+     "name": "DOYLE",
+     "num": 5,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "path": [
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.9,
+       48.8
+      ],
+      [
+       0.9,
+       48.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.15,
+      2.8,
+      12.0
+     ],
+     "at": "two goals",
+     "lag": -3.4,
+     "hops": [
+      {
+       "at": "two goals",
+       "lag": -0.45,
+       "dur": 0.5,
+       "height": 0.35
+      }
+     ],
+     "actions": [
+      {
+       "at": "two goals",
+       "lag": -0.544,
+       "action": "kick",
+       "dur": 0.7,
+       "foot": "right"
+      },
+      {
+       "at": "two goals",
+       "lag": 0.45,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "frontT": 3.85,
+     "label": "Doyle",
+     "labelDelay": 0.3,
+     "labelUntilAt": "two goals",
+     "labelUntilLag": 0.9
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f7d117",
+      "shorts": "#111111",
+      "socks": "#f7d117",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.5,
+       49.6
+      ],
+      [
+       -0.5,
+       49.6
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.95,
+      12.0
+     ],
+     "at": "two goals",
+     "lag": -3.4,
+     "hops": [
+      {
+       "at": "two goals",
+       "lag": -0.55,
+       "dur": 0.5,
+       "height": 0.28
+      }
+     ],
+     "actions": [
+      {
+       "at": "two goals",
+       "lag": -0.4,
+       "action": "fall",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#0a5aa8",
+      "shorts": "#ffffff",
+      "socks": "#0a5aa8",
+      "text": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "x": -2.7,
+     "z": 50.5,
+     "action": "idle"
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#0a5aa8",
+      "shorts": "#ffffff",
+      "socks": "#0a5aa8",
+      "text": "#ffffff"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "front": true,
+     "x": 3.2,
+     "z": 47.0,
+     "action": "idle"
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 1.5,
+     "points": [
+      [
+       -8.5,
+       3.0,
+       44.0
+      ],
+      [
+       -3.6,
+       6.0,
+       47.2
+      ],
+      [
+       0.4,
+       1.0,
+       49.5
+      ]
+     ],
+     "at": "two goals",
+     "lag": -1.75,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.25,
+     "points": [
+      [
+       0.4,
+       1.0,
+       49.5
+      ],
+      [
+       0.3,
+       0.9,
+       51.0
+      ],
+      [
+       0.1,
+       0.8,
+       52.3
+      ]
+     ],
+     "at": "two goals",
+     "lag": -0.25,
+     "slowmo": false
+    },
+    {
+     "type": "stamp",
+     "text": "6–1",
+     "at": "Six–one",
+     "lag": -0.1,
+     "color": "#2ecc71",
+     "rot": -0.07,
+     "size": 110,
+     "y": 1540,
+     "sub": "Cardiff 1–6 Man City"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 24",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Doyle's debut, at Cardiff: two goals. Six–one."
+  },
+  {
+   "kicker": "Matchday 30 · the Etihad",
+   "headline": "United at the [Etihad].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#6cabdd",
+   "lights": 0.8,
+   "flashes": 16,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -34,
+     30,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     20,
+     16,
+     -26
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "away": {
+      "name": "MUN",
+      "color": "#d6283b"
+     },
+     "score": [
+      0,
+      0
+     ],
+     "min": "KO"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 30",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Haaland scores",
+     "lag": -1.05,
+     "cut": true,
+     "headline": "1 minute: [Haaland].",
+     "camTrack": {
+      "player": 0,
+      "off": [
+       2.2,
+       1.55,
+       -5.4
+      ],
+      "tgt": [
+       -0.7,
+       1.0,
+       9.0
+      ],
+      "look": [
+       0.0,
+       1.0,
+       50.0
+      ],
+      "lookW": 0.3,
+      "smooth": 0.35,
+      "to": {
+       "at": "first minute",
+       "lag": 0.25,
+       "dur": 0.8,
+       "off": [
+        4.7,
+        1.3,
+        -2.1
+       ],
+       "tgt": [
+        0.0,
+        1.25,
+        0.0
+       ],
+       "lookW": 0.0
+      }
+     },
+     "hype": false,
+     "punch": [
+      {
+       "at": "first minute",
+       "lag": -0.59,
+       "amount": 0.12,
+       "dur": 1.1,
+       "anchor": 0
+      }
+     ],
+     "shake": [
+      {
+       "at": "first minute",
+       "lag": 0.0,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "first minute",
+       "lag": -0.6,
+       "dur": 0.6,
+       "amount": 0.4
+      }
+     ],
+     "flashes": 12,
+     "confetti": false,
+     "players": [
+      {
+       "name": "HAALAND",
+       "num": 9,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "foot": "left",
+       "dribble": true,
+       "dribbleUntil": 3.3,
+       "path": [
+        [
+         7.5,
+         20.0
+        ],
+        [
+         5.4,
+         26.0
+        ],
+        [
+         3.4,
+         31.5
+        ],
+        [
+         1.8,
+         34.2
+        ],
+        [
+         -0.1,
+         36.7
+        ],
+        [
+         -0.1,
+         36.7
+        ],
+        [
+         2.8,
+         35.4
+        ],
+        [
+         5.9,
+         33.6
+        ],
+        [
+         8.2,
+         32.0
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.0,
+        2.6,
+        3.3,
+        4.65,
+        5.65,
+        6.65,
+        7.3500000000000005
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "frontT": 4.65,
+       "actions": [
+        {
+         "at": "first minute",
+         "lag": -0.886,
+         "action": "kick",
+         "dur": 0.8,
+         "foot": "left"
+        },
+        {
+         "at": "first minute",
+         "lag": 0.0,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#f1d3bd",
+       "hair": "#d9b46a",
+       "hops": [
+        {
+         "at": "first minute",
+         "lag": -2.05,
+         "dur": 0.5,
+         "height": 0.22
+        }
+       ],
+       "label": "Haaland",
+       "labelDelay": 0.2,
+       "labelUntilAt": "first minute",
+       "labelUntilLag": 0.25
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#2ecc71",
+        "shorts": "#111111",
+        "socks": "#2ecc71",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         -0.0,
+         52.0
+        ],
+        [
+         -0.0,
+         52.0
+        ],
+        [
+         -0.15,
+         50.4
+        ],
+        [
+         -0.15,
+         50.4
+        ]
+       ],
+       "pathT": [
+        0,
+        2.9,
+        3.75,
+        9.0
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "actions": [
+        {
+         "at": "first minute",
+         "lag": -0.43,
+         "action": "dive",
+         "dir": 1
+        },
+        {
+         "at": "first minute",
+         "lag": 1.55,
+         "action": "getup",
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "front": true,
+       "path": [
+        [
+         -3.8,
+         37.8
+        ],
+        [
+         -1.6,
+         34.8
+        ],
+        [
+         0.6,
+         33.4
+        ]
+       ],
+       "pathT": [
+        0,
+        1.75,
+        2.55
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "action": "slide",
+       "dir": -1,
+       "actionAt": "first minute",
+       "actionLag": -2.35,
+       "actionDur": 1.1
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "path": [
+        [
+         4.7,
+         17.0
+        ],
+        [
+         2.6,
+         23.0
+        ],
+        [
+         0.6,
+         28.6
+        ],
+        [
+         -0.9,
+         33.6
+        ],
+        [
+         -1.5,
+         36.2
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.0,
+        3.0,
+        3.6
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "action": "dive",
+       "dir": -1,
+       "actionAt": "first minute",
+       "actionLag": -0.4
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "front": true,
+       "path": [
+        [
+         2.6,
+         44.2
+        ],
+        [
+         1.5,
+         43.4
+        ],
+        [
+         0.9,
+         44.0
+        ]
+       ],
+       "pathT": [
+        0,
+        3.0,
+        3.9
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "action": "dive",
+       "dir": -1,
+       "actionAt": "first minute",
+       "actionLag": -0.45,
+       "actionDur": 0.7
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#e7b593",
+       "hair": "#3a2a1a",
+       "path": [
+        [
+         -5.6,
+         19.0
+        ],
+        [
+         -5.0,
+         29.0
+        ],
+        [
+         -4.4,
+         37.5
+        ],
+        [
+         -4.0,
+         42.5
+        ],
+        [
+         -4.0,
+         42.5
+        ],
+        [
+         -1.0,
+         40.0
+        ],
+        [
+         3.2,
+         37.4
+        ],
+        [
+         6.4,
+         34.8
+        ]
+       ],
+       "pathT": [
+        0,
+        2.0,
+        3.4,
+        4.0,
+        4.6000000000000005,
+        5.65,
+        6.65,
+        7.3500000000000005
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "action": "celebrate",
+       "actionAt": "first minute",
+       "actionLag": 2.95,
+       "frontT": 4.65
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "path": [
+        [
+         12.0,
+         27.5
+        ],
+        [
+         12.0,
+         27.5
+        ],
+        [
+         10.6,
+         29.0
+        ],
+        [
+         9.6,
+         30.2
+        ],
+        [
+         9.0,
+         30.8
+        ]
+       ],
+       "pathT": [
+        0,
+        4.6000000000000005,
+        5.550000000000001,
+        6.550000000000001,
+        7.3500000000000005
+       ],
+       "at": "first minute",
+       "lag": -4.4,
+       "action": "celebrate",
+       "actionAt": "first minute",
+       "actionLag": 2.95,
+       "frontT": 4.65
+      }
+     ],
+     "card": [
+      {
+       "type": "ball",
+       "point": [
+        -0.516,
+        0.11,
+        36.949
+       ],
+       "at": "first minute",
+       "lag": -1.1,
+       "untilAt": "first minute",
+       "untilLag": -0.55
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.55,
+       "points": [
+        [
+         -0.516,
+         0.11,
+         36.949
+        ],
+        [
+         -1.827,
+         0.9,
+         45.392
+        ],
+        [
+         -2.9,
+         0.5,
+         52.3
+        ]
+       ],
+       "at": "first minute",
+       "lag": -0.55,
+       "slowmo": false
+      },
+      {
+       "type": "scorebug",
+       "y": 560,
+       "delay": 0,
+       "home": {
+        "name": "MCI",
+        "color": "#6cabdd"
+       },
+       "away": {
+        "name": "MUN",
+        "color": "#d6283b"
+       },
+       "score": [
+        1,
+        0
+       ],
+       "min": "1'",
+       "from": [
+        0,
+        0
+       ],
+       "goalAt": "first minute",
+       "goalLag": 0.25,
+       "hideAt": "the third",
+       "hideLag": -0.3
+      },
+      {
+       "type": "scorebug",
+       "y": 560,
+       "delay": 0,
+       "home": {
+        "name": "MCI",
+        "color": "#6cabdd"
+       },
+       "away": {
+        "name": "MUN",
+        "color": "#d6283b"
+       },
+       "score": [
+        2,
+        0
+       ],
+       "min": "3'",
+       "from": [
+        1,
+        0
+       ],
+       "goalAt": "the third",
+       "goalLag": 0.1,
+       "at": "the third",
+       "lag": -0.3
+      },
+      {
+       "type": "clock",
+       "y": 1500,
+       "scale": 0.7,
+       "at": "And the third",
+       "lag": -0.35,
+       "from": 1,
+       "to": 3,
+       "dur": 0.7,
+       "events": [
+        {
+         "min": 3,
+         "text": "3' Haaland · 2–0"
+        }
+       ]
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Championship · matchday 30",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "Then matchday thirty: United at the Etihad. Haaland scores in the first minute. And the third."
+  },
+  {
+   "kicker": "Matchday 30 · Man City v Man United · simulated",
+   "headline": "Then it gets [nervy].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.7,
+   "focus": 0.35,
+   "fans": true,
+   "flashes": 10,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     6,
+     2.4,
+     18
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     -6,
+     3.2,
+     22
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": 7,
+     "kit": {
+      "shirt": "#d6283b",
+      "shorts": "#ffffff",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "x": -1.2,
+     "z": 30,
+     "front": true,
+     "action": "celebrate",
+     "actionAt": "Dorgu",
+     "actionLag": 0.1,
+     "skin": "#8a5a3c",
+     "hair": "#141010"
+    },
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 1.4,
+     "z": 31,
+     "front": true,
+     "action": "celebrate",
+     "actionAt": "Foden",
+     "actionLag": 0.1,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "seesaw",
+     "y": 1160,
+     "rowH": 100,
+     "delay": 0.0,
+     "title": "Man City v Man United · matchday 30",
+     "clear": false,
+     "left": {
+      "name": "Man City",
+      "color": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "right": {
+      "name": "Man United",
+      "color": "#d6283b",
+      "text": "#ffffff"
+     },
+     "items": [
+      {
+       "side": "left",
+       "min": "1'",
+       "who": "Haaland",
+       "score": "1–0",
+       "t": 0.0
+      },
+      {
+       "side": "left",
+       "min": "3'",
+       "who": "Haaland",
+       "score": "2–0",
+       "t": 0.0
+      },
+      {
+       "side": "right",
+       "min": "42'",
+       "who": "Dorgu",
+       "score": "2–1",
+       "at": "Dorgu",
+       "lag": -0.15
+      },
+      {
+       "side": "left",
+       "min": "75'",
+       "who": "Foden",
+       "score": "3–1",
+       "at": "Foden",
+       "lag": -0.15
+      },
+      {
+       "side": "right",
+       "min": "79'",
+       "who": "Fernandes",
+       "score": "3–2",
+       "at": "Fernandes",
+       "lag": -0.15
+      }
+     ]
+    },
+    {
+     "type": "sound",
+     "name": "whistle",
+     "at": "hold on",
+     "lag": 0.1
+    },
+    {
+     "type": "stamp",
+     "text": "FULL TIME",
+     "at": "hold on",
+     "lag": 0.05,
+     "color": "#2ecc71",
+     "rot": -0.07,
+     "size": 76,
+     "y": 1560,
+     "sub": "Man City 3–2 Man United"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchday 30",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Dorgu pulls one back. Foden makes it three. Fernandes makes it three–two. City hold on."
+  },
+  {
+   "kicker": "After matchday 30",
+   "headline": "City go [top].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.4,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     9.0,
+     1.6,
+     22.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     -7.0,
+     2.2,
+     24.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     40
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "climb",
+     "y": 690,
+     "w": 860,
+     "rowH": 70,
+     "delay": 0.0,
+     "show": 3,
+     "stepDur": 0.6,
+     "title": "Championship · the top three",
+     "focus": "Manchester City",
+     "zones": [
+      {
+       "from": 1,
+       "to": 2,
+       "color": "#2ecc71"
+      },
+      {
+       "from": 3,
+       "to": 6,
+       "color": "#3FE0C5"
+      }
+     ],
+     "colors": {
+      "Manchester City": "#6cabdd",
+      "Manchester United": "#d6283b",
+      "Sunderland": "#d6283b",
+      "Southampton": "#d71920",
+      "Portsmouth": "#1d4fa8",
+      "West Ham United": "#7a263a",
+      "Crystal Palace": "#1b458f",
+      "West Bromwich Albion": "#1c3f8a",
+      "Sheffield United": "#d6283b",
+      "Millwall": "#1c2c5b",
+      "Stockport County": "#1b4fb5",
+      "Norwich City": "#f7d117"
+     },
+     "clear": false,
+     "steps": [
+      {
+       "rows": [
+        [
+         1,
+         "Manchester United",
+         64
+        ],
+        [
+         2,
+         "Manchester City",
+         62
+        ],
+        [
+         3,
+         "Southampton",
+         53
+        ]
+       ],
+       "label": "MD29 · D 2–2 Queens Park Rangers"
+      },
+      {
+       "at": "City go top",
+       "lag": -0.45,
+       "rows": [
+        [
+         1,
+         "Manchester City",
+         65
+        ],
+        [
+         2,
+         "Manchester United",
+         64
+        ],
+        [
+         3,
+         "Southampton",
+         56
+        ]
+       ],
+       "label": "MD30 · W 3–2 Man United"
+      }
+     ]
+    },
+    {
+     "type": "gauge",
+     "y": 1340,
+     "r": 280,
+     "at": "the model",
+     "lag": -0.2,
+     "title": "Title chance · 10,000 runs",
+     "zones": [
+      {
+       "label": "Man City",
+       "color": "#6cabdd"
+      },
+      {
+       "label": "Man United",
+       "color": "#d6283b"
+      }
+     ],
+     "value": 0.68,
+     "settleAt": "sixty-eight percent",
+     "settleLag": -0.6,
+     "verdict": "UNITED 68%",
+     "verdictColor": "#ff4d5e",
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · after matchday 30",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "glitch": [
+    {
+     "at": "And the model",
+     "lag": -0.1,
+     "dur": 0.35,
+     "amount": 0.7
+    }
+   ],
+   "vo": "City go top. And the model still backs United: sixty-eight percent."
+  },
+  {
+   "kicker": "Matchdays 31–46 · simulated",
+   "headline": "City never [give it back].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#e9b949",
+   "lights": 0.5,
+   "focus": 0.35,
+   "players": [],
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -24,
+     26,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     22,
+     14,
+     -22
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "pace",
+     "y": 1090,
+     "delay": 0.0,
+     "startT": 0.1,
+     "dur": 1.6,
+     "warp": [
+      [
+       0,
+       0.5
+      ],
+      [
+       1,
+       1
+      ]
+     ],
+     "title": "Points after each matchday",
+     "names": {
+      "expected": "Man United",
+      "actual": "Man City"
+     },
+     "expected": [
+      3,
+      6,
+      9,
+      12,
+      12,
+      12,
+      15,
+      16,
+      19,
+      19,
+      20,
+      21,
+      24,
+      25,
+      28,
+      31,
+      34,
+      37,
+      40,
+      43,
+      46,
+      46,
+      49,
+      52,
+      55,
+      58,
+      61,
+      64,
+      64,
+      64,
+      67,
+      70,
+      73,
+      73,
+      76,
+      76,
+      77,
+      80,
+      83,
+      83,
+      86,
+      87,
+      88,
+      91,
+      94,
+      97
+     ],
+     "actual": [
+      3,
+      6,
+      7,
+      10,
+      13,
+      14,
+      14,
+      17,
+      18,
+      18,
+      21,
+      21,
+      24,
+      25,
+      28,
+      29,
+      32,
+      35,
+      38,
+      41,
+      44,
+      45,
+      48,
+      51,
+      54,
+      57,
+      58,
+      61,
+      62,
+      65,
+      68,
+      71,
+      74,
+      77,
+      80,
+      80,
+      83,
+      86,
+      86,
+      89,
+      89,
+      92,
+      95,
+      96,
+      99,
+      102
+     ],
+     "pins": [
+      {
+       "i": 29,
+       "label": "DERBY 3–2",
+       "color": "#6cabdd"
+      },
+      {
+       "i": 44,
+       "label": "TITLE",
+       "color": "#e9b949",
+       "dy": -50
+      }
+     ],
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · matchdays 31–46",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Bolton at home",
+     "lag": -0.2,
+     "cut": true,
+     "transition": "whip",
+     "headline": "Matchday 45: [Bolton].",
+     "kicker": "Matchday 45 · Bolton at home · simulated",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#6cabdd",
+       "#ffffff",
+       "#6cabdd",
+       "#1c2c5b"
+      ],
+      "seed": 6
+     },
+     "lights": 1,
+     "focus": 0,
+     "camFrom": {
+      "pos": [
+       -9.5,
+       1.6,
+       43.5
+      ],
+      "tgt": [
+       0.4,
+       1.4,
+       49.5
+      ]
+     },
+     "camera": {
+      "pos": [
+       -8.6,
+       1.6,
+       44.2
+      ],
+      "tgt": [
+       0.4,
+       1.4,
+       49.7
+      ]
+     },
+     "move": 5.0,
+     "moveEase": "linear",
+     "hype": false,
+     "punch": [
+      {
+       "at": "Mavropanos scores",
+       "lag": -0.35,
+       "amount": 0.12,
+       "dur": 1.2
+      }
+     ],
+     "shake": [
+      {
+       "at": "Mavropanos scores",
+       "lag": 0.0,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "Mavropanos scores",
+       "lag": -0.3,
+       "dur": 0.5,
+       "amount": 0.35
+      }
+     ],
+     "flashes": 14,
+     "players": [
+      {
+       "name": "MAVROPANOS",
+       "num": 15,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "path": [
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.8,
+         45.9
+        ],
+        [
+         0.9,
+         48.8
+        ],
+        [
+         0.9,
+         48.8
+        ]
+       ],
+       "pathT": [
+        0,
+        2.15,
+        2.8,
+        12.0
+       ],
+       "at": "Mavropanos scores",
+       "lag": -3.4,
+       "hops": [
+        {
+         "at": "Mavropanos scores",
+         "lag": -0.45,
+         "dur": 0.5,
+         "height": 0.35
+        }
+       ],
+       "actions": [
+        {
+         "at": "Mavropanos scores",
+         "lag": -0.544,
+         "action": "kick",
+         "dur": 0.7,
+         "foot": "right"
+        },
+        {
+         "at": "Mavropanos scores",
+         "lag": 0.45,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#d9a988",
+       "hair": "#2a1d14",
+       "frontT": 3.85,
+       "label": "Mavropanos",
+       "labelDelay": 0.3,
+       "labelUntilAt": "Mavropanos scores",
+       "labelUntilLag": 0.9
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#f7d117",
+        "shorts": "#111111",
+        "socks": "#f7d117",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ],
+        [
+         -0.5,
+         49.6
+        ],
+        [
+         -0.5,
+         49.6
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.95,
+        12.0
+       ],
+       "at": "Mavropanos scores",
+       "lag": -3.4,
+       "hops": [
+        {
+         "at": "Mavropanos scores",
+         "lag": -0.55,
+         "dur": 0.5,
+         "height": 0.28
+        }
+       ],
+       "actions": [
+        {
+         "at": "Mavropanos scores",
+         "lag": -0.4,
+         "action": "fall",
+         "dir": 1
+        }
+       ]
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#ffffff",
+        "shorts": "#1c2c5b",
+        "socks": "#ffffff",
+        "text": "#1c2c5b"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "front": true,
+       "x": -2.7,
+       "z": 50.5,
+       "action": "idle"
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#ffffff",
+        "shorts": "#1c2c5b",
+        "socks": "#ffffff",
+        "text": "#1c2c5b"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "front": true,
+       "x": 3.2,
+       "z": 47.0,
+       "action": "idle"
+      }
+     ],
+     "card": [
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 1.5,
+       "points": [
+        [
+         -8.5,
+         3.0,
+         44.0
+        ],
+        [
+         -3.6,
+         6.0,
+         47.2
+        ],
+        [
+         0.4,
+         1.0,
+         49.5
+        ]
+       ],
+       "at": "Mavropanos scores",
+       "lag": -1.75,
+       "slowmo": false,
+       "flash": false
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.25,
+       "points": [
+        [
+         0.4,
+         1.0,
+         49.5
+        ],
+        [
+         0.3,
+         0.9,
+         51.0
+        ],
+        [
+         0.1,
+         0.8,
+         52.3
+        ]
+       ],
+       "at": "Mavropanos scores",
+       "lag": -0.25,
+       "slowmo": false
+      },
+      {
+       "type": "stamp",
+       "text": "4–1",
+       "at": "four–one",
+       "lag": -0.1,
+       "color": "#2ecc71",
+       "rot": -0.07,
+       "size": 100,
+       "y": 1540,
+       "sub": "Man City v Bolton"
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Championship · matchday 45",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    },
+    {
+     "at": "Champions",
+     "lag": -0.15,
+     "cut": true,
+     "headline": "[Champions].",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#6cabdd",
+       "#ffffff",
+       "#6cabdd",
+       "#1c2c5b"
+      ],
+      "seed": 6
+     },
+     "lights": 0.9,
+     "focus": 0,
+     "flashes": 24,
+     "players": [
+      {
+       "name": "HAALAND",
+       "num": 9,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "x": 0,
+       "z": 1.2,
+       "front": true,
+       "chest": true,
+       "trophy": true,
+       "pose": "arms_up",
+       "skin": "#f1d3bd",
+       "hair": "#d9b46a",
+       "foot": "left"
+      },
+      {
+       "name": "MAVROPANOS",
+       "num": 15,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "x": -1.3,
+       "z": 2.4,
+       "front": true,
+       "action": "celebrate",
+       "skin": "#d9a988",
+       "hair": "#2a1d14"
+      },
+      {
+       "name": "DOYLE",
+       "num": 5,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "x": 1.35,
+       "z": 2.6,
+       "front": true,
+       "action": "celebrate",
+       "actionDelay": 0.2,
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a"
+      }
+     ],
+     "camFrom": {
+      "pos": [
+       1.2,
+       1.5,
+       -3.4
+      ],
+      "tgt": [
+       0,
+       1.4,
+       8
+      ]
+     },
+     "camera": {
+      "pos": [
+       -1.0,
+       1.4,
+       -2.2
+      ],
+      "tgt": [
+       0,
+       1.5,
+       8
+      ]
+     },
+     "move": 3,
+     "moveEase": "linear",
+     "card": [
+      {
+       "type": "stamp",
+       "text": "CHAMPIONS",
+       "at": "Champions",
+       "lag": 0.0,
+       "color": "#e9b949",
+       "rot": -0.07,
+       "size": 84,
+       "y": 1540,
+       "sub": "with a game to spare"
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Championship · matchday 45",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ],
+     "confetti": true,
+     "confettiAt": "Champions",
+     "punch": [
+      {
+       "at": "Champions",
+       "lag": 0.0,
+       "amount": 0.12,
+       "dur": 1.2
+      }
+     ]
+    }
+   ],
+   "vo": "They never give it back. Matchday forty-five, Bolton at home: four–one, Mavropanos scores. Champions, with a game to spare."
+  },
+  {
+   "kicker": "Season 4 · the final numbers · simulated",
+   "headline": "[102] points.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "flashes": 16,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0.5,
+     1.5,
+     -2.9
+    ],
+    "tgt": [
+     0,
+     1.35,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.3,
+     1.5,
+     -2.0
+    ],
+    "tgt": [
+     0,
+     1.35,
+     8
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0,
+     "z": 0.6,
+     "front": true,
+     "chest": true,
+     "trophy": true,
+     "pose": "arms_up",
+     "tag": 31,
+     "tagLabel": "league goals",
+     "tagAt": "thirty-one",
+     "tagLag": -0.2,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "odometer",
+     "y": 1580,
+     "from": 48,
+     "to": 102,
+     "digits": 3,
+     "scale": 0.62,
+     "label": "points",
+     "target": 102,
+     "rollAt": "A hundred and two",
+     "rollLag": -0.6,
+     "dur": 1.1,
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · final table",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "A hundred and two points. Haaland: thirty-one league goals."
+  },
+  {
+   "kicker": "Promoted to the Premier League · simulated",
+   "headline": "Who else [went up]?",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#2ecc71",
+   "lights": 0.6,
+   "focus": 0.3,
+   "flashes": 14,
+   "players": [
+    {
+     "name": "MAVROPANOS",
+     "num": 15,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -1.2,
+     "z": 2.8,
+     "front": true,
+     "action": "celebrate",
+     "skin": "#d9a988",
+     "hair": "#2a1d14"
+    },
+    {
+     "name": "DOYLE",
+     "num": 5,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 1.3,
+     "z": 3.6,
+     "front": true,
+     "action": "celebrate",
+     "actionDelay": 0.2,
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a"
+    },
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0.1,
+     "z": 5.5,
+     "front": true,
+     "action": "celebrate",
+     "actionDelay": 0.1,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "camFrom": {
+    "pos": [
+     1.8,
+     1.7,
+     -6.4
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -1.6,
+     1.9,
+     -4.2
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "hype": false,
+   "card": [
+    {
+     "type": "fates",
+     "y": 1100,
+     "title": "Promoted to the Premier League",
+     "delay": -0.05,
+     "clear": false,
+     "items": [
+      {
+       "name": "Man City",
+       "sub": "1st · 102 pts",
+       "badge": {
+        "colors": [
+         "#6cabdd",
+         "#1c2c5b",
+         "#ffffff"
+        ],
+        "text": "MCI"
+       },
+       "fate": "win",
+       "label": "CHAMPIONS"
+      },
+      {
+       "name": "Man United",
+       "sub": "2nd · 97 pts",
+       "badge": {
+        "colors": [
+         "#da291c",
+         "#111111",
+         "#f7d117"
+        ],
+        "text": "MU",
+        "style": "band"
+       },
+       "fate": "up",
+       "label": "PROMOTED",
+       "at": "United, second",
+       "lag": -0.2
+      },
+      {
+       "name": "West Ham",
+       "sub": "play-offs",
+       "badge": {
+        "colors": [
+         "#7a263a",
+         "#1bb1e7",
+         "#ffffff"
+        ],
+        "text": "WHU"
+       },
+       "fate": "up",
+       "label": "PROMOTED",
+       "at": "And West Ham",
+       "lag": -0.1
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · final table",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "on penalties",
+     "lag": -0.35,
+     "cut": true,
+     "transition": "whip",
+     "headline": "Play-off final: [penalties].",
+     "kicker": "Play-off final · West Ham v Southampton · simulated",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#7a263a",
+       "#1bb1e7",
+       "#d71920",
+       "#ffffff"
+      ],
+      "seed": 29
+     },
+     "lights": 0.95,
+     "focus": 0,
+     "camFrom": {
+      "pos": [
+       -4.2,
+       3.7,
+       31.4
+      ],
+      "tgt": [
+       0.0,
+       0.8,
+       48.5
+      ]
+     },
+     "camera": {
+      "pos": [
+       -3.8,
+       3.5,
+       32.6
+      ],
+      "tgt": [
+       0.0,
+       0.8,
+       48.5
+      ]
+     },
+     "move": 7.0,
+     "moveEase": "linear",
+     "hype": false,
+     "punch": [
+      {
+       "at": "final",
+       "lag": -0.54,
+       "amount": 0.22,
+       "dur": 1.4,
+       "x": 495,
+       "y": 1090
+      }
+     ],
+     "shake": [
+      {
+       "at": "final",
+       "lag": 0.0,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "final",
+       "lag": -0.55,
+       "dur": 0.6,
+       "amount": 0.35
+      }
+     ],
+     "flashes": 12,
+     "players": [
+      {
+       "name": "",
+       "num": 10,
+       "kit": {
+        "shirt": "#7a263a",
+        "shorts": "#ffffff",
+        "socks": "#7a263a",
+        "text": "#1bb1e7"
+       },
+       "foot": "right",
+       "path": [
+        [
+         -1.0,
+         39.2
+        ],
+        [
+         -1.0,
+         39.2
+        ],
+        [
+         -0.34,
+         40.9
+        ],
+        [
+         -0.34,
+         40.9
+        ]
+       ],
+       "pathT": [
+        0,
+        1.914,
+        2.764,
+        12.0
+       ],
+       "at": "final",
+       "lag": -3.6,
+       "actions": [
+        {
+         "at": "final",
+         "lag": -0.836,
+         "action": "kick",
+         "dur": 0.8,
+         "foot": "right"
+        },
+        {
+         "at": "final",
+         "lag": 0.25,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "frontT": 3.8,
+       "label": "West Ham",
+       "labelDelay": 0.25,
+       "labelUntilAt": "final",
+       "labelUntilLag": 0.9
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#2b2b2b",
+        "shorts": "#2b2b2b",
+        "socks": "#2b2b2b",
+        "text": "#ffffff"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         0.0,
+         52.0
+        ],
+        [
+         -0.5,
+         52.0
+        ],
+        [
+         0.6,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ]
+       ],
+       "pathT": [
+        0,
+        0.9,
+        1.9,
+        2.8,
+        12.0
+       ],
+       "at": "final",
+       "lag": -3.6,
+       "actions": [
+        {
+         "at": "final",
+         "lag": -0.4,
+         "action": "dive",
+         "dir": 1
+        },
+        {
+         "at": "final",
+         "lag": 1.7,
+         "action": "getup",
+         "dir": 1
+        }
+       ]
+      }
+     ],
+     "card": [
+      {
+       "type": "ball",
+       "point": [
+        0.0,
+        0.11,
+        41.5
+       ],
+       "at": "final",
+       "lag": -3.2,
+       "untilAt": "final",
+       "untilLag": -0.5
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.5,
+       "points": [
+        [
+         0.0,
+         0.11,
+         41.5
+        ],
+        [
+         -1.45,
+         0.518,
+         46.5
+        ],
+        [
+         -2.9,
+         0.42,
+         52.3
+        ]
+       ],
+       "at": "final",
+       "lag": -0.5,
+       "slowmo": false
+      },
+      {
+       "type": "stamp",
+       "text": "WON ON PENS",
+       "at": "final",
+       "lag": 0.35,
+       "color": "#2ecc71",
+       "rot": -0.07,
+       "size": 74,
+       "y": 1550,
+       "sub": "2–2 v Southampton"
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Play-off final",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "Who else went up? United, second on ninety-seven. And West Ham, on penalties in the play-off final."
+  },
+  {
+   "kicker": "Relegated to League One · simulated",
+   "headline": "Down go [three].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.45,
+   "focus": 0.4,
+   "players": [],
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     7,
+     -24
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     5,
+     -14
+    ],
+    "tgt": [
+     0,
+     4,
+     40
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "trapdoor",
+     "y": 1180,
+     "scale": 1.15,
+     "delay": -0.3,
+     "clear": false,
+     "items": [
+      {
+       "name": "Bolton",
+       "badge": {
+        "colors": [
+         "#ffffff",
+         "#1c2c5b",
+         "#d6283b"
+        ],
+        "text": "BWFC"
+       },
+       "at": "Bolton",
+       "lag": -0.1
+      },
+      {
+       "name": "Charlton",
+       "badge": {
+        "colors": [
+         "#d6283b",
+         "#ffffff",
+         "#111111"
+        ],
+        "text": "CAFC"
+       },
+       "at": "Charlton",
+       "lag": -0.1
+      },
+      {
+       "name": "Lincoln",
+       "badge": {
+        "colors": [
+         "#d6283b",
+         "#ffffff",
+         "#111111"
+        ],
+        "text": "LIN",
+        "style": "stripes"
+       },
+       "at": "Lincoln",
+       "lag": -0.1
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Championship · final table",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Down go Bolton, Charlton and Lincoln."
+  },
+  {
+   "kicker": "Man City in League Two · four seasons",
+   "headline": "Four seasons. [Three titles].",
+   "cut": true,
+   "transition": "whip",
+   "whipDir": -1,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.4,
+   "flashes": 12,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -1.5,
+     1.6,
+     -6.0
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     1.4,
+     1.8,
+     -4.4
+    ],
+    "tgt": [
+     0,
+     1.2,
+     8
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "MAVROPANOS",
+     "num": 15,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -1.2,
+     "z": 2.8,
+     "front": true,
+     "action": "celebrate",
+     "skin": "#d9a988",
+     "hair": "#2a1d14"
+    },
+    {
+     "name": "DOYLE",
+     "num": 5,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 1.3,
+     "z": 3.6,
+     "front": true,
+     "action": "celebrate",
+     "actionDelay": 0.2,
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a"
+    }
+   ],
+   "card": [
+    {
+     "type": "career",
+     "y": 1090,
+     "delay": 0.0,
+     "rowH": 168,
+     "title": "Man City · season by season · simulated",
+     "clear": false,
+     "items": [
+      {
+       "name": "League Two",
+       "sub": "season 1",
+       "color": "#5c6370",
+       "result": "CHAMPIONS",
+       "good": true,
+       "at": "League Two",
+       "lag": -0.5
+      },
+      {
+       "name": "League One",
+       "sub": "season 2",
+       "color": "#5c6370",
+       "result": "LOST PLAY-OFF FINAL",
+       "at": "Three titles",
+       "lag": -0.6
+      },
+      {
+       "name": "League One",
+       "sub": "season 3",
+       "color": "#5c6370",
+       "result": "CHAMPIONS",
+       "good": true,
+       "at": "Three titles",
+       "lag": -0.1
+      },
+      {
+       "name": "Championship",
+       "sub": "season 4",
+       "color": "#5c6370",
+       "result": "CHAMPIONS",
+       "good": true,
+       "at": "titles later",
+       "lag": 0.1
+      },
+      {
+       "name": "Premier League",
+       "sub": "season 5",
+       "color": "#6cabdd",
+       "result": "BACK",
+       "good": true,
+       "at": "Premier League",
+       "lag": -0.5
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "four seasons · simulated",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Four seasons ago, City were in League Two. Three titles later, they're back in the Premier League."
+  },
+  {
+   "kicker": "Next season · the Premier League",
+   "headline": "Who finishes [higher]?",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "flashes": 10,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -2.0
+    ],
+    "tgt": [
+     0,
+     1.3,
+     4
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0,
+     "z": 0,
+     "front": true,
+     "chest": true,
+     "label": "Man City",
+     "labelDelay": 0.2,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "split": {
+    "scene": {
+     "type": "stadium",
+     "crowd": [
+      "#d6283b",
+      "#ffffff",
+      "#111111",
+      "#d6283b"
+     ],
+     "seed": 41
+    },
+    "lights": 0.7,
+    "camFrom": {
+     "pos": [
+      0,
+      1.45,
+      -2.6
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "camera": {
+     "pos": [
+      0,
+      1.45,
+      -2.0
+     ],
+     "tgt": [
+      0,
+      1.3,
+      4
+     ]
+    },
+    "players": [
+     {
+      "name": "",
+      "num": 7,
+      "kit": {
+       "shirt": "#d6283b",
+       "shorts": "#ffffff",
+       "socks": "#111111",
+       "text": "#ffffff"
+      },
+      "x": 0,
+      "z": 0,
+      "front": true,
+      "chest": true,
+      "label": "Man United",
+      "labelDelay": 0.35,
+      "skin": "#8a5a3c",
+      "hair": "#141010"
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "poll",
+     "y": 1560,
+     "at": "Who finishes higher",
+     "lag": -0.4,
+     "question": "Who finishes higher?",
+     "clear": false,
+     "options": [
+      {
+       "label": "Man City",
+       "color": "#6cabdd",
+       "fill": 0.5
+      },
+      {
+       "label": "Man United",
+       "color": "#d6283b",
+       "fill": 0.5
+      }
+     ]
+    }
+   ],
+   "vo": "Next season, City and United are both in the Premier League. Who finishes higher?"
+  }
+ ]
+}

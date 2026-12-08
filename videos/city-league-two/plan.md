@@ -189,3 +189,18 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
   model's attack weights, 67% carry an assist), with Doyle and Mavropanos in the CB slots from matchday 24; then the Etihad derby's minutes (one uniform 1-90 per goal, sorted), the side order (shuffled) and United's scorers (one draw per United goal, weighted by
   their real Premier League goals this season, refreshed from ESPN on the run date by `data/fetch_p8.py` -> `p8_real.json`). Ratings for the new XI by `squad6.py`'s rule (60 + 80 x goals per game added v an average Championship player in the slot).
 - If the video needs any other detail that is not in the sim (for example a minute in another game), it gets **seed 2039**, written here before it is drawn. Everything simulated is said on screen as simulated.
+
+## Part 8: what was run (8 Dec 2026)
+- `data/sim_c8.py` (seed 2034 stream; matchdays 1-23 reproduce `ep7.json` exactly) -> `ep8.json`. City's model from matchday 24 with both centre-backs: 2.285 for, 1.050 against per game v an average Championship side (2.244 / 1.161 before).
+  MD24 Cardiff 6-1 (A), MD25 Norwich 2-0, MD26 Portsmouth 5-0, MD27 Southampton 2-2 (A), MD28 Birmingham 3-1 (A), MD29 QPR 2-2, **MD30 Man City 3-2 Man United (Etihad): City go top**, MD31 Swansea 5-1 (A), MD32 Palace 2-0 (A, no Haaland),
+  MD33 Watford 3-2, MD34 Lincoln 6-1, MD35 MK Dons 2-1 (A), MD36 West Ham 1-4 L (A, no Foden), MD37 Stockport 4-0, MD38 Sunderland 3-2, MD39 West Brom 1-2 L (A), MD40 Millwall 1-0 (A), MD41 Bristol City 1-2 L, MD42 Wrexham 3-0,
+  MD43 Sheffield United 2-1 (A), MD44 Blackburn 0-0 (A), **MD45 Bolton 4-1: champions with a game to spare** (99 v United's 94), MD46 Charlton 3-0.
+  **Final table: Man City 1st, 102 points (W31 D9 L6, 102-42); Man United 2nd 97 (121 scored); Sunderland 3rd 87, Southampton 4th 83, Portsmouth 5th 76, West Ham 6th 75.** City 1st from matchday 30 to 46. Haaland 31 league goals, 19 clean sheets.
+  **Play-offs (same stream): West Ham beat Sunderland 6-1 on aggregate (3-1, 3-0), Southampton beat Portsmouth 2-1 on aggregate; final West Ham 2-2 Southampton, West Ham on penalties (the coin flip).**
+  **Promoted: Man City, Man United, West Ham. Relegated: Bolton, Charlton, Lincoln.**
+- `data/odds_c8.py` (seed 9): from the MD23 table with both centre-backs **City 95.0% promoted, 15.49% champions (United 84.2%)** (Part 7's 90.2% / 10.2% without them reproduced); after matchday 30 **City 98.4% promoted, title City 31.9%, United 67.9%**.
+- `data/squad8.py` (seed 2038; real United scorers refreshed by `fetch_p8.py` -> `p8_real.json`, 8 Dec 2026): **Doyle scored twice on his debut (MD24 at Cardiff)**; the Etihad derby **Haaland 1', Haaland 3', Dorgu 42', Foden 75', Fernandes 79'**;
+  Mavropanos scored in the title-clinching 4-1 v Bolton. Since joining (23 games): Doyle 2 G 4 A, Mavropanos 2 G 1 A, 8 clean sheets. Ratings: Mavropanos 61, Doyle 61 (Watts 55, Scarr 54). Season: Haaland 31 G 8 A, Bowen 16 G 15 A, Moylan 11, Foden 11.
+  Real numbers (ESPN, 8 Dec 2026): Mavropanos 17 starts, 7 league goals; Doyle 18 starts, 2 goals; United's Premier League scorers Fernandes 5, Mbeumo 4, Cunha 3, Shaw, Dorgu, Tielemans, Zirkzee, Šeško 1 each.
+- Built `videos/city-part-8` (15 lines, about 80 s; hook = "Man United were 84% favourites. Man City won the league": two clashing numbers, a different framing from Part 7's tied poll). The season-ending rule is met: the `fates` tiles for who went up
+  (City, United, West Ham) and the `trapdoor` for who went down. **City are in the Premier League for season 5. Before Part 9: ask the user the length and whether the series goes on.**

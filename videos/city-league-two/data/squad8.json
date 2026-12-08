@@ -1,0 +1,923 @@
+{
+ "seed": 2038,
+ "season": {
+  "McCracken": {
+   "apps": 46,
+   "goals": 0,
+   "assists": 0,
+   "cs": 19,
+   "conceded": 42
+  },
+  "Lewis": {
+   "apps": 46,
+   "goals": 3,
+   "assists": 6,
+   "cs": 19,
+   "conceded": 0
+  },
+  "Watts": {
+   "apps": 23,
+   "goals": 0,
+   "assists": 1,
+   "cs": 11,
+   "conceded": 0
+  },
+  "Scarr": {
+   "apps": 23,
+   "goals": 0,
+   "assists": 0,
+   "cs": 11,
+   "conceded": 0
+  },
+  "O'Reilly": {
+   "apps": 46,
+   "goals": 10,
+   "assists": 7,
+   "cs": 19,
+   "conceded": 0
+  },
+  "Iroegbunam": {
+   "apps": 46,
+   "goals": 8,
+   "assists": 2,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Ward-Prowse": {
+   "apps": 46,
+   "goals": 5,
+   "assists": 2,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Bowen": {
+   "apps": 46,
+   "goals": 16,
+   "assists": 15,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Foden": {
+   "apps": 37,
+   "goals": 11,
+   "assists": 9,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Moylan": {
+   "apps": 46,
+   "goals": 11,
+   "assists": 7,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Haaland": {
+   "apps": 40,
+   "goals": 31,
+   "assists": 8,
+   "cs": 0,
+   "conceded": 0
+  },
+  "stand-in": {
+   "apps": 15,
+   "goals": 3,
+   "assists": 5,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Doyle": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 4,
+   "cs": 8,
+   "conceded": 0
+  },
+  "Mavropanos": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 1,
+   "cs": 8,
+   "conceded": 0
+  }
+ },
+ "since_md24": {
+  "McCracken": {
+   "apps": 23,
+   "goals": 0,
+   "assists": 0,
+   "cs": 8,
+   "conceded": 25
+  },
+  "Lewis": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 6,
+   "cs": 8,
+   "conceded": 0
+  },
+  "Doyle": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 4,
+   "cs": 8,
+   "conceded": 0
+  },
+  "Mavropanos": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 1,
+   "cs": 8,
+   "conceded": 0
+  },
+  "O'Reilly": {
+   "apps": 23,
+   "goals": 5,
+   "assists": 5,
+   "cs": 8,
+   "conceded": 0
+  },
+  "Iroegbunam": {
+   "apps": 23,
+   "goals": 7,
+   "assists": 0,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Ward-Prowse": {
+   "apps": 23,
+   "goals": 2,
+   "assists": 2,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Bowen": {
+   "apps": 23,
+   "goals": 10,
+   "assists": 8,
+   "cs": 0,
+   "conceded": 0
+  },
+  "stand-in": {
+   "apps": 5,
+   "goals": 2,
+   "assists": 3,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Moylan": {
+   "apps": 23,
+   "goals": 8,
+   "assists": 5,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Haaland": {
+   "apps": 22,
+   "goals": 17,
+   "assists": 4,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Foden": {
+   "apps": 19,
+   "goals": 7,
+   "assists": 4,
+   "cs": 0,
+   "conceded": 0
+  }
+ },
+ "goals": [
+  {
+   "md": 1,
+   "opp": "Cardiff City",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 2,
+   "opp": "Norwich City",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 2,
+   "opp": "Norwich City",
+   "scorer": "Moylan",
+   "assist": "Bowen"
+  },
+  {
+   "md": 3,
+   "opp": "Portsmouth",
+   "scorer": "Ward-Prowse",
+   "assist": null
+  },
+  {
+   "md": 4,
+   "opp": "Southampton",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 5,
+   "opp": "Birmingham City",
+   "scorer": "Haaland",
+   "assist": "Foden"
+  },
+  {
+   "md": 5,
+   "opp": "Birmingham City",
+   "scorer": "Bowen",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 6,
+   "opp": "Queens Park Rangers",
+   "scorer": "Ward-Prowse",
+   "assist": "stand-in"
+  },
+  {
+   "md": 8,
+   "opp": "Swansea City",
+   "scorer": "Haaland",
+   "assist": "Moylan"
+  },
+  {
+   "md": 8,
+   "opp": "Swansea City",
+   "scorer": "Lewis",
+   "assist": "Haaland"
+  },
+  {
+   "md": 8,
+   "opp": "Swansea City",
+   "scorer": "Foden",
+   "assist": "Haaland"
+  },
+  {
+   "md": 9,
+   "opp": "Crystal Palace",
+   "scorer": "Iroegbunam",
+   "assist": "Bowen"
+  },
+  {
+   "md": 10,
+   "opp": "Watford",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 11,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 11,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 11,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": "Iroegbunam"
+  },
+  {
+   "md": 11,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 11,
+   "opp": "Lincoln City",
+   "scorer": "Ward-Prowse",
+   "assist": null
+  },
+  {
+   "md": 12,
+   "opp": "MK Dons",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 13,
+   "opp": "West Ham United",
+   "scorer": "Bowen",
+   "assist": "Foden"
+  },
+  {
+   "md": 13,
+   "opp": "West Ham United",
+   "scorer": "Moylan",
+   "assist": "Haaland"
+  },
+  {
+   "md": 15,
+   "opp": "Sunderland",
+   "scorer": "stand-in",
+   "assist": "Foden"
+  },
+  {
+   "md": 15,
+   "opp": "Sunderland",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 17,
+   "opp": "Millwall",
+   "scorer": "Moylan",
+   "assist": "Watts"
+  },
+  {
+   "md": 18,
+   "opp": "Bristol City",
+   "scorer": "Haaland",
+   "assist": "Iroegbunam"
+  },
+  {
+   "md": 18,
+   "opp": "Bristol City",
+   "scorer": "O'Reilly",
+   "assist": null
+  },
+  {
+   "md": 18,
+   "opp": "Bristol City",
+   "scorer": "Bowen",
+   "assist": "Foden"
+  },
+  {
+   "md": 19,
+   "opp": "Wrexham",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 19,
+   "opp": "Wrexham",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 19,
+   "opp": "Wrexham",
+   "scorer": "O'Reilly",
+   "assist": null
+  },
+  {
+   "md": 20,
+   "opp": "Sheffield United",
+   "scorer": "Haaland",
+   "assist": "Foden"
+  },
+  {
+   "md": 20,
+   "opp": "Sheffield United",
+   "scorer": "O'Reilly",
+   "assist": "Haaland"
+  },
+  {
+   "md": 21,
+   "opp": "Blackburn Rovers",
+   "scorer": "O'Reilly",
+   "assist": "Moylan"
+  },
+  {
+   "md": 21,
+   "opp": "Blackburn Rovers",
+   "scorer": "O'Reilly",
+   "assist": "Bowen"
+  },
+  {
+   "md": 22,
+   "opp": "Bolton Wanderers",
+   "scorer": "Foden",
+   "assist": "Bowen"
+  },
+  {
+   "md": 23,
+   "opp": "Charlton Athletic",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 23,
+   "opp": "Charlton Athletic",
+   "scorer": "Haaland",
+   "assist": "stand-in"
+  },
+  {
+   "md": 23,
+   "opp": "Charlton Athletic",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "Doyle",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "Moylan",
+   "assist": "Lewis"
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "O'Reilly",
+   "assist": "Bowen"
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "Doyle",
+   "assist": "Lewis"
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 24,
+   "opp": "Cardiff City",
+   "scorer": "Bowen",
+   "assist": "stand-in"
+  },
+  {
+   "md": 25,
+   "opp": "Norwich City",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 25,
+   "opp": "Norwich City",
+   "scorer": "Ward-Prowse",
+   "assist": "Foden"
+  },
+  {
+   "md": 26,
+   "opp": "Portsmouth",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 26,
+   "opp": "Portsmouth",
+   "scorer": "Haaland",
+   "assist": "Moylan"
+  },
+  {
+   "md": 26,
+   "opp": "Portsmouth",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 26,
+   "opp": "Portsmouth",
+   "scorer": "Iroegbunam",
+   "assist": "Haaland"
+  },
+  {
+   "md": 26,
+   "opp": "Portsmouth",
+   "scorer": "Bowen",
+   "assist": "Lewis"
+  },
+  {
+   "md": 27,
+   "opp": "Southampton",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 27,
+   "opp": "Southampton",
+   "scorer": "Bowen",
+   "assist": "Ward-Prowse"
+  },
+  {
+   "md": 28,
+   "opp": "Birmingham City",
+   "scorer": "Bowen",
+   "assist": "Moylan"
+  },
+  {
+   "md": 28,
+   "opp": "Birmingham City",
+   "scorer": "Moylan",
+   "assist": "Foden"
+  },
+  {
+   "md": 28,
+   "opp": "Birmingham City",
+   "scorer": "Iroegbunam",
+   "assist": "Foden"
+  },
+  {
+   "md": 29,
+   "opp": "Queens Park Rangers",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 29,
+   "opp": "Queens Park Rangers",
+   "scorer": "Moylan",
+   "assist": "Haaland"
+  },
+  {
+   "md": 30,
+   "opp": "Manchester United",
+   "scorer": "Haaland",
+   "assist": "Ward-Prowse"
+  },
+  {
+   "md": 30,
+   "opp": "Manchester United",
+   "scorer": "Haaland",
+   "assist": "Lewis"
+  },
+  {
+   "md": 30,
+   "opp": "Manchester United",
+   "scorer": "Foden",
+   "assist": "Bowen"
+  },
+  {
+   "md": 31,
+   "opp": "Swansea City",
+   "scorer": "O'Reilly",
+   "assist": "Doyle"
+  },
+  {
+   "md": 31,
+   "opp": "Swansea City",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 31,
+   "opp": "Swansea City",
+   "scorer": "stand-in",
+   "assist": null
+  },
+  {
+   "md": 31,
+   "opp": "Swansea City",
+   "scorer": "stand-in",
+   "assist": null
+  },
+  {
+   "md": 31,
+   "opp": "Swansea City",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 32,
+   "opp": "Crystal Palace",
+   "scorer": "Ward-Prowse",
+   "assist": "stand-in"
+  },
+  {
+   "md": 32,
+   "opp": "Crystal Palace",
+   "scorer": "Moylan",
+   "assist": "stand-in"
+  },
+  {
+   "md": 33,
+   "opp": "Watford",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 33,
+   "opp": "Watford",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 33,
+   "opp": "Watford",
+   "scorer": "Lewis",
+   "assist": "Moylan"
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "Mavropanos",
+   "assist": "Lewis"
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "O'Reilly",
+   "assist": "Mavropanos"
+  },
+  {
+   "md": 34,
+   "opp": "Lincoln City",
+   "scorer": "Iroegbunam",
+   "assist": null
+  },
+  {
+   "md": 35,
+   "opp": "MK Dons",
+   "scorer": "Haaland",
+   "assist": "Foden"
+  },
+  {
+   "md": 35,
+   "opp": "MK Dons",
+   "scorer": "Lewis",
+   "assist": null
+  },
+  {
+   "md": 36,
+   "opp": "West Ham United",
+   "scorer": "Iroegbunam",
+   "assist": "Lewis"
+  },
+  {
+   "md": 37,
+   "opp": "Stockport County",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 37,
+   "opp": "Stockport County",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 37,
+   "opp": "Stockport County",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 37,
+   "opp": "Stockport County",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 38,
+   "opp": "Sunderland",
+   "scorer": "Haaland",
+   "assist": "Doyle"
+  },
+  {
+   "md": 38,
+   "opp": "Sunderland",
+   "scorer": "Moylan",
+   "assist": "Haaland"
+  },
+  {
+   "md": 38,
+   "opp": "Sunderland",
+   "scorer": "Moylan",
+   "assist": "Haaland"
+  },
+  {
+   "md": 39,
+   "opp": "West Bromwich Albion",
+   "scorer": "O'Reilly",
+   "assist": null
+  },
+  {
+   "md": 40,
+   "opp": "Millwall",
+   "scorer": "Iroegbunam",
+   "assist": "Moylan"
+  },
+  {
+   "md": 41,
+   "opp": "Bristol City",
+   "scorer": "Iroegbunam",
+   "assist": null
+  },
+  {
+   "md": 42,
+   "opp": "Wrexham",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 42,
+   "opp": "Wrexham",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 42,
+   "opp": "Wrexham",
+   "scorer": "O'Reilly",
+   "assist": "Moylan"
+  },
+  {
+   "md": 43,
+   "opp": "Sheffield United",
+   "scorer": "Bowen",
+   "assist": null
+  },
+  {
+   "md": 43,
+   "opp": "Sheffield United",
+   "scorer": "Moylan",
+   "assist": "Doyle"
+  },
+  {
+   "md": 45,
+   "opp": "Bolton Wanderers",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 45,
+   "opp": "Bolton Wanderers",
+   "scorer": "Foden",
+   "assist": "Bowen"
+  },
+  {
+   "md": 45,
+   "opp": "Bolton Wanderers",
+   "scorer": "Mavropanos",
+   "assist": null
+  },
+  {
+   "md": 45,
+   "opp": "Bolton Wanderers",
+   "scorer": "Iroegbunam",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 46,
+   "opp": "Charlton Athletic",
+   "scorer": "Moylan",
+   "assist": "Doyle"
+  },
+  {
+   "md": 46,
+   "opp": "Charlton Athletic",
+   "scorer": "Foden",
+   "assist": null
+  },
+  {
+   "md": 46,
+   "opp": "Charlton Athletic",
+   "scorer": "Foden",
+   "assist": "Bowen"
+  }
+ ],
+ "derby": {
+  "md": 30,
+  "home": "Manchester City",
+  "away": "Manchester United",
+  "score": [
+   3,
+   2
+  ],
+  "goals": [
+   {
+    "min": 1,
+    "side": "City",
+    "scorer": "Haaland",
+    "assist": "Ward-Prowse",
+    "score": "1-0"
+   },
+   {
+    "min": 3,
+    "side": "City",
+    "scorer": "Haaland",
+    "assist": "Lewis",
+    "score": "2-0"
+   },
+   {
+    "min": 42,
+    "side": "United",
+    "scorer": "Patrick Dorgu",
+    "assist": null,
+    "score": "2-1"
+   },
+   {
+    "min": 75,
+    "side": "City",
+    "scorer": "Foden",
+    "assist": "Bowen",
+    "score": "3-1"
+   },
+   {
+    "min": 79,
+    "side": "United",
+    "scorer": "Bruno Fernandes",
+    "assist": null,
+    "score": "3-2"
+   }
+  ]
+ },
+ "ratings": {
+  "McCracken": {
+   "impact": 0.0289,
+   "ovr": 62,
+   "pos": "GK"
+  },
+  "Lewis": {
+   "impact": 0.1883,
+   "ovr": 75,
+   "pos": "RB"
+  },
+  "Doyle": {
+   "impact": 0.0065,
+   "ovr": 61,
+   "pos": "CB"
+  },
+  "Mavropanos": {
+   "impact": 0.0155,
+   "ovr": 61,
+   "pos": "CB"
+  },
+  "O'Reilly": {
+   "impact": 0.1883,
+   "ovr": 75,
+   "pos": "LB"
+  },
+  "Iroegbunam": {
+   "impact": 0.1276,
+   "ovr": 70,
+   "pos": "DM"
+  },
+  "Ward-Prowse": {
+   "impact": 0.0658,
+   "ovr": 65,
+   "pos": "DM"
+  },
+  "Bowen": {
+   "impact": 0.1492,
+   "ovr": 72,
+   "pos": "RW"
+  },
+  "Foden": {
+   "impact": 0.2438,
+   "ovr": 80,
+   "pos": "AM"
+  },
+  "Moylan": {
+   "impact": 0.0611,
+   "ovr": 65,
+   "pos": "LW"
+  },
+  "Haaland": {
+   "impact": 0.339,
+   "ovr": 87,
+   "pos": "ST"
+  }
+ },
+ "upgrade_to_premier_league_average": {
+  "McCracken": 0.064,
+  "Lewis": -0.0656,
+  "Doyle": 0.0972,
+  "Mavropanos": 0.0864,
+  "O'Reilly": -0.0656,
+  "Iroegbunam": 0.0,
+  "Ward-Prowse": 0.0618,
+  "Bowen": 0.0325,
+  "Foden": -0.0724,
+  "Moylan": 0.1273,
+  "Haaland": -0.0995
+ },
+ "team": {
+  "gf": 2.2848724279220773,
+  "ga": 1.0498004397481133
+ }
+}

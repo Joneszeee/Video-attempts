@@ -31,7 +31,9 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 [warm] Four seasons ago, City were in League Two. [triumphant] Three titles later, they're back in the Premier League.
 
-[playful] Next season, City and United are both in the Premier League. [curious] Who finishes higher?
+[excited] Next stop: the Premier League. [matter-of-fact] The model says City need a left winger. [curious] So who should they sign next? Barnes, Rogers or Barcola? [playful] Vote in the poll.
+
+[warm] Follow for more.
 ```
 
 Delivery notes (built into the tags and punctuation above):
@@ -41,4 +43,6 @@ Delivery notes (built into the tags and punctuation above):
 - Line 8 is a seesaw: each United goal tighter, each City reply a breath out; land "City hold on." with relief.
 - Line 9 is the re-hook: proud on "City go top", then disbelief on "the model still backs United".
 - Line 10: build from "Matchday forty-five" to the release on "Champions".
-- Line 13 is short and flat. Line 14 is warm and building. The last line: a real question, a little playful.
+- Line 13 is short and flat. Line 14 is warm and building.
+- Line 15: a real question; give each name its own beat ("Barnes… Rogers… or Barcola?"), then a quick, playful "Vote in the poll."
+- Line 16 plays over the end screen: short and friendly, "Follow for more."

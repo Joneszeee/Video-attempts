@@ -26,4 +26,5 @@ Down go Bolton, Charlton and Lincoln.
 <break time="0.8s" />
 Four seasons ago, City were in League Two. Three titles later, they're back in the Premier League.
 <break time="0.8s" />
-Next season, City and United are both in the Premier League. Who finishes higher?
+Next stop: the Premier League. The model says City need a left winger. So who should they sign next? Barnes, Rogers or Barcola? Vote in the poll. <break time="0.8s" />
+Follow for more.

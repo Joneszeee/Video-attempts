@@ -3387,7 +3387,7 @@
   },
   {
    "kicker": "Next season · the Premier League",
-   "headline": "Who finishes [higher]?",
+   "headline": "Next: the [Premier League].",
    "cut": true,
    "transition": "whip",
    "scene": {
@@ -3401,136 +3401,316 @@
     "seed": 6
    },
    "accent": "#e9b949",
-   "lights": 0.8,
-   "flashes": 10,
+   "lights": 0.6,
+   "focus": 0.35,
    "hype": false,
    "camFrom": {
     "pos": [
-     0,
-     1.45,
-     -2.6
+     26,
+     24,
+     -38
     ],
     "tgt": [
      0,
-     1.3,
-     4
+     0,
+     5
     ]
    },
    "camera": {
     "pos": [
-     0,
-     1.45,
-     -2.0
+     -20,
+     18,
+     -30
     ],
     "tgt": [
      0,
-     1.3,
-     4
+     0,
+     5
     ]
    },
-   "move": 6,
+   "move": 5,
    "moveEase": "linear",
-   "players": [
-    {
-     "name": "HAALAND",
-     "num": 9,
-     "kit": {
-      "shirt": "#6cabdd",
-      "shorts": "#ffffff",
-      "socks": "#6cabdd",
-      "text": "#1c2c5b"
-     },
-     "x": 0,
-     "z": 0,
-     "front": true,
-     "chest": true,
-     "label": "Man City",
-     "labelDelay": 0.2,
-     "skin": "#f1d3bd",
-     "hair": "#d9b46a",
-     "foot": "left"
-    }
-   ],
-   "split": {
-    "scene": {
-     "type": "stadium",
-     "crowd": [
-      "#d6283b",
-      "#ffffff",
-      "#111111",
-      "#d6283b"
-     ],
-     "seed": 41
-    },
-    "lights": 0.7,
-    "camFrom": {
-     "pos": [
-      0,
-      1.45,
-      -2.6
-     ],
-     "tgt": [
-      0,
-      1.3,
-      4
-     ]
-    },
-    "camera": {
-     "pos": [
-      0,
-      1.45,
-      -2.0
-     ],
-     "tgt": [
-      0,
-      1.3,
-      4
-     ]
-    },
-    "players": [
-     {
-      "name": "",
-      "num": 7,
-      "kit": {
-       "shirt": "#d6283b",
-       "shorts": "#ffffff",
-       "socks": "#111111",
-       "text": "#ffffff"
-      },
-      "x": 0,
-      "z": 0,
-      "front": true,
-      "chest": true,
-      "label": "Man United",
-      "labelDelay": 0.35,
-      "skin": "#8a5a3c",
-      "hair": "#141010"
-     }
-    ]
-   },
+   "players": [],
    "card": [
     {
-     "type": "poll",
-     "y": 1560,
-     "at": "Who finishes higher",
-     "lag": -0.4,
-     "question": "Who finishes higher?",
+     "type": "lineup",
+     "y": 1080,
+     "delay": 0.0,
+     "w": 700,
+     "title": "Man City · the XI",
      "clear": false,
-     "options": [
+     "instant": true,
+     "items": [
       {
-       "label": "Man City",
+       "name": "McCracken",
+       "x": 0.5,
+       "y": 0.9,
        "color": "#6cabdd",
-       "fill": 0.5
+       "ink": "#1c2c5b"
       },
       {
-       "label": "Man United",
-       "color": "#d6283b",
-       "fill": 0.5
+       "name": "Lewis",
+       "x": 0.86,
+       "y": 0.66,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Doyle",
+       "x": 0.36,
+       "y": 0.72,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Mavropanos",
+       "x": 0.64,
+       "y": 0.72,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "O'Reilly",
+       "x": 0.14,
+       "y": 0.66,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Iroegbunam",
+       "x": 0.35,
+       "y": 0.5,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Ward-Prowse",
+       "x": 0.65,
+       "y": 0.5,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Bowen",
+       "x": 0.82,
+       "y": 0.3,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Foden",
+       "x": 0.5,
+       "y": 0.32,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Moylan",
+       "x": 0.18,
+       "y": 0.3,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b",
+       "warnAt": "left winger",
+       "warnLag": -0.4
+      },
+      {
+       "name": "Haaland",
+       "x": 0.5,
+       "y": 0.12,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "LEFT WING",
+     "at": "left winger",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "rot": -0.07,
+     "size": 90,
+     "y": 1640,
+     "sub": "the model's biggest gap"
+    }
+   ],
+   "shots": [
+    {
+     "at": "Barnes",
+     "lag": -1.2,
+     "cut": true,
+     "transition": "whip",
+     "whipDir": -1,
+     "headline": "Who should City [sign next]?",
+     "kicker": "Your vote · a left winger",
+     "lights": 0.55,
+     "focus": 0.3,
+     "camFrom": {
+      "pos": [
+       0,
+       1.6,
+       -3.0
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       1.6,
+       -1.8
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "move": 5,
+     "moveEase": "linear",
+     "players": [],
+     "card": [
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": -335,
+       "side": "left",
+       "at": "Barnes",
+       "lag": -0.2,
+       "player": {
+        "kit": {
+         "shirt": "#111111",
+         "shorts": "#111111",
+         "socks": "#111111",
+         "text": "#ffffff",
+         "stripes": [
+          "#111111",
+          "#f4f4f2"
+         ]
+        },
+        "skin": "#e8b896",
+        "hair": "#2a1d14",
+        "name": ""
+       },
+       "tag": "NEWCASTLE",
+       "caption": "Harvey Barnes",
+       "stats": [
+        [
+         6.0,
+         "goals"
+        ],
+        [
+         2.0,
+         "assists"
+        ]
+       ],
+       "statsNote": "real stats · Premier League",
+       "clear": false
+      },
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": 0,
+       "side": "right",
+       "at": "Rogers",
+       "lag": -0.3,
+       "player": {
+        "kit": {
+         "shirt": "#034694",
+         "shorts": "#034694",
+         "socks": "#ffffff",
+         "text": "#ffffff"
+        },
+        "skin": "#7a4e32",
+        "hair": "#141010",
+        "name": ""
+       },
+       "tag": "CHELSEA",
+       "caption": "Morgan Rogers",
+       "stats": [
+        [
+         5.0,
+         "goals"
+        ],
+        [
+         2.0,
+         "assists"
+        ]
+       ],
+       "statsNote": "ex-City academy",
+       "clear": false
+      },
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": 335,
+       "side": "right",
+       "at": "Barcola",
+       "lag": -0.3,
+       "player": {
+        "kit": {
+         "shirt": "#c8102e",
+         "shorts": "#c8102e",
+         "socks": "#c8102e",
+         "text": "#ffffff"
+        },
+        "skin": "#6b4430",
+        "hair": "#141010",
+        "name": ""
+       },
+       "tag": "LIVERPOOL",
+       "caption": "Bradley Barcola",
+       "stats": [
+        [
+         1.0,
+         "goals"
+        ],
+        [
+         4.0,
+         "assists"
+        ]
+       ],
+       "statsNote": "real stats · Premier League",
+       "clear": false
+      },
+      {
+       "type": "poll",
+       "y": 1560,
+       "delay": 0.15,
+       "question": "Who should City sign next?",
+       "clear": false,
+       "options": [
+        {
+         "label": "Barnes",
+         "color": "#9aa0a8",
+         "fill": 0.45
+        },
+        {
+         "label": "Rogers",
+         "color": "#034694",
+         "fill": 0.45
+        },
+        {
+         "label": "Barcola",
+         "color": "#c8102e",
+         "fill": 0.45
+        }
+       ]
       }
      ]
     }
    ],
-   "vo": "Next season, City and United are both in the Premier League. Who finishes higher?"
+   "vo": "Next stop: the Premier League. The model says City need a left winger. So who should they sign next? Barnes, Rogers or Barcola? Vote in the poll."
   }
- ]
+ ],
+ "outroVo": "Follow for more."
 }

@@ -42,7 +42,7 @@ assert E8['table_final'][1][1:3] == ['Manchester United', 97] and E8['promoted']
 PO = E8['playoffs']['final']; assert PO['winner'] == 'West Ham United' and PO['pens'] and PO['teams'] == ['West Ham United', 'Southampton'] and PO['score'] == [2, 2]   # "on penalties in the play-off final"
 assert E8['relegated'] == ['Bolton Wanderers', 'Charlton Athletic', 'Lincoln City'] and 'Bolton, Charlton and Lincoln' in VO[12]
 assert S1['final'][0][1] == 'Manchester City' and E3['promoted'] is False and E3['playoffs']['final']['winner'] == 'Bradford City' and E5['table_final'][0][1] == 'Manchester City'   # "Three titles" in four seasons
-assert len(VO) == 15
+assert len(VO) == 16   # 15 beats + the end-screen line
 
 CITY = kit(SKY, "#ffffff", SKY, text="#1c2c5b")
 MUN = kit("#d6283b", "#ffffff", "#111111", text="#ffffff")
@@ -229,12 +229,37 @@ B.append({"kicker": "Man City in League Two · four seasons", "headline": "Four 
               {"name": "Championship", "sub": "season 4", "color": GREY, "result": "CHAMPIONS", "good": True, "at": "titles later", "lag": 0.1},
               {"name": "Premier League", "sub": "season 5", "color": SKY, "result": "BACK", "good": True, "at": "Premier League", "lag": -0.5}]}, HUD("four seasons · simulated")]})
 
-# 15 the question: a split screen, City at the Etihad and United at Old Trafford, and a poll (no results: the poll is the user's to run)
-B.append({"kicker": "Next season · the Premier League", "headline": "Who finishes [higher]?", "cut": True, "transition": "whip", "scene": S_ETI, "accent": GOLD, "lights": 0.8, "flashes": 10, "hype": False,
-  "camFrom": HERO_A, "camera": HERO_B, "move": 6, "moveEase": "linear",
-  "players": [P(kit=CITY, x=0, z=0, front=True, chest=True, label="Man City", labelDelay=0.2, **HAAL)],
-  "split": {"scene": S_UTD, "lights": 0.7, "camFrom": HERO_A, "camera": HERO_B, "players": [P(kit=MUN, x=0, z=0, front=True, chest=True, label="Man United", labelDelay=0.35, **UTD7)]},
-  "card": [{"type": "poll", "y": 1560, "at": "Who finishes higher", "lag": -0.4, "question": "Who finishes higher?", "clear": False,
-            "options": [{"label": "Man City", "color": SKY, "fill": 0.5}, {"label": "Man United", "color": "#d6283b", "fill": 0.5}]}]})
+# 15 the question (user, 8 Dec 2026: "the poll at the end should be who should we sign next"): the team sheet, Moylan's left-wing disc rings red on "left winger"
+# (the model's biggest gap to a Premier League side: squad8.json upgrade_to_premier_league_average); then a cut to three real Premier League left wingers (ESPN, left_wing.json),
+# each card on his name, and the poll (no results: the poll is the user's to run)
+LW = {p_['name']: p_ for p_ in json.load(open(D + 'left_wing.json'))['players']}
+UP = Q8['upgrade_to_premier_league_average']; assert max(UP, key=UP.get) == 'Moylan' and 'need a left winger' in VO[14]                        # "The model says City need a left winger"
+BAR, ROG, BCL = LW['Harvey Barnes'], LW['Morgan Rogers'], LW['Bradley Barcola']
+assert (BAR['club'], BAR['g'], BAR['a'], BAR['left'], BAR['starts']) == ('Newcastle United', 6, 2, 14, 14)
+assert max(LW.values(), key=lambda p_: p_['g'] + p_['a'])['name'] == 'Harvey Barnes'                                                                  # the most goals + assists of any Premier League left winger (5+ starts on the left)
+assert (ROG['club'], ROG['g'], ROG['a']) == ('Chelsea', 5, 2) and (BCL['club'], BCL['g'], BCL['a']) == ('Liverpool', 1, 4)
+assert 'Barnes, Rogers or Barcola' in VO[14] and VO[15] == 'Follow for more.' and len(VO) == 16
+# Rogers: signed by Man City from West Brom in 2019 and left without a first-team game; Chelsea paid Aston Villa a reported British-record GBP 117m in July 2026 (Sky Sports, Al Jazeera)
+NEW8 = {'McCracken': (0.5, 0.9), 'Lewis': (0.86, 0.66), 'Doyle': (0.36, 0.72), 'Mavropanos': (0.64, 0.72), "O'Reilly": (0.14, 0.66), 'Iroegbunam': (0.35, 0.5), 'Ward-Prowse': (0.65, 0.5),
+        'Bowen': (0.82, 0.3), 'Foden': (0.5, 0.32), 'Moylan': (0.18, 0.3), 'Haaland': (0.5, 0.12)}
+assert set(NEW8) == set(RT)
+NEW_KIT = kit("#111111", "#111111", "#111111", text="#ffffff", stripes=["#111111", "#f4f4f2"])
+CHE = kit("#034694", "#034694", "#ffffff", text="#ffffff")
+LIV = kit("#c8102e", "#c8102e", "#c8102e", text="#ffffff")
+def cand(name, tag, kt, sx, word, lag, stats, note, skin, hair, y=960, w=290, h=400):
+    return {"type": "pcard", "y": y, "w": w, "h": h, "shiftX": sx, "side": "left" if sx < 0 else "right", "at": word, "lag": lag,
+            "player": dict(kit=kt, skin=skin, hair=hair, name=""), "tag": tag, "caption": name, "stats": stats, "statsNote": note, "clear": False}
+B.append({"kicker": "Next season · the Premier League", "headline": "Next: the [Premier League].", "cut": True, "transition": "whip", "scene": S_ETI, "accent": GOLD, "lights": 0.6, "focus": 0.35, "hype": False,
+  "camFrom": {"pos": [26, 24, -38], "tgt": [0, 0, 5]}, "camera": {"pos": [-20, 18, -30], "tgt": [0, 0, 5]}, "move": 5, "moveEase": "linear", "players": [],
+  "card": [{"type": "lineup", "y": 1080, "delay": 0.0, "w": 700, "title": "Man City · the XI", "clear": False, "instant": True,
+            "items": [dict({"name": nm, "x": x, "y": y, "color": SKY, "ink": "#1c2c5b"}, **({"warnAt": "left winger", "warnLag": -0.4} if nm == 'Moylan' else {})) for nm, (x, y) in NEW8.items()]},
+           stamp("LEFT WING", "left winger", sub="the model's biggest gap", color=RED, y=1640, size=90, lag=-0.1)],
+  "shots": [{"at": "Barnes", "lag": -1.2, "cut": True, "transition": "whip", "whipDir": -1, "headline": "Who should City [sign next]?", "kicker": "Your vote · a left winger",
+             "lights": 0.55, "focus": 0.3, "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0, 1.6, -1.8], "tgt": [0, 1.3, 10]}, "move": 5, "moveEase": "linear", "players": [],
+             "card": [cand("Harvey Barnes", "NEWCASTLE", NEW_KIT, -335, "Barnes", -0.2, [[BAR['g'], "goals"], [BAR['a'], "assists"]], "real stats · Premier League", "#e8b896", "#2a1d14"),
+                      cand("Morgan Rogers", "CHELSEA", CHE, 0, "Rogers", -0.3, [[ROG['g'], "goals"], [ROG['a'], "assists"]], "ex-City academy", "#7a4e32", "#141010"),
+                      cand("Bradley Barcola", "LIVERPOOL", LIV, 335, "Barcola", -0.3, [[BCL['g'], "goals"], [BCL['a'], "assists"]], "real stats · Premier League", "#6b4430", "#141010"),
+                      {"type": "poll", "y": 1560, "delay": 0.15, "question": "Who should City sign next?", "clear": False,
+                       "options": [{"label": "Barnes", "color": "#9aa0a8", "fill": 0.45}, {"label": "Rogers", "color": "#034694", "fill": 0.45}, {"label": "Barcola", "color": "#c8102e", "fill": 0.45}]}]}]})
 
 save(V, B, lines, "Man City in League Two · Part 8", accent=GOLD)

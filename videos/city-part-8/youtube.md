@@ -1,7 +1,8 @@
 # Man City in League Two, Part 8: YouTube Shorts post
 
-Rules (CLAUDE.md step 5; check with `python3 engine/posts.py videos/city-part-8`): titles under 60 characters with the hook and "Man City" / "Man United" in the first
-40, no hashtags in the title; 3 hashtags at the end of the description; tags lead with names and common misspellings.
+Rules (CLAUDE.md step 5; check with `python3 engine/posts.py videos/city-part-8`): titles under 60 characters with the hook and the subject in the first 40,
+no hashtags in the title; 3 hashtags at the end of the description; tags lead with names and common misspellings.
+Written by `engine/posts_gen.py` from `posts.json`.
 Figures are the simulation's (seed 2034, matchdays 24 to 46 and the play-offs; scorers and the derby's minutes seed 2038; odds seed 9), the centre-back poll is the user's screenshot (8 Dec 2026, 6 votes, 3–3),
 the centre-backs' and the left wingers' real numbers are ESPN's (8 Dec 2026, `data/fetch_lw.py` → `left_wing.json`: Premier League goals and assists this season). Man United are in the Championship only because they were in the real Premier League's bottom three when the season was set up (Part 6's stand-in rule): the description says so.
 

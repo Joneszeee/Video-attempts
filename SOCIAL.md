@@ -957,11 +957,11 @@ Follow @theo6k for more football stories in under a minute.
 #manutd #manchesterunited #premierleague #pochettino #football
 ```
 
-# Man City in League Two, Part 8 (Championship 2029/30: the signings, the Etihad derby, the title): TikTok and Instagram
+# Man City in League Two, Part 8: TikTok and Instagram
 
 Rules (CLAUDE.md step 5): TikTok opens with the searchable phrase, 3–5 hashtags; Instagram 5 hashtags at most (Instagram's cap since Dec 2025),
-hook + keywords in the first 125 characters, a question and a send prompt. Series: "Part 8" in the first line, with a pointer to the earlier parts.
-TikTok poll to attach: "Who should City sign next?" Barnes / Rogers / Barcola (the same poll as the video's ending).
+hook + keywords in the first 125 characters, a question and a send prompt.
+TikTok poll to attach: "Who should City sign next?" Barnes / Rogers / Barcola.
 
 ## TikTok
 ```
@@ -981,3 +981,18 @@ Follow @theo6k for more football stories in under a minute.
 
 #mancity #manutd #championship #footballsimulation #whatif
 ```
+
+## Poll for TikTok (attach when posting)
+```
+Who should City sign next?
+```
+```
+Barnes
+```
+```
+Rogers
+```
+```
+Barcola
+```
+

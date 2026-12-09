@@ -29,6 +29,8 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
   - **Every season-ending episode says and shows who else went up and who went down** (user, 25 Nov 2026, after a viewer asked "who else went up?"), even when City win the title,
     so the sim always plays the play-offs for the other clubs. Show it with the `fates` tiles.
   - Seeds and plans are fixed in `plan.md` before anything runs; each new part replays the earlier ones and asserts them.
+  - **One season engine from Part 9 on:** `videos/city-league-two/data/season.py` (the sim) + `parts.py` (a config per part: season, seed, matchdays, City's model by matchday, signings).
+    `python3 season.py verify` replays Parts 6–8 and every saved odds number exactly; a new part is a `PARTS` entry (and a `SEASONS` entry for a new league), never a new copy of the loop. A league with no play-offs (the Premier League) is `playoffs=False, auto=4`.
   - Part 8 ended on a left-winger poll (Barnes, Rogers, Barcola). **Part 9 rates players on their own numbers** (user, 8 Dec 2026) and shows the re-rated cards answering the comments.
 
 ## When the user sends a script (or a story)

@@ -2,6 +2,9 @@
 
 Moved out of `CLAUDE.md` on 9 Dec 2026 (nothing removed). The standing series rules are repeated in `CLAUDE.md`. Plans and seeds: `videos/city-league-two/plan.md`.
 
+**The sim from Part 9 on: `data/season.py` + `data/parts.py`** (9 Dec 2026). `sim_c6.py`, `sim_c7.py` and `sim_c8.py` were three copies of one loop; `season.py` is that loop once (same maths, same random stream) and `parts.py` has one entry per part.
+`python3 season.py verify` replays Parts 6, 7 and 8 and asserts every result, log line, table, the play-offs, Part 6's pre-season odds and the odds of Parts 7–8 against the saved files. The old scripts stay as the record.
+
 ## Series in progress
 - **Man City in League Two** (`videos/city-league-two/plan.md`): Parts 1–5 are built (`videos/city-league-two` = the pilot, `city-league-one` = Part 2, `city-part-3`, `city-part-4`, `city-part-5`, plus the squad update `city-squad-update`).
   The user decides the length **episode by episode: ask again before every new part** (they asked for this reminder). Part 5 = the second half of season 3 (matchdays 24–46) with the poll winner

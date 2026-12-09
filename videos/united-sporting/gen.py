@@ -218,4 +218,4 @@ B.append({"kicker": "Pochettino · Man United", "headline": "Were the [officials
            {"type": "poll", "y": 1420, "at": "Were the officials", "lag": -0.2, "question": "Were the officials fair?", "clear": False,
             "options": [{"label": "Fair", "color": GREEN, "fill": 0.001, "pct": "?"}, {"label": "Not fair", "color": RED, "fill": 0.001, "pct": "?"}]}]})
 
-save(V, B, lines, "Sporting 2–2 Man United", accent=TEAL, hookZoom=True, ballScale=1.8)
+save(V, B, lines, "Sporting 2–2 Man United", accent=TEAL, hookZoom=True, ballScale=1.8, hook='wrong')

@@ -211,4 +211,4 @@ B.append({"kicker": "January · your vote", "headline": "Who should City [sign]?
            {"type": "poll", "y": 1560, "at": "Vote in the poll", "lag": -0.5, "question": "Who should City sign?", "clear": False,
             "options": [{"label": "Mavropanos", "color": "#7a263a", "fill": 0.34}, {"label": "Doyle", "color": "#d6283b", "fill": 0.33}, {"label": "Stephens", "color": "#d71920", "fill": 0.33}]}]})
 
-save(V, B, lines, "Man City in League Two · Part 7", accent=TEAL)
+save(V, B, lines, "Man City in League Two · Part 7", accent=TEAL, hook='rivalry', vote=True)

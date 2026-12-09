@@ -111,6 +111,12 @@ def main():
             lines.append(f'  {t:5.1f}s  diff {v}')
         sheet(a.video, out / 'check_sheet.jpg')
         lines.append(f'SHEET: {out / "check_sheet.jpg"}')
+    try:                                                   # the variety check (engine/variety.py): same graphic twice running, transition and scene mix, endings, hooks, novelty
+        import variety
+        vl, _fails = variety.lines(Path(a.folder))
+        lines += vl
+    except Exception as e:
+        lines.append(f'VARIETY: not checked ({e})')
     report = '\n'.join(lines)
     (out / 'check.txt').write_text(report + '\n')
     print(report)

@@ -2045,5 +2045,6 @@
    "vo": "So when does Ronaldo hit 1,000? Guess the game in the comments."
   }
  ],
- "outroVo": "Follow for more."
+ "outroVo": "Follow for more.",
+ "hookPattern": "countdown"
 }

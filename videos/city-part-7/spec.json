@@ -3399,5 +3399,7 @@
    ],
    "vo": "Who should City sign? Vote in the poll."
   }
- ]
+ ],
+ "hookPattern": "rivalry",
+ "vote": true
 }

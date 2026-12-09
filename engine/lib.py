@@ -44,7 +44,9 @@ def start(folder):
 OUTRO_LINE = 'Follow for more.'   # user's standing rule (Dec 2026): every video's voiceover ends on this line, said as the end screen comes up
 
 
-def save(folder, beats, lines, title, accent=TEAL, **spec):
+def save(folder, beats, lines, title, accent=TEAL, hook=None, new_build=None, vote=None, **spec):
+    """hook: the hook pattern (clash, wrong, stakes, lied, result, breaks, countdown, rivalry, question);
+    new_build: what this video builds that no earlier video has; vote=True: the ending poll changes the story (engine/variety.py)."""
     for b, v in zip(beats, lines):
         b["vo"] = v
     outro = None
@@ -55,9 +57,33 @@ def save(folder, beats, lines, title, accent=TEAL, **spec):
     out = {"title": title, "brand": "theo6k", "accent": accent, "voSpeed": 1.08, "beats": beats}
     if outro:
         out["outroVo"] = outro
+    for k, v in (("hookPattern", hook), ("newBuild", new_build), ("vote", vote)):
+        if v is not None:
+            out[k] = v
     out.update(spec)
     json.dump(out, open(folder + 'spec.json', 'w'), indent=1, ensure_ascii=False)
     print("ok", len(beats), "beats")
+
+
+TIKTOK_SAFE = [16, 330, 1064, 1580]   # TikTok's profile grid shows a centred ~3:4 crop (y 240-1680) with the view count bottom-left
+
+
+def thumbs(folder, beat, yt=None, tiktok=None, accent=TEAL, at=2.0, tiktok_at=None):
+    """One thumbnail design, two covers. beat(**kw) returns the thumbnail beat; yt / tiktok are its keyword arguments for the
+    9:16 YouTube thumbnail and the TikTok cover (everything that matters between y ~330 and ~1580, stamps with plate=0.85).
+    Writes thumb/spec.json and thumb/tiktok/spec.json; render both with python3 engine/thumbs.py videos/<slug>."""
+    import os
+    folder = folder.rstrip('/') + '/'
+
+    def spec(b, t, safe=None):
+        d = {"brand": "theo6k", "accent": accent, "outro": False, "tail": 0, "hookZoom": False, "timings": [3], "thumbAt": t, "beats": [b]}
+        if safe:
+            d["safeZone"] = safe
+        return d
+    os.makedirs(folder + 'thumb/tiktok', exist_ok=True)
+    json.dump(spec(beat(**(yt or {})), at), open(folder + 'thumb/spec.json', 'w'), indent=1, ensure_ascii=False)
+    json.dump(spec(beat(**(tiktok or {})), tiktok_at or at, TIKTOK_SAFE), open(folder + 'thumb/tiktok/spec.json', 'w'), indent=1, ensure_ascii=False)
+    print("ok thumbs")
 
 
 def P(**k):

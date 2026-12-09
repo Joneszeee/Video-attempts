@@ -3190,5 +3190,6 @@
    ],
    "vo": "And Moylan's loan is nearly up. Keep him?"
   }
- ]
+ ],
+ "hookPattern": "result"
 }

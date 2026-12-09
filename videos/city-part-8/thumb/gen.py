@@ -1,9 +1,8 @@
 """Thumbnail for Part 8: Haaland lifting the trophy at the Etihad, a United player with his hands on his head beside him, the shout "CITY WON IT" and the 84% the model gave United (simulated)."""
 import json
-import os
 import sys
 sys.path.insert(0, 'engine')
-from lib import kit, stadium, P, SKY, GOLD, RED
+from lib import kit, stadium, P, SKY, GOLD, RED, thumbs
 
 O = json.load(open('videos/city-league-two/data/odds8.json'))['odds']; U23 = round(100 * O['md23_both']['clubs']['Manchester United']['title']); assert U23 == 84
 CITY = kit(SKY, "#ffffff", SKY, text="#1c2c5b")
@@ -23,13 +22,6 @@ def beat(part_y=300, shout_y=560, stamp_y=1740, tgt_y=1.7, plate=None):
                       **({"plate": plate} if plate else {})}]}
 
 
-def spec(b):
-    return {"brand": "theo6k", "accent": GOLD, "outro": False, "tail": 0, "hookZoom": False, "timings": [3], "beats": [b]}
-
-
-# the full 9:16 thumbnail (YouTube)
-json.dump(spec(beat()), open('videos/city-part-8/thumb/spec.json', 'w'), indent=1, ensure_ascii=False)
-# TikTok cover: the profile grid shows only a centred 3:4 crop (y 240-1680) with a view count bottom-left, so everything sits between y ~330 and ~1580
-os.makedirs('videos/city-part-8/thumb/tiktok', exist_ok=True)
-json.dump(spec(beat(part_y=370, shout_y=612, stamp_y=1480, tgt_y=2.2, plate=0.85)), open('videos/city-part-8/thumb/tiktok/spec.json', 'w'), indent=1, ensure_ascii=False)
+# the 9:16 thumbnail (YouTube) and the TikTok cover (the profile grid shows a centred 3:4 crop: everything between y ~330 and ~1580)
+thumbs('videos/city-part-8', beat, tiktok=dict(part_y=370, shout_y=612, stamp_y=1462, tgt_y=2.2, plate=0.85), accent=GOLD, at=2.0)
 print("ok", U23)

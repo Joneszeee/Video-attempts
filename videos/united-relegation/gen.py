@@ -160,4 +160,4 @@ B.append({'kicker': 'Your call', 'headline': 'Are United [going down]?', 'cut': 
            {'type': 'poll', 'y': 1560, 'w': 720, 'at': 'Yes or no', 'lag': -0.2, 'question': 'Will United go down?',
             'options': [{'label': 'Yes', 'color': '#d6283b', 'fill': 0.02}, {'label': 'No', 'color': '#2a56c6', 'fill': 0.02}]}]})
 
-save(F, B, VO, 'Man United relegation: the simulation', accent=RED)
+save(F, B, VO, 'Man United relegation: the simulation', accent=RED, hook='stakes')

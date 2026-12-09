@@ -5,3 +5,4 @@ videos/**/out/
 videos/**/thumb_real/photo_*.jpg
 # Local secrets written by `elevenlabs onboard`
 /.env
+/videos/_gallery/_work/

@@ -1134,5 +1134,6 @@
    ],
    "vo": "So, are Manchester United going down? Yes or no in the comments."
   }
- ]
+ ],
+ "hookPattern": "stakes"
 }

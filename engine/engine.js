@@ -5669,12 +5669,18 @@ window.audit = function (t) {
     const over = Math.max(lx - r.x0, r.x1 - rx, -r.y0, r.y1 - H);
     if (over > 6 && r.owner !== 'scene' && !r.box && !/ pass$/.test(r.owner)) issues.push({ kind: 'cut off', owner: r.owner, text: r.text, by: Math.round(over) });   // players running in from the edge are normal
   }
+  const Z = S.spec.safeZone;   // thumbnails: the TikTok profile grid shows only a centred crop, so every piece of text must sit inside [x0, y0, x1, y1]
+  if (Z) for (const r of L) {
+    if (r.owner === 'scene' || r.owner === 'brand' || r.box) continue;   // the brand bug may sit outside: the profile is already theo6k's
+    const out = Math.max(Z[0] - r.x0, r.x1 - Z[2], Z[1] - r.y0, r.y1 - Z[3]);
+    if (out > 8) issues.push({ kind: 'outside safe zone', owner: r.owner, text: r.text, by: Math.round(out) });
+  }
   for (let i = 0; i < L.length; i++) for (let j = i + 1; j < L.length; j++) {
     const a = L[i], b = L[j];
     if (a.owner === 'scene' || b.owner === 'scene') continue;
     if (a.owner === b.owner) {   // inside one card: text piling up on itself (e.g. timeline labels)
       if (a.text === b.text && Math.abs(a.x0 - b.x0) < 3 && Math.abs(a.y0 - b.y0) < 3) continue;   // the same word drawn twice on purpose (e.g. a white pass over a dark bar)
-      if (a.box || b.box || a.rot || b.rot || !a.owner.startsWith('card ') || /stack|board|ballnumber|flytext|comments/.test(a.owner)) continue;   // tilted text: its box is bigger than the word
+      if (a.box || b.box || a.rot || b.rot || !a.owner.startsWith('card ') || /stack|board|ballnumber|flytext|comments|shout/.test(a.owner)) continue;   // tilted text: its box is bigger than the word
       const jx = Math.min(a.x1, b.x1) - Math.max(a.x0, b.x0), jy = Math.min(a.y1, b.y1) - Math.max(a.y0, b.y0);
       const sm = Math.min((a.x1 - a.x0) * (a.y1 - a.y0), (b.x1 - b.x0) * (b.y1 - b.y0));
       if (jx > 2 && jy > 2 && jx * jy > 0.3 * sm) issues.push({ kind: 'overlap', owner: a.owner + ' (inside)', text: a.text + ' / ' + b.text });

@@ -3788,5 +3788,6 @@
   }
  ],
  "hookZoom": true,
- "ballScale": 1.8
+ "ballScale": 1.8,
+ "hookPattern": "wrong"
 }

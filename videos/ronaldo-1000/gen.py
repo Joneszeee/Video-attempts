@@ -173,4 +173,4 @@ B.append({'kicker': 'Your guess', 'headline': 'When does he hit [1,000]?', 'cut'
            {'type': 'comments', 'y': 1200, 'delay': 0.4, 'step': 0.7, 'items': [{'text': 'Al Kholood away', 'x': -250, 'y': 830}, {'text': 'Al Hilal, last day', 'x': 250, 'y': 760},
                                                                 {'text': 'Next season', 'x': -270, 'y': 690}, {'text': 'Al Faisaly, obviously', 'x': 220, 'y': 620}]}]})
 
-save(F, B, VO, "Ronaldo's 1,000th goal: the simulation", accent=GOLD)
+save(F, B, VO, "Ronaldo's 1,000th goal: the simulation", accent=GOLD, hook='countdown')

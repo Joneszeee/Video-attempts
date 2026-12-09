@@ -7,6 +7,7 @@
  "timings": [
   3
  ],
+ "thumbAt": 2.0,
  "beats": [
   {
    "kicker": "",
@@ -121,11 +122,17 @@
      "color": "#ff4d5e",
      "rot": -0.06,
      "size": 96,
-     "y": 1480,
+     "y": 1462,
      "clear": false,
      "plate": 0.85
     }
    ]
   }
+ ],
+ "safeZone": [
+  16,
+  330,
+  1064,
+  1580
  ]
 }

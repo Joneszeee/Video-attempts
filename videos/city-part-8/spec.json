@@ -3712,5 +3712,7 @@
    "vo": "Next stop: the Premier League. The model says City need a left winger. So who should they sign next? Barnes, Rogers or Barcola? Vote in the poll."
   }
  ],
- "outroVo": "Follow for more."
+ "outroVo": "Follow for more.",
+ "hookPattern": "clash",
+ "vote": true
 }

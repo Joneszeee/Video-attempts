@@ -165,4 +165,4 @@ B.append({"kicker": "Matchday 7 · Old Trafford", "headline": "United v City. Wh
            {"type": "poll", "y": 1560, "at": "Who wins", "lag": -0.6, "question": "Who wins the derby?", "clear": False,
             "options": [{"label": "City", "color": SKY, "fill": 0.34}, {"label": "Draw", "color": "#9aa1ad", "fill": 0.33}, {"label": "United", "color": "#d6283b", "fill": 0.33}]}]})
 
-save(V, B, lines, "Man City in League Two · Part 6", accent=TEAL)
+save(V, B, lines, "Man City in League Two · Part 6", accent=TEAL, hook='rivalry', vote=True)

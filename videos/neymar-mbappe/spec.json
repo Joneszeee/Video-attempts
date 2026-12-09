@@ -1626,5 +1626,6 @@
    "vo": "So who was wrong? Neymar, Mbappé… or Messi's arrival?"
   }
  ],
- "outroVo": "Follow for more."
+ "outroVo": "Follow for more.",
+ "hookPattern": "rivalry"
 }

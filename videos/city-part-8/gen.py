@@ -262,4 +262,4 @@ B.append({"kicker": "Next season · the Premier League", "headline": "Next: the 
                       {"type": "poll", "y": 1560, "delay": 0.15, "question": "Who should City sign next?", "clear": False,
                        "options": [{"label": "Barnes", "color": "#9aa0a8", "fill": 0.45}, {"label": "Rogers", "color": "#034694", "fill": 0.45}, {"label": "Barcola", "color": "#c8102e", "fill": 0.45}]}]}]})
 
-save(V, B, lines, "Man City in League Two · Part 8", accent=GOLD)
+save(V, B, lines, "Man City in League Two · Part 8", accent=GOLD, hook='clash', vote=True)

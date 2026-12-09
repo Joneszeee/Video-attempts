@@ -139,4 +139,4 @@ B.append({'kicker': 'You decide', 'headline': 'Who was [wrong]?', 'cut': True, '
   'card': [{'type': 'poll', 'y': 1530, 'w': 720, 'at': 'who was wrong', 'lag': -0.1, 'question': 'Who was wrong?',
             'options': [{'label': 'Neymar', 'color': '#2a56c6', 'fill': 0.02}, {'label': 'Mbappé', 'color': '#d6283b', 'fill': 0.02}, {'label': "Messi's arrival", 'color': '#f1c453', 'fill': 0.02}]}]})
 
-save(F, B, VO, 'Neymar v Mbappé: then Messi arrived', accent=TEAL)
+save(F, B, VO, 'Neymar v Mbappé: then Messi arrived', accent=TEAL, hook='rivalry')

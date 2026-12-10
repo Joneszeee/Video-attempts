@@ -25,7 +25,7 @@ You voted (68% of 89 votes), and in our football simulation City signed Morgan R
 Opening day at Old Trafford, no Haaland: Cunha scored just after half-time, 1–0 United. Then Arsenal won 6–1 at the Etihad, and after three games City were bottom. Then six wins, two draws and no defeats, and on matchday 11 Haaland's goal beat Spurs 1–0 to take City fourth. It didn't last: Liverpool, Bournemouth, Chelsea and Brentford beat them in the next eight. Rogers has 4 goals and 7 assists; only Haaland has more. At halfway City are sixth, four points off the top four. Top-four chance: 22%. Man United: 28% to go straight back down.
 A simulation, not a real season. Parts 1 to 8 are on the channel.
 
-January window: the model says the weakest spot is Ward-Prowse in midfield. Who should City sign: Pascal Gross (Brighton, 4 goals and 4 assists in 14 Premier League starts this season), Declan Rice (Arsenal, 6 assists in 12 starts) or Dominik Szoboszlai (Liverpool, 3 goals and 1 assist in 11 starts)? Vote in the poll on TikTok or comment your pick 👇
+January window: the model says the weakest spot is Ward-Prowse in midfield. Who should City sign: Pascal Gross (Brighton: 4 goals, 4 assists and 14 starts in the Premier League this season), Declan Rice (Arsenal: 6 assists, 12 starts) or Dominik Szoboszlai (Liverpool: 3 goals, 1 assist, 11 starts)? Vote in the poll on TikTok or comment your pick 👇
 
 Follow for more football stories in under a minute.
 

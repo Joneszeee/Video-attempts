@@ -31,6 +31,14 @@ GAMES = G['games']
 GROUP = {**{p: 'GK' for p in ('G',)}, **{p: 'CB' for p in ('CD-L', 'CD-R', 'CB', 'SW', 'CD')}, **{p: 'FB' for p in ('LB', 'RB', 'LWB', 'RWB')},
          **{p: 'CM' for p in ('DM', 'CM', 'CM-L', 'CM-R', 'DM-L', 'DM-R', 'M')}, **{p: 'W' for p in ('LM', 'RM', 'AM-L', 'AM-R', 'LW', 'RW')},
          'AM': 'AM', **{p: 'F' for p in ('F', 'CF-L', 'CF-R', 'CF', 'ST', 'FW', 'LF', 'RF', 'RCF', 'LCF')}}
+# ESPN names formation slots: in a 4-2-3-1 the two central midfielders are "LM"/"RM" and the wide attackers "AM-L"/"AM-R" (Rice, Tonali, Kamara, Tyler Adams are all "RM"/"LM").
+# So a team's LM/RM count as central midfielders when the same team also starts an AM-L or AM-R, and as wide players otherwise (a 4-4-2's wide midfielders).
+# (The first Part 9 run grouped every LM/RM as wide; fixed before anything was shown: plan.md.)
+def group(pos, team_pos):
+    if pos in ('LM', 'RM') and ({'AM-L', 'AM-R'} & team_pos):
+        return 'CM'
+    return GROUP[pos]
+TEAMPOS = {(g['id'], club): {p for nm, cl, p, st, gg, aa, sv in g['players'] if st and cl == club} for g in GAMES for club in (g['home'], g['away'])}
 
 # ---- fits on real results (this season from p9_games.json, last season from the saved files at half weight; Championship play-offs dropped as in l4model.py)
 def rows(lg, old):
@@ -82,7 +90,7 @@ def own(name):
                 continue
             g_ += gg; a_ += aa; club[cl] += 1; lgs[g['lg']] += 1
             if starter:
-                n += 1; st[GROUP[pos]] += 1; home = cl == g['home']; ga += g['as'] if home else g['hs']; gfor += g['hs'] if home else g['as']
+                n += 1; st[group(pos, TEAMPOS[(g['id'], cl)])] += 1; home = cl == g['home']; ga += g['as'] if home else g['hs']; gfor += g['hs'] if home else g['as']
     lg = lgs.most_common(1)[0][0]
     return {'lg': lg, 'club': club.most_common(1)[0][0], 'starts': n, 'g': g_, 'a': a_, 'ga': ga, 'gf': gfor, 'pos': dict(st)}
 
@@ -92,7 +100,7 @@ for g in GAMES:
     TEAMGAMES[g['lg']] += 2; TEAMGOALS[g['lg']] += g['hs'] + g['as']
     for nm, cl, pos, starter, gg, aa, sv in g['players']:
         if starter:
-            p = POSAVG[(g['lg'], GROUP[pos])]; p[0] += 1; p[1] += gg + aa
+            p = POSAVG[(g['lg'], group(pos, TEAMPOS[(g['id'], cl)]))]; p[0] += 1; p[1] += gg + aa
 RAW_AVG = {lg: TEAMGOALS[lg] / TEAMGAMES[lg] for lg in TEAMGAMES}
 
 def tier(name, slot_has_attack=True):

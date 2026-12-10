@@ -1,0 +1,5898 @@
+{
+ "seed": 2040,
+ "mds": 19,
+ "fixtures": [
+  [
+   [
+    "Arsenal",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Manchester United",
+    "Manchester City"
+   ],
+   [
+    "Hull City",
+    "Liverpool"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Newcastle United"
+   ],
+   [
+    "West Ham United",
+    "Leeds United"
+   ],
+   [
+    "Brentford",
+    "Everton"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "AFC Bournemouth"
+   ],
+   [
+    "Fulham",
+    "Ipswich Town"
+   ],
+   [
+    "Aston Villa",
+    "Chelsea"
+   ],
+   [
+    "Nottingham Forest",
+    "Coventry City"
+   ]
+  ],
+  [
+   [
+    "Manchester City",
+    "Arsenal"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Liverpool"
+   ],
+   [
+    "Newcastle United",
+    "Manchester United"
+   ],
+   [
+    "Leeds United",
+    "Hull City"
+   ],
+   [
+    "Everton",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "AFC Bournemouth",
+    "West Ham United"
+   ],
+   [
+    "Ipswich Town",
+    "Brentford"
+   ],
+   [
+    "Chelsea",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Coventry City",
+    "Fulham"
+   ],
+   [
+    "Aston Villa",
+    "Nottingham Forest"
+   ]
+  ],
+  [
+   [
+    "Liverpool",
+    "Arsenal"
+   ],
+   [
+    "Manchester City",
+    "Newcastle United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Leeds United"
+   ],
+   [
+    "Manchester United",
+    "Everton"
+   ],
+   [
+    "Hull City",
+    "AFC Bournemouth"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Ipswich Town"
+   ],
+   [
+    "West Ham United",
+    "Chelsea"
+   ],
+   [
+    "Brentford",
+    "Coventry City"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Nottingham Forest"
+   ],
+   [
+    "Fulham",
+    "Aston Villa"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Newcastle United"
+   ],
+   [
+    "Leeds United",
+    "Liverpool"
+   ],
+   [
+    "Everton",
+    "Manchester City"
+   ],
+   [
+    "AFC Bournemouth",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Ipswich Town",
+    "Manchester United"
+   ],
+   [
+    "Chelsea",
+    "Hull City"
+   ],
+   [
+    "Coventry City",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Nottingham Forest",
+    "West Ham United"
+   ],
+   [
+    "Aston Villa",
+    "Brentford"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Fulham"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Leeds United"
+   ],
+   [
+    "Newcastle United",
+    "Everton"
+   ],
+   [
+    "Liverpool",
+    "AFC Bournemouth"
+   ],
+   [
+    "Manchester City",
+    "Ipswich Town"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Chelsea"
+   ],
+   [
+    "Manchester United",
+    "Coventry City"
+   ],
+   [
+    "Hull City",
+    "Nottingham Forest"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Aston Villa"
+   ],
+   [
+    "West Ham United",
+    "Fulham"
+   ],
+   [
+    "Brentford",
+    "Wolverhampton Wanderers"
+   ]
+  ],
+  [
+   [
+    "Everton",
+    "Arsenal"
+   ],
+   [
+    "Leeds United",
+    "AFC Bournemouth"
+   ],
+   [
+    "Ipswich Town",
+    "Newcastle United"
+   ],
+   [
+    "Chelsea",
+    "Liverpool"
+   ],
+   [
+    "Coventry City",
+    "Manchester City"
+   ],
+   [
+    "Nottingham Forest",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Aston Villa",
+    "Manchester United"
+   ],
+   [
+    "Fulham",
+    "Hull City"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "West Ham United",
+    "Brentford"
+   ]
+  ],
+  [
+   [
+    "AFC Bournemouth",
+    "Arsenal"
+   ],
+   [
+    "Everton",
+    "Ipswich Town"
+   ],
+   [
+    "Leeds United",
+    "Chelsea"
+   ],
+   [
+    "Newcastle United",
+    "Coventry City"
+   ],
+   [
+    "Liverpool",
+    "Nottingham Forest"
+   ],
+   [
+    "Manchester City",
+    "Aston Villa"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Fulham"
+   ],
+   [
+    "Manchester United",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Hull City",
+    "Brentford"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "West Ham United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Ipswich Town"
+   ],
+   [
+    "Chelsea",
+    "AFC Bournemouth"
+   ],
+   [
+    "Coventry City",
+    "Everton"
+   ],
+   [
+    "Nottingham Forest",
+    "Leeds United"
+   ],
+   [
+    "Aston Villa",
+    "Newcastle United"
+   ],
+   [
+    "Fulham",
+    "Liverpool"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Manchester City"
+   ],
+   [
+    "Brentford",
+    "Tottenham Hotspur"
+   ],
+   [
+    "West Ham United",
+    "Manchester United"
+   ],
+   [
+    "Hull City",
+    "Brighton & Hove Albion"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Chelsea"
+   ],
+   [
+    "Ipswich Town",
+    "Coventry City"
+   ],
+   [
+    "AFC Bournemouth",
+    "Nottingham Forest"
+   ],
+   [
+    "Everton",
+    "Aston Villa"
+   ],
+   [
+    "Leeds United",
+    "Fulham"
+   ],
+   [
+    "Newcastle United",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Liverpool",
+    "Brentford"
+   ],
+   [
+    "Manchester City",
+    "West Ham United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Manchester United",
+    "Hull City"
+   ]
+  ],
+  [
+   [
+    "Coventry City",
+    "Arsenal"
+   ],
+   [
+    "Chelsea",
+    "Nottingham Forest"
+   ],
+   [
+    "Aston Villa",
+    "Ipswich Town"
+   ],
+   [
+    "Fulham",
+    "AFC Bournemouth"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Everton"
+   ],
+   [
+    "Brentford",
+    "Leeds United"
+   ],
+   [
+    "West Ham United",
+    "Newcastle United"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Liverpool"
+   ],
+   [
+    "Hull City",
+    "Manchester City"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Manchester United"
+   ]
+  ],
+  [
+   [
+    "Nottingham Forest",
+    "Arsenal"
+   ],
+   [
+    "Coventry City",
+    "Aston Villa"
+   ],
+   [
+    "Chelsea",
+    "Fulham"
+   ],
+   [
+    "Ipswich Town",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "AFC Bournemouth",
+    "Brentford"
+   ],
+   [
+    "Everton",
+    "West Ham United"
+   ],
+   [
+    "Leeds United",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Newcastle United",
+    "Hull City"
+   ],
+   [
+    "Liverpool",
+    "Manchester United"
+   ],
+   [
+    "Manchester City",
+    "Tottenham Hotspur"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Aston Villa"
+   ],
+   [
+    "Fulham",
+    "Nottingham Forest"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Coventry City"
+   ],
+   [
+    "Brentford",
+    "Chelsea"
+   ],
+   [
+    "West Ham United",
+    "Ipswich Town"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "AFC Bournemouth"
+   ],
+   [
+    "Hull City",
+    "Everton"
+   ],
+   [
+    "Manchester United",
+    "Leeds United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Newcastle United"
+   ],
+   [
+    "Liverpool",
+    "Manchester City"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Fulham"
+   ],
+   [
+    "Aston Villa",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Nottingham Forest",
+    "Brentford"
+   ],
+   [
+    "Coventry City",
+    "West Ham United"
+   ],
+   [
+    "Chelsea",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Ipswich Town",
+    "Hull City"
+   ],
+   [
+    "AFC Bournemouth",
+    "Manchester United"
+   ],
+   [
+    "Everton",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Leeds United",
+    "Manchester City"
+   ],
+   [
+    "Newcastle United",
+    "Liverpool"
+   ]
+  ],
+  [
+   [
+    "Wolverhampton Wanderers",
+    "Arsenal"
+   ],
+   [
+    "Fulham",
+    "Brentford"
+   ],
+   [
+    "West Ham United",
+    "Aston Villa"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Nottingham Forest"
+   ],
+   [
+    "Hull City",
+    "Coventry City"
+   ],
+   [
+    "Manchester United",
+    "Chelsea"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Ipswich Town"
+   ],
+   [
+    "Manchester City",
+    "AFC Bournemouth"
+   ],
+   [
+    "Liverpool",
+    "Everton"
+   ],
+   [
+    "Newcastle United",
+    "Leeds United"
+   ]
+  ],
+  [
+   [
+    "Brentford",
+    "Arsenal"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "West Ham United"
+   ],
+   [
+    "Fulham",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Aston Villa",
+    "Hull City"
+   ],
+   [
+    "Nottingham Forest",
+    "Manchester United"
+   ],
+   [
+    "Coventry City",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Chelsea",
+    "Manchester City"
+   ],
+   [
+    "Ipswich Town",
+    "Liverpool"
+   ],
+   [
+    "AFC Bournemouth",
+    "Newcastle United"
+   ],
+   [
+    "Everton",
+    "Leeds United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "West Ham United"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Brentford"
+   ],
+   [
+    "Hull City",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Manchester United",
+    "Fulham"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Aston Villa"
+   ],
+   [
+    "Manchester City",
+    "Nottingham Forest"
+   ],
+   [
+    "Liverpool",
+    "Coventry City"
+   ],
+   [
+    "Newcastle United",
+    "Chelsea"
+   ],
+   [
+    "Leeds United",
+    "Ipswich Town"
+   ],
+   [
+    "AFC Bournemouth",
+    "Everton"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "West Ham United",
+    "Hull City"
+   ],
+   [
+    "Brentford",
+    "Manchester United"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Fulham",
+    "Manchester City"
+   ],
+   [
+    "Aston Villa",
+    "Liverpool"
+   ],
+   [
+    "Nottingham Forest",
+    "Newcastle United"
+   ],
+   [
+    "Coventry City",
+    "Leeds United"
+   ],
+   [
+    "Chelsea",
+    "Everton"
+   ],
+   [
+    "Ipswich Town",
+    "AFC Bournemouth"
+   ]
+  ],
+  [
+   [
+    "Hull City",
+    "Arsenal"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Manchester United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "West Ham United"
+   ],
+   [
+    "Manchester City",
+    "Brentford"
+   ],
+   [
+    "Liverpool",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Newcastle United",
+    "Fulham"
+   ],
+   [
+    "Leeds United",
+    "Aston Villa"
+   ],
+   [
+    "Everton",
+    "Nottingham Forest"
+   ],
+   [
+    "AFC Bournemouth",
+    "Coventry City"
+   ],
+   [
+    "Ipswich Town",
+    "Chelsea"
+   ]
+  ],
+  [
+   [
+    "Manchester United",
+    "Arsenal"
+   ],
+   [
+    "Hull City",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Manchester City"
+   ],
+   [
+    "West Ham United",
+    "Liverpool"
+   ],
+   [
+    "Brentford",
+    "Newcastle United"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Leeds United"
+   ],
+   [
+    "Fulham",
+    "Everton"
+   ],
+   [
+    "Aston Villa",
+    "AFC Bournemouth"
+   ],
+   [
+    "Nottingham Forest",
+    "Ipswich Town"
+   ],
+   [
+    "Coventry City",
+    "Chelsea"
+   ]
+  ],
+  [
+   [
+    "Tottenham Hotspur",
+    "Arsenal"
+   ],
+   [
+    "Manchester City",
+    "Manchester United"
+   ],
+   [
+    "Liverpool",
+    "Hull City"
+   ],
+   [
+    "Newcastle United",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Leeds United",
+    "West Ham United"
+   ],
+   [
+    "Everton",
+    "Brentford"
+   ],
+   [
+    "AFC Bournemouth",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Ipswich Town",
+    "Fulham"
+   ],
+   [
+    "Chelsea",
+    "Aston Villa"
+   ],
+   [
+    "Coventry City",
+    "Nottingham Forest"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Manchester City"
+   ],
+   [
+    "Liverpool",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Manchester United",
+    "Newcastle United"
+   ],
+   [
+    "Hull City",
+    "Leeds United"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Everton"
+   ],
+   [
+    "West Ham United",
+    "AFC Bournemouth"
+   ],
+   [
+    "Brentford",
+    "Ipswich Town"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Chelsea"
+   ],
+   [
+    "Fulham",
+    "Coventry City"
+   ],
+   [
+    "Nottingham Forest",
+    "Aston Villa"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Liverpool"
+   ],
+   [
+    "Newcastle United",
+    "Manchester City"
+   ],
+   [
+    "Leeds United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Everton",
+    "Manchester United"
+   ],
+   [
+    "AFC Bournemouth",
+    "Hull City"
+   ],
+   [
+    "Ipswich Town",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Chelsea",
+    "West Ham United"
+   ],
+   [
+    "Coventry City",
+    "Brentford"
+   ],
+   [
+    "Nottingham Forest",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Aston Villa",
+    "Fulham"
+   ]
+  ],
+  [
+   [
+    "Newcastle United",
+    "Arsenal"
+   ],
+   [
+    "Liverpool",
+    "Leeds United"
+   ],
+   [
+    "Manchester City",
+    "Everton"
+   ],
+   [
+    "Tottenham Hotspur",
+    "AFC Bournemouth"
+   ],
+   [
+    "Manchester United",
+    "Ipswich Town"
+   ],
+   [
+    "Hull City",
+    "Chelsea"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Coventry City"
+   ],
+   [
+    "West Ham United",
+    "Nottingham Forest"
+   ],
+   [
+    "Brentford",
+    "Aston Villa"
+   ],
+   [
+    "Fulham",
+    "Wolverhampton Wanderers"
+   ]
+  ],
+  [
+   [
+    "Leeds United",
+    "Arsenal"
+   ],
+   [
+    "Everton",
+    "Newcastle United"
+   ],
+   [
+    "AFC Bournemouth",
+    "Liverpool"
+   ],
+   [
+    "Ipswich Town",
+    "Manchester City"
+   ],
+   [
+    "Chelsea",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Coventry City",
+    "Manchester United"
+   ],
+   [
+    "Nottingham Forest",
+    "Hull City"
+   ],
+   [
+    "Aston Villa",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Fulham",
+    "West Ham United"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Brentford"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Everton"
+   ],
+   [
+    "AFC Bournemouth",
+    "Leeds United"
+   ],
+   [
+    "Newcastle United",
+    "Ipswich Town"
+   ],
+   [
+    "Liverpool",
+    "Chelsea"
+   ],
+   [
+    "Manchester City",
+    "Coventry City"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Nottingham Forest"
+   ],
+   [
+    "Manchester United",
+    "Aston Villa"
+   ],
+   [
+    "Hull City",
+    "Fulham"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Brentford",
+    "West Ham United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "AFC Bournemouth"
+   ],
+   [
+    "Ipswich Town",
+    "Everton"
+   ],
+   [
+    "Chelsea",
+    "Leeds United"
+   ],
+   [
+    "Coventry City",
+    "Newcastle United"
+   ],
+   [
+    "Nottingham Forest",
+    "Liverpool"
+   ],
+   [
+    "Aston Villa",
+    "Manchester City"
+   ],
+   [
+    "Fulham",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Manchester United"
+   ],
+   [
+    "Brentford",
+    "Hull City"
+   ],
+   [
+    "West Ham United",
+    "Brighton & Hove Albion"
+   ]
+  ],
+  [
+   [
+    "Ipswich Town",
+    "Arsenal"
+   ],
+   [
+    "AFC Bournemouth",
+    "Chelsea"
+   ],
+   [
+    "Everton",
+    "Coventry City"
+   ],
+   [
+    "Leeds United",
+    "Nottingham Forest"
+   ],
+   [
+    "Newcastle United",
+    "Aston Villa"
+   ],
+   [
+    "Liverpool",
+    "Fulham"
+   ],
+   [
+    "Manchester City",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Brentford"
+   ],
+   [
+    "Manchester United",
+    "West Ham United"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Hull City"
+   ]
+  ],
+  [
+   [
+    "Chelsea",
+    "Arsenal"
+   ],
+   [
+    "Coventry City",
+    "Ipswich Town"
+   ],
+   [
+    "Nottingham Forest",
+    "AFC Bournemouth"
+   ],
+   [
+    "Aston Villa",
+    "Everton"
+   ],
+   [
+    "Fulham",
+    "Leeds United"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Newcastle United"
+   ],
+   [
+    "Brentford",
+    "Liverpool"
+   ],
+   [
+    "West Ham United",
+    "Manchester City"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Hull City",
+    "Manchester United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Coventry City"
+   ],
+   [
+    "Nottingham Forest",
+    "Chelsea"
+   ],
+   [
+    "Ipswich Town",
+    "Aston Villa"
+   ],
+   [
+    "AFC Bournemouth",
+    "Fulham"
+   ],
+   [
+    "Everton",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Leeds United",
+    "Brentford"
+   ],
+   [
+    "Newcastle United",
+    "West Ham United"
+   ],
+   [
+    "Liverpool",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Manchester City",
+    "Hull City"
+   ],
+   [
+    "Manchester United",
+    "Tottenham Hotspur"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Nottingham Forest"
+   ],
+   [
+    "Aston Villa",
+    "Coventry City"
+   ],
+   [
+    "Fulham",
+    "Chelsea"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Ipswich Town"
+   ],
+   [
+    "Brentford",
+    "AFC Bournemouth"
+   ],
+   [
+    "West Ham United",
+    "Everton"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Leeds United"
+   ],
+   [
+    "Hull City",
+    "Newcastle United"
+   ],
+   [
+    "Manchester United",
+    "Liverpool"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Manchester City"
+   ]
+  ],
+  [
+   [
+    "Aston Villa",
+    "Arsenal"
+   ],
+   [
+    "Nottingham Forest",
+    "Fulham"
+   ],
+   [
+    "Coventry City",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Chelsea",
+    "Brentford"
+   ],
+   [
+    "Ipswich Town",
+    "West Ham United"
+   ],
+   [
+    "AFC Bournemouth",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Everton",
+    "Hull City"
+   ],
+   [
+    "Leeds United",
+    "Manchester United"
+   ],
+   [
+    "Newcastle United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Manchester City",
+    "Liverpool"
+   ]
+  ],
+  [
+   [
+    "Fulham",
+    "Arsenal"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Aston Villa"
+   ],
+   [
+    "Brentford",
+    "Nottingham Forest"
+   ],
+   [
+    "West Ham United",
+    "Coventry City"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Chelsea"
+   ],
+   [
+    "Hull City",
+    "Ipswich Town"
+   ],
+   [
+    "Manchester United",
+    "AFC Bournemouth"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Everton"
+   ],
+   [
+    "Manchester City",
+    "Leeds United"
+   ],
+   [
+    "Liverpool",
+    "Newcastle United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Brentford",
+    "Fulham"
+   ],
+   [
+    "Aston Villa",
+    "West Ham United"
+   ],
+   [
+    "Nottingham Forest",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Coventry City",
+    "Hull City"
+   ],
+   [
+    "Chelsea",
+    "Manchester United"
+   ],
+   [
+    "Ipswich Town",
+    "Tottenham Hotspur"
+   ],
+   [
+    "AFC Bournemouth",
+    "Manchester City"
+   ],
+   [
+    "Everton",
+    "Liverpool"
+   ],
+   [
+    "Leeds United",
+    "Newcastle United"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Brentford"
+   ],
+   [
+    "West Ham United",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Fulham"
+   ],
+   [
+    "Hull City",
+    "Aston Villa"
+   ],
+   [
+    "Manchester United",
+    "Nottingham Forest"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Coventry City"
+   ],
+   [
+    "Manchester City",
+    "Chelsea"
+   ],
+   [
+    "Liverpool",
+    "Ipswich Town"
+   ],
+   [
+    "Newcastle United",
+    "AFC Bournemouth"
+   ],
+   [
+    "Leeds United",
+    "Everton"
+   ]
+  ],
+  [
+   [
+    "West Ham United",
+    "Arsenal"
+   ],
+   [
+    "Brentford",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Hull City"
+   ],
+   [
+    "Fulham",
+    "Manchester United"
+   ],
+   [
+    "Aston Villa",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Nottingham Forest",
+    "Manchester City"
+   ],
+   [
+    "Coventry City",
+    "Liverpool"
+   ],
+   [
+    "Chelsea",
+    "Newcastle United"
+   ],
+   [
+    "Ipswich Town",
+    "Leeds United"
+   ],
+   [
+    "Everton",
+    "AFC Bournemouth"
+   ]
+  ],
+  [
+   [
+    "Brighton & Hove Albion",
+    "Arsenal"
+   ],
+   [
+    "Hull City",
+    "West Ham United"
+   ],
+   [
+    "Manchester United",
+    "Brentford"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Manchester City",
+    "Fulham"
+   ],
+   [
+    "Liverpool",
+    "Aston Villa"
+   ],
+   [
+    "Newcastle United",
+    "Nottingham Forest"
+   ],
+   [
+    "Leeds United",
+    "Coventry City"
+   ],
+   [
+    "Everton",
+    "Chelsea"
+   ],
+   [
+    "AFC Bournemouth",
+    "Ipswich Town"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Hull City"
+   ],
+   [
+    "Manchester United",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "West Ham United",
+    "Tottenham Hotspur"
+   ],
+   [
+    "Brentford",
+    "Manchester City"
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Liverpool"
+   ],
+   [
+    "Fulham",
+    "Newcastle United"
+   ],
+   [
+    "Aston Villa",
+    "Leeds United"
+   ],
+   [
+    "Nottingham Forest",
+    "Everton"
+   ],
+   [
+    "Coventry City",
+    "AFC Bournemouth"
+   ],
+   [
+    "Chelsea",
+    "Ipswich Town"
+   ]
+  ],
+  [
+   [
+    "Arsenal",
+    "Manchester United"
+   ],
+   [
+    "Tottenham Hotspur",
+    "Hull City"
+   ],
+   [
+    "Manchester City",
+    "Brighton & Hove Albion"
+   ],
+   [
+    "Liverpool",
+    "West Ham United"
+   ],
+   [
+    "Newcastle United",
+    "Brentford"
+   ],
+   [
+    "Leeds United",
+    "Wolverhampton Wanderers"
+   ],
+   [
+    "Everton",
+    "Fulham"
+   ],
+   [
+    "AFC Bournemouth",
+    "Aston Villa"
+   ],
+   [
+    "Ipswich Town",
+    "Nottingham Forest"
+   ],
+   [
+    "Chelsea",
+    "Coventry City"
+   ]
+  ]
+ ],
+ "log": [
+  {
+   "md": 1,
+   "opp": "Manchester United",
+   "venue": "A",
+   "score": "0-1",
+   "res": "L",
+   "haaland": false,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 0,
+   "clean_sheets": 0,
+   "pos": 13,
+   "pts": 0
+  },
+  {
+   "md": 2,
+   "opp": "Arsenal",
+   "venue": "H",
+   "score": "1-6",
+   "res": "L",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 0,
+   "clean_sheets": 0,
+   "pos": 20,
+   "pts": 0
+  },
+  {
+   "md": 3,
+   "opp": "Newcastle United",
+   "venue": "H",
+   "score": "1-2",
+   "res": "L",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 0,
+   "clean_sheets": 0,
+   "pos": 20,
+   "pts": 0
+  },
+  {
+   "md": 4,
+   "opp": "Everton",
+   "venue": "A",
+   "score": "3-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 2,
+   "hg_total": 2,
+   "clean_sheets": 1,
+   "pos": 18,
+   "pts": 3
+  },
+  {
+   "md": 5,
+   "opp": "Ipswich Town",
+   "venue": "H",
+   "score": "2-1",
+   "res": "W",
+   "haaland": true,
+   "foden": false,
+   "hgoals": 0,
+   "hg_total": 2,
+   "clean_sheets": 1,
+   "pos": 13,
+   "pts": 6
+  },
+  {
+   "md": 6,
+   "opp": "Coventry City",
+   "venue": "A",
+   "score": "4-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 2,
+   "hg_total": 4,
+   "clean_sheets": 2,
+   "pos": 10,
+   "pts": 9
+  },
+  {
+   "md": 7,
+   "opp": "Aston Villa",
+   "venue": "H",
+   "score": "1-1",
+   "res": "D",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 1,
+   "hg_total": 5,
+   "clean_sheets": 2,
+   "pos": 11,
+   "pts": 10
+  },
+  {
+   "md": 8,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "A",
+   "score": "3-1",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 5,
+   "clean_sheets": 2,
+   "pos": 6,
+   "pts": 13
+  },
+  {
+   "md": 9,
+   "opp": "West Ham United",
+   "venue": "H",
+   "score": "4-2",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 1,
+   "hg_total": 6,
+   "clean_sheets": 2,
+   "pos": 5,
+   "pts": 16
+  },
+  {
+   "md": 10,
+   "opp": "Hull City",
+   "venue": "A",
+   "score": "1-1",
+   "res": "D",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 1,
+   "hg_total": 7,
+   "clean_sheets": 2,
+   "pos": 5,
+   "pts": 17
+  },
+  {
+   "md": 11,
+   "opp": "Tottenham Hotspur",
+   "venue": "H",
+   "score": "1-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 1,
+   "hg_total": 8,
+   "clean_sheets": 3,
+   "pos": 4,
+   "pts": 20
+  },
+  {
+   "md": 12,
+   "opp": "Liverpool",
+   "venue": "A",
+   "score": "0-1",
+   "res": "L",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 8,
+   "clean_sheets": 3,
+   "pos": 5,
+   "pts": 20
+  },
+  {
+   "md": 13,
+   "opp": "Leeds United",
+   "venue": "A",
+   "score": "2-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 8,
+   "clean_sheets": 4,
+   "pos": 5,
+   "pts": 23
+  },
+  {
+   "md": 14,
+   "opp": "AFC Bournemouth",
+   "venue": "H",
+   "score": "0-2",
+   "res": "L",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 8,
+   "clean_sheets": 4,
+   "pos": 8,
+   "pts": 23
+  },
+  {
+   "md": 15,
+   "opp": "Chelsea",
+   "venue": "A",
+   "score": "2-4",
+   "res": "L",
+   "haaland": true,
+   "foden": false,
+   "hgoals": 1,
+   "hg_total": 9,
+   "clean_sheets": 4,
+   "pos": 9,
+   "pts": 23
+  },
+  {
+   "md": 16,
+   "opp": "Nottingham Forest",
+   "venue": "H",
+   "score": "4-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 2,
+   "hg_total": 11,
+   "clean_sheets": 5,
+   "pos": 6,
+   "pts": 26
+  },
+  {
+   "md": 17,
+   "opp": "Fulham",
+   "venue": "A",
+   "score": "1-0",
+   "res": "W",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 11,
+   "clean_sheets": 6,
+   "pos": 4,
+   "pts": 29
+  },
+  {
+   "md": 18,
+   "opp": "Brentford",
+   "venue": "H",
+   "score": "0-2",
+   "res": "L",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 0,
+   "hg_total": 11,
+   "clean_sheets": 6,
+   "pos": 6,
+   "pts": 29
+  },
+  {
+   "md": 19,
+   "opp": "Brighton & Hove Albion",
+   "venue": "A",
+   "score": "2-2",
+   "res": "D",
+   "haaland": true,
+   "foden": true,
+   "hgoals": 1,
+   "hg_total": 12,
+   "clean_sheets": 6,
+   "pos": 6,
+   "pts": 30
+  }
+ ],
+ "haaland": 12,
+ "clean_sheets": 6,
+ "results": {
+  "1": [
+   [
+    "Arsenal",
+    "Tottenham Hotspur",
+    2,
+    0
+   ],
+   [
+    "Manchester United",
+    "Manchester City",
+    1,
+    0
+   ],
+   [
+    "Hull City",
+    "Liverpool",
+    0,
+    2
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Newcastle United",
+    3,
+    1
+   ],
+   [
+    "West Ham United",
+    "Leeds United",
+    2,
+    2
+   ],
+   [
+    "Brentford",
+    "Everton",
+    0,
+    3
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "AFC Bournemouth",
+    2,
+    0
+   ],
+   [
+    "Fulham",
+    "Ipswich Town",
+    3,
+    0
+   ],
+   [
+    "Aston Villa",
+    "Chelsea",
+    1,
+    3
+   ],
+   [
+    "Nottingham Forest",
+    "Coventry City",
+    0,
+    0
+   ]
+  ],
+  "2": [
+   [
+    "Manchester City",
+    "Arsenal",
+    1,
+    6
+   ],
+   [
+    "Tottenham Hotspur",
+    "Liverpool",
+    2,
+    1
+   ],
+   [
+    "Newcastle United",
+    "Manchester United",
+    1,
+    0
+   ],
+   [
+    "Leeds United",
+    "Hull City",
+    1,
+    1
+   ],
+   [
+    "Everton",
+    "Brighton & Hove Albion",
+    2,
+    2
+   ],
+   [
+    "AFC Bournemouth",
+    "West Ham United",
+    1,
+    1
+   ],
+   [
+    "Ipswich Town",
+    "Brentford",
+    0,
+    1
+   ],
+   [
+    "Chelsea",
+    "Wolverhampton Wanderers",
+    1,
+    5
+   ],
+   [
+    "Coventry City",
+    "Fulham",
+    0,
+    2
+   ],
+   [
+    "Aston Villa",
+    "Nottingham Forest",
+    3,
+    1
+   ]
+  ],
+  "3": [
+   [
+    "Liverpool",
+    "Arsenal",
+    0,
+    2
+   ],
+   [
+    "Manchester City",
+    "Newcastle United",
+    1,
+    2
+   ],
+   [
+    "Tottenham Hotspur",
+    "Leeds United",
+    2,
+    2
+   ],
+   [
+    "Manchester United",
+    "Everton",
+    0,
+    2
+   ],
+   [
+    "Hull City",
+    "AFC Bournemouth",
+    1,
+    2
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Ipswich Town",
+    1,
+    1
+   ],
+   [
+    "West Ham United",
+    "Chelsea",
+    0,
+    4
+   ],
+   [
+    "Brentford",
+    "Coventry City",
+    2,
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Nottingham Forest",
+    1,
+    0
+   ],
+   [
+    "Fulham",
+    "Aston Villa",
+    2,
+    0
+   ]
+  ],
+  "4": [
+   [
+    "Arsenal",
+    "Newcastle United",
+    1,
+    1
+   ],
+   [
+    "Leeds United",
+    "Liverpool",
+    1,
+    3
+   ],
+   [
+    "Everton",
+    "Manchester City",
+    0,
+    3
+   ],
+   [
+    "AFC Bournemouth",
+    "Tottenham Hotspur",
+    2,
+    1
+   ],
+   [
+    "Ipswich Town",
+    "Manchester United",
+    4,
+    3
+   ],
+   [
+    "Chelsea",
+    "Hull City",
+    1,
+    3
+   ],
+   [
+    "Coventry City",
+    "Brighton & Hove Albion",
+    1,
+    0
+   ],
+   [
+    "Nottingham Forest",
+    "West Ham United",
+    2,
+    2
+   ],
+   [
+    "Aston Villa",
+    "Brentford",
+    5,
+    0
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Fulham",
+    0,
+    0
+   ]
+  ],
+  "5": [
+   [
+    "Arsenal",
+    "Leeds United",
+    3,
+    0
+   ],
+   [
+    "Newcastle United",
+    "Everton",
+    0,
+    1
+   ],
+   [
+    "Liverpool",
+    "AFC Bournemouth",
+    2,
+    2
+   ],
+   [
+    "Manchester City",
+    "Ipswich Town",
+    2,
+    1
+   ],
+   [
+    "Tottenham Hotspur",
+    "Chelsea",
+    2,
+    1
+   ],
+   [
+    "Manchester United",
+    "Coventry City",
+    3,
+    3
+   ],
+   [
+    "Hull City",
+    "Nottingham Forest",
+    3,
+    1
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Aston Villa",
+    1,
+    2
+   ],
+   [
+    "West Ham United",
+    "Fulham",
+    2,
+    1
+   ],
+   [
+    "Brentford",
+    "Wolverhampton Wanderers",
+    2,
+    1
+   ]
+  ],
+  "6": [
+   [
+    "Everton",
+    "Arsenal",
+    1,
+    2
+   ],
+   [
+    "Leeds United",
+    "AFC Bournemouth",
+    2,
+    3
+   ],
+   [
+    "Ipswich Town",
+    "Newcastle United",
+    1,
+    0
+   ],
+   [
+    "Chelsea",
+    "Liverpool",
+    1,
+    2
+   ],
+   [
+    "Coventry City",
+    "Manchester City",
+    0,
+    4
+   ],
+   [
+    "Nottingham Forest",
+    "Tottenham Hotspur",
+    1,
+    1
+   ],
+   [
+    "Aston Villa",
+    "Manchester United",
+    1,
+    0
+   ],
+   [
+    "Fulham",
+    "Hull City",
+    0,
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Brighton & Hove Albion",
+    0,
+    4
+   ],
+   [
+    "West Ham United",
+    "Brentford",
+    0,
+    2
+   ]
+  ],
+  "7": [
+   [
+    "AFC Bournemouth",
+    "Arsenal",
+    1,
+    0
+   ],
+   [
+    "Everton",
+    "Ipswich Town",
+    2,
+    0
+   ],
+   [
+    "Leeds United",
+    "Chelsea",
+    1,
+    2
+   ],
+   [
+    "Newcastle United",
+    "Coventry City",
+    5,
+    0
+   ],
+   [
+    "Liverpool",
+    "Nottingham Forest",
+    2,
+    2
+   ],
+   [
+    "Manchester City",
+    "Aston Villa",
+    1,
+    1
+   ],
+   [
+    "Tottenham Hotspur",
+    "Fulham",
+    1,
+    1
+   ],
+   [
+    "Manchester United",
+    "Wolverhampton Wanderers",
+    1,
+    1
+   ],
+   [
+    "Hull City",
+    "Brentford",
+    1,
+    2
+   ],
+   [
+    "Brighton & Hove Albion",
+    "West Ham United",
+    2,
+    1
+   ]
+  ],
+  "8": [
+   [
+    "Arsenal",
+    "Ipswich Town",
+    2,
+    0
+   ],
+   [
+    "Chelsea",
+    "AFC Bournemouth",
+    3,
+    1
+   ],
+   [
+    "Coventry City",
+    "Everton",
+    1,
+    1
+   ],
+   [
+    "Nottingham Forest",
+    "Leeds United",
+    3,
+    2
+   ],
+   [
+    "Aston Villa",
+    "Newcastle United",
+    1,
+    1
+   ],
+   [
+    "Fulham",
+    "Liverpool",
+    1,
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Manchester City",
+    1,
+    3
+   ],
+   [
+    "Brentford",
+    "Tottenham Hotspur",
+    2,
+    3
+   ],
+   [
+    "West Ham United",
+    "Manchester United",
+    0,
+    1
+   ],
+   [
+    "Hull City",
+    "Brighton & Hove Albion",
+    1,
+    1
+   ]
+  ],
+  "9": [
+   [
+    "Arsenal",
+    "Chelsea",
+    0,
+    0
+   ],
+   [
+    "Ipswich Town",
+    "Coventry City",
+    2,
+    3
+   ],
+   [
+    "AFC Bournemouth",
+    "Nottingham Forest",
+    2,
+    1
+   ],
+   [
+    "Everton",
+    "Aston Villa",
+    2,
+    0
+   ],
+   [
+    "Leeds United",
+    "Fulham",
+    1,
+    2
+   ],
+   [
+    "Newcastle United",
+    "Wolverhampton Wanderers",
+    3,
+    1
+   ],
+   [
+    "Liverpool",
+    "Brentford",
+    0,
+    1
+   ],
+   [
+    "Manchester City",
+    "West Ham United",
+    4,
+    2
+   ],
+   [
+    "Tottenham Hotspur",
+    "Brighton & Hove Albion",
+    0,
+    2
+   ],
+   [
+    "Manchester United",
+    "Hull City",
+    1,
+    4
+   ]
+  ],
+  "10": [
+   [
+    "Coventry City",
+    "Arsenal",
+    1,
+    0
+   ],
+   [
+    "Chelsea",
+    "Nottingham Forest",
+    4,
+    2
+   ],
+   [
+    "Aston Villa",
+    "Ipswich Town",
+    1,
+    0
+   ],
+   [
+    "Fulham",
+    "AFC Bournemouth",
+    2,
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Everton",
+    0,
+    4
+   ],
+   [
+    "Brentford",
+    "Leeds United",
+    1,
+    3
+   ],
+   [
+    "West Ham United",
+    "Newcastle United",
+    4,
+    1
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Liverpool",
+    1,
+    4
+   ],
+   [
+    "Hull City",
+    "Manchester City",
+    1,
+    1
+   ],
+   [
+    "Tottenham Hotspur",
+    "Manchester United",
+    2,
+    0
+   ]
+  ],
+  "11": [
+   [
+    "Nottingham Forest",
+    "Arsenal",
+    1,
+    0
+   ],
+   [
+    "Coventry City",
+    "Aston Villa",
+    1,
+    2
+   ],
+   [
+    "Chelsea",
+    "Fulham",
+    0,
+    2
+   ],
+   [
+    "Ipswich Town",
+    "Wolverhampton Wanderers",
+    1,
+    0
+   ],
+   [
+    "AFC Bournemouth",
+    "Brentford",
+    3,
+    1
+   ],
+   [
+    "Everton",
+    "West Ham United",
+    1,
+    2
+   ],
+   [
+    "Leeds United",
+    "Brighton & Hove Albion",
+    1,
+    2
+   ],
+   [
+    "Newcastle United",
+    "Hull City",
+    0,
+    1
+   ],
+   [
+    "Liverpool",
+    "Manchester United",
+    0,
+    0
+   ],
+   [
+    "Manchester City",
+    "Tottenham Hotspur",
+    1,
+    0
+   ]
+  ],
+  "12": [
+   [
+    "Arsenal",
+    "Aston Villa",
+    6,
+    0
+   ],
+   [
+    "Fulham",
+    "Nottingham Forest",
+    1,
+    0
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Coventry City",
+    0,
+    2
+   ],
+   [
+    "Brentford",
+    "Chelsea",
+    0,
+    1
+   ],
+   [
+    "West Ham United",
+    "Ipswich Town",
+    2,
+    1
+   ],
+   [
+    "Brighton & Hove Albion",
+    "AFC Bournemouth",
+    1,
+    2
+   ],
+   [
+    "Hull City",
+    "Everton",
+    1,
+    1
+   ],
+   [
+    "Manchester United",
+    "Leeds United",
+    1,
+    2
+   ],
+   [
+    "Tottenham Hotspur",
+    "Newcastle United",
+    0,
+    2
+   ],
+   [
+    "Liverpool",
+    "Manchester City",
+    1,
+    0
+   ]
+  ],
+  "13": [
+   [
+    "Arsenal",
+    "Fulham",
+    1,
+    0
+   ],
+   [
+    "Aston Villa",
+    "Wolverhampton Wanderers",
+    3,
+    1
+   ],
+   [
+    "Nottingham Forest",
+    "Brentford",
+    1,
+    3
+   ],
+   [
+    "Coventry City",
+    "West Ham United",
+    2,
+    4
+   ],
+   [
+    "Chelsea",
+    "Brighton & Hove Albion",
+    1,
+    3
+   ],
+   [
+    "Ipswich Town",
+    "Hull City",
+    2,
+    2
+   ],
+   [
+    "AFC Bournemouth",
+    "Manchester United",
+    1,
+    1
+   ],
+   [
+    "Everton",
+    "Tottenham Hotspur",
+    1,
+    0
+   ],
+   [
+    "Leeds United",
+    "Manchester City",
+    0,
+    2
+   ],
+   [
+    "Newcastle United",
+    "Liverpool",
+    2,
+    3
+   ]
+  ],
+  "14": [
+   [
+    "Wolverhampton Wanderers",
+    "Arsenal",
+    0,
+    3
+   ],
+   [
+    "Fulham",
+    "Brentford",
+    2,
+    0
+   ],
+   [
+    "West Ham United",
+    "Aston Villa",
+    2,
+    2
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Nottingham Forest",
+    1,
+    1
+   ],
+   [
+    "Hull City",
+    "Coventry City",
+    3,
+    0
+   ],
+   [
+    "Manchester United",
+    "Chelsea",
+    1,
+    1
+   ],
+   [
+    "Tottenham Hotspur",
+    "Ipswich Town",
+    1,
+    4
+   ],
+   [
+    "Manchester City",
+    "AFC Bournemouth",
+    0,
+    2
+   ],
+   [
+    "Liverpool",
+    "Everton",
+    2,
+    1
+   ],
+   [
+    "Newcastle United",
+    "Leeds United",
+    3,
+    1
+   ]
+  ],
+  "15": [
+   [
+    "Brentford",
+    "Arsenal",
+    3,
+    3
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "West Ham United",
+    4,
+    0
+   ],
+   [
+    "Fulham",
+    "Brighton & Hove Albion",
+    1,
+    2
+   ],
+   [
+    "Aston Villa",
+    "Hull City",
+    0,
+    1
+   ],
+   [
+    "Nottingham Forest",
+    "Manchester United",
+    3,
+    3
+   ],
+   [
+    "Coventry City",
+    "Tottenham Hotspur",
+    0,
+    1
+   ],
+   [
+    "Chelsea",
+    "Manchester City",
+    4,
+    2
+   ],
+   [
+    "Ipswich Town",
+    "Liverpool",
+    0,
+    3
+   ],
+   [
+    "AFC Bournemouth",
+    "Newcastle United",
+    1,
+    1
+   ],
+   [
+    "Everton",
+    "Leeds United",
+    1,
+    4
+   ]
+  ],
+  "16": [
+   [
+    "Arsenal",
+    "West Ham United",
+    3,
+    0
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Brentford",
+    1,
+    3
+   ],
+   [
+    "Hull City",
+    "Wolverhampton Wanderers",
+    0,
+    1
+   ],
+   [
+    "Manchester United",
+    "Fulham",
+    1,
+    0
+   ],
+   [
+    "Tottenham Hotspur",
+    "Aston Villa",
+    1,
+    1
+   ],
+   [
+    "Manchester City",
+    "Nottingham Forest",
+    4,
+    0
+   ],
+   [
+    "Liverpool",
+    "Coventry City",
+    0,
+    1
+   ],
+   [
+    "Newcastle United",
+    "Chelsea",
+    3,
+    1
+   ],
+   [
+    "Leeds United",
+    "Ipswich Town",
+    2,
+    1
+   ],
+   [
+    "AFC Bournemouth",
+    "Everton",
+    4,
+    1
+   ]
+  ],
+  "17": [
+   [
+    "Arsenal",
+    "Brighton & Hove Albion",
+    2,
+    1
+   ],
+   [
+    "West Ham United",
+    "Hull City",
+    4,
+    2
+   ],
+   [
+    "Brentford",
+    "Manchester United",
+    5,
+    2
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Tottenham Hotspur",
+    0,
+    2
+   ],
+   [
+    "Fulham",
+    "Manchester City",
+    0,
+    1
+   ],
+   [
+    "Aston Villa",
+    "Liverpool",
+    0,
+    1
+   ],
+   [
+    "Nottingham Forest",
+    "Newcastle United",
+    4,
+    1
+   ],
+   [
+    "Coventry City",
+    "Leeds United",
+    2,
+    1
+   ],
+   [
+    "Chelsea",
+    "Everton",
+    2,
+    2
+   ],
+   [
+    "Ipswich Town",
+    "AFC Bournemouth",
+    1,
+    3
+   ]
+  ],
+  "18": [
+   [
+    "Hull City",
+    "Arsenal",
+    1,
+    0
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Manchester United",
+    3,
+    1
+   ],
+   [
+    "Tottenham Hotspur",
+    "West Ham United",
+    3,
+    1
+   ],
+   [
+    "Manchester City",
+    "Brentford",
+    0,
+    2
+   ],
+   [
+    "Liverpool",
+    "Wolverhampton Wanderers",
+    1,
+    0
+   ],
+   [
+    "Newcastle United",
+    "Fulham",
+    4,
+    0
+   ],
+   [
+    "Leeds United",
+    "Aston Villa",
+    1,
+    4
+   ],
+   [
+    "Everton",
+    "Nottingham Forest",
+    1,
+    0
+   ],
+   [
+    "AFC Bournemouth",
+    "Coventry City",
+    2,
+    2
+   ],
+   [
+    "Ipswich Town",
+    "Chelsea",
+    2,
+    3
+   ]
+  ],
+  "19": [
+   [
+    "Manchester United",
+    "Arsenal",
+    1,
+    1
+   ],
+   [
+    "Hull City",
+    "Tottenham Hotspur",
+    0,
+    3
+   ],
+   [
+    "Brighton & Hove Albion",
+    "Manchester City",
+    2,
+    2
+   ],
+   [
+    "West Ham United",
+    "Liverpool",
+    3,
+    1
+   ],
+   [
+    "Brentford",
+    "Newcastle United",
+    2,
+    1
+   ],
+   [
+    "Wolverhampton Wanderers",
+    "Leeds United",
+    2,
+    0
+   ],
+   [
+    "Fulham",
+    "Everton",
+    1,
+    2
+   ],
+   [
+    "Aston Villa",
+    "AFC Bournemouth",
+    0,
+    1
+   ],
+   [
+    "Nottingham Forest",
+    "Ipswich Town",
+    2,
+    1
+   ],
+   [
+    "Coventry City",
+    "Chelsea",
+    4,
+    4
+   ]
+  ]
+ },
+ "snaps": {
+  "1": [
+   [
+    1,
+    "Everton",
+    3,
+    3,
+    3
+   ],
+   [
+    2,
+    "Fulham",
+    3,
+    3,
+    3
+   ],
+   [
+    3,
+    "Brighton & Hove Albion",
+    3,
+    2,
+    3
+   ],
+   [
+    4,
+    "Chelsea",
+    3,
+    2,
+    3
+   ],
+   [
+    5,
+    "Arsenal",
+    3,
+    2,
+    2
+   ],
+   [
+    6,
+    "Liverpool",
+    3,
+    2,
+    2
+   ],
+   [
+    7,
+    "Wolverhampton Wanderers",
+    3,
+    2,
+    2
+   ],
+   [
+    8,
+    "Manchester United",
+    3,
+    1,
+    1
+   ],
+   [
+    9,
+    "Leeds United",
+    1,
+    0,
+    2
+   ],
+   [
+    10,
+    "West Ham United",
+    1,
+    0,
+    2
+   ],
+   [
+    11,
+    "Coventry City",
+    1,
+    0,
+    0
+   ],
+   [
+    12,
+    "Nottingham Forest",
+    1,
+    0,
+    0
+   ],
+   [
+    13,
+    "Manchester City",
+    0,
+    -1,
+    0
+   ],
+   [
+    14,
+    "Aston Villa",
+    0,
+    -2,
+    1
+   ],
+   [
+    15,
+    "Newcastle United",
+    0,
+    -2,
+    1
+   ],
+   [
+    16,
+    "AFC Bournemouth",
+    0,
+    -2,
+    0
+   ],
+   [
+    17,
+    "Hull City",
+    0,
+    -2,
+    0
+   ],
+   [
+    18,
+    "Tottenham Hotspur",
+    0,
+    -2,
+    0
+   ],
+   [
+    19,
+    "Brentford",
+    0,
+    -3,
+    0
+   ],
+   [
+    20,
+    "Ipswich Town",
+    0,
+    -3,
+    0
+   ]
+  ],
+  "2": [
+   [
+    1,
+    "Arsenal",
+    6,
+    7,
+    8
+   ],
+   [
+    2,
+    "Wolverhampton Wanderers",
+    6,
+    6,
+    7
+   ],
+   [
+    3,
+    "Fulham",
+    6,
+    5,
+    5
+   ],
+   [
+    4,
+    "Everton",
+    4,
+    3,
+    5
+   ],
+   [
+    5,
+    "Brighton & Hove Albion",
+    4,
+    2,
+    5
+   ],
+   [
+    6,
+    "Liverpool",
+    3,
+    1,
+    3
+   ],
+   [
+    7,
+    "Aston Villa",
+    3,
+    0,
+    4
+   ],
+   [
+    8,
+    "Manchester United",
+    3,
+    0,
+    1
+   ],
+   [
+    9,
+    "Newcastle United",
+    3,
+    -1,
+    2
+   ],
+   [
+    10,
+    "Tottenham Hotspur",
+    3,
+    -1,
+    2
+   ],
+   [
+    11,
+    "Chelsea",
+    3,
+    -2,
+    4
+   ],
+   [
+    12,
+    "Brentford",
+    3,
+    -2,
+    1
+   ],
+   [
+    13,
+    "Leeds United",
+    2,
+    0,
+    3
+   ],
+   [
+    14,
+    "West Ham United",
+    2,
+    0,
+    3
+   ],
+   [
+    15,
+    "AFC Bournemouth",
+    1,
+    -2,
+    1
+   ],
+   [
+    16,
+    "Hull City",
+    1,
+    -2,
+    1
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    1,
+    -2,
+    1
+   ],
+   [
+    18,
+    "Coventry City",
+    1,
+    -2,
+    0
+   ],
+   [
+    19,
+    "Ipswich Town",
+    0,
+    -4,
+    0
+   ],
+   [
+    20,
+    "Manchester City",
+    0,
+    -6,
+    1
+   ]
+  ],
+  "3": [
+   [
+    1,
+    "Arsenal",
+    9,
+    9,
+    10
+   ],
+   [
+    2,
+    "Wolverhampton Wanderers",
+    9,
+    7,
+    8
+   ],
+   [
+    3,
+    "Fulham",
+    9,
+    7,
+    7
+   ],
+   [
+    4,
+    "Everton",
+    7,
+    5,
+    7
+   ],
+   [
+    5,
+    "Chelsea",
+    6,
+    2,
+    8
+   ],
+   [
+    6,
+    "Newcastle United",
+    6,
+    0,
+    4
+   ],
+   [
+    7,
+    "Brentford",
+    6,
+    -1,
+    3
+   ],
+   [
+    8,
+    "Brighton & Hove Albion",
+    5,
+    2,
+    6
+   ],
+   [
+    9,
+    "Tottenham Hotspur",
+    4,
+    -1,
+    4
+   ],
+   [
+    10,
+    "AFC Bournemouth",
+    4,
+    -1,
+    3
+   ],
+   [
+    11,
+    "Leeds United",
+    3,
+    0,
+    5
+   ],
+   [
+    12,
+    "Liverpool",
+    3,
+    -1,
+    3
+   ],
+   [
+    13,
+    "Aston Villa",
+    3,
+    -2,
+    4
+   ],
+   [
+    14,
+    "Manchester United",
+    3,
+    -2,
+    1
+   ],
+   [
+    15,
+    "West Ham United",
+    2,
+    -4,
+    3
+   ],
+   [
+    16,
+    "Hull City",
+    1,
+    -3,
+    2
+   ],
+   [
+    17,
+    "Coventry City",
+    1,
+    -3,
+    1
+   ],
+   [
+    18,
+    "Nottingham Forest",
+    1,
+    -3,
+    1
+   ],
+   [
+    19,
+    "Ipswich Town",
+    1,
+    -4,
+    1
+   ],
+   [
+    20,
+    "Manchester City",
+    0,
+    -7,
+    2
+   ]
+  ],
+  "4": [
+   [
+    1,
+    "Arsenal",
+    10,
+    9,
+    11
+   ],
+   [
+    2,
+    "Wolverhampton Wanderers",
+    10,
+    7,
+    8
+   ],
+   [
+    3,
+    "Fulham",
+    10,
+    7,
+    7
+   ],
+   [
+    4,
+    "Everton",
+    7,
+    2,
+    7
+   ],
+   [
+    5,
+    "AFC Bournemouth",
+    7,
+    0,
+    5
+   ],
+   [
+    6,
+    "Newcastle United",
+    7,
+    0,
+    5
+   ],
+   [
+    7,
+    "Aston Villa",
+    6,
+    3,
+    9
+   ],
+   [
+    8,
+    "Liverpool",
+    6,
+    1,
+    6
+   ],
+   [
+    9,
+    "Chelsea",
+    6,
+    0,
+    9
+   ],
+   [
+    10,
+    "Brentford",
+    6,
+    -6,
+    3
+   ],
+   [
+    11,
+    "Brighton & Hove Albion",
+    5,
+    1,
+    6
+   ],
+   [
+    12,
+    "Hull City",
+    4,
+    -1,
+    5
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    4,
+    -2,
+    5
+   ],
+   [
+    14,
+    "Coventry City",
+    4,
+    -2,
+    2
+   ],
+   [
+    15,
+    "Ipswich Town",
+    4,
+    -3,
+    5
+   ],
+   [
+    16,
+    "Leeds United",
+    3,
+    -2,
+    6
+   ],
+   [
+    17,
+    "Manchester United",
+    3,
+    -3,
+    4
+   ],
+   [
+    18,
+    "Manchester City",
+    3,
+    -4,
+    5
+   ],
+   [
+    19,
+    "West Ham United",
+    3,
+    -4,
+    5
+   ],
+   [
+    20,
+    "Nottingham Forest",
+    2,
+    -3,
+    3
+   ]
+  ],
+  "5": [
+   [
+    1,
+    "Arsenal",
+    13,
+    12,
+    14
+   ],
+   [
+    2,
+    "Wolverhampton Wanderers",
+    10,
+    6,
+    9
+   ],
+   [
+    3,
+    "Fulham",
+    10,
+    6,
+    8
+   ],
+   [
+    4,
+    "Everton",
+    10,
+    3,
+    8
+   ],
+   [
+    5,
+    "Aston Villa",
+    9,
+    4,
+    11
+   ],
+   [
+    6,
+    "Brentford",
+    9,
+    -5,
+    5
+   ],
+   [
+    7,
+    "AFC Bournemouth",
+    8,
+    0,
+    7
+   ],
+   [
+    8,
+    "Hull City",
+    7,
+    1,
+    8
+   ],
+   [
+    9,
+    "Liverpool",
+    7,
+    1,
+    8
+   ],
+   [
+    10,
+    "Tottenham Hotspur",
+    7,
+    -1,
+    7
+   ],
+   [
+    11,
+    "Newcastle United",
+    7,
+    -1,
+    5
+   ],
+   [
+    12,
+    "Chelsea",
+    6,
+    -1,
+    10
+   ],
+   [
+    13,
+    "Manchester City",
+    6,
+    -3,
+    7
+   ],
+   [
+    14,
+    "West Ham United",
+    6,
+    -3,
+    7
+   ],
+   [
+    15,
+    "Brighton & Hove Albion",
+    5,
+    0,
+    7
+   ],
+   [
+    16,
+    "Coventry City",
+    5,
+    -2,
+    5
+   ],
+   [
+    17,
+    "Manchester United",
+    4,
+    -3,
+    7
+   ],
+   [
+    18,
+    "Ipswich Town",
+    4,
+    -4,
+    6
+   ],
+   [
+    19,
+    "Leeds United",
+    3,
+    -5,
+    6
+   ],
+   [
+    20,
+    "Nottingham Forest",
+    2,
+    -5,
+    4
+   ]
+  ],
+  "6": [
+   [
+    1,
+    "Arsenal",
+    16,
+    13,
+    16
+   ],
+   [
+    2,
+    "Aston Villa",
+    12,
+    5,
+    12
+   ],
+   [
+    3,
+    "Brentford",
+    12,
+    -3,
+    7
+   ],
+   [
+    4,
+    "AFC Bournemouth",
+    11,
+    1,
+    10
+   ],
+   [
+    5,
+    "Fulham",
+    10,
+    5,
+    8
+   ],
+   [
+    6,
+    "Liverpool",
+    10,
+    2,
+    10
+   ],
+   [
+    7,
+    "Everton",
+    10,
+    2,
+    9
+   ],
+   [
+    8,
+    "Hull City",
+    10,
+    2,
+    9
+   ],
+   [
+    9,
+    "Wolverhampton Wanderers",
+    10,
+    2,
+    9
+   ],
+   [
+    10,
+    "Manchester City",
+    9,
+    1,
+    11
+   ],
+   [
+    11,
+    "Brighton & Hove Albion",
+    8,
+    4,
+    11
+   ],
+   [
+    12,
+    "Tottenham Hotspur",
+    8,
+    -1,
+    8
+   ],
+   [
+    13,
+    "Newcastle United",
+    7,
+    -2,
+    5
+   ],
+   [
+    14,
+    "Ipswich Town",
+    7,
+    -3,
+    7
+   ],
+   [
+    15,
+    "Chelsea",
+    6,
+    -2,
+    11
+   ],
+   [
+    16,
+    "West Ham United",
+    6,
+    -5,
+    7
+   ],
+   [
+    17,
+    "Coventry City",
+    5,
+    -6,
+    5
+   ],
+   [
+    18,
+    "Manchester United",
+    4,
+    -4,
+    7
+   ],
+   [
+    19,
+    "Nottingham Forest",
+    3,
+    -5,
+    5
+   ],
+   [
+    20,
+    "Leeds United",
+    3,
+    -6,
+    8
+   ]
+  ],
+  "7": [
+   [
+    1,
+    "Arsenal",
+    16,
+    12,
+    16
+   ],
+   [
+    2,
+    "Brentford",
+    15,
+    -2,
+    9
+   ],
+   [
+    3,
+    "AFC Bournemouth",
+    14,
+    2,
+    11
+   ],
+   [
+    4,
+    "Aston Villa",
+    13,
+    5,
+    13
+   ],
+   [
+    5,
+    "Everton",
+    13,
+    4,
+    11
+   ],
+   [
+    6,
+    "Brighton & Hove Albion",
+    11,
+    5,
+    13
+   ],
+   [
+    7,
+    "Fulham",
+    11,
+    5,
+    9
+   ],
+   [
+    8,
+    "Liverpool",
+    11,
+    2,
+    12
+   ],
+   [
+    9,
+    "Wolverhampton Wanderers",
+    11,
+    2,
+    10
+   ],
+   [
+    10,
+    "Newcastle United",
+    10,
+    3,
+    10
+   ],
+   [
+    11,
+    "Manchester City",
+    10,
+    1,
+    12
+   ],
+   [
+    12,
+    "Hull City",
+    10,
+    1,
+    10
+   ],
+   [
+    13,
+    "Chelsea",
+    9,
+    -1,
+    13
+   ],
+   [
+    14,
+    "Tottenham Hotspur",
+    9,
+    -1,
+    9
+   ],
+   [
+    15,
+    "Ipswich Town",
+    7,
+    -5,
+    7
+   ],
+   [
+    16,
+    "West Ham United",
+    6,
+    -6,
+    8
+   ],
+   [
+    17,
+    "Manchester United",
+    5,
+    -4,
+    8
+   ],
+   [
+    18,
+    "Coventry City",
+    5,
+    -11,
+    5
+   ],
+   [
+    19,
+    "Nottingham Forest",
+    4,
+    -5,
+    7
+   ],
+   [
+    20,
+    "Leeds United",
+    3,
+    -7,
+    9
+   ]
+  ],
+  "8": [
+   [
+    1,
+    "Arsenal",
+    19,
+    14,
+    18
+   ],
+   [
+    2,
+    "Brentford",
+    15,
+    -3,
+    11
+   ],
+   [
+    3,
+    "Aston Villa",
+    14,
+    5,
+    14
+   ],
+   [
+    4,
+    "Everton",
+    14,
+    4,
+    12
+   ],
+   [
+    5,
+    "AFC Bournemouth",
+    14,
+    0,
+    12
+   ],
+   [
+    6,
+    "Manchester City",
+    13,
+    3,
+    15
+   ],
+   [
+    7,
+    "Brighton & Hove Albion",
+    12,
+    5,
+    14
+   ],
+   [
+    8,
+    "Fulham",
+    12,
+    5,
+    10
+   ],
+   [
+    9,
+    "Liverpool",
+    12,
+    2,
+    13
+   ],
+   [
+    10,
+    "Chelsea",
+    12,
+    1,
+    16
+   ],
+   [
+    11,
+    "Tottenham Hotspur",
+    12,
+    0,
+    12
+   ],
+   [
+    12,
+    "Newcastle United",
+    11,
+    3,
+    11
+   ],
+   [
+    13,
+    "Hull City",
+    11,
+    1,
+    11
+   ],
+   [
+    14,
+    "Wolverhampton Wanderers",
+    11,
+    0,
+    11
+   ],
+   [
+    15,
+    "Manchester United",
+    8,
+    -3,
+    9
+   ],
+   [
+    16,
+    "Nottingham Forest",
+    7,
+    -4,
+    10
+   ],
+   [
+    17,
+    "Ipswich Town",
+    7,
+    -7,
+    7
+   ],
+   [
+    18,
+    "West Ham United",
+    6,
+    -7,
+    8
+   ],
+   [
+    19,
+    "Coventry City",
+    6,
+    -11,
+    6
+   ],
+   [
+    20,
+    "Leeds United",
+    3,
+    -8,
+    11
+   ]
+  ],
+  "9": [
+   [
+    1,
+    "Arsenal",
+    20,
+    14,
+    18
+   ],
+   [
+    2,
+    "Brentford",
+    18,
+    -2,
+    12
+   ],
+   [
+    3,
+    "Everton",
+    17,
+    6,
+    14
+   ],
+   [
+    4,
+    "AFC Bournemouth",
+    17,
+    1,
+    14
+   ],
+   [
+    5,
+    "Manchester City",
+    16,
+    5,
+    19
+   ],
+   [
+    6,
+    "Brighton & Hove Albion",
+    15,
+    7,
+    16
+   ],
+   [
+    7,
+    "Fulham",
+    15,
+    6,
+    12
+   ],
+   [
+    8,
+    "Newcastle United",
+    14,
+    5,
+    14
+   ],
+   [
+    9,
+    "Hull City",
+    14,
+    4,
+    15
+   ],
+   [
+    10,
+    "Aston Villa",
+    14,
+    3,
+    14
+   ],
+   [
+    11,
+    "Chelsea",
+    13,
+    1,
+    16
+   ],
+   [
+    12,
+    "Liverpool",
+    12,
+    1,
+    13
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    12,
+    -2,
+    12
+   ],
+   [
+    14,
+    "Wolverhampton Wanderers",
+    11,
+    -2,
+    12
+   ],
+   [
+    15,
+    "Coventry City",
+    9,
+    -10,
+    9
+   ],
+   [
+    16,
+    "Manchester United",
+    8,
+    -6,
+    10
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    7,
+    -5,
+    11
+   ],
+   [
+    18,
+    "Ipswich Town",
+    7,
+    -8,
+    9
+   ],
+   [
+    19,
+    "West Ham United",
+    6,
+    -9,
+    10
+   ],
+   [
+    20,
+    "Leeds United",
+    3,
+    -9,
+    12
+   ]
+  ],
+  "10": [
+   [
+    1,
+    "Arsenal",
+    20,
+    13,
+    18
+   ],
+   [
+    2,
+    "Everton",
+    20,
+    10,
+    18
+   ],
+   [
+    3,
+    "Fulham",
+    18,
+    7,
+    14
+   ],
+   [
+    4,
+    "Brentford",
+    18,
+    -4,
+    13
+   ],
+   [
+    5,
+    "Manchester City",
+    17,
+    5,
+    20
+   ],
+   [
+    6,
+    "Aston Villa",
+    17,
+    4,
+    15
+   ],
+   [
+    7,
+    "AFC Bournemouth",
+    17,
+    0,
+    15
+   ],
+   [
+    8,
+    "Chelsea",
+    16,
+    3,
+    20
+   ],
+   [
+    9,
+    "Brighton & Hove Albion",
+    15,
+    4,
+    17
+   ],
+   [
+    10,
+    "Liverpool",
+    15,
+    4,
+    17
+   ],
+   [
+    11,
+    "Hull City",
+    15,
+    4,
+    16
+   ],
+   [
+    12,
+    "Tottenham Hotspur",
+    15,
+    0,
+    14
+   ],
+   [
+    13,
+    "Newcastle United",
+    14,
+    2,
+    15
+   ],
+   [
+    14,
+    "Coventry City",
+    12,
+    -9,
+    10
+   ],
+   [
+    15,
+    "Wolverhampton Wanderers",
+    11,
+    -6,
+    12
+   ],
+   [
+    16,
+    "West Ham United",
+    9,
+    -6,
+    14
+   ],
+   [
+    17,
+    "Manchester United",
+    8,
+    -8,
+    10
+   ],
+   [
+    18,
+    "Nottingham Forest",
+    7,
+    -7,
+    13
+   ],
+   [
+    19,
+    "Ipswich Town",
+    7,
+    -9,
+    9
+   ],
+   [
+    20,
+    "Leeds United",
+    6,
+    -7,
+    15
+   ]
+  ],
+  "11": [
+   [
+    1,
+    "Fulham",
+    21,
+    9,
+    16
+   ],
+   [
+    2,
+    "Arsenal",
+    20,
+    12,
+    18
+   ],
+   [
+    3,
+    "Everton",
+    20,
+    9,
+    19
+   ],
+   [
+    4,
+    "Manchester City",
+    20,
+    6,
+    21
+   ],
+   [
+    5,
+    "Aston Villa",
+    20,
+    5,
+    17
+   ],
+   [
+    6,
+    "AFC Bournemouth",
+    20,
+    2,
+    18
+   ],
+   [
+    7,
+    "Brighton & Hove Albion",
+    18,
+    5,
+    19
+   ],
+   [
+    8,
+    "Hull City",
+    18,
+    5,
+    17
+   ],
+   [
+    9,
+    "Brentford",
+    18,
+    -6,
+    14
+   ],
+   [
+    10,
+    "Liverpool",
+    16,
+    4,
+    17
+   ],
+   [
+    11,
+    "Chelsea",
+    16,
+    1,
+    20
+   ],
+   [
+    12,
+    "Tottenham Hotspur",
+    15,
+    -1,
+    14
+   ],
+   [
+    13,
+    "Newcastle United",
+    14,
+    1,
+    15
+   ],
+   [
+    14,
+    "West Ham United",
+    12,
+    -5,
+    16
+   ],
+   [
+    15,
+    "Coventry City",
+    12,
+    -10,
+    11
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    11,
+    -7,
+    12
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    10,
+    -6,
+    14
+   ],
+   [
+    18,
+    "Ipswich Town",
+    10,
+    -8,
+    10
+   ],
+   [
+    19,
+    "Manchester United",
+    9,
+    -8,
+    10
+   ],
+   [
+    20,
+    "Leeds United",
+    6,
+    -8,
+    16
+   ]
+  ],
+  "12": [
+   [
+    1,
+    "Fulham",
+    24,
+    10,
+    17
+   ],
+   [
+    2,
+    "Arsenal",
+    23,
+    18,
+    24
+   ],
+   [
+    3,
+    "AFC Bournemouth",
+    23,
+    3,
+    20
+   ],
+   [
+    4,
+    "Everton",
+    21,
+    9,
+    20
+   ],
+   [
+    5,
+    "Manchester City",
+    20,
+    5,
+    21
+   ],
+   [
+    6,
+    "Aston Villa",
+    20,
+    -1,
+    17
+   ],
+   [
+    7,
+    "Hull City",
+    19,
+    5,
+    18
+   ],
+   [
+    8,
+    "Liverpool",
+    19,
+    5,
+    18
+   ],
+   [
+    9,
+    "Chelsea",
+    19,
+    2,
+    21
+   ],
+   [
+    10,
+    "Brighton & Hove Albion",
+    18,
+    4,
+    20
+   ],
+   [
+    11,
+    "Brentford",
+    18,
+    -7,
+    14
+   ],
+   [
+    12,
+    "Newcastle United",
+    17,
+    3,
+    17
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    15,
+    -3,
+    14
+   ],
+   [
+    14,
+    "West Ham United",
+    15,
+    -4,
+    18
+   ],
+   [
+    15,
+    "Coventry City",
+    15,
+    -8,
+    13
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    11,
+    -9,
+    12
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    10,
+    -7,
+    14
+   ],
+   [
+    18,
+    "Ipswich Town",
+    10,
+    -9,
+    11
+   ],
+   [
+    19,
+    "Leeds United",
+    9,
+    -7,
+    18
+   ],
+   [
+    20,
+    "Manchester United",
+    9,
+    -9,
+    11
+   ]
+  ],
+  "13": [
+   [
+    1,
+    "Arsenal",
+    26,
+    19,
+    25
+   ],
+   [
+    2,
+    "Everton",
+    24,
+    10,
+    21
+   ],
+   [
+    3,
+    "Fulham",
+    24,
+    9,
+    17
+   ],
+   [
+    4,
+    "AFC Bournemouth",
+    24,
+    3,
+    21
+   ],
+   [
+    5,
+    "Manchester City",
+    23,
+    7,
+    23
+   ],
+   [
+    6,
+    "Aston Villa",
+    23,
+    1,
+    20
+   ],
+   [
+    7,
+    "Liverpool",
+    22,
+    6,
+    21
+   ],
+   [
+    8,
+    "Brighton & Hove Albion",
+    21,
+    6,
+    23
+   ],
+   [
+    9,
+    "Brentford",
+    21,
+    -5,
+    17
+   ],
+   [
+    10,
+    "Hull City",
+    20,
+    5,
+    20
+   ],
+   [
+    11,
+    "Chelsea",
+    19,
+    0,
+    22
+   ],
+   [
+    12,
+    "West Ham United",
+    18,
+    -2,
+    22
+   ],
+   [
+    13,
+    "Newcastle United",
+    17,
+    2,
+    19
+   ],
+   [
+    14,
+    "Tottenham Hotspur",
+    15,
+    -4,
+    14
+   ],
+   [
+    15,
+    "Coventry City",
+    15,
+    -10,
+    15
+   ],
+   [
+    16,
+    "Ipswich Town",
+    11,
+    -9,
+    13
+   ],
+   [
+    17,
+    "Wolverhampton Wanderers",
+    11,
+    -11,
+    13
+   ],
+   [
+    18,
+    "Nottingham Forest",
+    10,
+    -9,
+    15
+   ],
+   [
+    19,
+    "Manchester United",
+    10,
+    -9,
+    12
+   ],
+   [
+    20,
+    "Leeds United",
+    9,
+    -9,
+    18
+   ]
+  ],
+  "14": [
+   [
+    1,
+    "Arsenal",
+    29,
+    22,
+    28
+   ],
+   [
+    2,
+    "Fulham",
+    27,
+    11,
+    19
+   ],
+   [
+    3,
+    "AFC Bournemouth",
+    27,
+    5,
+    23
+   ],
+   [
+    4,
+    "Liverpool",
+    25,
+    7,
+    23
+   ],
+   [
+    5,
+    "Everton",
+    24,
+    9,
+    22
+   ],
+   [
+    6,
+    "Aston Villa",
+    24,
+    1,
+    22
+   ],
+   [
+    7,
+    "Hull City",
+    23,
+    8,
+    23
+   ],
+   [
+    8,
+    "Manchester City",
+    23,
+    5,
+    23
+   ],
+   [
+    9,
+    "Brighton & Hove Albion",
+    22,
+    6,
+    24
+   ],
+   [
+    10,
+    "Brentford",
+    21,
+    -7,
+    17
+   ],
+   [
+    11,
+    "Newcastle United",
+    20,
+    4,
+    22
+   ],
+   [
+    12,
+    "Chelsea",
+    20,
+    0,
+    23
+   ],
+   [
+    13,
+    "West Ham United",
+    19,
+    -2,
+    24
+   ],
+   [
+    14,
+    "Tottenham Hotspur",
+    15,
+    -7,
+    15
+   ],
+   [
+    15,
+    "Coventry City",
+    15,
+    -13,
+    15
+   ],
+   [
+    16,
+    "Ipswich Town",
+    14,
+    -6,
+    17
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    11,
+    -9,
+    16
+   ],
+   [
+    18,
+    "Manchester United",
+    11,
+    -9,
+    13
+   ],
+   [
+    19,
+    "Wolverhampton Wanderers",
+    11,
+    -14,
+    13
+   ],
+   [
+    20,
+    "Leeds United",
+    9,
+    -11,
+    19
+   ]
+  ],
+  "15": [
+   [
+    1,
+    "Arsenal",
+    30,
+    22,
+    31
+   ],
+   [
+    2,
+    "Liverpool",
+    28,
+    10,
+    26
+   ],
+   [
+    3,
+    "AFC Bournemouth",
+    28,
+    5,
+    24
+   ],
+   [
+    4,
+    "Fulham",
+    27,
+    10,
+    20
+   ],
+   [
+    5,
+    "Hull City",
+    26,
+    9,
+    24
+   ],
+   [
+    6,
+    "Brighton & Hove Albion",
+    25,
+    7,
+    26
+   ],
+   [
+    7,
+    "Everton",
+    24,
+    6,
+    23
+   ],
+   [
+    8,
+    "Aston Villa",
+    24,
+    0,
+    22
+   ],
+   [
+    9,
+    "Manchester City",
+    23,
+    3,
+    25
+   ],
+   [
+    10,
+    "Chelsea",
+    23,
+    2,
+    27
+   ],
+   [
+    11,
+    "Brentford",
+    22,
+    -7,
+    20
+   ],
+   [
+    12,
+    "Newcastle United",
+    21,
+    4,
+    23
+   ],
+   [
+    13,
+    "West Ham United",
+    19,
+    -6,
+    24
+   ],
+   [
+    14,
+    "Tottenham Hotspur",
+    18,
+    -6,
+    16
+   ],
+   [
+    15,
+    "Coventry City",
+    15,
+    -14,
+    15
+   ],
+   [
+    16,
+    "Ipswich Town",
+    14,
+    -9,
+    17
+   ],
+   [
+    17,
+    "Wolverhampton Wanderers",
+    14,
+    -10,
+    17
+   ],
+   [
+    18,
+    "Leeds United",
+    12,
+    -8,
+    23
+   ],
+   [
+    19,
+    "Nottingham Forest",
+    12,
+    -9,
+    19
+   ],
+   [
+    20,
+    "Manchester United",
+    12,
+    -9,
+    16
+   ]
+  ],
+  "16": [
+   [
+    1,
+    "Arsenal",
+    33,
+    25,
+    34
+   ],
+   [
+    2,
+    "AFC Bournemouth",
+    31,
+    8,
+    28
+   ],
+   [
+    3,
+    "Liverpool",
+    28,
+    9,
+    26
+   ],
+   [
+    4,
+    "Fulham",
+    27,
+    9,
+    20
+   ],
+   [
+    5,
+    "Hull City",
+    26,
+    8,
+    24
+   ],
+   [
+    6,
+    "Manchester City",
+    26,
+    7,
+    29
+   ],
+   [
+    7,
+    "Brighton & Hove Albion",
+    25,
+    5,
+    27
+   ],
+   [
+    8,
+    "Aston Villa",
+    25,
+    0,
+    23
+   ],
+   [
+    9,
+    "Brentford",
+    25,
+    -5,
+    23
+   ],
+   [
+    10,
+    "Newcastle United",
+    24,
+    6,
+    26
+   ],
+   [
+    11,
+    "Everton",
+    24,
+    3,
+    24
+   ],
+   [
+    12,
+    "Chelsea",
+    23,
+    0,
+    28
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    19,
+    -6,
+    17
+   ],
+   [
+    14,
+    "West Ham United",
+    19,
+    -9,
+    24
+   ],
+   [
+    15,
+    "Coventry City",
+    18,
+    -13,
+    16
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    17,
+    -9,
+    18
+   ],
+   [
+    17,
+    "Leeds United",
+    15,
+    -7,
+    25
+   ],
+   [
+    18,
+    "Manchester United",
+    15,
+    -8,
+    17
+   ],
+   [
+    19,
+    "Ipswich Town",
+    14,
+    -10,
+    18
+   ],
+   [
+    20,
+    "Nottingham Forest",
+    12,
+    -13,
+    19
+   ]
+  ],
+  "17": [
+   [
+    1,
+    "Arsenal",
+    36,
+    26,
+    36
+   ],
+   [
+    2,
+    "AFC Bournemouth",
+    34,
+    10,
+    31
+   ],
+   [
+    3,
+    "Liverpool",
+    31,
+    10,
+    27
+   ],
+   [
+    4,
+    "Manchester City",
+    29,
+    8,
+    30
+   ],
+   [
+    5,
+    "Brentford",
+    28,
+    -2,
+    28
+   ],
+   [
+    6,
+    "Fulham",
+    27,
+    8,
+    20
+   ],
+   [
+    7,
+    "Hull City",
+    26,
+    6,
+    26
+   ],
+   [
+    8,
+    "Brighton & Hove Albion",
+    25,
+    4,
+    28
+   ],
+   [
+    9,
+    "Everton",
+    25,
+    3,
+    26
+   ],
+   [
+    10,
+    "Aston Villa",
+    25,
+    -1,
+    23
+   ],
+   [
+    11,
+    "Newcastle United",
+    24,
+    3,
+    27
+   ],
+   [
+    12,
+    "Chelsea",
+    24,
+    0,
+    30
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    22,
+    -4,
+    19
+   ],
+   [
+    14,
+    "West Ham United",
+    22,
+    -7,
+    28
+   ],
+   [
+    15,
+    "Coventry City",
+    21,
+    -12,
+    18
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    17,
+    -11,
+    18
+   ],
+   [
+    17,
+    "Leeds United",
+    15,
+    -8,
+    26
+   ],
+   [
+    18,
+    "Nottingham Forest",
+    15,
+    -10,
+    23
+   ],
+   [
+    19,
+    "Manchester United",
+    15,
+    -11,
+    19
+   ],
+   [
+    20,
+    "Ipswich Town",
+    14,
+    -12,
+    19
+   ]
+  ],
+  "18": [
+   [
+    1,
+    "Arsenal",
+    36,
+    25,
+    36
+   ],
+   [
+    2,
+    "AFC Bournemouth",
+    35,
+    10,
+    33
+   ],
+   [
+    3,
+    "Liverpool",
+    34,
+    11,
+    28
+   ],
+   [
+    4,
+    "Brentford",
+    31,
+    0,
+    30
+   ],
+   [
+    5,
+    "Hull City",
+    29,
+    7,
+    27
+   ],
+   [
+    6,
+    "Manchester City",
+    29,
+    6,
+    30
+   ],
+   [
+    7,
+    "Brighton & Hove Albion",
+    28,
+    6,
+    31
+   ],
+   [
+    8,
+    "Everton",
+    28,
+    4,
+    27
+   ],
+   [
+    9,
+    "Aston Villa",
+    28,
+    2,
+    27
+   ],
+   [
+    10,
+    "Newcastle United",
+    27,
+    7,
+    31
+   ],
+   [
+    11,
+    "Fulham",
+    27,
+    4,
+    20
+   ],
+   [
+    12,
+    "Chelsea",
+    27,
+    1,
+    33
+   ],
+   [
+    13,
+    "Tottenham Hotspur",
+    25,
+    -2,
+    22
+   ],
+   [
+    14,
+    "West Ham United",
+    22,
+    -9,
+    29
+   ],
+   [
+    15,
+    "Coventry City",
+    22,
+    -12,
+    20
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    17,
+    -12,
+    18
+   ],
+   [
+    17,
+    "Leeds United",
+    15,
+    -11,
+    27
+   ],
+   [
+    18,
+    "Nottingham Forest",
+    15,
+    -11,
+    23
+   ],
+   [
+    19,
+    "Manchester United",
+    15,
+    -13,
+    20
+   ],
+   [
+    20,
+    "Ipswich Town",
+    14,
+    -13,
+    21
+   ]
+  ],
+  "19": [
+   [
+    1,
+    "AFC Bournemouth",
+    38,
+    11,
+    34
+   ],
+   [
+    2,
+    "Arsenal",
+    37,
+    25,
+    37
+   ],
+   [
+    3,
+    "Liverpool",
+    34,
+    9,
+    29
+   ],
+   [
+    4,
+    "Brentford",
+    34,
+    1,
+    32
+   ],
+   [
+    5,
+    "Everton",
+    31,
+    5,
+    29
+   ],
+   [
+    6,
+    "Manchester City",
+    30,
+    6,
+    32
+   ],
+   [
+    7,
+    "Brighton & Hove Albion",
+    29,
+    6,
+    33
+   ],
+   [
+    8,
+    "Hull City",
+    29,
+    4,
+    27
+   ],
+   [
+    9,
+    "Chelsea",
+    28,
+    1,
+    37
+   ],
+   [
+    10,
+    "Aston Villa",
+    28,
+    1,
+    27
+   ],
+   [
+    11,
+    "Tottenham Hotspur",
+    28,
+    1,
+    25
+   ],
+   [
+    12,
+    "Newcastle United",
+    27,
+    6,
+    32
+   ],
+   [
+    13,
+    "Fulham",
+    27,
+    3,
+    21
+   ],
+   [
+    14,
+    "West Ham United",
+    25,
+    -7,
+    32
+   ],
+   [
+    15,
+    "Coventry City",
+    23,
+    -12,
+    24
+   ],
+   [
+    16,
+    "Wolverhampton Wanderers",
+    20,
+    -10,
+    20
+   ],
+   [
+    17,
+    "Nottingham Forest",
+    18,
+    -10,
+    25
+   ],
+   [
+    18,
+    "Manchester United",
+    16,
+    -13,
+    21
+   ],
+   [
+    19,
+    "Leeds United",
+    15,
+    -13,
+    27
+   ],
+   [
+    20,
+    "Ipswich Town",
+    14,
+    -14,
+    22
+   ]
+  ]
+ },
+ "table": [
+  [
+   1,
+   "AFC Bournemouth",
+   38,
+   34,
+   23
+  ],
+  [
+   2,
+   "Arsenal",
+   37,
+   37,
+   12
+  ],
+  [
+   3,
+   "Liverpool",
+   34,
+   29,
+   20
+  ],
+  [
+   4,
+   "Brentford",
+   34,
+   32,
+   31
+  ],
+  [
+   5,
+   "Everton",
+   31,
+   29,
+   24
+  ],
+  [
+   6,
+   "Manchester City",
+   30,
+   32,
+   26
+  ],
+  [
+   7,
+   "Brighton & Hove Albion",
+   29,
+   33,
+   27
+  ],
+  [
+   8,
+   "Hull City",
+   29,
+   27,
+   23
+  ],
+  [
+   9,
+   "Chelsea",
+   28,
+   37,
+   36
+  ],
+  [
+   10,
+   "Aston Villa",
+   28,
+   27,
+   26
+  ],
+  [
+   11,
+   "Tottenham Hotspur",
+   28,
+   25,
+   24
+  ],
+  [
+   12,
+   "Newcastle United",
+   27,
+   32,
+   26
+  ],
+  [
+   13,
+   "Fulham",
+   27,
+   21,
+   18
+  ],
+  [
+   14,
+   "West Ham United",
+   25,
+   32,
+   39
+  ],
+  [
+   15,
+   "Coventry City",
+   23,
+   24,
+   36
+  ],
+  [
+   16,
+   "Wolverhampton Wanderers",
+   20,
+   20,
+   30
+  ],
+  [
+   17,
+   "Nottingham Forest",
+   18,
+   25,
+   35
+  ],
+  [
+   18,
+   "Manchester United",
+   16,
+   21,
+   34
+  ],
+  [
+   19,
+   "Leeds United",
+   15,
+   27,
+   40
+  ],
+  [
+   20,
+   "Ipswich Town",
+   14,
+   22,
+   36
+  ]
+ ],
+ "part": 9,
+ "city_models": {
+  "1": "rogers"
+ }
+}

@@ -1,0 +1,404 @@
+{
+ "n": 10000,
+ "pre_seed": 7,
+ "after_seed": 9,
+ "pre_rogers": {
+  "title": 0.0172,
+  "avg_pts": 59.0169,
+  "pts_10_90": [
+   49,
+   69
+  ],
+  "pos": {
+   "1": 0.0172,
+   "2": 0.0504,
+   "3": 0.082,
+   "4": 0.0976,
+   "5": 0.0999,
+   "6": 0.1066,
+   "7": 0.1022,
+   "8": 0.0828,
+   "9": 0.079,
+   "10": 0.0683,
+   "11": 0.0563,
+   "12": 0.0458,
+   "13": 0.0377,
+   "14": 0.0289,
+   "15": 0.0215,
+   "16": 0.0135,
+   "17": 0.0067,
+   "18": 0.0026,
+   "19": 0.001
+  },
+  "relegated": 0.0036,
+  "top": 0.2472,
+  "clubs": {
+   "AFC Bournemouth": {
+    "title": 0.0076,
+    "top": 0.1596,
+    "relegated": 0.0096
+   },
+   "Arsenal": {
+    "title": 0.6477,
+    "top": 0.9589,
+    "relegated": 0.0
+   },
+   "Aston Villa": {
+    "title": 0.0018,
+    "top": 0.0682,
+    "relegated": 0.0291
+   },
+   "Brentford": {
+    "title": 0.0809,
+    "top": 0.5775,
+    "relegated": 0.0
+   },
+   "Brighton & Hove Albion": {
+    "title": 0.1613,
+    "top": 0.7455,
+    "relegated": 0.0001
+   },
+   "Chelsea": {
+    "title": 0.0143,
+    "top": 0.2278,
+    "relegated": 0.0051
+   },
+   "Coventry City": {
+    "title": 0.0,
+    "top": 0.0002,
+    "relegated": 0.5334
+   },
+   "Everton": {
+    "title": 0.0012,
+    "top": 0.0319,
+    "relegated": 0.057
+   },
+   "Fulham": {
+    "title": 0.0004,
+    "top": 0.0195,
+    "relegated": 0.0805
+   },
+   "Hull City": {
+    "title": 0.0179,
+    "top": 0.2909,
+    "relegated": 0.0025
+   },
+   "Ipswich Town": {
+    "title": 0.0,
+    "top": 0.001,
+    "relegated": 0.4444
+   },
+   "Leeds United": {
+    "title": 0.0072,
+    "top": 0.1354,
+    "relegated": 0.0103
+   },
+   "Liverpool": {
+    "title": 0.0386,
+    "top": 0.4037,
+    "relegated": 0.0014
+   },
+   "Manchester City": {
+    "title": 0.0172,
+    "top": 0.2472,
+    "relegated": 0.0036
+   },
+   "Manchester United": {
+    "title": 0.0015,
+    "top": 0.0395,
+    "relegated": 0.0558
+   },
+   "Newcastle United": {
+    "title": 0.0008,
+    "top": 0.0406,
+    "relegated": 0.0481
+   },
+   "Nottingham Forest": {
+    "title": 0.0005,
+    "top": 0.0204,
+    "relegated": 0.0836
+   },
+   "Tottenham Hotspur": {
+    "title": 0.0011,
+    "top": 0.0322,
+    "relegated": 0.055
+   },
+   "West Ham United": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.923
+   },
+   "Wolverhampton Wanderers": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.6575
+   }
+  }
+ },
+ "pre_moylan": {
+  "title": 0.0232,
+  "avg_pts": 60.2219,
+  "pts_10_90": [
+   50,
+   70
+  ],
+  "pos": {
+   "1": 0.0232,
+   "2": 0.0683,
+   "3": 0.0994,
+   "4": 0.1067,
+   "5": 0.1174,
+   "6": 0.1059,
+   "7": 0.0938,
+   "8": 0.0822,
+   "9": 0.0667,
+   "10": 0.0607,
+   "11": 0.049,
+   "12": 0.0378,
+   "13": 0.0303,
+   "14": 0.022,
+   "15": 0.0167,
+   "16": 0.0119,
+   "17": 0.0046,
+   "18": 0.0026,
+   "19": 0.0006,
+   "20": 0.0002
+  },
+  "relegated": 0.0034,
+  "top": 0.2976,
+  "clubs": {
+   "AFC Bournemouth": {
+    "title": 0.0095,
+    "top": 0.1528,
+    "relegated": 0.0094
+   },
+   "Arsenal": {
+    "title": 0.6504,
+    "top": 0.9593,
+    "relegated": 0.0
+   },
+   "Aston Villa": {
+    "title": 0.0036,
+    "top": 0.0637,
+    "relegated": 0.0274
+   },
+   "Brentford": {
+    "title": 0.0777,
+    "top": 0.5675,
+    "relegated": 0.0002
+   },
+   "Brighton & Hove Albion": {
+    "title": 0.1525,
+    "top": 0.7413,
+    "relegated": 0.0001
+   },
+   "Chelsea": {
+    "title": 0.0129,
+    "top": 0.2231,
+    "relegated": 0.0051
+   },
+   "Coventry City": {
+    "title": 0.0,
+    "top": 0.0005,
+    "relegated": 0.5299
+   },
+   "Everton": {
+    "title": 0.0005,
+    "top": 0.0332,
+    "relegated": 0.0569
+   },
+   "Fulham": {
+    "title": 0.0003,
+    "top": 0.0195,
+    "relegated": 0.0767
+   },
+   "Hull City": {
+    "title": 0.023,
+    "top": 0.2891,
+    "relegated": 0.0025
+   },
+   "Ipswich Town": {
+    "title": 0.0,
+    "top": 0.001,
+    "relegated": 0.445
+   },
+   "Leeds United": {
+    "title": 0.0067,
+    "top": 0.1365,
+    "relegated": 0.0119
+   },
+   "Liverpool": {
+    "title": 0.037,
+    "top": 0.3904,
+    "relegated": 0.0012
+   },
+   "Manchester City": {
+    "title": 0.0232,
+    "top": 0.2976,
+    "relegated": 0.0034
+   },
+   "Manchester United": {
+    "title": 0.0011,
+    "top": 0.0368,
+    "relegated": 0.0542
+   },
+   "Newcastle United": {
+    "title": 0.0008,
+    "top": 0.038,
+    "relegated": 0.0495
+   },
+   "Nottingham Forest": {
+    "title": 0.0004,
+    "top": 0.0183,
+    "relegated": 0.0776
+   },
+   "Tottenham Hotspur": {
+    "title": 0.0004,
+    "top": 0.0314,
+    "relegated": 0.0533
+   },
+   "West Ham United": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.9261
+   },
+   "Wolverhampton Wanderers": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.6696
+   }
+  }
+ },
+ "md19_rogers": {
+  "title": 0.0055,
+  "avg_pts": 59.7621,
+  "pts_10_90": [
+   53,
+   67
+  ],
+  "pos": {
+   "1": 0.0055,
+   "2": 0.0405,
+   "3": 0.0753,
+   "4": 0.0998,
+   "5": 0.12,
+   "6": 0.1353,
+   "7": 0.123,
+   "8": 0.1154,
+   "9": 0.0888,
+   "10": 0.0777,
+   "11": 0.0534,
+   "12": 0.0345,
+   "13": 0.0178,
+   "14": 0.008,
+   "15": 0.003,
+   "16": 0.0012,
+   "17": 0.0007,
+   "18": 0.0001
+  },
+  "relegated": 0.0001,
+  "top": 0.2211,
+  "clubs": {
+   "AFC Bournemouth": {
+    "title": 0.0698,
+    "top": 0.6483,
+    "relegated": 0.0
+   },
+   "Arsenal": {
+    "title": 0.7602,
+    "top": 0.9845,
+    "relegated": 0.0
+   },
+   "Aston Villa": {
+    "title": 0.0004,
+    "top": 0.0393,
+    "relegated": 0.0024
+   },
+   "Brentford": {
+    "title": 0.0792,
+    "top": 0.6751,
+    "relegated": 0.0
+   },
+   "Brighton & Hove Albion": {
+    "title": 0.0245,
+    "top": 0.451,
+    "relegated": 0.0
+   },
+   "Chelsea": {
+    "title": 0.0026,
+    "top": 0.1127,
+    "relegated": 0.0003
+   },
+   "Coventry City": {
+    "title": 0.0,
+    "top": 0.0001,
+    "relegated": 0.2976
+   },
+   "Everton": {
+    "title": 0.0011,
+    "top": 0.0723,
+    "relegated": 0.0004
+   },
+   "Fulham": {
+    "title": 0.0001,
+    "top": 0.0126,
+    "relegated": 0.011
+   },
+   "Hull City": {
+    "title": 0.0037,
+    "top": 0.1489,
+    "relegated": 0.0004
+   },
+   "Ipswich Town": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.8234
+   },
+   "Leeds United": {
+    "title": 0.0,
+    "top": 0.0003,
+    "relegated": 0.1781
+   },
+   "Liverpool": {
+    "title": 0.0523,
+    "top": 0.5902,
+    "relegated": 0.0
+   },
+   "Manchester City": {
+    "title": 0.0055,
+    "top": 0.2211,
+    "relegated": 0.0001
+   },
+   "Manchester United": {
+    "title": 0.0,
+    "top": 0.0001,
+    "relegated": 0.2845
+   },
+   "Newcastle United": {
+    "title": 0.0003,
+    "top": 0.0221,
+    "relegated": 0.0058
+   },
+   "Nottingham Forest": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.2312
+   },
+   "Tottenham Hotspur": {
+    "title": 0.0003,
+    "top": 0.0214,
+    "relegated": 0.005
+   },
+   "West Ham United": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.5243
+   },
+   "Wolverhampton Wanderers": {
+    "title": 0.0,
+    "top": 0.0,
+    "relegated": 0.6355
+   }
+  }
+ }
+}

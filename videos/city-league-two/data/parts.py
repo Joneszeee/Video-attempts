@@ -16,7 +16,7 @@ import season as SE
 
 SEASONS = {
     4: dict(name='Championship 2029/30', model='citymodel_c6.json', seed=2034, playoffs=True, relegated=3),
-    # 5: dict(name='Premier League 2030/31', model='citymodel_p9.json', seed=..., playoffs=False, auto=4, relegated=3),   # Part 9: fix the seed and the model in plan.md first
+    5: dict(name='Premier League 2030/31', model='citymodel_p9.json', seed=2040, playoffs=False, auto=4, relegated=3),   # Part 9 (plan.md, fixed 10 Dec 2026)
 }
 
 
@@ -33,6 +33,7 @@ PARTS = {
     6: dict(season=4, mds=5, city={1: 'both'}, saved='ep6.json'),
     7: dict(season=4, mds=23, city={1: 'both'}, saved='ep7.json'),
     8: dict(season=4, mds=46, city={1: 'both', 24: 'xi8'}, playoffs_model='xi8', saved='ep8.json'),
+    9: dict(season=5, mds=19, city={1: 'rogers'}),                      # Rogers (the fans' pick) at left wing from matchday 1
 }
 
 
@@ -61,9 +62,9 @@ def J(x):
 
 
 def verify(quick=False):
-    E = {p: json.load(open(PARTS[p]['saved'])) for p in PARTS}
-    for p in sorted(PARTS):
-        prev = [q for q in PARTS if q < p]
+    E = {p: json.load(open(PARTS[p]['saved'])) for p in PARTS if PARTS[p].get('saved')}   # parts already played
+    for p in sorted(E):
+        prev = [q for q in E if q < p and PARTS[q]['season'] == PARTS[p]['season']]
         checks = {}
         for q in prev:                                     # the earlier parts, replayed inside this one
             e = E[q]

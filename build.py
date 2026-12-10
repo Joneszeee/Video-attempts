@@ -13,6 +13,7 @@ The voiceover should have a clear pause (~0.6s+) between beats; each beat's on-s
 change is placed just before its line starts.
 """
 import argparse
+import copy
 import json
 import re
 import subprocess
@@ -104,6 +105,76 @@ def trim_lead(vo, outdir):
     return out
 
 
+MIN_SHOT = 2.0      # user rule: no hard cut under about 2 s (engine/check.py measures shots the same way)
+MAX_PAD = 0.6       # the most silence fit_short_shots adds to one pause, so the read still sounds natural
+
+
+def shot_spans(beats):
+    """(start, end) of every shot on the timeline, hard cut to hard cut; a beat with "cut": false glides on and extends the shot before it."""
+    shots, t = [], 0.0
+    for b in beats:
+        if shots and b.get('cut') is False:
+            shots[-1][1] += b['duration']
+        else:
+            shots.append([t, t + b['duration']])
+        t += b['duration']
+    return shots
+
+
+def pad_voice(vo, pads, outdir, sr=48000):
+    """Insert silence into the voice at the given points [(seconds, length)], with 10 ms fades either side, carrying line timings across."""
+    import numpy as np
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', str(vo), '-ac', '1', '-ar', str(sr), '-f', 'f32le', '-'],
+                         capture_output=True, check=True).stdout
+    a, parts, last, f = np.frombuffer(raw, dtype=np.float32).copy(), [], 0, int(0.01 * sr)
+    for t, d in sorted(pads):
+        i = int(t * sr)
+        a[max(last, i - f):i] *= np.linspace(1, 0, i - max(last, i - f), dtype=np.float32)
+        a[i:i + f] *= np.linspace(0, 1, len(a[i:i + f]), dtype=np.float32)
+        parts += [a[last:i], np.zeros(int(d * sr), dtype=np.float32)]
+        last = i
+    parts.append(a[last:])
+    out = outdir / f'{Path(vo).stem.removesuffix("_pad")}_pad.wav'
+    subprocess.run(['ffmpeg', '-y', '-v', 'error', '-f', 'f32le', '-ar', str(sr), '-ac', '1', '-i', '-', str(out)],
+                   input=np.concatenate(parts).tobytes(), check=True)
+    side = Path(str(vo) + '.beats.json')
+    if side.exists():
+        st = json.loads(side.read_text())['starts']
+        Path(str(out) + '.beats.json').write_text(json.dumps({'starts': [x + sum(d for t, d in pads if t < x) for x in st]}))
+    return out
+
+
+def fit_short_shots(spec, vo, outdir, tries=3):
+    """ElevenLabs v4 ignores the <break> tags, so a fast read runs its lines together and a short line (or a sentence cut inside a line)
+    can leave a shot under MIN_SHOT. Stretch the pause at the end of each such shot with just enough silence, then sync again.
+    Only pauses already in the voice are stretched, never more than MAX_PAD each; anything left over shows up in the check."""
+    for _ in range(tries):
+        trial = copy.deepcopy(spec)
+        speech = align(trial, str(vo))
+        starts, t = [], 0.0
+        for b in trial['beats']:
+            starts.append(t)
+            t += b['duration']
+        cues.resolve(trial, starts, speech)
+        sil, pads = cues.silences(vo), []
+        for s0, s1 in shot_spans(trial['beats'])[:-1]:   # the last shot runs into the end screen
+            if s1 - s0 >= MIN_SHOT:
+                continue
+            cut = s1 - VO_DELAY                            # the cut that ends this shot, in voice time
+            near = [(p, q) for p, q in sil if p < cut < q + 0.35]
+            if not near:
+                print(f'  shot at {s0:.2f}s lasts {s1 - s0:.2f}s and has no pause to stretch')
+                continue
+            p, q = min(near, key=lambda pq: abs(pq[1] - cut))
+            need = round(min(MAX_PAD, MIN_SHOT - (s1 - s0) + 0.05), 3)
+            pads.append(((p + min(q, cut)) / 2, need))
+            print(f'  shot at {s0:.2f}s lasts {s1 - s0:.2f}s: stretching the pause at {p:.2f}s by {need:.2f}s')
+        if not pads:
+            return vo
+        vo = pad_voice(vo, pads, outdir)
+    return vo
+
+
 OUTRO_LEAD = 0.35   # the end screen starts this long before the "Follow for more." line, so the brand card lands on the words
 
 
@@ -185,6 +256,7 @@ def main():
         if a.vo_speed != 1.0:
             a.vo = str(speed_up(Path(a.vo), a.vo_speed, outdir))
         a.vo = str(trim_lead(Path(a.vo), outdir))
+        a.vo = str(fit_short_shots(spec, Path(a.vo), outdir))
         speech = align(spec, a.vo)
     for b in spec['beats']:  # no voiceover yet: estimate from the words
         b.setdefault('duration', round(max(2.4, len(b.get('vo', '').split()) / 2.7 + 0.7), 3))

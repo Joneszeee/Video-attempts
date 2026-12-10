@@ -94,6 +94,8 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
    to sync the beats to the voice, mix it with the SFX (normalised to -14 LUFS for Instagram) and send the final MP4.
    **The voice must sit clearly on top (user: SFX drowned it out).** `build.py` levels the voice to -16 LUFS, puts the SFX 12 dB under it
    (`SFX_UNDER`) and ducks them further while the voice speaks. To fix only the mix without re-rendering, add `--audio-only`.
+   **Eleven v4 ignores the `<break>` tags** and runs lines together (about 0.3 s apart), so a short line can leave a shot under 2 s. `build.py` fixes this itself
+   (`fit_short_shots`, first used on `videos/real-arsenal`): it stretches only the pause at the end of each short shot with just enough silence (at most 0.6 s), then syncs again.
 
 5. **With every final, give the YouTube post** (also saved as `videos/<slug>/youtube.md`) **and the TikTok + Instagram captions** (`videos/<slug>/social.md`,
    added to `SOCIAL.md`), every piece in its own code block so it can be copied in one tap. Re-check any fact that may have changed (a table, a

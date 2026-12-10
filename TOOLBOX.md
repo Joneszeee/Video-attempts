@@ -237,6 +237,8 @@ Built so far from the idea list (reuse them):
 - **Everything stays on the page (user).** Before every final, look at stills of each beat for cards cut off at an edge, text hidden behind another card, and stacked
   numbers drifting behind a table. `stack` history rises about 400px above its `y`, so keep that space clear. `scales` names now shrink to fit the plate, and
   `left`/`right` take `sub` (the line under the name; without it the card prints "N PTS") and `text` must be a colour.
+  Text also stays inside its own card (user's screenshot of Part 9, 10 Dec 2026: a bars label ran past both edges and "MAVROPANOS" ran into its bar): every card label drawn by
+  `cardBox` and the `swing` title shrink until they fit, and the `bars` name column fits its names. The layout check doesn't see text spilling out of its own card, so look for it on the stills.
 - **Sinking shield** (built for `videos/germany-five`): the `sinking` card. A team's shield floats on water and sinks one notch per goal against it, with bubbles and a
   red counter: `badge`, `steps: [{t|at}]`, `from` (notches already sunk), `label`, `w`, `h`, `badgeH`. For heavy defeats and collapses.
   `sink` sets how far each goal sinks it (a share of the full depth; default 1/number of steps), so a 6–1 can bob down six small notches and stay visible; a step with
@@ -453,7 +455,7 @@ Card types (`pos`: top | mid | center | low, or `y` in px):
 - `table`: `rows: [{pos, name, color, color2, pts, highlight}]`, `pill: "+7"`, `label`
 - `dots`: `n` (+`filled`) or `states: ["hit","miss",...]`, `label`, `caption`, `step`
 - `vs`: `items: [{label, value, accent}]`, `label`
-- `bars`: `rows: [{name, value, accent, color}]`, `max`, `label`
+- `bars`: `rows: [{name, value, accent, color}]`, `max`, `label` (the name column widens to the longest name, and names past 300 px shrink, so a long surname never runs into its bar)
 - `orb`: percent fill ball (Ballon d'Or style), `value`, `label`
 - `ballnumber`: a number built from footballs that fly in, then scatter on exit. `text`, `size`, `label` (with `{n}` counting to `count`)
 - `balls`: a row of ball icons popping in. `n`, `label`

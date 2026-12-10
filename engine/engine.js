@@ -1368,10 +1368,11 @@ function cardBox(cx, cy, w, h, label) {
   rrect(cx - w / 2, cy - h / 2, w, h, 22);
   ctx.fillStyle = 'rgba(12,14,20,0.86)'; ctx.fill();
   ctx.lineWidth = 2; ctx.strokeStyle = 'rgba(255,255,255,0.14)'; ctx.stroke();
-  if (label) {
-    font(500, 21, 'Mono', '5px');
+  if (label) {   // the label shrinks (size, then letter spacing) until it fits inside the card with a margin: a long label used to run past both edges
+    const t = label.toUpperCase(); let z = 21, ls = 5; font(500, z, 'Mono', ls + 'px');
+    while (ctx.measureText(t).width > w - 70 && z > 13) { z -= 1; ls = Math.max(1.5, ls - 0.6); font(500, z, 'Mono', ls + 'px'); }
     ctx.fillStyle = '#8d94a1'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-    ctx.fillText(label.toUpperCase(), cx, cy - h / 2 + 46);
+    ctx.fillText(t, cx, cy - h / 2 + 46);
   }
 }
 function fmt(v, c) {
@@ -1532,11 +1533,15 @@ const CARDS = {
     const rows = c.rows, rh = 96, bw = 820, bh = 110 + rows.length * rh;
     cardBox(cx, cy, bw, bh, c.label);
     const max = c.max || Math.max(...rows.map(r => r.value));
-    const x0 = cx - bw / 2 + 50, trackX = x0 + 200, trackW = bw - 100 - 200 - 110;
+    // the name column fits the longest name (a fixed 200 px let "MAVROPANOS" run into its bar); past 300 px the names shrink instead
+    let nz = 28; font(700, nz, 'Mono', '3px'); const longest = () => Math.max(...rows.map(r => ctx.measureText(r.name.toUpperCase()).width));
+    while (longest() > 300 && nz > 18) { nz -= 1; font(700, nz, 'Mono', '3px'); }
+    const nameW = Math.max(200, Math.ceil(longest()) + 28);
+    const x0 = cx - bw / 2 + 50, trackX = x0 + nameW, trackW = bw - 100 - nameW - 110;
     rows.forEach((r, i) => {
       const y = cy - bh / 2 + 100 + i * rh + rh / 2;
       const k = eOut(pr(ct, 0.4 + i * 0.35, 1.3));
-      font(700, 28, 'Mono', '3px'); ctx.fillStyle = '#eef0f3'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
+      font(700, nz, 'Mono', '3px'); ctx.fillStyle = '#eef0f3'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
       ctx.fillText(r.name.toUpperCase(), x0, y);
       rrect(trackX, y - 20, trackW, 40, 20); ctx.fillStyle = 'rgba(255,255,255,0.07)'; ctx.fill();
       const w = Math.max(40, trackW * (r.value / max) * k);
@@ -3660,7 +3665,10 @@ CARDS.xg.noSlide = true;
 CARDS.swing = function (c, ct, cx, cy) {
   ctx.save(); const fz = 1 + 0.02 * ct; ctx.translate(cx, cy + Math.sin(ct * 1.2) * 6); ctx.scale(fz, fz); ctx.translate(-cx, -cy);   // gentle float + push
   const rows = c.rows, rh = c.rowH || 170, w = c.w || 900, top = cy - rows.length * rh / 2;
-  if (c.title) { font(600, 24, 'Mono', '6px'); ctx.fillStyle = '#9aa3b2'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), cx, top - 24); }
+  if (c.title) {   // the title sits clear of the column-head pills (it used to touch them) and shrinks to the card's width
+    const t = c.title.toUpperCase(); let z = 24, ls = 6; font(600, z, 'Mono', ls + 'px');
+    while (ctx.measureText(t).width > w - 40 && z > 14) { z -= 1; ls = Math.max(2, ls - 0.6); font(600, z, 'Mono', ls + 'px'); }
+    ctx.fillStyle = '#9aa3b2'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText(t, cx, top - 42); }
   font(800, 26, 'Mono', '5px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';   // column heads on dark pills (they were too faint to read over a bright pitch)
   [[c.leftHead || '1ST HALF', -1], [c.rightHead || '2ND HALF', 1]].forEach(([h, sd]) => {
     const tx = String(h).toUpperCase(), hw = ctx.measureText(tx).width + 34, hx = cx + sd * w * 0.28;

@@ -119,7 +119,7 @@ B.append({"kicker": "Rated on his own numbers · Championship scale", "headline"
   "card": [{"type": "swing", "y": 760, "delay": 0.0, "rowH": 150, "title": "Rating · Part 8 → own numbers", "leftHead": "Part 8", "rightHead": "now", "clear": False,
             "rows": [{"label": "Mavropanos", "from": R8['Mavropanos']['ovr'], "to": RC['Mavropanos']['ovr'], "toAt": "seventy", "toLag": 0.35, "good": True},
                      {"label": "Doyle", "from": R8['Doyle']['ovr'], "to": RC['Doyle']['ovr'], "toAt": "sixty-four", "toLag": -0.2, "good": True}]},
-           {"type": "bars", "y": 1370, "at": "Seven goals", "lag": -0.4, "label": "Championship centre-backs · league goals · real", "clear": False,
+           {"type": "bars", "y": 1250, "at": "Seven goals", "lag": -0.4, "label": "Championship centre-backs · league goals · real", "clear": False,
             "rows": [{"name": CBN[c_['name']], "value": c_['g'], "accent": i == 0} for i, c_ in enumerate(CB[:3])]}]})
 
 # 5 THE ONE STAGE BEAT: the fans' pick v the model's pick under two spotlights; a crown drops on Moylan on "preferred Moylan"; each gets his top-four chance (pre-season, 10,000 runs, seed 7)

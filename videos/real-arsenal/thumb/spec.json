@@ -1,0 +1,118 @@
+{
+ "brand": "theo6k",
+ "accent": "#e9b949",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 11
+   },
+   "accent": "#e9b949",
+   "lights": 0.9,
+   "flashes": 18,
+   "focus": 0.1,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -1.9
+    ],
+    "tgt": [
+     0,
+     1.7,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -1.9
+    ],
+    "tgt": [
+     0,
+     1.7,
+     10
+    ]
+   },
+   "move": 0.1,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "MBAPPÉ",
+     "num": 10,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#7a4a30",
+     "hair": "#141010",
+     "x": -0.42,
+     "z": 1.1,
+     "front": true,
+     "chest": true,
+     "action": "fold"
+    },
+    {
+     "name": "",
+     "num": 15,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#4a2e1f",
+     "hair": "#141010",
+     "x": 0.85,
+     "z": 2.4,
+     "front": true,
+     "action": "kneeslide",
+     "actionDelay": -3
+    }
+   ],
+   "card": [
+    {
+     "type": "shout",
+     "text": "83\nSECONDS",
+     "y": 520,
+     "size": 190,
+     "delay": -3,
+     "rot": -0.04,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "ARSENAL 2–4 REAL",
+     "sub": "Champions League · Emirates",
+     "delay": -3,
+     "color": "#ff4d5e",
+     "rot": -0.05,
+     "size": 86,
+     "y": 1730,
+     "clear": false
+    }
+   ]
+  }
+ ]
+}

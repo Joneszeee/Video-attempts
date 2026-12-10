@@ -135,6 +135,8 @@ Built so far from the idea list (reuse them):
   (barrage, clock, aerial map, rewind, celebration, chalkboard...). Repeating a "standing players + graphic" frame beat after beat reads as samey.
 - **Ripping photo:** the `photo` card. A polaroid that spins in (`scene: "bath"` draws a young player over a baby in a tub, `player` = his look, `caption`),
   then rips in half with an impact at `ripAt` (the halves fly apart). Use it for "something breaks" hooks. Example: `videos/messi-last`.
+  `scene: "goal"` (built for `videos/real-arsenal`): a press photo of a night goal: floodlit sky, a crowd band in `crowd` colours, the goal and net behind, the `player` full-length in front
+  (`action` = a loop pose: `"fold"` arms folded, `"celebrate"`), and a photographer's flash at `flashT`. Without `ripAt` it simply stays: "the photo of the goal" in a booth or studio beat.
 - **Goodbye letter:** the `letter` card. A sheet with a `date` whose handwriting lines write themselves over `write` seconds. The lines are illegible
   scribbles, so we never put words in a real person's mouth.
 - **Any card can vanish on a word** with `hideAt` (+ `hideLag`).
@@ -199,7 +201,8 @@ Built so far from the idea list (reuse them):
   sight with a RELEGATED tag (`stay: true` = the doors rattle but hold, green glow, STAYED UP). `items: [{name, badge, at|t, stay, tag, tagColor}]` (`tag` replaces the RELEGATED label, e.g. "2ND PLACE"), `scale`.
 - **Coin flip** (built): the `coin` card. A gold coin spins up and lands on `text` ("42%") at `landAt`, with `sub` on the coin and a `label` pill. For near 50/50 odds.
 - **Stopwatch** (backlog item, built for `videos/fastest-sackings`): the `stopwatch` card. A chrome stopwatch whose hand races round and locks with a jolt
-  while the readout counts: `value`, `max` (dial, default 60), `unit` ("MIN"), `prefix` ("<", shown once locked), `lockAt`|`lockT`, `label`, `color`, `r`.
+  while the readout counts: `value`, `max` (dial, default 60), `unit` ("MIN"), `prefix` ("<", shown once locked), `lockAt`|`lockT`, `label`, `color`, `r`, `dx`.
+  In a hook, `delay` about -0.7 has it already racing on frame 0 and `lockAt` the number's word locks it as the ball hits the net (`videos/real-arsenal`: 83 SEC).
 - **Countdown rank banner** (built): the `rank` card. A giant "#5" slams in and the name and club slide out beside it: `n`, `name`, `sub`, `gold: true` for number one.
   For top-five countdowns; give every entry its own scene and graphic under the banner.
 - **Shattering streak** (built for `videos/england-spain`): the `streak` card. A grid of green ticks counts up to `n`; on `breakAt` a red X slams into the next slot
@@ -220,6 +223,7 @@ Built so far from the idea list (reuse them):
   `max`, `maxLabel`, `items: [{name, value, color, at|t, note, done: true (retired, grey)}]`, `w`, `h`. Repeat it across beats with more columns revealed (`t: 0, dur: 0.01` = already there).
 - **Match timeline** (built for `videos/italy-collapse`): the `timeline` card. A 0–90 minute bar; goal pins drop on their words and a pulsing red `bracket: {from, to, label, at}`
   marks a spell ("11 MIN"): `events: [{pos: 0–1, label, color, at|t}]`, `title`. If the exact minutes aren't known, say "not to scale" in the title.
+  Zoom it into a few minutes with `left`/`right`/`mid` ("0:00", "5:00", "2:30"; `mid` replaces "HT"); `below: true` on an event puts its label flat under the bar (use it when a bracket fills the space above).
 - **Table without points:** a `table` row with `pts: ""` shows positions only (use it when the points aren't confirmed).
 - **Only goalkeepers dive (user: "why is the defender going to save the ball?").** An outfield player's `action: "dive"` is now drawn as a standing block with a leg stuck out
   (`block`); the keeper is whoever has `pose: "keeper"` or `gloves`. Nothing to change in specs.
@@ -283,6 +287,13 @@ Built so far from the idea list (reuse them):
     onto the scuffed patch and kicks up over the keeper. The **`puff` card** draws the divot: `{type: "puff", point: [x, 0, z], label: "DIVOT", size, labelDx, labelDy}` = a patch that stays on the grass (under the players), flying dust, a spreading ring and a pill with a leader line (and a `thud`).
   - `lib.goal_cross(word, scorer_kit, keeper_kit, def_kit, own_goal=False, mirror=False)`: a high ball drops in, the keeper jumps with the striker on him and lands flat, the striker finishes with a leap. `own_goal=True`: the striker is a defender who only leans on the keeper, who flaps it in.
     `mirror=True` puts the camera on the right. A portrait frame cannot show a whole cross (the ball is on screen only for its last second), so draw the cross with a `pen` arrow and a "CROSS" note on the phrase.
+    `header=True` (built for `videos/real-arsenal`): the striker leaps and meets it at head height into the high centre, the keeper stays on his line and dives; `celebrate=False` for a goal that only pulls one back (no jumping).
+  - **`lib.goal_checkback(word, scorer_kit, keeper_kit, def_kit, ...)`** (built for `videos/real-arsenal`, Mbappé v Arsenal) returns `(players, cards, camera keys, cut2)`: the scorer collects a long ball that drops in,
+    knocks it on twice (each touch is a real ball path he runs onto), drags it back across himself, the centre-back lunges, drops onto his knees and skids past (rig action **`kneeslide`**), a set touch and a
+    low left-foot finish into the bottom corner with the keeper going the other way; a midfielder tracks back on the far side, a covering defender sticks a leg out, a team-mate runs on the right.
+    Route times `t_touch=(0.35, 1.05)`, `t_check`, `t_set` count from the start of the move, `L` (4.6) s before the net hit, so a line that names each step ("Two touches. A check back. Konsa on his knees.
+    And a finish with his left.") can be matched: put the net on the last words and spread the steps over the line. `def_label`/`def_label_at` name the defender on his word (`def_look` = his skin and hair),
+    `celebrate="fold"` stands him with his arms folded after the jog (Mbappé's), `cut=False` swings the camera instead of cutting (use it when the goal lands on the line's last words). `mirror=True` comes in from the right.
   - `lib.disallowed(word, scorer_kit, keeper_kit, def_kit, whistle=True)`: through ball, shot, bar, rebound header: a goal that looks real (net bulge, crowd); the whistle blows after the bar. With `whistle=False` the caller reveals it afterwards with the **`varcheck` card**.
   - **`varcheck` card** (VAR or referee-decision replay): `{type: "varcheck", title: "VAR · 40'", steps: [{text, at, kind: "ball"|"whistle"|"goal"|"var"|"foul"|"card", tag, tagColor}], verdict: {text: "NO GOAL", sub, color, at, size}, source: "per ESPN match report",
     y, rowH, verdictH, w, at, hideAt}`: a TV monitor lists what happened, one row per word; a `whistle` row blows (sound, glow, spreading waves) and its `tag` ("TOO EARLY") pops; the verdict slams. Facts only, with the source in `source`.
@@ -357,6 +368,8 @@ Built so far from the idea list (reuse them):
   - Built for `videos/ronaldo-1000`: `tape` rows take `suffix` ("%"); `varcheck` takes `badge` (default "VAR"; "DATA" for a dispute that is not a referee's decision, e.g. a goal the match data gives as an own goal);
     `tickets` take `stampDy` (55 = over the score row) and `stampScale` so a long stamp ("MOST LIKELY") clears the team names; the odometer's `label` now sits on a pill under the housing.
     A `photofinish` race is a good way to show two chances side by side ("80% counted, 72% not"): `floor` about 60 leaves room for the gap pill, keep `gap` short ("−8").
+  - Built for `videos/real-arsenal`: rig action **`kneeslide`** (a defender sold by a check-back lunges, drops onto both knees and skids on along his path, arms flung out, and stays kneeling; `dir` = the side he lunges to;
+    give him a short `path` that carries on past the ball) and loop **`fold`** (arms folded across the chest, a slow sway: Mbappé's celebration; `action: "fold"` or `{loop: "fold"}` in `actions`).
   - Built for `videos/united-relegation`: rig action **`despair`** (both hands go to his head, knees soften, and he holds it: a defeat; use it in a split screen, where `fall` drops him out of the frame);
     `swing` takes `leftHead`/`rightHead` (column heads on dark pills, e.g. "so far" / "needed") and per-row `toAt` (the second number shows "?" until it counts on that word);
     `trapdoor` items take `rattle` (seconds a `stay` item keeps shaking: "will it hold?") and `glow: false`; the plinko's bin labels now clear its live % counter.

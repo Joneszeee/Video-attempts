@@ -265,7 +265,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Match:** scorebug, ballpath, ball, shotmap, passweb, tactic, whiteboard, lineup, varcheck, varlines, pentrack, puff, redcard, subboard, pen.
 - **People and props:** pcard, scard, photo, phone, letter, newspaper, shelf, trophies, shirtflip, career, route, ledger, receipt, leak, vehicle, dog, ballot, pledge, drawpot, rank, poll, comments, stamp, shout, sound.
 - **Toy style (unproven):** toyresults, toytable, toydoors, toyquote.
-- **Builders in `engine/lib.py`:** `goal`, `goal_dribble`, `goal_curler`, `goal_divot`, `goal_cross`, `penalty`, `freekick`, `bundle`, `disallowed`, `clean_tackle`, `foul_from_behind`, `dribble_ball`,
+- **Builders in `engine/lib.py`:** `goal`, `goal_dribble`, `goal_checkback`, `goal_curler`, `goal_divot`, `goal_cross` (`header=True`), `penalty`, `freekick`, `bundle`, `disallowed`, `clean_tackle`, `foul_from_behind`, `dribble_ball`,
   `hud`, `bug`, `stamp`, `big`, `start`/`save`, `tags_count`, `thumbs`.
 
 ## Files

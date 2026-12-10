@@ -69,6 +69,11 @@ PRONOUNCE = {
     'Mbeumo': 'mbˈɔɪməʊ',           # m-BOY-mo
     'Wirtz': 'vˈɪɹts',
     'Zirkzee': 'zˈɪɹkzeɪ',
+    'Ødegaard': 'ˈəʊdəɡɑːd',       # OH-deh-gard
+    'Gyökeres': 'jˈɜːkəɹɛʃ',       # YUR-keh-resh
+    'Diomande': 'diːəmˈɒndeɪ',     # dee-oh-MON-day
+    'Konsa': 'kˈɒnsə',
+    'Bernabéu': 'bɜːnəbˈeɪuː',     # ber-na-BAY-oo
 }
 
 

@@ -1,0 +1,2917 @@
+{
+ "title": "Arsenal 2–4 Real Madrid",
+ "brand": "theo6k",
+ "accent": "#3FE0C5",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Arsenal 2–4 Real Madrid · Champions League",
+   "headline": "Mbappé needed [83 seconds] vs the Premier League leaders.",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 11
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "flashes": 14,
+   "camFrom": {
+    "pos": [
+     -10.6,
+     1.5,
+     36.9
+    ],
+    "tgt": [
+     -2.2,
+     1.25,
+     46.0
+    ]
+   },
+   "camera": {
+    "pos": [
+     -11.6,
+     2.0,
+     33.4
+    ],
+    "tgt": [
+     -2.0,
+     1.1,
+     49.0
+    ]
+   },
+   "move": 4.6,
+   "moveEase": "linear",
+   "follow": 0.5,
+   "players": [
+    {
+     "name": "MBAPPÉ",
+     "num": 10,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "x": -8.6,
+     "z": 40.6,
+     "action": "kick",
+     "actionAt": "83 seconds",
+     "actionLag": -0.3,
+     "actionDur": 0.8,
+     "after": "celebrate",
+     "runup": 1.6,
+     "foot": "right",
+     "skin": "#7a4a30",
+     "hair": "#141010"
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#19a37a",
+      "shorts": "#111111",
+      "socks": "#19a37a",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "x": 0,
+     "z": 52.0,
+     "front": true,
+     "pose": "keeper",
+     "before": "ready",
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "83 seconds",
+     "actionLag": 0.15000000000000002
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "x": -6.699999999999999,
+     "z": 44.0,
+     "front": true,
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "83 seconds",
+     "actionLag": -0.15,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "x": -2.16,
+     "z": 47.8,
+     "front": true
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "delay": 0,
+     "point": [
+      -8.379999999999999,
+      0.11,
+      41.050000000000004
+     ],
+     "untilAt": "83 seconds",
+     "untilLag": 0.040000000000000036
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "83 seconds",
+     "lag": 0.040000000000000036,
+     "dur": 0.5,
+     "slowmo": false,
+     "points": [
+      [
+       -8.379999999999999,
+       0.11,
+       41.050000000000004
+      ],
+      [
+       -2.8399999999999994,
+       0.9,
+       46.675
+      ],
+      [
+       2.7,
+       1.95,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "away": {
+      "name": "RMA",
+      "color": "#e9e2c8"
+     },
+     "score": [
+      0,
+      1
+     ],
+     "min": "2'",
+     "from": [
+      0,
+      0
+     ],
+     "goalAt": "83 seconds",
+     "goalLag": 0.55
+    },
+    {
+     "type": "stopwatch",
+     "value": 83,
+     "max": 60,
+     "unit": "SEC",
+     "delay": -0.7,
+     "lockAt": "83 seconds",
+     "lockLag": 0.55,
+     "label": "KICK-OFF → GOAL",
+     "r": 140,
+     "y": 1470,
+     "dx": 270,
+     "color": "#ff4d5e",
+     "clear": false
+    }
+   ],
+   "speedlines": [
+    {
+     "t": 0.0,
+     "dur": 0.9,
+     "amount": 0.7
+    }
+   ],
+   "vo": "Mbappé needed 83 seconds against the Premier League leaders."
+  },
+  {
+   "kicker": "Arsenal 2–4 Real Madrid · Champions League",
+   "headline": "Two and a half minutes later: [2–0].",
+   "cut": true,
+   "transition": "vhs",
+   "vhsLabel": "+2:34",
+   "vhsDur": 0.8,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 23
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "camTrack": {
+    "player": 0,
+    "off": [
+     -2.2,
+     1.55,
+     -5.4
+    ],
+    "tgt": [
+     0.7,
+     1.0,
+     9.0
+    ],
+    "look": [
+     0.0,
+     1.0,
+     50.0
+    ],
+    "lookW": 0.3,
+    "smooth": 0.35,
+    "to": {
+     "at": "two-nil",
+     "lag": 0.15,
+     "dur": 0.8,
+     "off": [
+      -4.7,
+      1.3,
+      -2.1
+     ],
+     "tgt": [
+      0.0,
+      1.25,
+      0.0
+     ],
+     "lookW": 0.0
+    }
+   },
+   "hype": false,
+   "punch": [
+    {
+     "at": "two-nil",
+     "lag": -0.69,
+     "amount": 0.12,
+     "dur": 1.1,
+     "anchor": 0
+    }
+   ],
+   "shake": [
+    {
+     "at": "two-nil",
+     "lag": -0.1,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "two-nil",
+     "lag": -0.7,
+     "dur": 0.6,
+     "amount": 0.4
+    }
+   ],
+   "flashes": 12,
+   "confetti": false,
+   "players": [
+    {
+     "name": "DIOMANDE",
+     "num": 25,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "foot": "right",
+     "dribble": true,
+     "dribbleUntil": 3.3,
+     "path": [
+      [
+       -7.5,
+       20.0
+      ],
+      [
+       -5.4,
+       26.0
+      ],
+      [
+       -3.4,
+       31.5
+      ],
+      [
+       -1.8,
+       34.2
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       0.1,
+       36.7
+      ],
+      [
+       -2.8,
+       35.4
+      ],
+      [
+       -5.9,
+       33.6
+      ],
+      [
+       -8.2,
+       32.0
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      2.6,
+      3.3,
+      4.550000000000001,
+      5.550000000000001,
+      6.550000000000001,
+      7.250000000000001
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "frontT": 4.55,
+     "actions": [
+      {
+       "at": "two-nil",
+       "lag": -0.986,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "right"
+      },
+      {
+       "at": "two-nil",
+       "lag": -0.1,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#4a2e1f",
+     "hair": "#141010",
+     "hops": [
+      {
+       "at": "two-nil",
+       "lag": -2.15,
+       "dur": 0.5,
+       "height": 0.22
+      }
+     ],
+     "label": "Diomande",
+     "labelDelay": 0.2,
+     "labelUntilAt": "two-nil",
+     "labelUntilLag": 0.15
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#19a37a",
+      "shorts": "#111111",
+      "socks": "#19a37a",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.15,
+       50.4
+      ],
+      [
+       0.15,
+       50.4
+      ]
+     ],
+     "pathT": [
+      0,
+      2.9,
+      3.75,
+      9.0
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "actions": [
+      {
+       "at": "two-nil",
+       "lag": -0.53,
+       "action": "dive",
+       "dir": -1
+      },
+      {
+       "at": "two-nil",
+       "lag": 1.45,
+       "action": "getup",
+       "dir": -1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "path": [
+      [
+       3.8,
+       37.8
+      ],
+      [
+       1.6,
+       34.8
+      ],
+      [
+       -0.6,
+       33.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.75,
+      2.55
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "action": "slide",
+     "dir": 1,
+     "actionAt": "two-nil",
+     "actionLag": -2.45,
+     "actionDur": 1.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "path": [
+      [
+       -4.7,
+       17.0
+      ],
+      [
+       -2.6,
+       23.0
+      ],
+      [
+       -0.6,
+       28.6
+      ],
+      [
+       0.9,
+       33.6
+      ],
+      [
+       1.5,
+       36.2
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.0,
+      3.0,
+      3.6
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "two-nil",
+     "actionLag": -0.5
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "front": true,
+     "path": [
+      [
+       -2.6,
+       44.2
+      ],
+      [
+       -1.5,
+       43.4
+      ],
+      [
+       -0.9,
+       44.0
+      ]
+     ],
+     "pathT": [
+      0,
+      3.0,
+      3.9
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "two-nil",
+     "actionLag": -0.55,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       5.6,
+       19.0
+      ],
+      [
+       5.0,
+       29.0
+      ],
+      [
+       4.4,
+       37.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       4.0,
+       42.5
+      ],
+      [
+       1.0,
+       40.0
+      ],
+      [
+       -3.2,
+       37.4
+      ],
+      [
+       -6.4,
+       34.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.0,
+      3.4,
+      4.0,
+      4.500000000000001,
+      5.550000000000001,
+      6.550000000000001,
+      7.250000000000001
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "action": "celebrate",
+     "actionAt": "two-nil",
+     "actionLag": 2.75,
+     "frontT": 4.55
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "path": [
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -12.0,
+       27.5
+      ],
+      [
+       -10.6,
+       29.0
+      ],
+      [
+       -9.6,
+       30.2
+      ],
+      [
+       -9.0,
+       30.8
+      ]
+     ],
+     "pathT": [
+      0,
+      4.500000000000001,
+      5.450000000000001,
+      6.450000000000001,
+      7.250000000000001
+     ],
+     "at": "two-nil",
+     "lag": -4.5,
+     "action": "celebrate",
+     "actionAt": "two-nil",
+     "actionLag": 2.75,
+     "frontT": 4.55
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "point": [
+      0.516,
+      0.11,
+      36.949
+     ],
+     "at": "two-nil",
+     "lag": -1.2,
+     "untilAt": "two-nil",
+     "untilLag": -0.65
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.55,
+     "points": [
+      [
+       0.516,
+       0.11,
+       36.949
+      ],
+      [
+       1.827,
+       0.9,
+       45.392
+      ],
+      [
+       2.9,
+       0.5,
+       52.3
+      ]
+     ],
+     "at": "two-nil",
+     "lag": -0.65,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "away": {
+      "name": "RMA",
+      "color": "#e9e2c8"
+     },
+     "score": [
+      0,
+      2
+     ],
+     "min": "4'",
+     "from": [
+      0,
+      1
+     ],
+     "goalAt": "two-nil",
+     "goalLag": 0.0
+    },
+    {
+     "type": "timeline",
+     "y": 1450,
+     "delay": 0.0,
+     "w": 860,
+     "title": "The first five minutes",
+     "left": "0:00",
+     "right": "5:00",
+     "mid": "2:30",
+     "clear": false,
+     "events": [
+      {
+       "pos": 0.27666666666666667,
+       "label": "MBAPPÉ 1:23",
+       "color": "#f4f4f4",
+       "t": -1.0,
+       "below": true
+      },
+      {
+       "pos": 0.79,
+       "label": "DIOMANDE 3:57",
+       "color": "#f4f4f4",
+       "at": "two-nil",
+       "lag": -0.1,
+       "below": true
+      }
+     ],
+     "bracket": {
+      "from": 0.27666666666666667,
+      "to": 0.79,
+      "label": "2 MIN 34 SEC",
+      "at": "Two and a half minutes",
+      "lag": 0.1
+     }
+    }
+   ],
+   "vo": "Two and a half minutes later, Diomande made it two-nil."
+  },
+  {
+   "kicker": "Arsenal 2–4 Real Madrid · Champions League",
+   "headline": "13': [Ødegaard]. 1–2.",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006",
+     "#ffffff"
+    ],
+    "seed": 31
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "camFrom": {
+    "pos": [
+     3.6,
+     2.2,
+     31.799999999999997
+    ],
+    "tgt": [
+     0.24,
+     1.0,
+     52
+    ]
+   },
+   "camera": {
+    "pos": [
+     3.0,
+     1.9,
+     34.5
+    ],
+    "tgt": [
+     0.24,
+     1.0,
+     52
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "follow": 0.5,
+   "players": [
+    {
+     "name": "ØDEGAARD",
+     "num": 8,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "x": 0.6,
+     "z": 40.8,
+     "action": "kick",
+     "actionAt": "pulled one back",
+     "actionLag": -0.35,
+     "actionDur": 0.8,
+     "after": "celebrate",
+     "runup": 1.6,
+     "foot": "left",
+     "skin": "#f0d2bd",
+     "hair": "#a07a4a",
+     "label": "Ødegaard",
+     "labelDelay": 0.1
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#7a4de0",
+      "shorts": "#111111",
+      "socks": "#7a4de0",
+      "text": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "x": 0,
+     "z": 52.0,
+     "front": true,
+     "pose": "keeper",
+     "before": "ready",
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "pulled one back",
+     "actionLag": 0.10000000000000003
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "x": -1.2999999999999998,
+     "z": 44.199999999999996,
+     "front": true,
+     "action": "dive",
+     "dir": 1,
+     "actionAt": "pulled one back",
+     "actionLag": -0.19999999999999998,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "x": -0.16000000000000003,
+     "z": 47.8,
+     "front": true
+    }
+   ],
+   "card": [
+    {
+     "type": "ball",
+     "delay": 0,
+     "point": [
+      0.38,
+      0.11,
+      41.25
+     ],
+     "untilAt": "pulled one back",
+     "untilLag": -0.009999999999999953
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "at": "pulled one back",
+     "lag": -0.009999999999999953,
+     "dur": 0.5,
+     "slowmo": false,
+     "points": [
+      [
+       0.38,
+       0.11,
+       41.25
+      ],
+      [
+       0.29000000000000004,
+       0.9,
+       46.775
+      ],
+      [
+       0.2,
+       0.9,
+       52.3
+      ]
+     ]
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "away": {
+      "name": "RMA",
+      "color": "#e9e2c8"
+     },
+     "score": [
+      1,
+      2
+     ],
+     "min": "13'",
+     "from": [
+      0,
+      2
+     ],
+     "goalAt": "pulled one back",
+     "goalLag": 0.45
+    }
+   ],
+   "crackAt": "pulled one back",
+   "crackLag": 1.15,
+   "vo": "Martin Ødegaard pulled one back."
+  },
+  {
+   "kicker": "18' · Arsenal corner",
+   "headline": "A [short] corner. Then the [counter].",
+   "cut": true,
+   "transition": "shatter",
+   "shatterPoint": [
+    540,
+    1150
+   ],
+   "scene": {
+    "type": "studio"
+   },
+   "accent": "#3FE0C5",
+   "players": [],
+   "card": [
+    {
+     "type": "tactic",
+     "y": 1180,
+     "delay": 0.0,
+     "w": 960,
+     "h": 1060,
+     "note": "Positions approximate · from ESPN's report",
+     "home": "#db0007",
+     "away": "#e9e2c8",
+     "r": 34,
+     "ball": 0,
+     "players": [
+      {
+       "n": "",
+       "x": 0.04,
+       "y": 0.04,
+       "team": "home"
+      },
+      {
+       "n": "",
+       "x": 0.17,
+       "y": 0.12,
+       "team": "home"
+      },
+      {
+       "n": "",
+       "x": 0.48,
+       "y": 0.14,
+       "team": "home"
+      },
+      {
+       "n": "",
+       "x": 0.6,
+       "y": 0.18,
+       "team": "home"
+      },
+      {
+       "n": 8,
+       "x": 0.27,
+       "y": 0.21,
+       "team": "away",
+       "name": "Valverde",
+       "nameAt": "Valverde"
+      },
+      {
+       "n": 10,
+       "x": 0.76,
+       "y": 0.64,
+       "team": "away",
+       "name": "Mbappé",
+       "nameAt": "Mbappé",
+       "label": "left"
+      },
+      {
+       "n": 15,
+       "x": 0.54,
+       "y": 0.74,
+       "team": "home",
+       "name": "Konsa",
+       "nameAt": "Mbappé",
+       "label": "left"
+      }
+     ],
+     "moves": [
+      {
+       "from": 0,
+       "to": 1,
+       "at": "short corner",
+       "lag": -0.1,
+       "dur": 0.5,
+       "kind": "pass"
+      },
+      {
+       "from": 1,
+       "to": 4,
+       "at": "won it",
+       "lag": -0.15,
+       "dur": 0.5,
+       "kind": "pass"
+      },
+      {
+       "from": 4,
+       "to": [
+        0.74,
+        0.985
+       ],
+       "at": "went long",
+       "lag": -0.1,
+       "dur": 1.0,
+       "kind": "pass",
+       "curve": -0.3
+      },
+      {
+       "from": 5,
+       "to": [
+        0.74,
+        0.985
+       ],
+       "at": "went long",
+       "lag": -0.1,
+       "dur": 1.0,
+       "kind": "run"
+      }
+     ],
+     "tags": [
+      {
+       "at": "short corner",
+       "lag": 0.3,
+       "x": 0.22,
+       "y": 0.04,
+       "text": "SHORT",
+       "color": "#db0007"
+      },
+      {
+       "at": "won it",
+       "lag": 0.2,
+       "x": 0.36,
+       "y": 0.31,
+       "text": "WON IT BACK",
+       "color": "#1f2a5c"
+      },
+      {
+       "at": "Mbappé",
+       "lag": 0.2,
+       "x": 0.34,
+       "y": 0.93,
+       "text": "TO ARSENAL'S GOAL ↓",
+       "color": "#1f2a5c"
+      }
+     ],
+     "clear": false
+    }
+   ],
+   "vo": "Then Arsenal took a short corner. Real won it, and Valverde went long for Mbappé."
+  },
+  {
+   "kicker": "Arsenal 2–4 Real Madrid · Champions League",
+   "headline": "Two touches. A [check back].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 47
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "camTrack": {
+    "player": 0,
+    "off": [
+     -2.0,
+     1.5,
+     -4.4
+    ],
+    "tgt": [
+     0.6,
+     1.0,
+     9.0
+    ],
+    "look": [
+     0.0,
+     1.0,
+     50.0
+    ],
+    "lookW": 0.3,
+    "smooth": 0.25,
+    "to": {
+     "at": "his left",
+     "lag": 0.35,
+     "dur": 0.8,
+     "off": [
+      -4.2,
+      1.35,
+      -3.0
+     ],
+     "tgt": [
+      0.0,
+      1.3,
+      0.0
+     ],
+     "lookW": 0.0
+    }
+   },
+   "hype": false,
+   "punch": [
+    {
+     "at": "his left",
+     "lag": -2.4,
+     "amount": 0.08,
+     "dur": 1.0,
+     "anchor": 2
+    },
+    {
+     "at": "his left",
+     "lag": -0.49,
+     "amount": 0.12,
+     "dur": 1.1,
+     "anchor": 0
+    }
+   ],
+   "shake": [
+    {
+     "at": "his left",
+     "lag": 0.05,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "his left",
+     "lag": -0.5,
+     "dur": 0.6,
+     "amount": 0.4
+    }
+   ],
+   "flashes": 12,
+   "confetti": false,
+   "players": [
+    {
+     "name": "MBAPPÉ",
+     "num": 10,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "foot": "left",
+     "path": [
+      [
+       -10.4,
+       19.0
+      ],
+      [
+       -9.2,
+       23.0
+      ],
+      [
+       -6.5,
+       30.0
+      ],
+      [
+       -4.0,
+       36.5
+      ],
+      [
+       -3.9,
+       36.6
+      ],
+      [
+       -2.35,
+       36.0
+      ],
+      [
+       -2.2,
+       36.5
+      ],
+      [
+       -2.2,
+       36.5
+      ],
+      [
+       -4.4,
+       34.6
+      ],
+      [
+       -5.6,
+       33.8
+      ]
+     ],
+     "pathT": [
+      0,
+      0.35,
+      1.1,
+      1.85,
+      1.95,
+      2.4,
+      4.05,
+      4.9,
+      5.9,
+      6.4
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "frontT": 4.9,
+     "actions": [
+      {
+       "at": "his left",
+       "lag": -4.38,
+       "action": "kick",
+       "dur": 0.45,
+       "foot": "left"
+      },
+      {
+       "at": "his left",
+       "lag": -3.68,
+       "action": "kick",
+       "dur": 0.45,
+       "foot": "left"
+      },
+      {
+       "at": "his left",
+       "lag": -2.65,
+       "action": "block",
+       "dur": 0.55,
+       "dir": 1
+      },
+      {
+       "at": "his left",
+       "lag": -1.38,
+       "action": "kick",
+       "dur": 0.42,
+       "foot": "left"
+      },
+      {
+       "at": "his left",
+       "lag": -0.786,
+       "action": "kick",
+       "dur": 0.8,
+       "foot": "left"
+      },
+      {
+       "at": "his left",
+       "lag": 0.35,
+       "loop": "celebrate"
+      },
+      {
+       "at": "his left",
+       "lag": 1.85,
+       "loop": "fold"
+      }
+     ],
+     "skin": "#7a4a30",
+     "hair": "#141010",
+     "label": "Mbappé",
+     "labelDelay": 0.2,
+     "labelUntilAt": "his left",
+     "labelUntilLag": 0.35
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#19a37a",
+      "shorts": "#111111",
+      "socks": "#19a37a",
+      "text": "#111111"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       -0.45,
+       50.8
+      ],
+      [
+       -0.45,
+       50.8
+      ]
+     ],
+     "pathT": [
+      0,
+      1.95,
+      3.8999999999999995,
+      12.0
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "actions": [
+      {
+       "at": "his left",
+       "lag": -0.33,
+       "action": "dive",
+       "dir": 1
+      },
+      {
+       "at": "his left",
+       "lag": 1.6,
+       "action": "getup",
+       "dir": 1
+      }
+     ]
+    },
+    {
+     "name": "KONSA",
+     "num": 15,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "front": true,
+     "path": [
+      [
+       1.6,
+       44.5
+      ],
+      [
+       -1.3,
+       40.6
+      ],
+      [
+       -3.1,
+       38.4
+      ],
+      [
+       -4.3,
+       37.2
+      ],
+      [
+       -4.6,
+       36.9
+      ]
+     ],
+     "pathT": [
+      0,
+      1.25,
+      2.15,
+      2.7,
+      3.0999999999999996
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "actions": [
+      {
+       "at": "his left",
+       "lag": -2.4,
+       "action": "kneeslide",
+       "dir": -1
+      }
+     ],
+     "skin": "#4a2e1f",
+     "hair": "#141010",
+     "label": "Konsa",
+     "labelAt": "Konsa",
+     "labelLag": 0.0,
+     "labelUntilAt": "his left",
+     "labelUntilLag": 0.35
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#e7b593",
+     "hair": "#3a2a1a",
+     "path": [
+      [
+       2.2,
+       25.0
+      ],
+      [
+       1.4,
+       29.5
+      ],
+      [
+       0.2,
+       33.6
+      ],
+      [
+       -0.7,
+       35.6
+      ],
+      [
+       -0.9,
+       36.3
+      ]
+     ],
+     "pathT": [
+      0,
+      0.6499999999999999,
+      1.65,
+      2.45,
+      4.1
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "his left",
+     "actionLag": -0.4
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a",
+     "front": true,
+     "path": [
+      [
+       2.8,
+       45.0
+      ],
+      [
+       0.6,
+       43.4
+      ],
+      [
+       -0.5,
+       43.6
+      ]
+     ],
+     "pathT": [
+      0,
+      3.35,
+      4.199999999999999
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "action": "dive",
+     "dir": -1,
+     "actionAt": "his left",
+     "actionLag": -0.37,
+     "actionDur": 0.7
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#c99b7a",
+     "hair": "#141010",
+     "path": [
+      [
+       5.2,
+       21.0
+      ],
+      [
+       4.0,
+       34.0
+      ],
+      [
+       3.4,
+       40.0
+      ],
+      [
+       3.2,
+       40.6
+      ],
+      [
+       -0.6,
+       37.6
+      ],
+      [
+       -3.2,
+       35.4
+      ]
+     ],
+     "pathT": [
+      0,
+      1.95,
+      4.1,
+      4.85,
+      5.8999999999999995,
+      6.5
+     ],
+     "at": "his left",
+     "lag": -4.55,
+     "action": "celebrate",
+     "actionAt": "his left",
+     "actionLag": 0.45,
+     "frontT": 4.9
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.85,
+     "points": [
+      [
+       -16.0,
+       2.0,
+       8.0
+      ],
+      [
+       -14.5,
+       9.0,
+       13.5
+      ],
+      [
+       -9.0,
+       0.11,
+       23.6
+      ]
+     ],
+     "at": "his left",
+     "lag": -5.3,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ball",
+     "point": [
+      -9.0,
+      0.11,
+      23.6
+     ],
+     "at": "his left",
+     "lag": -4.45,
+     "untilAt": "his left",
+     "untilLag": -4.2
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.65,
+     "points": [
+      [
+       -9.0,
+       0.11,
+       23.6
+      ],
+      [
+       -7.65,
+       0.11,
+       27.1
+      ],
+      [
+       -6.3,
+       0.11,
+       30.6
+      ]
+     ],
+     "at": "his left",
+     "lag": -4.2,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ball",
+     "point": [
+      -6.3,
+      0.11,
+      30.6
+     ],
+     "at": "his left",
+     "lag": -3.55,
+     "untilAt": "his left",
+     "untilLag": -3.5
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.7,
+     "points": [
+      [
+       -6.3,
+       0.11,
+       30.6
+      ],
+      [
+       -5.0,
+       0.11,
+       33.8
+      ],
+      [
+       -3.7,
+       0.11,
+       37.0
+      ]
+     ],
+     "at": "his left",
+     "lag": -3.5,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ball",
+     "point": [
+      -3.7,
+      0.11,
+      37.0
+     ],
+     "at": "his left",
+     "lag": -2.8,
+     "untilAt": "his left",
+     "untilLag": -2.6
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.42,
+     "points": [
+      [
+       -3.7,
+       0.11,
+       37.0
+      ],
+      [
+       -2.9,
+       0.11,
+       36.75
+      ],
+      [
+       -2.1,
+       0.11,
+       36.5
+      ]
+     ],
+     "at": "his left",
+     "lag": -2.6,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ball",
+     "point": [
+      -2.1,
+      0.11,
+      36.5
+     ],
+     "at": "his left",
+     "lag": -2.18,
+     "untilAt": "his left",
+     "untilLag": -1.2
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.25,
+     "points": [
+      [
+       -2.1,
+       0.11,
+       36.5
+      ],
+      [
+       -2.025,
+       0.11,
+       36.75
+      ],
+      [
+       -1.95,
+       0.11,
+       37.0
+      ]
+     ],
+     "at": "his left",
+     "lag": -1.2,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ball",
+     "point": [
+      -1.95,
+      0.11,
+      37.0
+     ],
+     "at": "his left",
+     "lag": -0.95,
+     "untilAt": "his left",
+     "untilLag": -0.45
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.5,
+     "points": [
+      [
+       -1.95,
+       0.11,
+       37.0
+      ],
+      [
+       -2.5,
+       0.3,
+       45.0
+      ],
+      [
+       -2.85,
+       0.35,
+       52.3
+      ]
+     ],
+     "at": "his left",
+     "lag": -0.45,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "away": {
+      "name": "RMA",
+      "color": "#e9e2c8"
+     },
+     "score": [
+      1,
+      3
+     ],
+     "min": "19'",
+     "from": [
+      1,
+      2
+     ],
+     "goalAt": "his left",
+     "goalLag": 0.15
+    },
+    {
+     "type": "pen",
+     "anchor": 2,
+     "strokes": [
+      {
+       "kind": "ellipse",
+       "cx": 0,
+       "cy": -0.32,
+       "rx": 0.62,
+       "ry": 0.42,
+       "at": "Konsa",
+       "lag": 0.05,
+       "dur": 0.5,
+       "color": "#e9b949",
+       "width": 8
+      }
+     ]
+    }
+   ],
+   "vo": "Two touches. A check back. Konsa on his knees. And a finish with his left."
+  },
+  {
+   "kicker": "Per ESPN's match report",
+   "headline": "\"One of the [great] Champions League goals.\"",
+   "cut": true,
+   "accent": "#e9b949",
+   "scene": {
+    "type": "booth",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 9,
+    "screenLeft": [
+     "ARS 1–3 RMA",
+     "19'"
+    ],
+    "screenRight": [
+     "MBAPPÉ",
+     "SOLO GOAL"
+    ]
+   },
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2b2f3a",
+      "shorts": "#2b2f3a",
+      "socks": "#2b2f3a",
+      "text": "#ffffff"
+     },
+     "skin": "#e2b08c",
+     "hair": "#3a2a1a",
+     "headset": true,
+     "sx": 0.9,
+     "scale": 0.55,
+     "front": true,
+     "pose": "arms_up"
+    }
+   ],
+   "card": [
+    {
+     "type": "photo",
+     "y": 1060,
+     "delay": 0.0,
+     "spin": 0.8,
+     "scene": "goal",
+     "caption": "Mbappé · 19'",
+     "crowd": [
+      "#db0007",
+      "#ffffff",
+      "#db0007",
+      "#9c0006"
+     ],
+     "tilt": -0.06,
+     "flashT": 0.9,
+     "player": {
+      "skin": "#7a4a30",
+      "hair": "#141010",
+      "name": "MBAPPÉ",
+      "num": 10,
+      "kit": {
+       "shirt": "#f4f4f4",
+       "shorts": "#f4f4f4",
+       "socks": "#f4f4f4",
+       "text": "#1f2a5c"
+      },
+      "action": "fold"
+     },
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "ONE OF THE GREATS",
+     "at": "great Champions League goals",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 78,
+     "y": 1580,
+     "sub": "ESPN match report"
+    }
+   ],
+   "vo": "ESPN called it one of the great Champions League goals."
+  },
+  {
+   "kicker": "Arsenal 2–4 Real Madrid · Champions League",
+   "headline": "38': [Gyökeres] heads it. 2–3.",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 11
+   },
+   "accent": "#3FE0C5",
+   "lights": 0.95,
+   "camFrom": {
+    "pos": [
+     -9.5,
+     1.6,
+     43.5
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -8.6,
+     1.6,
+     44.2
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.7
+    ]
+   },
+   "move": 5.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "headed one back",
+     "lag": -0.45,
+     "amount": 0.12,
+     "dur": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": "headed one back",
+     "lag": -0.1,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "headed one back",
+     "lag": -0.4,
+     "dur": 0.5,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 14,
+   "players": [
+    {
+     "name": "GYÖKERES",
+     "num": 14,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "path": [
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.9,
+       48.8
+      ],
+      [
+       0.9,
+       48.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.15,
+      2.8,
+      12.0
+     ],
+     "at": "headed one back",
+     "lag": -3.5,
+     "hops": [
+      {
+       "at": "headed one back",
+       "lag": -0.67,
+       "dur": 0.6,
+       "height": 0.5
+      }
+     ],
+     "actions": [],
+     "skin": "#f0c8a8",
+     "hair": "#2a1a10",
+     "frontT": 3.85,
+     "label": "Gyökeres",
+     "labelDelay": 0.3,
+     "labelUntilAt": "headed one back",
+     "labelUntilLag": 0.8
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#7a4de0",
+      "shorts": "#111111",
+      "socks": "#7a4de0",
+      "text": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.35,
+       51.5
+      ],
+      [
+       0.35,
+       51.5
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.95,
+      12.0
+     ],
+     "at": "headed one back",
+     "lag": -3.5,
+     "hops": [],
+     "actions": [
+      {
+       "at": "headed one back",
+       "lag": -0.27,
+       "action": "dive",
+       "dir": -1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "x": -2.7,
+     "z": 50.5,
+     "action": "idle"
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "front": true,
+     "x": 3.2,
+     "z": 47.0,
+     "action": "idle"
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 1.5,
+     "points": [
+      [
+       -8.5,
+       3.0,
+       44.0
+      ],
+      [
+       -3.6,
+       6.0,
+       47.2
+      ],
+      [
+       0.95,
+       2.15,
+       48.9
+      ]
+     ],
+     "at": "headed one back",
+     "lag": -1.85,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.25,
+     "points": [
+      [
+       0.95,
+       2.15,
+       48.9
+      ],
+      [
+       0.3,
+       0.9,
+       51.0
+      ],
+      [
+       0.0,
+       1.9,
+       52.3
+      ]
+     ],
+     "at": "headed one back",
+     "lag": -0.35,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "away": {
+      "name": "RMA",
+      "color": "#e9e2c8"
+     },
+     "score": [
+      2,
+      3
+     ],
+     "min": "38'",
+     "from": [
+      1,
+      3
+     ],
+     "goalAt": "headed one back",
+     "goalLag": 0.0
+    }
+   ],
+   "shots": [
+    {
+     "at": "Bellingham",
+     "lag": 0.05,
+     "cut": true,
+     "headline": "45+3': [Bellingham]. 2–4.",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#db0007",
+       "#ffffff",
+       "#db0007",
+       "#9c0006"
+      ],
+      "seed": 23
+     },
+     "camFrom": {
+      "pos": [
+       -3.9,
+       2.2,
+       38.2
+      ],
+      "tgt": [
+       -0.36,
+       1.0,
+       52
+      ]
+     },
+     "camera": {
+      "pos": [
+       -3.3,
+       1.9,
+       40.900000000000006
+      ],
+      "tgt": [
+       -0.36,
+       1.0,
+       52
+      ]
+     },
+     "move": 4,
+     "moveEase": "linear",
+     "follow": 0.5,
+     "players": [
+      {
+       "name": "BELLINGHAM",
+       "num": 5,
+       "kit": {
+        "shirt": "#f4f4f4",
+        "shorts": "#f4f4f4",
+        "socks": "#f4f4f4",
+        "text": "#1f2a5c"
+       },
+       "x": -0.9,
+       "z": 47.2,
+       "action": "kick",
+       "actionAt": "made it four",
+       "actionLag": -0.3,
+       "actionDur": 0.8,
+       "after": "celebrate",
+       "runup": 1.6,
+       "foot": "left",
+       "skin": "#a87452",
+       "hair": "#141010",
+       "label": "Bellingham",
+       "labelDelay": 0.1
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#19a37a",
+        "shorts": "#111111",
+        "socks": "#19a37a",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "x": 0,
+       "z": 52.0,
+       "front": true,
+       "pose": "keeper",
+       "before": "ready",
+       "action": "dive",
+       "dir": 1,
+       "actionAt": "made it four",
+       "actionLag": 0.15000000000000002
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#db0007",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "text": "#ffffff",
+        "sleeves": "#ffffff"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "x": 0.9999999999999999,
+       "z": 50.6,
+       "front": true,
+       "action": "dive",
+       "dir": -1,
+       "actionAt": "made it four",
+       "actionLag": -0.15,
+       "actionDur": 0.7
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#db0007",
+        "shorts": "#ffffff",
+        "socks": "#ffffff",
+        "text": "#ffffff",
+        "sleeves": "#ffffff"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "x": -0.12,
+       "z": 47.8,
+       "front": true
+      }
+     ],
+     "card": [
+      {
+       "type": "ball",
+       "delay": 0,
+       "point": [
+        -1.12,
+        0.11,
+        47.650000000000006
+       ],
+       "untilAt": "made it four",
+       "untilLag": 0.040000000000000036
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "at": "made it four",
+       "lag": 0.040000000000000036,
+       "dur": 0.5,
+       "slowmo": false,
+       "points": [
+        [
+         -1.12,
+         0.11,
+         47.650000000000006
+        ],
+        [
+         -0.48500000000000004,
+         0.9,
+         49.975
+        ],
+        [
+         0.15,
+         1.95,
+         52.3
+        ]
+       ]
+      },
+      {
+       "type": "scorebug",
+       "y": 560,
+       "delay": 0,
+       "home": {
+        "name": "ARS",
+        "color": "#db0007"
+       },
+       "away": {
+        "name": "RMA",
+        "color": "#e9e2c8"
+       },
+       "score": [
+        2,
+        4
+       ],
+       "min": "45+3'",
+       "from": [
+        2,
+        3
+       ],
+       "goalAt": "made it four",
+       "goalLag": 0.55
+      }
+     ]
+    }
+   ],
+   "vo": "Gyökeres headed one back. Bellingham made it four before half-time."
+  },
+  {
+   "kicker": "The numbers · ESPN",
+   "headline": "17 shots. Only [3] on target.",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006",
+     "#ffffff"
+    ],
+    "seed": 31
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.75,
+   "flashes": 6,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0.2,
+     1.6,
+     33.0
+    ],
+    "tgt": [
+     0.2,
+     1.3,
+     44.0
+    ]
+   },
+   "camera": {
+    "pos": [
+     0.2,
+     1.5,
+     35.4
+    ],
+    "tgt": [
+     0.2,
+     1.3,
+     44.0
+    ]
+   },
+   "move": 6.6,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "GYÖKERES",
+     "num": 14,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#2a1a10",
+     "x": -1.4,
+     "z": 40.0,
+     "front": true,
+     "action": "despair",
+     "actionDelay": 0.3
+    },
+    {
+     "name": "ØDEGAARD",
+     "num": 8,
+     "kit": {
+      "shirt": "#db0007",
+      "shorts": "#ffffff",
+      "socks": "#ffffff",
+      "text": "#ffffff",
+      "sleeves": "#ffffff"
+     },
+     "skin": "#f0d2bd",
+     "hair": "#a07a4a",
+     "x": 1.8,
+     "z": 42.5,
+     "front": true,
+     "action": "despair",
+     "actionDelay": 0.8
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#f4f4f4",
+      "shorts": "#f4f4f4",
+      "socks": "#f4f4f4",
+      "text": "#1f2a5c"
+     },
+     "skin": "#a87452",
+     "hair": "#141010",
+     "x": 4.6,
+     "z": 44.0,
+     "front": false,
+     "action": "celebrate",
+     "actionDelay": 0.4
+    }
+   ],
+   "card": [
+    {
+     "type": "stack",
+     "y": 1420,
+     "size": 150,
+     "delay": 0,
+     "items": [
+      {
+       "value": 17,
+       "label": "Arsenal shots",
+       "at": "17 shots",
+       "lag": -0.1
+      },
+      {
+       "value": 3,
+       "label": "Arsenal on target",
+       "at": "three on target",
+       "color": "#ff4d5e"
+      },
+      {
+       "value": 6,
+       "label": "Real on target",
+       "at": "six on target"
+      },
+      {
+       "value": 4,
+       "label": "Real goals",
+       "at": "scored four",
+       "gold": true
+      }
+     ],
+     "clear": false
+    }
+   ],
+   "vo": "Arsenal had 17 shots, but only three on target. Real had six on target, and scored four."
+  },
+  {
+   "kicker": "Champions League · league phase",
+   "headline": "Mourinho's Real: [six from six].",
+   "cut": true,
+   "scene": {
+    "type": "stage"
+   },
+   "accent": "#e9b949",
+   "zoomFrom": 1.0,
+   "zoom": 1.1,
+   "lights": 0.85,
+   "players": [
+    {
+     "name": "MOURINHO",
+     "num": null,
+     "kit": {
+      "shirt": "#2a2d33",
+      "shorts": "#2a2d33",
+      "socks": "#2a2d33",
+      "text": "#ffffff"
+     },
+     "outfit": "suit",
+     "suitColor": "#2a2d33",
+     "tie": "#2a2d33",
+     "skin": "#f0c8a8",
+     "hair": "#c9c9c9",
+     "x": 0,
+     "z": 2,
+     "front": true,
+     "chest": true,
+     "sx": 0.5,
+     "sy": 1700,
+     "scale": 0.9,
+     "label": "Mourinho",
+     "labelDelay": 0.1,
+     "action": "fold",
+     "actionAt": "six wins",
+     "actionLag": 0.0
+    }
+   ],
+   "card": [
+    {
+     "type": "flytext",
+     "text": "6 FROM 6",
+     "mode": "through",
+     "delay": 0.0,
+     "color": "#e9b949",
+     "size": 210
+    },
+    {
+     "type": "table",
+     "y": 820,
+     "delay": 0.0,
+     "scale": 1.1,
+     "label": "League phase · after 6 games",
+     "pill": "6/6",
+     "pillRow": 0,
+     "clear": false,
+     "rows": [
+      {
+       "pos": 1,
+       "name": "Real Madrid",
+       "color": "#f4f4f4",
+       "pts": 18,
+       "highlight": true
+      },
+      {
+       "pos": 2,
+       "name": "Barcelona",
+       "color": "#a50044",
+       "pts": 15,
+       "highlight": false
+      },
+      {
+       "pos": 3,
+       "name": "Paris Saint-Germain",
+       "color": "#004170",
+       "pts": 14,
+       "highlight": false
+      }
+     ]
+    },
+    {
+     "type": "stamp",
+     "text": "LAST 16",
+     "at": "last 16",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "rot": -0.07,
+     "size": 96,
+     "y": 1110,
+     "sub": "secured · ESPN"
+    }
+   ],
+   "vo": "Mourinho's Real Madrid: six wins from six, and into the last 16."
+  },
+  {
+   "kicker": "Arteta · Arsenal",
+   "headline": "Top of the league. [Six without a win].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#db0007",
+     "#ffffff",
+     "#db0007",
+     "#9c0006"
+    ],
+    "seed": 47
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.6,
+   "flashes": 6,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.6,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.45,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.55,
+     -0.8
+    ],
+    "tgt": [
+     0,
+     1.45,
+     10
+    ]
+   },
+   "move": 5.4,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#1b1d22",
+      "shorts": "#1b1d22",
+      "socks": "#111111",
+      "text": "#ffffff"
+     },
+     "outfit": "suit",
+     "suitColor": "#1b1d22",
+     "tie": "#1b1d22",
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "x": 0,
+     "z": 2.0,
+     "front": true,
+     "action": "despair",
+     "actionAt": "without a win",
+     "actionLag": 0.0,
+     "label": "Arteta",
+     "labelDelay": 0.2
+    }
+   ],
+   "card": [
+    {
+     "type": "stamp",
+     "text": "1ST",
+     "at": "top of the Premier League",
+     "lag": -0.1,
+     "color": "#2ecc71",
+     "rot": -0.07,
+     "size": 92,
+     "y": 640,
+     "sub": "Premier League · 31 pts",
+     "dx": -250
+    },
+    {
+     "type": "form",
+     "y": 1590,
+     "delay": 0.0,
+     "w": 900,
+     "h": 330,
+     "title": "Arsenal · last six games",
+     "results": "DDDDDL",
+     "opps": [
+      "NEW · 2–2",
+      "BVB · 1–1",
+      "MCI · 2–2",
+      "BRE · 1–1",
+      "TOT · 1–1",
+      "RMA · 2–4"
+     ],
+     "step": 0.35,
+     "startT": 0.6,
+     "bracket": {
+      "from": 0,
+      "to": 5,
+      "label": "6 WITHOUT A WIN"
+     },
+     "bracketAt": "without a win",
+     "bracketLag": 0.0,
+     "clear": false
+    }
+   ],
+   "vo": "Arsenal are still top of the Premier League, but six games without a win."
+  },
+  {
+   "kicker": "Your call",
+   "headline": "Henry or [Mbappé]: which was better?",
+   "cut": true,
+   "transition": "polaroid",
+   "polaroidLabel": "Bernabéu · 2006",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#f4f4f4",
+     "#1f2a5c",
+     "#e9e2c8"
+    ],
+    "seed": 5
+   },
+   "accent": "#e9b949",
+   "lights": 0.9,
+   "flashes": 8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     1.45,
+     -2.6
+    ],
+    "tgt": [
+     0,
+     1.35,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     1.45,
+     -1.9
+    ],
+    "tgt": [
+     0,
+     1.35,
+     10
+    ]
+   },
+   "move": 6.0,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HENRY",
+     "num": 14,
+     "kit": {
+      "shirt": "#f2c500",
+      "shorts": "#1b2a4a",
+      "socks": "#f2c500",
+      "text": "#1b2a4a"
+     },
+     "x": 0,
+     "z": 2.4,
+     "front": true,
+     "chest": true,
+     "skin": "#5a3a26",
+     "hair": "#141010"
+    }
+   ],
+   "split": {
+    "scene": {
+     "type": "stadium",
+     "crowd": [
+      "#db0007",
+      "#ffffff",
+      "#db0007",
+      "#9c0006"
+     ],
+     "seed": 11
+    },
+    "lights": 0.95,
+    "at": "Mbappé's",
+    "lag": -0.1,
+    "camFrom": {
+     "pos": [
+      0,
+      1.45,
+      -2.6
+     ],
+     "tgt": [
+      0,
+      1.35,
+      10
+     ]
+    },
+    "camera": {
+     "pos": [
+      0,
+      1.45,
+      -1.9
+     ],
+     "tgt": [
+      0,
+      1.35,
+      10
+     ]
+    },
+    "players": [
+     {
+      "name": "MBAPPÉ",
+      "num": 10,
+      "kit": {
+       "shirt": "#f4f4f4",
+       "shorts": "#f4f4f4",
+       "socks": "#f4f4f4",
+       "text": "#1f2a5c"
+      },
+      "x": 0,
+      "z": 2.0,
+      "front": true,
+      "chest": true,
+      "action": "fold",
+      "skin": "#7a4a30",
+      "hair": "#141010"
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "stamp",
+     "text": "HENRY 2006",
+     "at": "Henry",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "rot": -0.05,
+     "size": 58,
+     "y": 1560,
+     "sub": "Bernabéu · Real 0–1 Arsenal",
+     "dx": -268
+    },
+    {
+     "type": "stamp",
+     "text": "MBAPPÉ 2026",
+     "at": "Mbappé's",
+     "lag": 0.1,
+     "color": "#e9b949",
+     "rot": 0.05,
+     "size": 58,
+     "y": 1560,
+     "sub": "Emirates · Arsenal 2–4 Real",
+     "dx": 268
+    }
+   ],
+   "vo": "Henry's solo goal at the Bernabéu, or Mbappé's at the Emirates: which was better?"
+  }
+ ],
+ "outroVo": "Follow for more.",
+ "hookPattern": "result",
+ "newBuild": "goal_checkback builder: two real touches, a check-back, Konsa's knee slide (rig action kneeslide) and Mbappé's arms-folded celebration (loop fold); goal photo scene",
+ "hookZoom": true,
+ "ballScale": 1.8
+}

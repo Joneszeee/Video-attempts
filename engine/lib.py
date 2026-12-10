@@ -365,6 +365,76 @@ def goal_dribble(word, scorer_kit, keeper_kit, def_kit, mate_kit=None, foot="rig
     return [scorer_p, keeper, d1, d2, d3, a1, a2], cards, camk, cut2
 
 
+def goal_checkback(word, scorer_kit, keeper_kit, def_kit, mate_kit=None, lag=0.0, label=None, scorer=None, def_label=None, def_label_at=None, def_look=None, keeper_label=None,
+                    L=4.6, t_touch=(0.35, 1.05), t_check=1.95, t_set=3.35, flight=0.5, cut_lag=0.25, cut=True, celebrate="fold", mirror=False):
+    """TWO TOUCHES, A CHECK BACK, A DEFENDER ON HIS KNEES, A LEFT-FOOT FINISH (built for videos/real-arsenal, Mbappé v Arsenal: "two sublime touches to break into the
+    penalty area, before checking back on his right foot - leaving Konsa sliding on his knees - and coolly converting with his left", ESPN).
+    The scorer collects a long ball on the left, knocks it on twice (each touch is a real ball path: he runs onto it) into the box, the centre-back comes across, the scorer
+    drags it back across himself, the defender lunges, drops onto his knees and skids past (rig action `kneeslide`), the scorer sets himself with one more touch and rolls it
+    into the bottom corner with his left while the keeper goes the other way. A chaser comes from behind, a covering defender sticks a leg out, a team-mate runs on the right.
+    Then (cut2) a front camera: he jogs out and stands with his arms folded (loop `celebrate`: "fold"; "celebrate" for the generic jump).
+    The ball hits the net on `word`; route times (t_touch, t_check, t_set) count from the start of the move, L seconds before the net hit, so they can be spread to fit the
+    line (the touches on "Two touches", the drag on "check back"). mirror=True comes in from the right. Returns (players, cards, camera keys, cut2) like goal_dribble;
+    players[0] = scorer, players[1] = keeper, players[2] = the defender who ends on his knees."""
+    W, sd = When(word, lag), (-1 if mirror else 1)
+    X = lambda x: round(sd * x, 3)
+    pt = lambda x, y, z: [X(x), y, z]
+    t1, t2 = t_touch
+    ts = L - flight                                   # route time of the strike
+    go = L + cut_lag
+    B0, B1, B2, B3, B4 = (-9.0, 23.6), (-6.3, 30.6), (-3.7, 37.0), (-2.1, 36.5), (-1.95, 37.0)   # landing, touch 1 out, touch 2 out (in the box), dragged back, set
+    end = pt(-2.85, 0.35, 52.3)                        # bottom left corner (from his side)
+    look = {"skin": "#8a5a3c", "hair": "#141010"}
+    look.update(scorer or {})
+    # the scorer: behind the ball at each touch (the ball on his left at the strike), then out to the touchline side to celebrate
+    sp = [(-10.4, 19.0), (-9.2, 23.0), (-6.5, 30.0), (-4.0, 36.5), (-3.9, 36.6), (-2.35, 36.0), (-2.2, 36.5), (-2.2, 36.5), (-4.4, 34.6), (-5.6, 33.8)]
+    sT = [0, t1, t2 + 0.05, t_check - 0.1, t_check, t_check + 0.45, ts - 0.05, go, go + 1.0, go + 1.5]
+    acts = [W.action(t1 - L - 0.18, action="kick", dur=0.45, foot="left"), W.action(t2 - L - 0.18, action="kick", dur=0.45, foot="left"),
+            W.action(t_check - L - 0.05, action="block", dur=0.55, dir=1), W.action(t_set - L - 0.18, action="kick", dur=0.42, foot="left"),
+            W.action(ts - L - 0.42 * 0.8, action="kick", dur=0.8, foot="left"), W.action(cut_lag, loop="celebrate")]
+    if celebrate == "fold":
+        acts.append(W.action(cut_lag + 1.5, loop="fold"))
+    sc = P(kit=scorer_kit, foot="left", path=[[X(x), z] for x, z in sp], pathT=[round(v, 3) for v in sT], **W.start(-L), frontT=round(go, 3), actions=acts, **look)
+    if label:
+        sc.update(label=label, labelDelay=0.2, **_label_until(word, lag, cut_lag))
+    # the centre-back: comes across, lunges at the ball as it is dragged away, drops to his knees and skids on past it, and stays kneeling
+    dl = {"skin": "#5a3a26", "hair": "#141010"}
+    dl.update(def_look or {})
+    ks = t_check + 0.2
+    d1 = P(kit=def_kit, front=True, path=[[X(1.6), 44.5], [X(-1.3), 40.6], [X(-3.1), 38.4], [X(-4.3), 37.2], [X(-4.6), 36.9]], pathT=[0, t_check - 0.7, ks, ks + 0.55, ks + 0.95], **W.start(-L),
+           actions=[W.action(ks - L, action="kneeslide", dir=-sd)], **dl)
+    if def_label:
+        d1.update(label=def_label, **({"labelAt": def_label_at, "labelLag": 0.0} if def_label_at else {"labelDelay": 0.3}), **_label_until(word, lag, cut_lag))
+    kk = P(kit=keeper_kit, skin="#f0c8a8", hair="#3a2a1a", gloves="#f2f2f2", front=True, pose="keeper", path=[[0.0, 52.0], [0.0, 52.0], [X(-0.45), 50.8], [X(-0.45), 50.8]], pathT=[0, t_check, ts - 0.2, 12.0],
+           **W.start(-L), actions=[W.action(-flight + 0.12, action="dive", dir=sd), W.action(1.55, action="getup", dir=sd)])
+    if keeper_label:
+        kk.update(label=keeper_label, labelDelay=0.3)
+    # a midfielder tracking back on the far side (never between the chase camera and the scorer: a man right in front of the lens turns into a giant blob)
+    d2 = P(kit=def_kit, skin="#e7b593", hair="#3a2a1a", path=[[X(2.2), 25.0], [X(1.4), 29.5], [X(0.2), 33.6], [X(-0.7), 35.6], [X(-0.9), 36.3]], pathT=[0, t1 + 0.3, t2 + 0.6, t_check + 0.5, ts],
+           **W.start(-L), action="dive", dir=-sd, **W.act(-flight + 0.05))
+    d3 = P(kit=def_kit, skin="#f0c8a8", hair="#6a4a2a", front=True, path=[[X(2.8), 45.0], [X(0.6), 43.4], [X(-0.5), 43.6]], pathT=[0, t_set, ts + 0.1], **W.start(-L), action="dive", dir=-sd, **W.act(-flight + 0.08), actionDur=0.7)
+    mk = mate_kit or scorer_kit
+    a1 = P(kit=mk, skin="#c99b7a", hair="#141010", path=[[X(5.2), 21.0], [X(4.0), 34.0], [X(3.4), 40.0], [X(3.2), 40.6], [X(-0.6), 37.6], [X(-3.2), 35.4]], pathT=[0, t_check, ts, go - 0.05, go + 1.0, go + 1.6],
+           **W.start(-L), action="celebrate", **W.act(cut_lag + 0.1), frontT=round(go, 3))
+    up = pt(-14.5, 9.0, 13.5)
+    seg = lambda a, b, t0, t1_: W.shot(t0 - L, round(t1_ - t0, 3), [pt(a[0], 0.11, a[1]), pt((a[0] + b[0]) / 2, 0.11, (a[1] + b[1]) / 2), pt(b[0], 0.11, b[1])], slowmo=False, flash=False)
+    cards = [W.shot(-L - 0.75, 0.85, [pt(-16.0, 2.0, 8.0), up, pt(B0[0], 0.11, B0[1])], slowmo=False, flash=False),          # the long ball drops in
+             W.rest(0.1 - L, t1 - L, pt(B0[0], 0.11, B0[1])), seg(B0, B1, t1, t2 - 0.05), W.rest(t2 - 0.05 - L, t2 - L, pt(B1[0], 0.11, B1[1])),
+             seg(B1, B2, t2, t2 + 0.7), W.rest(t2 + 0.7 - L, t_check - L, pt(B2[0], 0.11, B2[1])), seg(B2, B3, t_check, t_check + 0.42),
+             W.rest(t_check + 0.42 - L, t_set - L, pt(B3[0], 0.11, B3[1])), seg(B3, B4, t_set, t_set + 0.25), W.rest(t_set + 0.25 - L, ts - L, pt(B4[0], 0.11, B4[1])),
+             W.shot(-flight, flight, [pt(B4[0], 0.11, B4[1]), pt(-2.5, 0.3, 45.0), end], slowmo=False)]
+    camk = {"camTrack": {"player": 0, "off": [X(-2.0), 1.5, -4.4], "tgt": [X(0.6), 1.0, 9.0], "look": [0.0, 1.0, 50.0], "lookW": 0.3, "smooth": 0.25}, "hype": False,
+            "punch": [W.item(ks - L, amount=0.08, dur=1.0, anchor=2), W.item(-flight - 0.04, amount=0.12, dur=1.1, anchor=0)], "shake": [W.item(0.0, amount=14)],
+            "speedlines": [W.item(-flight - 0.05, dur=0.6, amount=0.4)], "flashes": 12}
+    cut2 = _cut(word, lag, cut_lag, cut=True, transition="whip", camTrack={"player": 0, "off": [X(-4.2), 1.35, -3.0], "tgt": [0.0, 1.3, 0.0], "smooth": 0.3}, hype=False, flashes=16, confetti=True,
+                shake=[{"t": 0.05, "amount": 10}])
+    if not cut:
+        camk["camTrack"]["to"] = {**_swing(word, lag, cut_lag), "dur": 0.8, "off": [X(-4.2), 1.35, -3.0], "tgt": [0.0, 1.3, 0.0], "lookW": 0.0}
+        camk["confetti"] = False
+        cut2 = None
+    return [sc, kk, d1, d2, d3, a1], cards, camk, cut2
+
+
 def goal_curler(word, scorer_kit, keeper_kit, def_kit, mate_kit=None, foot="right", flight=1.05, lag=0.0, label=None, scorer=None, cut_lag=0.25, cut=True):
     """LONG-RANGE CURLER. The scorer cuts in from the wing with the ball, a defender closes him down and lunges, another jumps in the way, a third chases; he curls it
     over them (the ball arcs high, then bends into the far top corner) and the keeper dives at full stretch and misses it by a hand. Then he turns and runs at the
@@ -523,7 +593,7 @@ def goal_divot(word, shooter_kit, keeper_kit, def_kit, foot="right", lag=0.0, la
     return [sh, k, d1, d2], cards, camk, cut2
 
 
-def goal_cross(word, scorer_kit, keeper_kit, def_kit, lag=0.0, label=None, scorer=None, own_goal=False, mirror=False, keeper_label=None, keeper_label_at=None):
+def goal_cross(word, scorer_kit, keeper_kit, def_kit, lag=0.0, label=None, scorer=None, own_goal=False, mirror=False, keeper_label=None, keeper_label_at=None, header=False, celebrate=True):
     """CROSS AND FINISH (the keeper flaps). A high ball drops into the six-yard box from the top of the frame (a cross from the wing); the keeper comes off his line and jumps for it
     with a defender beside him, the striker arrives at the same moment and nudges him off balance (the keeper lands flat), the ball drops and the striker finishes from a yard with a
     leap and a volley into the net on `word`. One camera at the front-left of the box (mirror=True: front-right).
@@ -537,21 +607,24 @@ def goal_cross(word, scorer_kit, keeper_kit, def_kit, lag=0.0, label=None, score
     T_s = -0.25                                              # the volley leaves his boot (or the ball drops in off the keeper's hands)
     T_j = T_s - 0.2                                          # the keeper's jump and the nudge
     x_end, z_end = 0.9, 48.8
-    acts = [] if own_goal else [W.action(T_s - 0.42 * kick_len, action="kick", dur=kick_len, foot="right"), W.action(0.45, loop="celebrate")]
-    st = P(kit=scorer_kit, path=[[X(0.8), 45.9], [X(0.8), 45.9], [X(x_end), z_end], [X(x_end), z_end]], pathT=[0, round(L + T_s - 1.0, 3), round(L + T_s - 0.35, 3), 12.0], **W.start(-L), hops=[W.item(T_s - 0.2, dur=0.5, height=0.35)],
-           actions=acts, **look)
+    acts = [] if own_goal or header else [W.action(T_s - 0.42 * kick_len, action="kick", dur=kick_len, foot="right")]
+    if not own_goal and celebrate:
+        acts.append(W.action(0.45, loop="celebrate"))
+    st = P(kit=scorer_kit, path=[[X(0.8), 45.9], [X(0.8), 45.9], [X(x_end), z_end], [X(x_end), z_end]], pathT=[0, round(L + T_s - 1.0, 3), round(L + T_s - 0.35, 3), 12.0], **W.start(-L),
+           hops=[W.item(T_s - 0.32, dur=0.6, height=0.5) if header else W.item(T_s - 0.2, dur=0.5, height=0.35)], actions=acts, **look)
     if not own_goal:
         st["frontT"] = round(L + 0.45, 3)
     if label:
         st.update(label=label, labelDelay=0.3, **_label_until(word, lag, 0.9))
-    kact = [W.action(T_j - 0.25, action="lunge", dir=-sd)] if own_goal else [W.action(T_j + 0.05, action="fall", dir=sd)]
-    kk = P(kit=keeper_kit, skin="#f0c8a8", hair="#3a2a1a", gloves="#f2f2f2", front=True, pose="keeper", path=[[0.0, 52.0], [0.0, 52.0], [X(-0.5), 49.6], [X(-0.5), 49.6]], pathT=[0, 1.0, round(L + T_j, 3), 12.0],
-           **W.start(-L), hops=[W.item(T_j - 0.1, dur=0.5, height=0.28)], actions=kact)
+    kact = [W.action(T_j - 0.25, action="lunge", dir=-sd)] if own_goal else [W.action(T_s + 0.08, action="dive", dir=-sd)] if header else [W.action(T_j + 0.05, action="fall", dir=sd)]
+    kpath = [[0.0, 52.0], [0.0, 52.0], [X(0.35), 51.5], [X(0.35), 51.5]] if header else [[0.0, 52.0], [0.0, 52.0], [X(-0.5), 49.6], [X(-0.5), 49.6]]   # header: he stays on his line
+    kk = P(kit=keeper_kit, skin="#f0c8a8", hair="#3a2a1a", gloves="#f2f2f2", front=True, pose="keeper", path=kpath, pathT=[0, 1.0, round(L + T_j, 3), 12.0],
+           **W.start(-L), hops=[] if header else [W.item(T_j - 0.1, dur=0.5, height=0.28)], actions=kact)
     if keeper_label:
         kk.update(label=keeper_label, **({"labelAt": keeper_label_at} if keeper_label_at else {"labelDelay": 0.3}))
     d1 = P(kit=def_kit, skin="#e7b593", hair="#141010", front=True, x=X(-2.7), z=50.5, action="idle")      # keep other players out of the camera's cone: one standing beside it turns into a giant blob
     d2 = P(kit=def_kit, skin="#8a5a3c", hair="#141010", front=True, x=X(3.2), z=47.0, action="idle")
-    vol, net = [X(0.4), 1.0, 49.5], [X(0.1), 0.8, 52.3]
+    vol, net = ([X(0.95), 2.15, 48.9], [X(0.0), 1.9, 52.3]) if header else ([X(0.4), 1.0, 49.5], [X(0.1), 0.8, 52.3])   # header: met at head height mid-leap, into the high centre
     cards = [W.shot(T_s - 1.5, 1.5, [[X(-8.5), 3.0, 44.0], [X(-3.6), 6.0, 47.2], vol], slowmo=False, flash=False),
              W.shot(T_s, -T_s, [vol, [X(0.3), 0.9, 51.0], net], slowmo=False)]
     camk = {"camFrom": {"pos": [X(-9.5), 1.6, 43.5], "tgt": [X(0.4), 1.4, 49.5]}, "camera": {"pos": [X(-8.6), 1.6, 44.2], "tgt": [X(0.4), 1.4, 49.7]}, "move": 5.0, "moveEase": "linear", "hype": False,

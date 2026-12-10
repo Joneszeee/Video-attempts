@@ -701,6 +701,14 @@ const ACTIONS = {
     [0.45, { L: [0.8, 1.0], R: [1.45, 0.0], AL: [-2.3, 0.2], AR: [0.6, 0.6], rot: 1.15, hy: 0.38, px: 0.25 }],
     [0.8, { L: [0.85, 1.0], R: [1.5, 0.0], AL: [-2.4, 0.2], AR: [0.5, 0.6], rot: 1.25, hy: 0.42, px: 0.3 }],
     [1.0, { L: [0.8, 1.1], R: [1.35, 0.15], AL: [-2.2, 0.3], AR: [0.6, 0.7], rot: 1.2, hy: 0.42, px: 0.3 }]] },
+  // sold by a check-back: a defender lunges for the ball, drops onto both knees and skids on past it (the path keeps him moving), arms flung out, and stays kneeling
+  // (built for videos/real-arsenal: "leaving Konsa sliding on his knees"). dir = the side he lunges to. Thighs stay near upright and the shins fold right back under him.
+  kneeslide: { dur: 0.9, hold: true, keys: [
+    [0.0, { L: [-0.12, 0.35], R: [0.14, 0.3], AL: [-0.5, 0.6], AR: [0.5, 0.6], hy: 0.03 }],
+    [0.22, { L: [-0.2, 0.55], R: [0.5, 0.35], AL: [-1.0, 0.4], AR: [1.25, 0.3], hy: 0.12, rot: 0.14, px: 0.06 }],
+    [0.45, { L: [-0.1, 1.45], R: [0.16, 1.45], AL: [-1.55, 0.3], AR: [1.6, 0.25], hy: 0.25, rot: 0.06, px: 0.1 }],
+    [0.7, { L: [-0.1, 1.55], R: [0.12, 1.55], AL: [-1.8, 0.2], AR: [1.75, 0.2], hy: 0.27, rot: -0.04, px: 0.12 }],
+    [1.0, { L: [-0.12, 1.55], R: [0.12, 1.55], AL: [-0.55, 0.5], AR: [0.5, 0.5], hy: 0.27, rot: 0.0, lean: 0.04, px: 0.12 }]] },
 };
 function mixPose(a, b, k) {
   const o = {};
@@ -745,6 +753,10 @@ function loopPose(name, t) {
   if (name === 'celebrate') {
     const ph = t / 0.7 * Math.PI * 2, j = Math.abs(Math.sin(ph));
     return { ...P0, L: [-0.12, 0.3 * j], R: [0.12, 0.3 * j], AL: [Math.PI - 0.35 + 0.15 * Math.sin(ph * 2), 0.1], AR: [Math.PI + 0.35 - 0.15 * Math.sin(ph * 2), 0.1], hy: -0.09 * j };
+  }
+  if (name === 'fold') {   // arms folded across the chest, chin up, a slow sway: a cool, still celebration (Mbappé's); forearms meet in front of the chest (front-facing)
+    const b = Math.sin(t * 2.2);
+    return { ...P0, L: [-0.1, 0], R: [0.1, 0], AL: [0.12, -1.72], AR: [-0.12, -1.6], armsFront: 1, hy: 0.004 * b, rot: 0.02 * b };
   }
   if (name === 'siu') {   // jump, then land with legs wide and both arms thrown down and out, and hold it
     const j = Math.min(1, t / 0.5), air = Math.sin(Math.PI * j), land = ease(clamp((t - 0.42) / 0.16, 0, 1)), pulse = t > 0.6 ? 0.012 * Math.sin((t - 0.6) * 3) : 0;
@@ -2145,7 +2157,7 @@ CARDS.ladder = function (c, ct, cx, cy) {
 CARDS.ladder.noSlide = true;
 
 // Match timeline: a 0-90 minute bar; goal pins drop onto it on their words and a glowing bracket marks a spell ("11 MIN").
-// {type: "timeline", title, events: [{pos: 0..1, label, color, at|t, up: true}], bracket: {from, to, label, at|t}, left: "0'", right: "90'"}
+// {type: "timeline", title, events: [{pos: 0..1, label, color, at|t, up: true, below: true (flat label under the bar)}], bracket: {from, to, label, at|t}, left: "0'", right: "90'", mid: "HT" (the centre label: "2:30" for a 5-minute zoom)}
 CARDS.timeline = function (c, ct, cx, cy) {
   const w = c.w || 920, k = eOut(pr(ct, 0, 0.4));
   if (k <= 0) return;
@@ -2154,7 +2166,7 @@ CARDS.timeline = function (c, ct, cx, cy) {
   if (c.title) { font(600, 26, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.title.toUpperCase(), 0, -185); }
   ctx.fillStyle = 'rgba(255,255,255,0.18)'; rrect(-w / 2, -8, w, 16, 8); ctx.fill();
   ctx.fillStyle = 'rgba(255,255,255,0.5)'; ctx.fillRect(-2, -22, 4, 44);
-  font(600, 24, 'Mono'); ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.fillText(c.left || "0'", -w / 2, 44); ctx.fillText(c.right || "90'", w / 2, 44); ctx.fillText('HT', 0, 44);
+  font(600, 24, 'Mono'); ctx.fillStyle = 'rgba(255,255,255,0.6)'; ctx.fillText(c.left || "0'", -w / 2, 44); ctx.fillText(c.right || "90'", w / 2, 44); ctx.fillText(c.mid != null ? c.mid : 'HT', 0, 44);
   const B = c.bracket;
   if (B) { const bt = B.t != null ? B.t : 99, bk = eOut(pr(ct, bt, 0.5)); if (bk > 0) { const x0 = -w / 2 + B.from * w - 26, x1 = -w / 2 + lerp(B.from, B.to, bk) * w + 26, pl = 0.6 + 0.4 * Math.sin(ct * 5);
       ctx.fillStyle = 'rgba(214,40,59,' + (0.28 * pl + 0.1) + ')'; rrect(x0, -120, x1 - x0, 150, 14); ctx.fill(); ctx.strokeStyle = '#ff4d5e'; ctx.lineWidth = 5; rrect(x0, -120, x1 - x0, 150, 14); ctx.stroke();
@@ -2165,7 +2177,8 @@ CARDS.timeline = function (c, ct, cx, cy) {
     const x = -w / 2 + e.pos * w, y = lerp(-420, -52, eOut(a)) + (a >= 1 ? 0 : 0), col = e.color || '#fff', sq = a >= 1 ? 1 + 0.15 * Math.max(0, 1 - (ct - t - 0.35) / 0.2) : 1;
     ctx.save(); ctx.translate(x, y); ctx.scale(sq, sq); ctx.fillStyle = col; ctx.beginPath(); ctx.arc(0, 0, 30, 0, 7); ctx.fill(); ctx.beginPath(); ctx.moveTo(-14, 24); ctx.lineTo(0, 52); ctx.lineTo(14, 24); ctx.fill();
     ctx.fillStyle = '#12151c'; ctx.beginPath(); ctx.arc(0, 0, 13, 0, 7); ctx.fill(); ctx.restore();
-    if (a >= 1 && e.label) { font(800, 26, 'Inter'); ctx.fillStyle = '#fff'; ctx.save(); ctx.translate(x + 8, y - 44 - (lvl[ei] || 0) * 46); ctx.rotate(-0.6); ctx.textAlign = 'left'; ctx.fillText(e.label, 0, 0); ctx.restore(); ctx.textAlign = 'center'; } });
+    if (a >= 1 && e.label && e.below) { font(800, 30, 'Inter'); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.fillText(e.label, clamp(x, -w / 2 + 90, w / 2 - 90), 206); }   // below: a flat label under the bar (when a bracket fills the space above)
+    else if (a >= 1 && e.label) { font(800, 26, 'Inter'); ctx.fillStyle = '#fff'; ctx.save(); ctx.translate(x + 8, y - 44 - (lvl[ei] || 0) * 46); ctx.rotate(-0.6); ctx.textAlign = 'left'; ctx.fillText(e.label, 0, 0); ctx.restore(); ctx.textAlign = 'center'; } });
   ctx.restore();
 };
 CARDS.timeline.noSlide = true;
@@ -2252,7 +2265,7 @@ CARDS.stopwatch = function (c, ct, cx, cy) {
   const k = eBack(pr(ct, 0, 0.4)), R0 = c.r || 230, col = c.color || '#ff4d5e', max = c.max || 60, dur = c.dur || 1.6, lt = c.lockT != null ? c.lockT : 0.3 + dur;
   if (k <= 0) return;
   const run = clamp((ct - 0.3) / Math.max(0.1, lt - 0.3), 0, 1), locked = ct >= lt, v = c.value * eOut(run), jolt = locked ? Math.max(0, 1 - (ct - lt) / 0.35) : 0;
-  ctx.save(); ctx.translate(cx + (locked ? 0 : Math.sin(ct * 50) * 2), cy); ctx.scale(k * (1 + jolt * 0.1), k * (1 + jolt * 0.1));
+  ctx.save(); ctx.translate(cx + (c.dx || 0) + (locked ? 0 : Math.sin(ct * 50) * 2), cy); ctx.scale(k * (1 + jolt * 0.1), k * (1 + jolt * 0.1));
   ctx.fillStyle = '#c9ced6'; rrect(-26, -R0 - 62, 52, 50, 10); ctx.fill(); ctx.fillStyle = '#8d939d'; rrect(-40, -R0 - 84, 80, 30, 10); ctx.fill();   // crown
   ctx.save(); ctx.rotate(0.7); ctx.fillStyle = '#c9ced6'; rrect(-16, -R0 - 40, 32, 36, 8); ctx.fill(); ctx.restore();
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
@@ -4210,6 +4223,27 @@ function drawPhotoScene(c, w, h, t) {
     ctx.strokeStyle = 'rgba(255,255,255,0.85)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.arc(bx, by, br, 0, 7); ctx.stroke(); }
   ctx.restore();
 }
+// Photo scene "goal" (built for videos/real-arsenal): a night match snapped from the pitch: floodlit sky, a crowd band in `crowd` colours, the goal and its net behind,
+// the `player` full-length in front (his look; `action` = a loop pose such as "fold" or "celebrate"), and a camera-flash glint. {type: "photo", scene: "goal", player, crowd, caption}
+function drawPhotoGoal(c, w, h, t) {
+  const g = ctx.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, '#0a1222'); g.addColorStop(0.5, '#1c2b47'); g.addColorStop(0.5, '#2e7a39'); g.addColorStop(1, '#1f5a29');
+  ctx.fillStyle = g; ctx.fillRect(-w / 2, -h / 2, w, h);
+  for (const sx of [-1, 1]) { const rg = ctx.createRadialGradient(sx * w * 0.42, -h * 0.46, 0, sx * w * 0.42, -h * 0.46, w * 0.45); rg.addColorStop(0, 'rgba(255,250,225,0.85)'); rg.addColorStop(1, 'rgba(255,250,225,0)');
+    ctx.fillStyle = rg; ctx.fillRect(-w / 2, -h / 2, w, h * 0.6); }
+  const R = rng(13), cols = c.crowd || ['#d6283b', '#ffffff'];
+  for (let i = 0; i < 520; i++) { const x = -w / 2 + R() * w, y = -h * 0.3 + R() * h * 0.27; ctx.fillStyle = cols[Math.floor(R() * cols.length)]; ctx.globalAlpha = 0.55 + R() * 0.4; ctx.fillRect(x, y, 5, 6); }
+  ctx.globalAlpha = 1; ctx.fillStyle = '#10151f'; ctx.fillRect(-w / 2, -h * 0.035, w, h * 0.045);   // ad board
+  ctx.strokeStyle = '#f4f4f4'; ctx.lineWidth = 7; const gx = w * 0.16, gw = w * 0.62, gt = -h * 0.12, gb = h * 0.06;
+  ctx.beginPath(); ctx.moveTo(gx - gw / 2, gb); ctx.lineTo(gx - gw / 2, gt); ctx.lineTo(gx + gw / 2, gt); ctx.lineTo(gx + gw / 2, gb); ctx.stroke();
+  ctx.strokeStyle = 'rgba(255,255,255,0.35)'; ctx.lineWidth = 1.5;
+  for (let x = gx - gw / 2; x <= gx + gw / 2; x += 14) { ctx.beginPath(); ctx.moveTo(x, gt); ctx.lineTo(x + 6, gb); ctx.stroke(); }
+  for (let y = gt; y <= gb; y += 14) { ctx.beginPath(); ctx.moveTo(gx - gw / 2, y); ctx.lineTo(gx + gw / 2, y); ctx.stroke(); }
+  ctx.save(); ctx.beginPath(); ctx.rect(-w / 2, -h / 2, w, h); ctx.clip();
+  drawPlayer(-w * 0.06, h * 0.5, h * 0.95, Object.assign({ front: true }, c.player || {}), t, 0, 1);
+  ctx.restore();
+  const fk = Math.max(0, 1 - Math.abs(t - (c.flashT != null ? c.flashT : 0.5)) / 0.18);   // a press photographer's flash goes off
+  if (fk > 0) { const fg = ctx.createRadialGradient(w * 0.3, -h * 0.3, 0, w * 0.3, -h * 0.3, w * 0.9); fg.addColorStop(0, 'rgba(255,255,255,' + 0.85 * fk + ')'); fg.addColorStop(1, 'rgba(255,255,255,0)'); ctx.fillStyle = fg; ctx.fillRect(-w / 2, -h / 2, w, h); }
+}
 CARDS.photo = function (c, ct, cx, cy) {
   const W0 = c.w || 640, H0 = c.h || 720, pad = 34, bottom = 130, ih = H0 - pad - bottom, iw = W0 - pad * 2;
   const k = eOut(pr(ct, 0, c.spin || 0.9));
@@ -4231,6 +4265,7 @@ CARDS.photo = function (c, ct, cx, cy) {
     ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-W0 / 2, -H0 / 2, W0, H0); ctx.shadowColor = 'transparent';
     ctx.save(); ctx.translate(0, -H0 / 2 + pad + ih / 2); ctx.beginPath(); ctx.rect(-iw / 2, -ih / 2, iw, ih); ctx.clip();
     if (c.scene === 'bath') drawPhotoScene(c, iw, ih, ct);
+    else if (c.scene === 'goal') drawPhotoGoal(c, iw, ih, ct);
     ctx.filter = 'none'; ctx.fillStyle = 'rgba(160,110,40,0.12)'; ctx.fillRect(-iw / 2, -ih / 2, iw, ih);   // old-photo warmth
     ctx.restore();
     if (c.caption) { font(400, 54, 'Marker'); ctx.fillStyle = '#2a2a33'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.caption, 0, H0 / 2 - bottom / 2 + 4); }

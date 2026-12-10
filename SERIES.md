@@ -25,6 +25,7 @@ Moved out of `CLAUDE.md` on 9 Dec 2026 (nothing removed). The standing series ru
   (City top from then on; the model still gave United 68%), Haaland 31 league goals; **United 2nd on 97; West Ham up through the play-offs (2–2 v Southampton, won on penalties); Bolton, Charlton and Lincoln down.**
   **City are in the Premier League for season 5. Before Part 9: ask the user the length and whether the series goes on.**
   Part 8 ends on a **left-winger poll: Harvey Barnes (Newcastle), Morgan Rogers (Chelsea, ex-City academy), Bradley Barcola (Liverpool)** (Moylan's slot is the model's biggest gap; real numbers `data/fetch_lw.py` → `left_wing.json`).
+  The poll closed on 10 Dec 2026 (**Rogers 68%**, Barnes 17%, Barcola 15%, 89 votes; the user's screenshot), so **Morgan Rogers (Chelsea) signs** for Part 9.
   **Part 9 rates players on their own numbers** (user, 8 Dec 2026: Mavropanos and Doyle at 61 looked low; Part 8 rated them on their club's strength): a centre-back's goals and goals conceded with him per start against his league's average, and a beat shows the re-rated cards answering the comments.
   Real right-sided players were found from ESPN match reports (`data/fetch_wing.py`, `right_wing.json`); `data/fetch_p6.py` refreshes the real numbers (`p6_real.json`).
   **Standing rule (user, 25 Nov 2026, after a viewer's comment "who else went up?"): every season-ending episode says and shows who else went up (and who went down)**: the automatic places and the play-off winner,

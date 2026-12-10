@@ -333,7 +333,7 @@
   },
   {
    "kicker": "Part 8 · the ratings",
-   "headline": "Rated [too low]?",
+   "headline": "Rated on their [clubs]?",
    "cut": true,
    "transition": "polaroid",
    "polaroidLabel": "Part 8",
@@ -456,8 +456,8 @@
        "cy": 880,
        "rx": 80,
        "ry": 66,
-       "at": "rated too low",
-       "lag": -0.3,
+       "at": "Mavropanos",
+       "lag": -0.1,
        "dur": 0.5
       },
       {
@@ -466,36 +466,54 @@
        "cy": 880,
        "rx": 80,
        "ry": 66,
-       "at": "too low",
+       "at": "Doyle",
        "lag": -0.1,
        "dur": 0.5
       },
       {
        "kind": "text",
-       "text": "too low?",
+       "text": "club rating",
        "x": 540,
-       "y": 1520,
+       "y": 1500,
        "size": 76,
-       "at": "too low",
-       "lag": 0.2,
+       "align": "center",
+       "at": "their clubs",
+       "lag": -0.1,
        "dur": 0.5
       },
       {
+       "kind": "arrow",
+       "points": [
+        [
+         540,
+         1535
+        ],
+        [
+         540,
+         1615
+        ]
+       ],
+       "color": "#3fe08a",
+       "at": "not themselves",
+       "lag": -0.15,
+       "dur": 0.3
+      },
+      {
        "kind": "text",
-       "text": "you were right",
+       "text": "own numbers",
        "x": 540,
-       "y": 1650,
+       "y": 1700,
        "size": 70,
        "align": "center",
        "color": "#3fe08a",
-       "at": "You were right",
-       "lag": -0.1,
-       "dur": 0.6
+       "at": "not themselves",
+       "lag": 0.1,
+       "dur": 0.5
       }
      ]
     }
    ],
-   "vo": "Were Mavropanos and Doyle rated too low? You were right."
+   "vo": "In Part eight, Mavropanos and Doyle were rated on their clubs, not themselves."
   },
   {
    "kicker": "Rated on his own numbers · Championship scale",

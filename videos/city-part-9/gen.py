@@ -50,7 +50,7 @@ NEW = {n: min(CAP, v['ovr']) for n, v in RC.items()}; OLD = {n: v['ovr'] for n, 
 assert set(M9['xi']) - set(OLD) == {'Rogers'} and set(OLD) - set(M9['xi']) == {'Moylan'}                       # Rogers is the only new face; Moylan drops to the bench
 assert RC['Haaland']['ovr'] > CAP and NEW['Haaland'] == 99 and NEW['Bowen'] - OLD['Bowen'] == 18 and NEW["O'Reilly"] - OLD["O'Reilly"] == -8
 assert max(NEW[n] - OLD[n] for n in M9['xi'] if n in OLD) == 18 and min(NEW[n] - OLD[n] for n in M9['xi'] if n in OLD) == -8   # Bowen the biggest rise in the XI, O'Reilly the biggest fall
-assert 'You were right' in VO[2] and 'Haaland: ninety-nine' in VO[4] and 'Bowen: up eighteen' in VO[4] and "O'Reilly: down eight" in VO[4] and 'whole team' in VO[4]
+assert 'rated on their clubs, not themselves' in VO[2] and 'In Part eight' in VO[2] and 'Haaland: ninety-nine' in VO[4] and 'Bowen: up eighteen' in VO[4] and "O'Reilly: down eight" in VO[4] and 'whole team' in VO[4]
 assert min(NEW[n] for n in M9['xi']) == NEW['Ward-Prowse'] == 61                                                   # the weakest spot is also the lowest rating
 assert F9['weakest'] == 'Ward-Prowse' and 'Ward-Prowse' in VO[14]
 DM = F9['dm_candidates'][:3]; assert [d['name'] for d in DM] == ['Pascal Gross', 'Declan Rice', 'Dominik Szoboszlai'] and 'Gross, Rice or Szoboszlai' in VO[14]
@@ -105,19 +105,21 @@ B.append({"kicker": "Man City in League Two, Part 9 · Premier League", "headlin
                            tagDelay=0.8, **ROGERS)],
              "card": [{"type": "flytext", "text": "FROM CHELSEA", "at": "from Chelsea", "lag": -0.15, "color": "#5b9bff", "size": 110, "y": 1560, "endScale": 0.8}, HUD("Season 5 · the summer window")]}]})
 
-# 3 flashback to Part 8 (polaroid): the two centre-backs' cards as they were, 61 each; a red pen circles both 61s on "too low"
+# 3 flashback to Part 8 (polaroid): the two centre-backs' cards as they were, 61 each, rated on their clubs' team strength (West Ham, Wrexham), not their own numbers
+# (plan.md, the Part 8 ratings note); the pen circles each 61 as he is named, writes "club rating", then a green arrow to "own numbers" (only the user raised it, so no "you said")
 RAR = lambda o: 'elite' if o >= 85 else 'gold' if o >= 75 else 'silver' if o >= 65 else 'bronze'
 def scard(nm, look, dx, ovr, cells, sub, foot, **k):
     d = {"type": "scard", "y": 1080, "name": nm, "pos": "CB", "ovr": ovr, "rarity": RAR(ovr), "player": dict(kit=CITY, **{**look, "name": "", "num": None}), "badge": BADGE,
          "rows": [{"label": sub, "cells": cells}], "foot": foot, "dx": dx, "scale": 0.8, "clear": False}
     d.update(k); return d
-B.append({"kicker": "Part 8 · the ratings", "headline": "Rated [too low]?", "cut": True, "transition": "polaroid", "polaroidLabel": "Part 8", "scene": {"type": "studio", "glow": SKY}, "accent": RED, "players": [],
+B.append({"kicker": "Part 8 · the ratings", "headline": "Rated on their [clubs]?", "cut": True, "transition": "polaroid", "polaroidLabel": "Part 8", "scene": {"type": "studio", "glow": SKY}, "accent": RED, "players": [],
   "card": [scard("Mavropanos", MAVRO, -235, R8['Mavropanos']['ovr'], [[MVP['g'], "goals"], [MVP['starts'], "starts"]], "West Ham · real", "Part 8 rating", snap=True, delay=-0.4, tilt=-0.05),
            scard("Doyle", DOYLE, 235, R8['Doyle']['ovr'], [[DYP['starts'], "starts"], [DYP['g'], "goals"]], "Wrexham · real", "Part 8 rating", snap=True, delay=-0.3, tilt=0.05, seed=17),
-           {"type": "pen", "delay": 0.0, "color": "#ff4d5e", "strokes": [{"kind": "ellipse", "cx": 190, "cy": 880, "rx": 80, "ry": 66, "at": "rated too low", "lag": -0.3, "dur": 0.5},
-                                                                       {"kind": "ellipse", "cx": 660, "cy": 880, "rx": 80, "ry": 66, "at": "too low", "lag": -0.1, "dur": 0.5},
-                                                                       {"kind": "text", "text": "too low?", "x": 540, "y": 1520, "size": 76, "at": "too low", "lag": 0.2, "dur": 0.5},
-                                                                       {"kind": "text", "text": "you were right", "x": 540, "y": 1650, "size": 70, "align": "center", "color": "#3fe08a", "at": "You were right", "lag": -0.1, "dur": 0.6}]}]})
+           {"type": "pen", "delay": 0.0, "color": "#ff4d5e", "strokes": [{"kind": "ellipse", "cx": 190, "cy": 880, "rx": 80, "ry": 66, "at": "Mavropanos", "lag": -0.1, "dur": 0.5},
+                                                                       {"kind": "ellipse", "cx": 660, "cy": 880, "rx": 80, "ry": 66, "at": "Doyle", "lag": -0.1, "dur": 0.5},
+                                                                       {"kind": "text", "text": "club rating", "x": 540, "y": 1500, "size": 76, "align": "center", "at": "their clubs", "lag": -0.1, "dur": 0.5},
+                                                                       {"kind": "arrow", "points": [[540, 1535], [540, 1615]], "color": "#3fe08a", "at": "not themselves", "lag": -0.15, "dur": 0.3},
+                                                                       {"kind": "text", "text": "own numbers", "x": 540, "y": 1700, "size": 70, "align": "center", "color": "#3fe08a", "at": "not themselves", "lag": 0.1, "dur": 0.5}]}]})
 
 # 4 the re-rating on their own numbers (a centre-back's goals and the goals let in with him; Championship scale, so the same as Part 8's 61): 61 -> 70 and 61 -> 64,
 # with the real Championship centre-backs' goal chart on "Seven goals"

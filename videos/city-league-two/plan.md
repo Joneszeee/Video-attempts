@@ -209,7 +209,7 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
   Bradley Barcola (Liverpool, 1 G 4 A)**. Grealish was left out (on loan from City). The voice ends on "Follow for more." over the end screen (the new standing rule).
 - **Ratings: fixed from Part 9 (user's choice, 8 Dec 2026).** Viewers may say Mavropanos and Doyle (61) look low. Part 8 keeps the 61s: both were rated on their *club's* team strength (West Ham's defence is 23rd of 30 in the model), not their own numbers,
   although Doyle concedes 1.17 per start (24th of 62 Championship centre-backs, average 1.38) and Mavropanos has 7 league goals (the most of any Championship centre-back; next best 3). **Part 9 rates every player on his own numbers**
-  (a centre-back's goals and the goals conceded with him on the pitch, per start, against his league's average) and opens a beat with the re-rated cards answering the comments.
+  (a centre-back's goals and the goals conceded with him on the pitch, per start, against his league's average) and opens a beat explaining it ("rated on their clubs, not themselves"; only the user raised it, so no "you said").
 
 ## Part 9 (season 5: Premier League 2030/31, matchdays 1-19): decisions and seeds, fixed before running (10 Dec 2026)
 - The left-winger poll closed **Rogers 68%, Barnes 17%, Barcola 15%, 89 votes** (the user's screenshot, 10 Dec 2026): **Morgan Rogers (Chelsea) signs** in the summer and plays left wing from matchday 1; Moylan goes to the bench.

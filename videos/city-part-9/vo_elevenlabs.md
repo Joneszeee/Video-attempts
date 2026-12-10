@@ -7,7 +7,7 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 [matter-of-fact] A football simulation, Part nine. [pleased] You voted, and City signed Morgan Rogers from Chelsea.
 
-[curious] Were Mavropanos and Doyle rated too low? [confident] You were right.
+[matter-of-fact] In Part eight, Mavropanos and Doyle were rated on their clubs, [pointed] not themselves.
 
 [impressed] Mavropanos: sixty-one becomes seventy. Seven goals, the most of any Championship centre-back. [matter-of-fact] Doyle: sixty-four.
 
@@ -38,7 +38,7 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 Delivery notes (built into the tags and punctuation above):
 - Line 1 is the hook: "Man City" straight away, a heavy beat on "bottom", then a big lift on "top four".
-- Line 3 answers the comments: a genuine question, then a short, confident "You were right."
+- Line 3 sets up the fix: plain on "rated on their clubs", then a pointed little lean on "not themselves".
 - Line 4: give "seventy" weight; "Doyle: sixty-four." is quick and plain.
 - Line 5 is a quick run through the team: brisk and upbeat, a lift on "ninety-nine", a small wince on "down eight".
 - Line 6 is dry: the model disagreed with the vote, so "With Rogers, twenty-five." lands flat, almost a shrug.

@@ -2,7 +2,7 @@ Man City were bottom of the Premier League. Eight games later, they were in the 
 <break time="0.8s" />
 A football simulation, Part nine. You voted, and City signed Morgan Rogers from Chelsea.
 <break time="0.8s" />
-Were Mavropanos and Doyle rated too low? You were right.
+In Part eight, Mavropanos and Doyle were rated on their clubs, not themselves.
 <break time="0.8s" />
 Mavropanos: sixty-one becomes seventy. Seven goals, the most of any Championship centre-back. Doyle: sixty-four.
 <break time="0.8s" />

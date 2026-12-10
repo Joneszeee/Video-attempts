@@ -243,6 +243,11 @@ Built so far from the idea list (reuse them):
   red counter: `badge`, `steps: [{t|at}]`, `from` (notches already sunk), `label`, `w`, `h`, `badgeH`. For heavy defeats and collapses.
   `sink` sets how far each goal sinks it (a share of the full depth; default 1/number of steps), so a 6–1 can bob down six small notches and stay visible; a step with
   `drop: true` sinks it the rest of the way (0.9 s) on a later word ("City were bottom"), and `count: false` on a step leaves the counter alone.
+- **Squad re-rate board** (built for `videos/city-part-9`; user, 10 Dec 2026: "do this for all players on the team… keeps the viewer updated on who's in the team and what rating they are"):
+  the `rerate` card. A team sheet listing every player (position pill, name, old rating); one by one the new rating rolls in beside it (green up, red down, white the same) with a
+  ▲n / ▼n / = chip, a new signing shows a gold NEW, and `bench: true` rows sit under a dashed BENCH divider. `focus: [{name, t|at}]` moves a gold highlight onto each name as the voice says it.
+  Keys: `title`, `sub` (say the scale here, e.g. "Part 8's scale · capped at 99"), `oldHead`/`newHead`, `rows: [{pos, name, from (null = new), to, bench, t|at}]`, `start` (0.7), `step` (0.16), `w` 960, `rowH` 86.
+  12 rows are about 1,230 px tall. The City series uses it every part (see SERIES.md), and the closing `lineup` shows the same numbers in the discs (`ovr`).
 - **League lift** (built for `videos/city-part-9`, "bottom, then top four"): the `lift` card. A lift shaft where every floor is a league position: a glass car with the drawn
   player inside (chest-up) rides between floors, an LED display shows the floor ("20TH", amber; gold in the top zone, blinking red in the danger zone), a tick for every floor
   passed, a whoosh on long moves, a bell `ding` on arrival and a shake-worthy `impact` option. Keys: `floors` (20), `from`, `steps: [{to, t|at, lag, dur, label, impact}]`,

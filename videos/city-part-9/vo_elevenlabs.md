@@ -7,9 +7,11 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 [matter-of-fact] A football simulation, Part nine. [pleased] You voted, and City signed Morgan Rogers from Chelsea.
 
-[curious] Were Mavropanos and Doyle rated too low? [confident] Now every player is rated on his own numbers.
+[curious] Were Mavropanos and Doyle rated too low? [confident] You were right.
 
 [impressed] Mavropanos: sixty-one becomes seventy. Seven goals, the most of any Championship centre-back. [matter-of-fact] Doyle: sixty-four.
+
+[upbeat] The whole team, on their own numbers. [excited] Haaland: ninety-nine. Bowen: up eighteen. [wry] O'Reilly: down eight.
 
 [wry] But the model preferred Moylan: thirty percent for the top four with him. [dry] With Rogers, twenty-five.
 
@@ -36,14 +38,15 @@ One file, lines in order, one clear pause between lines (blank line). Words must
 
 Delivery notes (built into the tags and punctuation above):
 - Line 1 is the hook: "Man City" straight away, a heavy beat on "bottom", then a big lift on "top four".
-- Line 3 answers the comments: a genuine question, then a confident turn on "his own numbers".
+- Line 3 answers the comments: a genuine question, then a short, confident "You were right."
 - Line 4: give "seventy" weight; "Doyle: sixty-four." is quick and plain.
-- Line 5 is dry: the model disagreed with the vote, so "With Rogers, twenty-five." lands flat, almost a shrug.
-- Lines 6–7 sink: tense, then deflated, then a real shock on "six-one".
-- Line 8 is the turn of the story: build from "something clicked" to a fast, happy list.
-- Line 10 drops again: list the four clubs one by one, each a little heavier.
-- Line 13 is the re-hook: serious on twenty-two, then a mischievous lift on "And United?"
-- Line 14: give each name its own beat ("Gross… Rice… or Szoboszlai?"), then a quick, playful "Vote in the poll."
-- Line 15 plays over the end screen: short and friendly.
+- Line 5 is a quick run through the team: brisk and upbeat, a lift on "ninety-nine", a small wince on "down eight".
+- Line 6 is dry: the model disagreed with the vote, so "With Rogers, twenty-five." lands flat, almost a shrug.
+- Lines 7–8 sink: tense, then deflated, then a real shock on "six-one".
+- Line 9 is the turn of the story: build from "something clicked" to a fast, happy list.
+- Line 11 drops again: list the four clubs one by one, each a little heavier.
+- Line 14 is the re-hook: serious on twenty-two, then a mischievous lift on "And United?"
+- Line 15: give each name its own beat ("Gross… Rice… or Szoboszlai?"), then a quick, playful "Vote in the poll."
+- Line 16 plays over the end screen: short and friendly.
 
-Names: Mavropanos (mav-ROP-an-oss), Moylan (MOY-lan), Ward-Prowse (ward-PROWSS), Szoboszlai (SOB-oss-lie), Cunha (KOON-ya).
+Names: Mavropanos (mav-ROP-an-oss), O'Reilly (oh-RYE-lee), Moylan (MOY-lan), Ward-Prowse (ward-PROWSS), Szoboszlai (SOB-oss-lie), Cunha (KOON-ya).

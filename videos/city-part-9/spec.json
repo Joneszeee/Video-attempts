@@ -479,11 +479,23 @@
        "at": "too low",
        "lag": 0.2,
        "dur": 0.5
+      },
+      {
+       "kind": "text",
+       "text": "you were right",
+       "x": 540,
+       "y": 1650,
+       "size": 70,
+       "align": "center",
+       "color": "#3fe08a",
+       "at": "You were right",
+       "lag": -0.1,
+       "dur": 0.6
       }
      ]
     }
    ],
-   "vo": "Were Mavropanos and Doyle rated too low? Now every player is rated on his own numbers."
+   "vo": "Were Mavropanos and Doyle rated too low? You were right."
   },
   {
    "kicker": "Rated on his own numbers · Championship scale",
@@ -585,6 +597,124 @@
     }
    ],
    "vo": "Mavropanos: sixty-one becomes seventy. Seven goals, the most of any Championship centre-back. Doyle: sixty-four."
+  },
+  {
+   "kicker": "Part 8 → Part 9 · on their own numbers",
+   "headline": "Whole team: [rated again].",
+   "cut": true,
+   "scene": {
+    "type": "studio",
+    "glow": "#2ecc71"
+   },
+   "accent": "#2ecc71",
+   "players": [],
+   "card": [
+    {
+     "type": "rerate",
+     "y": 1105,
+     "delay": -0.2,
+     "title": "Man City · the ratings",
+     "sub": "Part 8's scale · capped at 99 · own numbers",
+     "oldHead": "Part 8",
+     "newHead": "now",
+     "start": 0.35,
+     "step": 0.13,
+     "rows": [
+      {
+       "pos": "GK",
+       "name": "McCracken",
+       "from": 62,
+       "to": 65
+      },
+      {
+       "pos": "RB",
+       "name": "Lewis",
+       "from": 75,
+       "to": 75
+      },
+      {
+       "pos": "CB",
+       "name": "Doyle",
+       "from": 61,
+       "to": 64
+      },
+      {
+       "pos": "CB",
+       "name": "Mavropanos",
+       "from": 61,
+       "to": 70
+      },
+      {
+       "pos": "LB",
+       "name": "O'Reilly",
+       "from": 75,
+       "to": 67
+      },
+      {
+       "pos": "CM",
+       "name": "Iroegbunam",
+       "from": 70,
+       "to": 78
+      },
+      {
+       "pos": "CM",
+       "name": "Ward-Prowse",
+       "from": 65,
+       "to": 61
+      },
+      {
+       "pos": "LW",
+       "name": "Rogers",
+       "from": null,
+       "to": 85
+      },
+      {
+       "pos": "AM",
+       "name": "Foden",
+       "from": 80,
+       "to": 92
+      },
+      {
+       "pos": "RW",
+       "name": "Bowen",
+       "from": 72,
+       "to": 90
+      },
+      {
+       "pos": "ST",
+       "name": "Haaland",
+       "from": 87,
+       "to": 99
+      },
+      {
+       "pos": "LW",
+       "name": "Moylan",
+       "from": 65,
+       "to": 94,
+       "bench": true
+      }
+     ],
+     "clear": false,
+     "focus": [
+      {
+       "name": "Haaland",
+       "at": "Haaland",
+       "lag": -0.1
+      },
+      {
+       "name": "Bowen",
+       "at": "Bowen",
+       "lag": -0.1
+      },
+      {
+       "name": "O'Reilly",
+       "at": "O'Reilly",
+       "lag": -0.1
+      }
+     ]
+    }
+   ],
+   "vo": "The whole team, on their own numbers. Haaland: ninety-nine. Bowen: up eighteen. O'Reilly: down eight."
   },
   {
    "kicker": "Pre-season · 10,000 seasons simulated",
@@ -2372,7 +2502,7 @@
      "y": 1080,
      "delay": 0.0,
      "w": 700,
-     "title": "Man City · the XI",
+     "title": "Man City · the XI · ratings",
      "clear": false,
      "instant": true,
      "items": [
@@ -2381,42 +2511,48 @@
        "x": 0.5,
        "y": 0.9,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 65
       },
       {
        "name": "Lewis",
        "x": 0.86,
        "y": 0.66,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 75
       },
       {
        "name": "Doyle",
        "x": 0.36,
        "y": 0.72,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 64
       },
       {
        "name": "Mavropanos",
        "x": 0.64,
        "y": 0.72,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 70
       },
       {
        "name": "O'Reilly",
        "x": 0.14,
        "y": 0.66,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 67
       },
       {
        "name": "Iroegbunam",
        "x": 0.35,
        "y": 0.5,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 78
       },
       {
        "name": "Ward-Prowse",
@@ -2424,6 +2560,7 @@
        "y": 0.5,
        "color": "#6cabdd",
        "ink": "#1c2c5b",
+       "ovr": 61,
        "warnAt": "Ward-Prowse",
        "warnLag": -0.3
       },
@@ -2432,28 +2569,32 @@
        "x": 0.82,
        "y": 0.3,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 90
       },
       {
        "name": "Foden",
        "x": 0.5,
        "y": 0.32,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 92
       },
       {
        "name": "Rogers",
        "x": 0.18,
        "y": 0.3,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 85
       },
       {
        "name": "Haaland",
        "x": 0.5,
        "y": 0.12,
        "color": "#6cabdd",
-       "ink": "#1c2c5b"
+       "ink": "#1c2c5b",
+       "ovr": 99
       }
      ]
     },
@@ -2644,6 +2785,6 @@
  ],
  "outroVo": "Follow for more.",
  "hookPattern": "clash",
- "newBuild": "lift card (a league table as a lift shaft: the car rides between position floors with a floor display, ticks and an arrival ding) + chalk tally rows",
+ "newBuild": "lift card (a league table as a lift shaft: the car rides between position floors with a floor display, ticks and an arrival ding) + rerate card (the whole team's ratings, old to new) + chalk tally rows",
  "vote": true
 }

@@ -170,7 +170,7 @@ def _cards(b):
     return [x for x in (c if isinstance(c, list) else [c]) if isinstance(x, dict)]
 
 
-GENERIC = ('plinko', 'route', 'heatcal', 'odometer', 'lift')
+GENERIC = ('plinko', 'route', 'heatcal', 'odometer', 'lift', 'rerate')
 
 
 def _generic(c, rel, base):

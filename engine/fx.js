@@ -649,3 +649,85 @@ CARDS.lift.events = c => {
   }
   return ev;
 };
+
+// ---------- rerate ----------
+// Squad ratings update (built for videos/city-part-9; user, 10 Dec 2026: "do this for all players on the team… keeps the viewer updated on who's in the team and what rating
+// they are"): a team sheet listing every player with his old rating; one by one each new rating rolls in beside it with a green ▲ / red ▼ / grey = chip, a new signing gets a
+// gold NEW, and the bench sits under a divider. focus moves a gold highlight down the names as the voice says them.
+// {type: "rerate", title, sub, oldHead ("PART 8"), newHead ("NOW"), rows: [{pos, name, from (null = new), to, bench, t|at}], start (0.7), step (0.16), focus: [{name, t|at}], w (960), rowH (86)}
+const rerateT = (c, i, r) => r.t != null ? r.t : (c.start != null ? c.start : 0.7) + i * (c.step != null ? c.step : 0.16);
+CARDS.rerate = function (c, ct, cx, cy) {
+  const k = eOut(pr(ct, 0, 0.4)); if (k <= 0) return;
+  const rows = c.rows || [], w = c.w || 960, rh = c.rowH || 86, head = 130, nb = rows.filter(r => r.bench).length, div = nb ? 44 : 0;
+  const h = head + rows.length * rh + div + 20, x0 = -w / 2, top = -h / 2;
+  const fz = 1 + Math.min(c.pushMax || 0.08, (c.push != null ? c.push : 0.02) * ct);   // a slow push-in (anchored at the top edge, so it grows away from the headline) and a gentle float
+  ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy + (1 - k) * 50 + Math.sin(ct * 1.3) * 6); ctx.rotate(Math.sin(ct * 0.9) * 0.006);
+  ctx.translate(0, top); ctx.scale(fz, fz); ctx.translate(0, -top);
+  ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
+  ctx.fillStyle = 'rgba(11,13,19,0.93)'; rrect(x0, top, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.strokeStyle = 'rgba(255,255,255,0.12)'; ctx.lineWidth = 2; rrect(x0, top, w, h, 28); ctx.stroke();
+  // header: title, sub line, column heads
+  const oldX = x0 + w - 330, newX = x0 + w - 190, chipX = x0 + w - 72;
+  ctx.textBaseline = 'alphabetic'; ctx.textAlign = 'left';
+  if (c.title) { let z = 34; font(900, z, 'Inter', '1px'); while (ctx.measureText(c.title.toUpperCase()).width > w - 80 && z > 20) { z -= 1; font(900, z, 'Inter', '1px'); }
+    ctx.fillStyle = '#ffffff'; ctx.fillText(c.title.toUpperCase(), x0 + 40, top + 56); }
+  if (c.sub) { let z = 19, ls = 3; font(600, z, 'Mono', ls + 'px'); while (ctx.measureText(c.sub.toUpperCase()).width > w - 80 && z > 13) { z -= 1; ls = Math.max(1, ls - 0.4); font(600, z, 'Mono', ls + 'px'); }
+    ctx.fillStyle = '#8d94a1'; ctx.fillText(c.sub.toUpperCase(), x0 + 40, top + 92); }
+  font(800, 18, 'Mono', '3px'); ctx.fillStyle = '#6f7785'; ctx.textAlign = 'center';
+  ctx.fillText((c.oldHead || 'BEFORE').toUpperCase(), oldX - 28, top + head - 10); ctx.fillText((c.newHead || 'NOW').toUpperCase(), newX, top + head - 10);
+  // which row the voice is on
+  const foc = (c.focus || []).filter(f => f.t != null && ct >= f.t).pop(), fk = foc ? eOut(pr(ct, foc.t, 0.25)) : 0;
+  let y = top + head;
+  rows.forEach((r, i) => {
+    if (r.bench && !rows[i - 1].bench) {   // the bench divider
+      ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.lineWidth = 2; ctx.setLineDash([8, 8]); ctx.beginPath(); ctx.moveTo(x0 + 40, y + div / 2); ctx.lineTo(x0 + w - 40, y + div / 2); ctx.stroke(); ctx.setLineDash([]);
+      font(800, 17, 'Mono', '4px'); const bw = ctx.measureText('BENCH').width + 30; ctx.fillStyle = '#0b0d13'; ctx.fillRect(-bw / 2, y + div / 2 - 12, bw, 24);
+      ctx.fillStyle = '#8d94a1'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('BENCH', 0, y + div / 2 + 1); y += div;
+    }
+    const a = eOut(pr(ct, 0.1 + i * 0.04, 0.35)); if (a <= 0) { y += rh; return; }
+    const ft = rerateT(c, i, r), u = pr(ct, ft, 0.32), uk = eOut(u), cy0 = y + rh / 2, up = r.from == null ? 0 : r.to - r.from;
+    const col = r.from == null ? '#f1c453' : up > 0 ? '#3fe08a' : up < 0 ? '#ff5a6a' : '#ffffff';
+    const on = foc && foc.name === r.name;
+    ctx.save(); ctx.globalAlpha *= a * (r.bench ? 0.8 : 1); ctx.translate((1 - a) * 70, 0);
+    if (on) { ctx.translate(0, cy0); ctx.scale(1 + 0.03 * fk, 1 + 0.03 * fk); ctx.translate(0, -cy0); }
+    ctx.fillStyle = i % 2 ? 'rgba(255,255,255,0.035)' : 'rgba(255,255,255,0.07)'; rrect(x0 + 18, y + 5, w - 36, rh - 10, 16); ctx.fill();
+    if (u > 0 && u < 1.6) { ctx.fillStyle = col; ctx.globalAlpha *= 1; const fa = 0.22 * (1 - Math.min(1, (ct - ft) / 0.5)); if (fa > 0) { ctx.save(); ctx.globalAlpha *= fa; rrect(x0 + 18, y + 5, w - 36, rh - 10, 16); ctx.fill(); ctx.restore(); } }
+    if (on) { ctx.save(); ctx.shadowColor = '#f1c453'; ctx.shadowBlur = 22 + 8 * Math.sin(ct * 6); ctx.strokeStyle = '#f1c453'; ctx.lineWidth = 4; ctx.globalAlpha *= fk; rrect(x0 + 18, y + 5, w - 36, rh - 10, 16); ctx.stroke(); ctx.restore(); }
+    // position pill and name
+    const pc = /GK/.test(r.pos) ? '#f1c453' : /B$|CB/.test(r.pos) ? '#5b9bff' : /M/.test(r.pos) ? '#3fe08a' : '#ff7a59';
+    font(900, 19, 'Mono', '1px'); const pw = 70; ctx.fillStyle = pc; rrect(x0 + 40, cy0 - 17, pw, 34, 17); ctx.fill();
+    ctx.fillStyle = '#0b0d13'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(r.pos).replace(/\d$/, ''), x0 + 40 + pw / 2, cy0 + 1);
+    let nz = 36; font(800, nz, 'Inter', '0px'); while (ctx.measureText(r.name).width > oldX - 90 - (x0 + 130) && nz > 22) { nz -= 1; font(800, nz, 'Inter', '0px'); }
+    ctx.fillStyle = '#f2f4f7'; ctx.textAlign = 'left'; ctx.fillText(r.name, x0 + 130, cy0 + 2);
+    // the old rating (or NEW), the arrow, the new rating rolling in
+    ctx.textAlign = 'right';
+    if (r.from == null) pill('NEW', oldX, cy0, 20, '#f1c453', '#0b0d13', 'right');
+    else { font(800, 40, 'Inter', '-1px'); ctx.fillStyle = '#8a92a0'; ctx.fillText(String(r.from), oldX, cy0 + 2); }
+    const ax0 = oldX + 14, ax1 = lerp(ax0, ax0 + 46, uk);
+    if (uk > 0.02) { ctx.strokeStyle = col; ctx.lineWidth = 4; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(ax0, cy0); ctx.lineTo(ax1, cy0); ctx.stroke();
+      ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(ax1 + 9, cy0); ctx.lineTo(ax1 - 3, cy0 - 8); ctx.lineTo(ax1 - 3, cy0 + 8); ctx.fill(); }
+    ctx.save(); rrect(newX - 70, y + 6, 140, rh - 12, 12); ctx.clip(); ctx.textAlign = 'center';
+    font(900, 54, 'Inter', '-2px');
+    // the waiting dash is drawn faint through globalAlpha (≤ 0.2, so the layout check ignores it as it rolls out past the incoming number)
+    if (u <= 0) { ctx.save(); ctx.globalAlpha *= 0.2; ctx.fillStyle = '#ffffff'; ctx.fillText('–', newX, cy0 + 3); ctx.restore(); }
+    else { if (uk < 1) { ctx.save(); ctx.globalAlpha *= 0.2 * (1 - uk); ctx.fillStyle = '#ffffff'; ctx.fillText('–', newX, cy0 + 3 - uk * rh); ctx.restore(); }   // the dash rolls up and out
+      ctx.fillStyle = col; if (u >= 1) { ctx.shadowColor = col; ctx.shadowBlur = on ? 18 : 5; } ctx.fillText(String(r.to), newX, cy0 + 3 + (1 - uk) * rh); ctx.shadowBlur = 0; }
+    ctx.restore();
+    // the change chip
+    const ck = eBack(pr(ct, ft + 0.2, 0.3));
+    if (ck > 0) { ctx.save(); ctx.translate(chipX, cy0); ctx.scale(ck, ck);
+      const txt = r.from == null ? 'IN' : up > 0 ? '▲' + up : up < 0 ? '▼' + (-up) : '=';
+      pill(txt, 0, 0, 22, r.from == null ? 'rgba(241,196,83,0.22)' : up > 0 ? 'rgba(63,224,138,0.2)' : up < 0 ? 'rgba(255,90,106,0.22)' : 'rgba(255,255,255,0.12)', col);
+      ctx.restore(); }
+    ctx.restore();
+    y += rh;
+  });
+  ctx.restore();
+};
+CARDS.rerate.noSlide = true;
+CARDS.rerate.events = c => {
+  const ev = [{ t: 0.05, type: 'swish' }];
+  (c.rows || []).forEach((r, i) => ev.push({ t: rerateT(c, i, r), type: 'tick' }));
+  (c.focus || []).forEach(f => { if (f.t != null) ev.push({ t: f.t, type: 'pop' }); });
+  return ev;
+};

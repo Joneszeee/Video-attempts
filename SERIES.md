@@ -32,6 +32,9 @@ Moved out of `CLAUDE.md` on 9 Dec 2026 (nothing removed). The standing series ru
   real numbers for the video `facts9.py` → `facts9.json`. Re-rated on the Championship scale (like for like with Part 8): **Mavropanos 61 → 70, Doyle 61 → 64**. Pre-season the model preferred Moylan (30% top four) to Rogers (25%).
   Result: **United 1–0 City at Old Trafford on matchday 1 (no Haaland; Cunha 46')**, City 1–6 Arsenal at the Etihad, **20th after matchday 3**, then six wins and two draws to **4th after matchday 11** (Spurs 1–0, Haaland),
   four defeats in the next eight (Liverpool, Bournemouth, Chelsea, Brentford): **halfway 6th on 30 (W9 D3 L7), 4 points off 4th**; top four 22%; **United 18th, 28% to go down**. Rogers 4 goals + 7 assists (Haaland 12 + 3).
+  **The whole team's ratings (user, 10 Dec 2026, added after the first preview): every part from now on shows every player's rating, last part → this part, on Part 8's scale capped at 99.**
+  Part 9's board (Part 8 → own numbers): McCracken 62→65, Lewis 75→75, Doyle 61→64, Mavropanos 61→70, O'Reilly 75→67, Iroegbunam 70→78, Ward-Prowse 65→61, Rogers NEW 85, Foden 80→92,
+  Bowen 72→90, Haaland 87→99 (109 uncapped), bench: Moylan 65→94. Part 10 compares against these numbers.
   The ending is a **January midfield poll: Pascal Gross (Brighton), Declan Rice (Arsenal), Dominik Szoboszlai (Liverpool)**, the model's top three in Ward-Prowse's slot (the weakest). Part 10 plays matchdays 20–38.
   Real right-sided players were found from ESPN match reports (`data/fetch_wing.py`, `right_wing.json`); `data/fetch_p6.py` refreshes the real numbers (`p6_real.json`).
   **Standing rule (user, 25 Nov 2026, after a viewer's comment "who else went up?"): every season-ending episode says and shows who else went up (and who went down)**: the automatic places and the play-off winner,

@@ -31,23 +31,30 @@ MVP, DYP = M9['players']['Mavropanos'], M9['players']['Doyle']
 assert (MVP['club'], MVP['g'], DYP['club'], DYP['g']) == ('West Ham United', 7, 'Wrexham', 2)
 CB = F9['championship_cb_goals']; assert CB[0]['name'] == 'Konstantinos Mavropanos' and CB[0]['g'] == 7 and CB[1]['g'] == 3 < 7    # "the most of any Championship centre-back"
 assert RP['Moylan']['ovr'] > RP['Rogers']['ovr']                                                                       # "the model preferred Moylan"
-T_MOY, T_ROG = pc(O9['pre_moylan']['top']), pc(O9['pre_rogers']['top']); assert (T_MOY, T_ROG) == (30, 25) and 'thirty percent' in VO[4] and 'twenty-five' in VO[4]
+T_MOY, T_ROG = pc(O9['pre_moylan']['top']), pc(O9['pre_rogers']['top']); assert (T_MOY, T_ROG) == (30, 25) and 'thirty percent' in VO[5] and 'twenty-five' in VO[5]
 g1 = L[1]; assert (g1['opp'], g1['venue'], g1['score'], g1['haaland']) == ('Manchester United', 'A', '0-1', False)    # "Opening day at Old Trafford. No Haaland … One-nil United"
 DG = Q9['derbies'][0]; assert DG['md'] == 1 and [(x['min'], x['side'], x['scorer']) for x in DG['goals']] == [(46, 'United', 'Matheus Cunha')]   # "just after half-time"
-g2 = L[2]; assert (g2['opp'], g2['venue'], g2['score']) == ('Arsenal', 'H', '1-6') and 'six-one at the Etihad' in VO[6]
-RUN = [L[m]['res'] for m in range(4, 12)]; assert (RUN.count('W'), RUN.count('D'), RUN.count('L')) == (6, 2, 0) and 'Six wins, two draws, no defeats' in VO[7]
-g11 = L[11]; assert (g11['opp'], g11['venue'], g11['score']) == ('Tottenham Hotspur', 'H', '1-0') and GOALS(11) == ['Haaland'] and 'City go fourth' in VO[8]
+g2 = L[2]; assert (g2['opp'], g2['venue'], g2['score']) == ('Arsenal', 'H', '1-6') and 'six-one at the Etihad' in VO[7]
+RUN = [L[m]['res'] for m in range(4, 12)]; assert (RUN.count('W'), RUN.count('D'), RUN.count('L')) == (6, 2, 0) and 'Six wins, two draws, no defeats' in VO[8]
+g11 = L[11]; assert (g11['opp'], g11['venue'], g11['score']) == ('Tottenham Hotspur', 'H', '1-0') and GOALS(11) == ['Haaland'] and 'City go fourth' in VO[9]
 LOST = [(m, L[m]['opp'], L[m]['score']) for m in range(12, 20) if L[m]['res'] == 'L']
-assert [o for _, o, _ in LOST] == ['Liverpool', 'AFC Bournemouth', 'Chelsea', 'Brentford'] and 'four defeats in eight' in VO[9]
-SQ = Q9['season']; RG = SQ['Rogers']; assert (RG['goals'], RG['assists']) == (4, 7) and 'Four goals, seven assists' in VO[10]
+assert [o for _, o, _ in LOST] == ['Liverpool', 'AFC Bournemouth', 'Chelsea', 'Brentford'] and 'four defeats in eight' in VO[10]
+SQ = Q9['season']; RG = SQ['Rogers']; assert (RG['goals'], RG['assists']) == (4, 7) and 'Four goals, seven assists' in VO[11]
 GA = {k: v['goals'] + v['assists'] for k, v in SQ.items() if k != 'stand-in'}; assert sorted(GA, key=GA.get)[-2:] == ['Rogers', 'Haaland'] and GA['Haaland'] == 15   # "Only Haaland has more"
-TB = E9['table']; assert (TB[5][1], TB[5][2], TB[3][2]) == ('Manchester City', 30, 34) and pos(19) == 6 and 'sixth, four points off the top four' in VO[11]
+TB = E9['table']; assert (TB[5][1], TB[5][2], TB[3][2]) == ('Manchester City', 30, 34) and pos(19) == 6 and 'sixth, four points off the top four' in VO[12]
 T19, U_DOWN = pc(O9['md19_rogers']['top']), pc(O9['md19_rogers']['clubs']['Manchester United']['relegated'])
-assert (T19, U_DOWN) == (22, 28) and 'twenty-two percent' in VO[12] and 'Twenty-eight percent' in VO[12]
+assert (T19, U_DOWN) == (22, 28) and 'twenty-two percent' in VO[13] and 'Twenty-eight percent' in VO[13]
 assert next(r[0] for r in TB if r[1] == 'Manchester United') == 18
-assert F9['weakest'] == 'Ward-Prowse' and 'Ward-Prowse' in VO[13]
-DM = F9['dm_candidates'][:3]; assert [d['name'] for d in DM] == ['Pascal Gross', 'Declan Rice', 'Dominik Szoboszlai'] and 'Gross, Rice or Szoboszlai' in VO[13]
-assert all(d['club'] != 'Manchester City' for d in DM) and VO[14] == 'Follow for more.' and len(VO) == 15
+CAP = 99                                                                                                            # the whole team on Part 8's scale, capped at 99 (user's choice, 10 Dec 2026)
+NEW = {n: min(CAP, v['ovr']) for n, v in RC.items()}; OLD = {n: v['ovr'] for n, v in R8.items()}
+assert set(M9['xi']) - set(OLD) == {'Rogers'} and set(OLD) - set(M9['xi']) == {'Moylan'}                       # Rogers is the only new face; Moylan drops to the bench
+assert RC['Haaland']['ovr'] > CAP and NEW['Haaland'] == 99 and NEW['Bowen'] - OLD['Bowen'] == 18 and NEW["O'Reilly"] - OLD["O'Reilly"] == -8
+assert max(NEW[n] - OLD[n] for n in M9['xi'] if n in OLD) == 18 and min(NEW[n] - OLD[n] for n in M9['xi'] if n in OLD) == -8   # Bowen the biggest rise in the XI, O'Reilly the biggest fall
+assert 'You were right' in VO[2] and 'Haaland: ninety-nine' in VO[4] and 'Bowen: up eighteen' in VO[4] and "O'Reilly: down eight" in VO[4] and 'whole team' in VO[4]
+assert min(NEW[n] for n in M9['xi']) == NEW['Ward-Prowse'] == 61                                                   # the weakest spot is also the lowest rating
+assert F9['weakest'] == 'Ward-Prowse' and 'Ward-Prowse' in VO[14]
+DM = F9['dm_candidates'][:3]; assert [d['name'] for d in DM] == ['Pascal Gross', 'Declan Rice', 'Dominik Szoboszlai'] and 'Gross, Rice or Szoboszlai' in VO[14]
+assert all(d['club'] != 'Manchester City' for d in DM) and VO[15] == 'Follow for more.' and len(VO) == 16
 
 # --- looks, kits, scenes
 CITY = kit(SKY, "#ffffff", SKY, text="#1c2c5b")
@@ -109,7 +116,8 @@ B.append({"kicker": "Part 8 · the ratings", "headline": "Rated [too low]?", "cu
            scard("Doyle", DOYLE, 235, R8['Doyle']['ovr'], [[DYP['starts'], "starts"], [DYP['g'], "goals"]], "Wrexham · real", "Part 8 rating", snap=True, delay=-0.3, tilt=0.05, seed=17),
            {"type": "pen", "delay": 0.0, "color": "#ff4d5e", "strokes": [{"kind": "ellipse", "cx": 190, "cy": 880, "rx": 80, "ry": 66, "at": "rated too low", "lag": -0.3, "dur": 0.5},
                                                                        {"kind": "ellipse", "cx": 660, "cy": 880, "rx": 80, "ry": 66, "at": "too low", "lag": -0.1, "dur": 0.5},
-                                                                       {"kind": "text", "text": "too low?", "x": 540, "y": 1520, "size": 76, "at": "too low", "lag": 0.2, "dur": 0.5}]}]})
+                                                                       {"kind": "text", "text": "too low?", "x": 540, "y": 1520, "size": 76, "at": "too low", "lag": 0.2, "dur": 0.5},
+                                                                       {"kind": "text", "text": "you were right", "x": 540, "y": 1650, "size": 70, "align": "center", "color": "#3fe08a", "at": "You were right", "lag": -0.1, "dur": 0.6}]}]})
 
 # 4 the re-rating on their own numbers (a centre-back's goals and the goals let in with him; Championship scale, so the same as Part 8's 61): 61 -> 70 and 61 -> 64,
 # with the real Championship centre-backs' goal chart on "Seven goals"
@@ -121,6 +129,17 @@ B.append({"kicker": "Rated on his own numbers · Championship scale", "headline"
                      {"label": "Doyle", "from": R8['Doyle']['ovr'], "to": RC['Doyle']['ovr'], "toAt": "sixty-four", "toLag": -0.2, "good": True}]},
            {"type": "bars", "y": 1250, "at": "Seven goals", "lag": -0.4, "label": "Championship centre-backs · league goals · real", "clear": False,
             "rows": [{"name": CBN[c_['name']], "value": c_['g'], "accent": i == 0} for i, c_ in enumerate(CB[:3])]}]})
+
+# 4b the whole team re-rated (user, 10 Dec 2026: "do this for all players on the team… keeps the viewer updated on who's in the team and what rating they are"): every man in the XI
+# with his Part 8 rating, the new one rolling in beside it (green up, red down), Rogers marked NEW, Moylan on the bench; the highlight follows the voice (Haaland, Bowen, O'Reilly)
+SLOT = {'GK': 'GK', 'RB': 'RB', 'CB1': 'CB', 'CB2': 'CB', 'LB': 'LB', 'DM1': 'CM', 'DM2': 'CM', 'RW': 'RW', 'AM': 'AM', 'LW': 'LW', 'ST': 'ST'}
+ORDER = ['McCracken', 'Lewis', 'Doyle', 'Mavropanos', "O'Reilly", 'Iroegbunam', 'Ward-Prowse', 'Rogers', 'Foden', 'Bowen', 'Haaland']
+assert sorted(ORDER) == sorted(M9['xi'])
+RROWS = [{"pos": SLOT[RC[n]['slot']], "name": n, "from": OLD.get(n), "to": NEW[n]} for n in ORDER] + [{"pos": "LW", "name": "Moylan", "from": OLD['Moylan'], "to": NEW['Moylan'], "bench": True}]
+B.append({"kicker": "Part 8 → Part 9 · on their own numbers", "headline": "Whole team: [rated again].", "cut": True, "scene": {"type": "studio", "glow": GREEN}, "accent": GREEN, "players": [],
+  "card": [{"type": "rerate", "y": 1105, "delay": -0.2, "title": "Man City · the ratings", "sub": "Part 8's scale · capped at 99 · own numbers", "oldHead": "Part 8", "newHead": "now",
+            "start": 0.35, "step": 0.13, "rows": RROWS, "clear": False,
+            "focus": [{"name": "Haaland", "at": "Haaland", "lag": -0.1}, {"name": "Bowen", "at": "Bowen", "lag": -0.1}, {"name": "O'Reilly", "at": "O'Reilly", "lag": -0.1}]}]})
 
 # 5 THE ONE STAGE BEAT: the fans' pick v the model's pick under two spotlights; a crown drops on Moylan on "preferred Moylan"; each gets his top-four chance (pre-season, 10,000 runs, seed 7)
 B.append({"kicker": "Pre-season · 10,000 seasons simulated", "headline": "The model: [Moylan].", "cut": True, "scene": {"type": "stage"}, "accent": GOLD, "zoomFrom": 1.0, "zoom": 1.1, "lights": 0.85,
@@ -214,8 +233,8 @@ def cand(d, tag, kt, sx, word, lag, skin, hair):
 GRO, RIC, SZO = DM
 B.append({"kicker": "January window · the model's weakest spot", "headline": "City need a [midfielder].", "cut": True, "transition": "whip", "scene": S_ETI, "accent": GOLD, "lights": 0.6, "focus": 0.35, "hype": False,
   "camFrom": {"pos": [26, 24, -38], "tgt": [0, 0, 5]}, "camera": {"pos": [-20, 18, -30], "tgt": [0, 0, 5]}, "move": 5, "moveEase": "linear", "players": [],
-  "card": [{"type": "lineup", "y": 1080, "delay": 0.0, "w": 700, "title": "Man City · the XI", "clear": False, "instant": True,
-            "items": [dict({"name": nm, "x": x, "y": y, "color": SKY, "ink": "#1c2c5b"}, **({"warnAt": "Ward-Prowse", "warnLag": -0.3} if nm == 'Ward-Prowse' else {})) for nm, (x, y) in XY.items()]},
+  "card": [{"type": "lineup", "y": 1080, "delay": 0.0, "w": 700, "title": "Man City · the XI · ratings", "clear": False, "instant": True,
+            "items": [dict({"name": nm, "x": x, "y": y, "color": SKY, "ink": "#1c2c5b", "ovr": NEW[nm]}, **({"warnAt": "Ward-Prowse", "warnLag": -0.3} if nm == 'Ward-Prowse' else {})) for nm, (x, y) in XY.items()]},
            HUD("Season 5 · the January window")],
   "shots": [{"at": "Gross", "lag": -0.9, "cut": True, "headline": "Who should City [sign]?", "kicker": "Your vote · a central midfielder",
              "lights": 0.55, "focus": 0.3, "camFrom": {"pos": [0, 1.6, -3.0], "tgt": [0, 1.3, 10]}, "camera": {"pos": [0, 1.6, -1.8], "tgt": [0, 1.3, 10]}, "move": 5, "moveEase": "linear", "players": [],
@@ -226,4 +245,4 @@ B.append({"kicker": "January window · the model's weakest spot", "headline": "C
                        "options": [{"label": "Gross", "color": "#0057b8", "fill": 0.45}, {"label": "Rice", "color": "#db0007", "fill": 0.45}, {"label": "Szoboszlai", "color": "#c8102e", "fill": 0.45}]}]}]})
 
 save(V, B, lines, "Man City in League Two · Part 9", accent=GOLD, hook='clash', vote=True,
-     new_build="lift card (a league table as a lift shaft: the car rides between position floors with a floor display, ticks and an arrival ding) + chalk tally rows")
+     new_build="lift card (a league table as a lift shaft: the car rides between position floors with a floor display, ticks and an arrival ding) + rerate card (the whole team's ratings, old to new) + chalk tally rows")

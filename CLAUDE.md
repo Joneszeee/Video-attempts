@@ -31,6 +31,9 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
   - Seeds and plans are fixed in `plan.md` before anything runs; each new part replays the earlier ones and asserts them.
   - **One season engine from Part 9 on:** `videos/city-league-two/data/season.py` (the sim) + `parts.py` (a config per part: season, seed, matchdays, City's model by matchday, signings).
     `python3 season.py verify` replays Parts 6–8 and every saved odds number exactly; a new part is a `PARTS` entry (and a `SEASONS` entry for a new league), never a new copy of the loop. A league with no play-offs (the Premier League) is `playoffs=False, auto=4`.
+  - **Every part shows the whole team's ratings** (user, 10 Dec 2026: "keeps the viewer updated on who's in the team and what rating they are"): a `rerate` beat with every player's
+    last-part rating → this part's (▲/▼, new signings NEW, the bench under a divider), narrated ("The whole team… Haaland: ninety-nine. Bowen: up eighteen."), and the closing line-up shows the
+    same ratings. **Scale: Part 8's (Championship) scale, capped at 99** (the user's choice; Haaland is 109 uncapped), said on the card. A full preview always comes before the final.
   - **Players are rated on their own numbers from Part 9 on** (user, 8 Dec 2026; `p9model.py`). Part 9 (matchdays 1–19 of season 5, City 6th at halfway) ended on a January midfield poll
     (Gross, Rice, Szoboszlai); **Part 10 plays matchdays 20–38** with the poll's winner.
 
@@ -263,7 +266,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Transitions and effects:** whip, vhs, polaroid, shatter (+ `crackAt`), tv dive, flytext `through`; freeze frame, glitch, speed lines, letterbox drone replay, orbit, punch, shake, confetti, flashes, pixel vanish/appear, captions.
 - **Numbers:** big, flip, stack, odometer, ballnumber, claynum, balls, rain, meter, orb, stopwatch, clock, coin.
 - **Comparisons:** tape, scales, photofinish, vs, bars, swing, xg, ladder, gauge, crown, ruler.
-- **Tables and seasons:** table, climb, lift, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline.
+- **Tables and seasons:** table, climb, lift, rerate, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline.
 - **Simulation:** simhud, simrun, plinko, odds.
 - **Match:** scorebug, ballpath, ball, shotmap, passweb, tactic, whiteboard, lineup, varcheck, varlines, pentrack, puff, redcard, subboard, pen.
 - **People and props:** pcard, scard, photo, phone, letter, newspaper, shelf, trophies, shirtflip, career, route, ledger, receipt, leak, vehicle, dog, ballot, pledge, drawpot, rank, poll, comments, stamp, shout, sound.

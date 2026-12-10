@@ -491,3 +491,6 @@ Card types (`pos`: top | mid | center | low, or `y` in px):
 - `vs` also takes `size` (number size) and `colW` (column width) so wide values like "80/80" don't collide.
 - `meter`: a vertical tube filling with balls. `value`, `max`, `markers: [{label, value}]`, `icon: {kind, label, dx}`
 
+
+- **Drop shadows end with their offset reset** (found on Part 9's ratings board, 10 Dec 2026: every glowing number had a sharp copy 16 px below it). A card's drop shadow sets `shadowOffsetY`;
+  ending it with `shadowColor = 'transparent'` alone left the offset for the card's later glows. Every `shadowColor = 'transparent'` in the engine now also sets `shadowOffsetX = shadowOffsetY = 0`; new cards do the same.

@@ -322,7 +322,7 @@ function drawToyFigure(x, y, u, p, t, walk, alpha) {
 function tf(weight, size) { font(weight, size, 'Inter', (-size * 0.025).toFixed(1) + 'px'); }
 function toyPill(x, y, w, h, alpha) {   // frosted glass pill
   ctx.save(); ctx.shadowColor = 'rgba(40,20,5,0.18)'; ctx.shadowBlur = 18; ctx.shadowOffsetY = 6;
-  ctx.fillStyle = `rgba(255,255,255,${alpha == null ? 0.82 : alpha})`; rrect(x, y, w, h, h / 2); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = `rgba(255,255,255,${alpha == null ? 0.82 : alpha})`; rrect(x, y, w, h, h / 2); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = 'rgba(255,255,255,0.9)'; ctx.lineWidth = 1.5; rrect(x + 0.75, y + 0.75, w - 1.5, h - 1.5, h / 2); ctx.stroke();
   ctx.restore();
 }
@@ -381,7 +381,7 @@ function drawToyOutro(ot) {
   if (a > 0) {   // a clean frosted card
     ctx.translate(W / 2, y + (1 - a) * 60); ctx.globalAlpha = Math.min(1, a);
     ctx.shadowColor = 'rgba(40,20,5,0.3)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 14;
-    ctx.fillStyle = 'rgba(255,255,255,0.88)'; rrect(-300, -170, 600, 300, 44); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = 'rgba(255,255,255,0.88)'; rrect(-300, -170, 600, 300, 44); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     drawBrandShirt(0, -86, 96);
     tf(700, 64); ctx.fillStyle = TOY.ink; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText(S.spec.brand || 'theo6k', 0, 22);
     tf(500, 28); ctx.fillStyle = '#6b6f78'; ctx.fillText(S.spec.outroText || 'Follow for more football stories', 0, 76);
@@ -399,7 +399,7 @@ CARDS.whiteboard = function (c, ct, cx, cy) {
   const z = 1 + 0.02 * ct; ctx.scale(z, z);
   ctx.shadowColor = 'rgba(60,30,10,0.35)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14;
   const fg = ctx.createLinearGradient(0, -h / 2, 0, h / 2); fg.addColorStop(0, '#e9ecef'); fg.addColorStop(1, '#b8bec6');
-  ctx.fillStyle = fg; rrect(-w / 2 - 18, -h / 2 - 18, w + 36, h + 36, 22); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = fg; rrect(-w / 2 - 18, -h / 2 - 18, w + 36, h + 36, 22); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   const bg = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); bg.addColorStop(0, '#ffffff'); bg.addColorStop(1, '#eef1f4');
   ctx.fillStyle = bg; rrect(-w / 2, -h / 2, w, h, 10); ctx.fill();
   ctx.fillStyle = 'rgba(160,170,180,0.08)'; for (let i = 0; i < 5; i++) { ctx.beginPath(); ctx.ellipse(-w / 3 + i * 160, -h / 4 + (i % 2) * 200, 160, 50, 0.3, 0, 7); ctx.fill(); }   // old wipe marks
@@ -430,7 +430,7 @@ CARDS.toytable = function (c, ct, cx, cy) {
   if (a <= 0) return;
   ctx.save(); toyDrift(ct, cx, cy); ctx.translate(cx + (c.dx || -60), cy + (1 - a) * 140); ctx.rotate(-0.012);
   ctx.shadowColor = 'rgba(60,30,10,0.35)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 14;
-  ctx.fillStyle = '#b07a45'; rrect(-w / 2 - 20, -h / 2 - 20, w + 40, h + 40, 24); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#b07a45'; rrect(-w / 2 - 20, -h / 2 - 20, w + 40, h + 40, 24); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = '#f3e9d6'; rrect(-w / 2, -h / 2, w, h, 12); ctx.fill();
   const rh = (h - 40) / n, top = -h / 2 + 20, zones = c.zones || [];
   const rowY = r => top + (r - 0.5) * rh;
@@ -459,7 +459,7 @@ CARDS.toytable = function (c, ct, cx, cy) {
       ctx.shadowColor = 'rgba(60,20,10,0.4)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6;
       const g = ctx.createLinearGradient(0, -bh / 2, 0, bh / 2); g.addColorStop(0, shade(c.team.color || '#d6283b', 0.25)); g.addColorStop(1, shade(c.team.color || '#d6283b', -0.25));
       ctx.shadowColor = `rgba(255,80,80,${0.35 + 0.25 * Math.sin(ct * 4)})`; ctx.shadowBlur = 26;
-      ctx.fillStyle = g; rrect(-bw / 2, -bh / 2, bw, bh, bh / 2); ctx.fill(); ctx.shadowColor = 'transparent';
+      ctx.fillStyle = g; rrect(-bw / 2, -bh / 2, bw, bh, bh / 2); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
       ctx.fillStyle = 'rgba(255,255,255,0.3)'; rrect(-bw / 2 + 12, -bh / 2 + 5, bw - 24, bh * 0.28, bh * 0.14); ctx.fill();
       font(900, bh * 0.5, 'Inter'); ctx.fillStyle = '#fff'; ctx.textAlign = 'left'; ctx.textBaseline = 'middle'; ctx.fillText(c.team.name, -bw / 2 + 24, 2);
       if (c.team.pts != null) { ctx.textAlign = 'right'; ctx.fillText(c.team.pts + ' pts', bw / 2 - 24, 2); }
@@ -499,7 +499,7 @@ CARDS.toyresults = function (c, ct, cx, cy) {
     const fall = 1 - eOut(Math.min(1, k * 1.5)), land = pr(k, 0.62, 0.38), sq = land > 0 && land < 1 ? Math.sin(Math.PI * land) * 0.08 : 0;
     ctx.save(); ctx.translate(x, y - fall * 700); ctx.scale(1 + sq, 1 - sq); ctx.rotate((col ? 1 : -1) * 0.015);
     ctx.shadowColor = 'rgba(40,20,5,0.28)'; ctx.shadowBlur = 26; ctx.shadowOffsetY = 12;
-    ctx.fillStyle = 'rgba(255,255,255,0.9)'; rrect(-tw / 2, -th / 2, tw, th, 36); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = 'rgba(255,255,255,0.9)'; rrect(-tw / 2, -th / 2, tw, th, 36); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     tf(800, 92); ctx.fillStyle = TOY.ink; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillText(it.score, -tw / 2 + 40, 18);
     tf(600, 34); ctx.fillStyle = '#6b6f78'; ctx.fillText(it.team, -tw / 2 + 42, 74);
     const ok = it.win, chip = ok ? '#34c759' : '#ff3b30';   // iOS green / red
@@ -524,7 +524,7 @@ CARDS.toydoors = function (c, ct, cx, cy) {
     const g = ctx.createLinearGradient(-dw / 2, 0, dw / 2, 0); g.addColorStop(0, shade(d.color, 0.25)); g.addColorStop(1, shade(d.color, -0.2));
     ctx.shadowColor = 'rgba(40,20,5,0.3)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 12;
     ctx.fillStyle = g; ctx.beginPath(); ctx.moveTo(-dw / 2, dh / 2); ctx.lineTo(-dw / 2, -dh / 2 + dw / 2); ctx.arc(0, -dh / 2 + dw / 2, dw / 2, Math.PI, 0); ctx.lineTo(dw / 2, dh / 2); ctx.closePath(); ctx.fill();
-    ctx.shadowColor = 'transparent';
+    ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.fillStyle = 'rgba(30,15,5,0.55)'; ctx.beginPath(); const iw = dw * 0.62; ctx.moveTo(-iw / 2, dh / 2); ctx.lineTo(-iw / 2, -dh / 2 + dw / 2 + 30); ctx.arc(0, -dh / 2 + dw / 2 + 30, iw / 2, Math.PI, 0); ctx.lineTo(iw / 2, dh / 2); ctx.closePath(); ctx.fill();
     tf(800, 54); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillText(d.label, 0, -dh / 2 + 92);
     if (d.sub) { tf(600, 30); ctx.fillStyle = 'rgba(255,255,255,0.92)'; ctx.fillText(d.sub, 0, dh / 2 + 52); }
@@ -544,7 +544,7 @@ CARDS.toyquote = function (c, ct, cx, cy) {
   const words = String(c.text).split(' '), lines = [''];
   for (const wd of words) { const tl = (lines[lines.length - 1] + ' ' + wd).trim(); if (ctx.measureText(tl).width > w - 120 && lines[lines.length - 1]) lines.push(wd); else lines[lines.length - 1] = tl; }
   const lh = (c.size || 76) * 1.12, h = lines.length * lh + 170;
-  ctx.shadowColor = 'rgba(40,20,5,0.3)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14; ctx.fillStyle = 'rgba(255,255,255,0.9)'; rrect(cx - w / 2, cy - h / 2, w, h, 44); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(40,20,5,0.3)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14; ctx.fillStyle = 'rgba(255,255,255,0.9)'; rrect(cx - w / 2, cy - h / 2, w, h, 44); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   tf(800, 150); ctx.fillStyle = c.color || '#f7b500'; ctx.textAlign = 'left'; ctx.textBaseline = 'alphabetic'; ctx.fillText('\u201C', cx - w / 2 + 40, cy - h / 2 + 130);
   tf(800, c.size || 76); ctx.fillStyle = TOY.ink; ctx.textAlign = 'center';
   lines.forEach((l, i) => { const lk = eOut(pr(ct, 0.25 + i * 0.25, 0.4)); ctx.save(); ctx.globalAlpha *= lk; ctx.fillText(l, cx, cy - h / 2 + 120 + i * lh + (1 - lk) * 14); ctx.restore(); });

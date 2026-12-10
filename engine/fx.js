@@ -479,7 +479,7 @@ CARDS.odometer = function (c, ct, cx, cy) {
   ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 18;
   const hg = ctx.createLinearGradient(0, -hh / 2, 0, hh / 2);
   if (hit) { hg.addColorStop(0, '#fff2c2'); hg.addColorStop(0.5, '#e0ad3a'); hg.addColorStop(1, '#8a5d10'); } else { hg.addColorStop(0, '#d9dde3'); hg.addColorStop(0.5, '#8b929c'); hg.addColorStop(1, '#4a5058'); }
-  ctx.fillStyle = hg; rrect(-hw / 2, -hh / 2, hw, hh, 30 * sc); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = hg; rrect(-hw / 2, -hh / 2, hw, hh, 30 * sc); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   for (const sx of [-1, 1]) for (const sy of [-1, 1]) { ctx.fillStyle = 'rgba(0,0,0,0.35)'; ctx.beginPath(); ctx.arc(sx * (hw / 2 - 22 * sc), sy * (hh / 2 - 22 * sc), 7 * sc, 0, 7); ctx.fill(); }   // screws
   ctx.fillStyle = '#07080b'; rrect(-iw / 2 - 12 * sc, -dh / 2 - 12 * sc, iw + 24 * sc, dh + 24 * sc, 16 * sc); ctx.fill();
   // drums: each digit rolls only while every lower digit is passing 9 -> 0 (real odometer carry)
@@ -559,7 +559,7 @@ CARDS.lift = function (c, ct, cx, cy) {
   const dw = 470;
   ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14;
   const mg = ctx.createLinearGradient(0, -h / 2, 0, -h / 2 + dispH); mg.addColorStop(0, '#9aa1ab'); mg.addColorStop(0.5, '#4d535c'); mg.addColorStop(1, '#2a2e35');
-  ctx.fillStyle = mg; rrect(-dw / 2, -h / 2, dw, dispH, 22); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = mg; rrect(-dw / 2, -h / 2, dw, dispH, 22); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = '#07080b'; rrect(-dw / 2 + 16, -h / 2 + 16, dw - 32, dispH - 32, 14); ctx.fill();
   const dcol = inZ(fl, zone) ? '#f1c453' : inZ(fl, dang) ? dc : '#ffb347', blink = inZ(fl, dang) && Math.abs(v) < 0.3 ? 0.65 + 0.35 * Math.abs(Math.sin(ct * 5)) : 1;
   const up = v < -0.3, down = v > 0.3;
@@ -606,7 +606,7 @@ CARDS.lift = function (c, ct, cx, cy) {
   // --- the car
   ctx.save(); ctx.translate(shx, carMid + bob);
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
-  ctx.fillStyle = carC; rrect(-carW / 2, -carH / 2, carW, carH, 16); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = carC; rrect(-carW / 2, -carH / 2, carW, carH, 16); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fillRect(-carW / 2, -carH / 2, carW, 20);   // roof strip
   const gx = -carW / 2 + 16, gy = -carH / 2 + 26, gw = carW - 32, gh = carH - 42;
   ctx.save(); rrect(gx, gy, gw, gh, 10); ctx.clip();
@@ -632,7 +632,7 @@ CARDS.lift = function (c, ct, cx, cy) {
     for (let f = 1; f <= F; f++) { ctx.fillStyle = inZ(f, zone) ? zc : inZ(f, dang) ? dc : 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.arc(rx, fy(f), 5, 0, 7); ctx.fill(); }
     font(800, 20, 'Mono', '0px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('1', rx, r0 - 48); ctx.fillText(String(F), rx, r1 + 48);
     const my = fy(Math.max(1, Math.min(F, p)));
-    ctx.save(); ctx.shadowColor = carC; ctx.shadowBlur = 18; ctx.fillStyle = carC; ctx.beginPath(); ctx.arc(rx, my, 16, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4; ctx.stroke(); ctx.restore();
+    ctx.save(); ctx.shadowColor = carC; ctx.shadowBlur = 18; ctx.fillStyle = carC; ctx.beginPath(); ctx.arc(rx, my, 16, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4; ctx.stroke(); ctx.restore();
   }
   ctx.restore();
 };
@@ -664,7 +664,7 @@ CARDS.rerate = function (c, ct, cx, cy) {
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy + (1 - k) * 50 + Math.sin(ct * 1.3) * 6); ctx.rotate(Math.sin(ct * 0.9) * 0.006);
   ctx.translate(0, top); ctx.scale(fz, fz); ctx.translate(0, -top);
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
-  ctx.fillStyle = 'rgba(11,13,19,0.93)'; rrect(x0, top, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = 'rgba(11,13,19,0.93)'; rrect(x0, top, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = 'rgba(255,255,255,0.12)'; ctx.lineWidth = 2; rrect(x0, top, w, h, 28); ctx.stroke();
   // header: title, sub line, column heads
   const oldX = x0 + w - 330, newX = x0 + w - 190, chipX = x0 + w - 72;

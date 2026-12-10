@@ -2064,7 +2064,7 @@ CARDS.receipt = function (c, ct, cx, cy) {
   ctx.beginPath(); ctx.moveTo(-w / 2, 0); ctx.lineTo(w / 2, 0); ctx.lineTo(w / 2, h);
   for (let x = w / 2; x > -w / 2; x -= 20) { ctx.lineTo(x - 10, h + 12); ctx.lineTo(x - 20, h); }
   ctx.closePath(); ctx.fill();
-  ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.beginPath(); ctx.rect(-w / 2, 0, w, h); ctx.clip();
   const ink = '#1d1c1a';
   ctx.fillStyle = ink; ctx.textBaseline = 'alphabetic';
@@ -2122,7 +2122,7 @@ CARDS.sinking = function (c, ct, cx, cy) {
   S0.forEach(st => { const t = st.t != null ? st.t : 99; if (ct >= t) { lvl += (st.drop ? Math.max(0, 1 - lvl) : per) * ease(pr(ct, t, st.drop ? 0.9 : 0.45)); last = Math.max(last, t); } });
   const cnt = (c.from || 0) + S0.filter(st => st.count !== false && ct >= (st.t != null ? st.t : 99)).length, bh = c.badgeH || 260, water = -h / 2 + h * 0.42;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = '#0d1420'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = '#0d1420'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); rrect(-w / 2, -h / 2, w, h, 28); ctx.clip();
   const by = water - bh * 0.62 + lvl * (bh * 1.05) + Math.sin(ct * 2.2) * 6, tilt = Math.sin(ct * 1.7) * 0.05 + lvl * 0.22;
   ctx.save(); ctx.translate(0, by + bh / 2); ctx.rotate(tilt); drawBadge(0, 0, bh, c.badge); ctx.restore();
@@ -2143,11 +2143,11 @@ CARDS.ladder = function (c, ct, cx, cy) {
   const I = c.items, n = I.length, w = c.w || 940, h = c.h || 900, colW = Math.min(170, (w - 40) / n - 24), k = eOut(pr(ct, 0, 0.4)), max = c.max;
   if (k <= 0) return;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.82)'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.82)'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   const top = -h / 2 + 130, bot = h / 2 - 110, yOf = v => lerp(bot, top, v / max);
   for (let v = 0; v <= max; v += c.step || 25) { ctx.strokeStyle = 'rgba(255,255,255,0.1)'; ctx.lineWidth = 2; ctx.beginPath(); ctx.moveTo(-w / 2 + 30, yOf(v)); ctx.lineTo(w / 2 - 30, yOf(v)); ctx.stroke(); }
   const pulse = 0.6 + 0.4 * Math.sin(ct * 4);   // the record line glows
-  ctx.strokeStyle = '#f1c453'; ctx.lineWidth = 7; ctx.shadowColor = '#f1c453'; ctx.shadowBlur = 24 * pulse; ctx.beginPath(); ctx.moveTo(-w / 2 + 30, top); ctx.lineTo(w / 2 - 30, top); ctx.stroke(); ctx.shadowColor = 'transparent';
+  ctx.strokeStyle = '#f1c453'; ctx.lineWidth = 7; ctx.shadowColor = '#f1c453'; ctx.shadowBlur = 24 * pulse; ctx.beginPath(); ctx.moveTo(-w / 2 + 30, top); ctx.lineTo(w / 2 - 30, top); ctx.stroke(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   font(900, 46, 'Inter'); ctx.fillStyle = '#f1c453'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.maxLabel || String(max), 0, top - 56);
   I.forEach((it, i) => {
     const x = (i - (n - 1) / 2) * (w - 60) / n, t = it.t != null ? it.t : 0.3, g = eOut(pr(ct, t, it.dur || 0.9)), v = it.value * g, y = yOf(v), col = it.done ? '#6b7280' : (it.color || '#fff');
@@ -2169,7 +2169,7 @@ CARDS.timeline = function (c, ct, cx, cy) {
   const w = c.w || 920, k = eOut(pr(ct, 0, 0.4));
   if (k <= 0) return;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.85)'; rrect(-w / 2 - 40, -230, w + 80, 460, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.85)'; rrect(-w / 2 - 40, -230, w + 80, 460, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   if (c.title) { font(600, 26, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.title.toUpperCase(), 0, -185); }
   ctx.fillStyle = 'rgba(255,255,255,0.18)'; rrect(-w / 2, -8, w, 16, 8); ctx.fill();
   ctx.fillStyle = 'rgba(255,255,255,0.5)'; ctx.fillRect(-2, -22, 4, 44);
@@ -2201,7 +2201,7 @@ CARDS.drawpot = function (c, ct, cx, cy) {
   const g = ctx.createRadialGradient(-R0 * 0.3, -R0 * 0.4, R0 * 0.1, 0, 0, R0); g.addColorStop(0, 'rgba(255,255,255,0.22)'); g.addColorStop(1, 'rgba(160,200,255,0.08)');
   ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R0, 0, 7); ctx.fill();
   const ball = (x, y, r, b, rot, txt) => { ctx.save(); ctx.translate(x, y); ctx.rotate(rot);
-    ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; ctx.fillStyle = b.color || '#fff'; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 14; ctx.shadowOffsetY = 5; ctx.fillStyle = b.color || '#fff'; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.save(); ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.clip(); ctx.fillStyle = b.color2 || '#111'; ctx.fillRect(-r, r * 0.42, 2 * r, r); ctx.restore();
     font(900, r * (String(txt).length > 3 ? 0.42 : 0.58), 'Inter'); ctx.fillStyle = b.text2 || '#fff'; ctx.strokeStyle = 'rgba(0,0,0,0.55)'; ctx.lineWidth = r * 0.12; ctx.lineJoin = 'round'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.strokeText(txt, 0, -r * 0.08); ctx.fillText(txt, 0, -r * 0.08);
     ctx.restore(); };
@@ -2252,7 +2252,7 @@ CARDS.scorebug = function (c, ct, cx, cy) {
   const k = eOut(pr(ct, 0, 0.3)), gt = c.goalT != null ? c.goalT : 0.5, sc = c.from && ct < gt ? c.from : c.score, w = 620, h = 104;
   if (k <= 0) return;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy - (1 - k) * 30);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 8; ctx.fillStyle = 'rgba(8,10,15,0.92)'; rrect(-w / 2, -h / 2, w, h, 20); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 8; ctx.fillStyle = 'rgba(8,10,15,0.92)'; rrect(-w / 2, -h / 2, w, h, 20); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   [[c.home, -1, 0], [c.away, 1, 1]].forEach(([tm, sd, i]) => {
     ctx.fillStyle = tm.color; rrect(sd < 0 ? -w / 2 + 10 : w / 2 - 28, -h / 2 + 12, 18, h - 24, 8); ctx.fill();
     font(800, 50, 'Inter', '1px'); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(tm.name, sd * 190, 3);
@@ -2276,7 +2276,7 @@ CARDS.stopwatch = function (c, ct, cx, cy) {
   ctx.fillStyle = '#c9ced6'; rrect(-26, -R0 - 62, 52, 50, 10); ctx.fill(); ctx.fillStyle = '#8d939d'; rrect(-40, -R0 - 84, 80, 30, 10); ctx.fill();   // crown
   ctx.save(); ctx.rotate(0.7); ctx.fillStyle = '#c9ced6'; rrect(-16, -R0 - 40, 32, 36, 8); ctx.fill(); ctx.restore();
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
-  const g = ctx.createLinearGradient(-R0, -R0, R0, R0); g.addColorStop(0, '#f2f4f7'); g.addColorStop(1, '#8d939d'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R0 + 22, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent';
+  const g = ctx.createLinearGradient(-R0, -R0, R0, R0); g.addColorStop(0, '#f2f4f7'); g.addColorStop(1, '#8d939d'); ctx.fillStyle = g; ctx.beginPath(); ctx.arc(0, 0, R0 + 22, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = '#12151c'; ctx.beginPath(); ctx.arc(0, 0, R0, 0, 7); ctx.fill();
   const a1 = -Math.PI / 2 + v / max * Math.PI * 2;
   ctx.fillStyle = col; ctx.globalAlpha *= 0.3; ctx.beginPath(); ctx.moveTo(0, 0); ctx.arc(0, 0, R0 - 8, -Math.PI / 2, a1); ctx.closePath(); ctx.fill(); ctx.globalAlpha /= 0.3;   // swept wedge
@@ -2299,7 +2299,7 @@ CARDS.rank = function (c, ct, cx, cy) {
   ctx.save(); ctx.translate(cx, cy);
   font(800, 62, 'Inter'); const nw = ctx.measureText(c.name || '').width; font(600, 30, 'Mono', '3px'); const sw = ctx.measureText((c.sub || '').toUpperCase()).width;
   const numW = 250, tw = Math.max(nw, sw) + 60, tot = numW + tw * tk, x0 = -tot / 2;
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(x0, -80, tot, 160, 26); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(x0, -80, tot, 160, 26); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = c.gold ? '#f1c453' : (c.color2 || '#d6283b'); rrect(x0, -80, numW, 160, 26); ctx.fill();
   ctx.save(); ctx.translate(x0 + numW / 2, 4); ctx.scale(sc, sc); ctx.globalAlpha *= Math.min(1, a * 2); font(900, 130, 'Inter', '-4px'); ctx.fillStyle = c.gold ? '#1a1405' : '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('#' + c.n, 0, 0); ctx.restore();
   if (tk > 0) { ctx.save(); ctx.beginPath(); ctx.rect(x0 + numW, -80, tw * tk, 160); ctx.clip(); ctx.textAlign = 'left'; ctx.textBaseline = 'middle';
@@ -2318,7 +2318,7 @@ CARDS.fates = function (c, ct, cx, cy) {
     const x = -tot / 2 + tw / 2 + i * (tw + gap), t = it.t, fk = t == null ? 1 : ease(pr(ct, t, 0.5)), done = fk >= 0.5, sx = Math.abs(Math.cos(fk * Math.PI)) || 0.02;
     const FT = { up: ['#1f8a4c', 'STAYED UP'], down: ['#b3202f', 'RELEGATED'], win: ['#b8892a', 'CHAMPIONS'], second: ['#4a5160', '2ND'] }, fd = FT[it.fate] || FT.down, col = !done ? '#2a2f3a' : fd[0], pop = t != null && fk >= 1 ? 1 + 0.08 * Math.sin(Math.min(1, (ct - t - 0.5) / 0.3) * Math.PI) : 1;
     ctx.save(); ctx.translate(x, 0); ctx.scale(sx * pop, pop);
-    ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10; ctx.fillStyle = col; rrect(-tw / 2, -th / 2, tw, th, 18); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10; ctx.fillStyle = col; rrect(-tw / 2, -th / 2, tw, th, 18); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     font(700, tw * 0.12, 'Inter'); ctx.fillStyle = 'rgba(255,255,255,0.85)'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(it.sub || '', 0, -th / 2 + tw * 0.16);
     if (it.badge) drawBadge(0, -th * 0.06, tw * 0.62, it.badge);
     font(800, tw * 0.125, 'Inter'); ctx.fillStyle = '#fff'; ctx.fillText(done ? (it.label || fd[1]) : '?', 0, th / 2 - tw * 0.3);
@@ -2480,7 +2480,7 @@ CARDS.ledger = function (c, ct, cx, cy) {
   const w = c.w || 820, rows = c.rows || [], rh = 84, h = 230 + rows.length * rh + 190, k = eBack(pr(ct, 0, 0.45)), step = c.step || 0.45;
   if (k <= 0) return;
   ctx.save(); ctx.translate(cx, cy); ctx.scale(k * (1 + 0.012 * ct), k * (1 + 0.012 * ct)); ctx.rotate(-0.02);
-  ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16; ctx.fillStyle = '#efe4c8'; rrect(-w / 2, -h / 2, w, h, 10); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16; ctx.fillStyle = '#efe4c8'; rrect(-w / 2, -h / 2, w, h, 10); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = 'rgba(90,60,20,0.25)'; ctx.lineWidth = 2; for (let i = 0; i <= rows.length + 1; i++) { const y = -h / 2 + 210 + i * rh; ctx.beginPath(); ctx.moveTo(-w / 2 + 40, y); ctx.lineTo(w / 2 - 40, y); ctx.stroke(); }
   ctx.strokeStyle = 'rgba(180,40,40,0.4)'; ctx.beginPath(); ctx.moveTo(w / 2 - 250, -h / 2 + 130); ctx.lineTo(w / 2 - 250, h / 2 - 40); ctx.stroke();
   ctx.fillStyle = '#2a2116'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; font(700, 46, 'Georgia, serif'); ctx.fillText(c.title || 'ACCOUNTS', 0, -h / 2 + 76);
@@ -2558,7 +2558,7 @@ CARDS.leak = function (c, ct, cx, cy) {
     ctx.save(); ctx.globalAlpha *= Math.max(0, 1 - a / 1.3); drawBall(x, y, 30 + wob * 6); ctx.restore(); }
   const sway = Math.sin(ct * 3) * 0.03; ctx.save(); ctx.rotate(sway);
   ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14;
-  ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-230, -150); ctx.lineTo(230, -150); ctx.lineTo(170, 190); ctx.lineTo(-170, 190); ctx.closePath(); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = col; ctx.beginPath(); ctx.moveTo(-230, -150); ctx.lineTo(230, -150); ctx.lineTo(170, 190); ctx.lineTo(-170, 190); ctx.closePath(); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = 'rgba(255,255,255,0.14)'; ctx.beginPath(); ctx.moveTo(-230, -150); ctx.lineTo(-150, -150); ctx.lineTo(-115, 190); ctx.lineTo(-170, 190); ctx.closePath(); ctx.fill();
   ctx.fillStyle = '#f4f2ec'; rrect(-250, -180, 500, 44, 22); ctx.fill();
   ctx.strokeStyle = '#c9ced6'; ctx.lineWidth = 10; ctx.beginPath(); ctx.arc(0, -170, 230, Math.PI * 1.08, Math.PI * 1.92); ctx.stroke();
@@ -2602,7 +2602,7 @@ CARDS.lineup = function (c, ct, cx, cy) {
   if (k <= 0) return;
   ctx.save(); ctx.translate(cx, cy); ctx.scale(k * (1 + 0.012 * ct), k * (1 + 0.012 * ct)); ctx.rotate(c.tilt != null ? c.tilt : -0.015);
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
-  ctx.fillStyle = '#12301c'; rrect(-w / 2, -h / 2, w, h, 26 * sc); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#12301c'; rrect(-w / 2, -h / 2, w, h, 26 * sc); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); rrect(-w / 2, -h / 2, w, h, 26 * sc); ctx.clip();
   for (let i = 0; i < 8; i++) { ctx.fillStyle = i % 2 ? '#1f6b3a' : '#237a41'; ctx.fillRect(-w / 2, -h / 2 + i * h / 8, w, h / 8); }
   ctx.strokeStyle = 'rgba(255,255,255,0.55)'; ctx.lineWidth = 4 * sc; const m = 26 * sc;
@@ -2658,7 +2658,7 @@ CARDS.ballot = function (c, ct, cx, cy) {
     ctx.strokeStyle = col; ctx.lineWidth = 8; ctx.lineCap = 'round'; ctx.beginPath(); ctx.moveTo(-20, 0); ctx.lineTo(-6, 14); ctx.lineTo(22, -16); ctx.stroke(); ctx.restore(); }
   ctx.translate(0, bounce * 8);
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14;
-  ctx.fillStyle = '#171a22'; rrect(-bw / 2, -bh / 2, bw, bh, 22); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#171a22'; rrect(-bw / 2, -bh / 2, bw, bh, 22); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = col; rrect(-bw / 2, -bh / 2, bw, 26, 13); ctx.fill();
   ctx.fillStyle = '#05060a'; rrect(-bw * 0.3, -bh / 2 + 6, bw * 0.6, 12, 6); ctx.fill();
   font(800, 40, 'Inter', '1px'); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((c.title || 'VOTES').toUpperCase(), 0, -6);
@@ -2709,7 +2709,7 @@ CARDS.crossoff = function (c, ct, cx, cy) {
   const done = Math.floor(clamp((ct - t0) / dur, 0, 1) * days), fin = ct > t0 + dur, sh = fin ? Math.max(0, 1 - (ct - t0 - dur) / 0.3) * 7 * Math.sin(ct * 80) : 0;
   ctx.save(); ctx.translate(cx + (c.dx || 0) + sh, cy); ctx.scale(k, k); ctx.rotate(-0.025 + 0.012 * Math.sin(ct * 1.4));
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
-  ctx.fillStyle = '#f4efe2'; rrect(-w / 2, -h / 2, w, h, 18); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#f4efe2'; rrect(-w / 2, -h / 2, w, h, 18); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); rrect(-w / 2, -h / 2, w, h, 18); ctx.clip(); ctx.fillStyle = col; ctx.fillRect(-w / 2, -h / 2, w, hh); ctx.restore();
   for (const hx of [-w / 4, w / 4]) { ctx.fillStyle = '#2a2116'; ctx.beginPath(); ctx.arc(hx, -h / 2 + 4, 13, 0, 7); ctx.fill(); ctx.strokeStyle = '#c9c2b0'; ctx.lineWidth = 6; ctx.beginPath(); ctx.arc(hx, -h / 2 - 8, 16, Math.PI * 0.9, Math.PI * 2.1); ctx.stroke(); }
   font(800, 50, 'Inter', '3px'); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((c.title || 'SUSPENDED').toUpperCase(), 0, -h / 2 + hh / 2 + 6);
@@ -2737,7 +2737,7 @@ CARDS.phone = function (c, ct, cx, cy) {
   ctx.save(); ctx.translate(cx, cy + (1 - k) * 900); ctx.rotate((c.tilt != null ? c.tilt : 0.045) * (1 + 0.25 * Math.sin(ct * 1.6)));
   const z = 1 + 0.02 * ct; ctx.scale(z, z);
   ctx.shadowColor = 'rgba(0,0,0,0.65)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 22;
-  ctx.fillStyle = '#0c0d11'; rrect(-w / 2, -h / 2, w, h, 54); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#0c0d11'; rrect(-w / 2, -h / 2, w, h, 54); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = '#3a3d47'; ctx.lineWidth = 4; rrect(-w / 2, -h / 2, w, h, 54); ctx.stroke();
   const sw = w - 2 * bz, shh = h - 2 * bz;
   ctx.save(); rrect(-sw / 2, -shh / 2, sw, shh, 40); ctx.clip();
@@ -2848,7 +2848,7 @@ CARDS.pentrack = function (c, ct, cx, cy) {
   const it = c.items || [], n = it.length; if (!n) return;
   const w = c.w || 900, h = c.h || 372, k0 = eOut(pr(ct, 0, 0.35)); if (k0 <= 0) return;
   ctx.save(); ctx.globalAlpha *= k0; ctx.translate(cx, cy + (1 - k0) * 30);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.92)'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.92)'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textBaseline = 'middle'; ctx.textAlign = 'center';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.fillText(c.title.toUpperCase(), 0, -h / 2 + 40); }
   const gap = (w - 60) / n, X = i => -w / 2 + 30 + gap * (i + 0.5), r = 54, yc = -h / 2 + 136;
@@ -2889,7 +2889,7 @@ CARDS.varcheck = function (c, ct, cx, cy) {
   const y0 = -h / 2, pu = 1 + 0.012 * ct;
   ctx.save(); ctx.translate(cx + (c.dx || 0), cy); ctx.scale(Math.min(1, k) * pu, Math.min(1, k) * pu); ctx.globalAlpha *= Math.min(1, k * 1.6);
   ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40; ctx.fillStyle = 'rgba(6,11,19,0.95)'; rrect(-w / 2, y0, w, h, 30); ctx.fill(); ctx.shadowColor = 'rgba(56,160,255,0.55)'; ctx.shadowBlur = 24;
-  ctx.lineWidth = 4; ctx.strokeStyle = '#38a0ff'; rrect(-w / 2, y0, w, h, 30); ctx.stroke(); ctx.shadowColor = 'transparent';
+  ctx.lineWidth = 4; ctx.strokeStyle = '#38a0ff'; rrect(-w / 2, y0, w, h, 30); ctx.stroke(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); rrect(-w / 2, y0, w, h, 30); ctx.clip(); ctx.fillStyle = 'rgba(255,255,255,0.035)'; for (let yy = y0 + ((ct * 30) % 8); yy < y0 + h; yy += 8) ctx.fillRect(-w / 2, yy, w, 2); ctx.restore();   // scanlines
   // header: the VAR tag, the title, a blinking REVIEW dot
   const bdg = c.badge || 'VAR'; font(900, 40, 'Inter', '2px'); const bw = Math.max(108, ctx.measureText(bdg).width + 36);   // badge: 'VAR' by default; 'DATA' for a dispute that is not a referee's decision
@@ -2928,7 +2928,7 @@ CARDS.varcheck = function (c, ct, cx, cy) {
       const sc = 1 + 1.5 * (1 - eOut(q)), sh = ct - vt < 0.4 ? Math.sin(ct * 90) * 9 * (1 - (ct - vt) / 0.4) : 0, col = v.color || '#ff4d5e', vy = y0 + head + steps.length * rh + vh / 2;
       ctx.save(); ctx.globalAlpha *= Math.min(1, q * 3); ctx.translate(sh, vy); ctx.rotate(-0.05); ctx.scale(sc, sc);
       font(900, v.size || 118, 'Inter', '3px'); const vw = ctx.measureText(v.text).width + 90;
-      ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24; ctx.fillStyle = '#0b0d12'; rrect(-vw / 2, -70, vw, 140, 24); ctx.fill(); ctx.shadowColor = 'transparent';
+      ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24; ctx.fillStyle = '#0b0d12'; rrect(-vw / 2, -70, vw, 140, 24); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
       ctx.lineWidth = 10; ctx.strokeStyle = col; rrect(-vw / 2, -70, vw, 140, 24); ctx.stroke(); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(v.text, 0, 6);
       if (v.sub) { font(800, 28, 'Inter', '2px'); const sw = ctx.measureText(v.sub.toUpperCase()).width + 44; ctx.fillStyle = 'rgba(8,10,15,0.92)'; rrect(-sw / 2, 74, sw, 52, 26); ctx.fill(); ctx.fillStyle = '#e6e8ec'; ctx.fillText(v.sub.toUpperCase(), 0, 101); }
       ctx.restore();
@@ -2951,7 +2951,7 @@ CARDS.newspaper = function (c, ct, cx, cy) {
   ctx.scale(lerp(0.05, sc, k) * drift, lerp(0.05, sc, k) * drift);
   ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
   ctx.fillStyle = '#f1ece0'; ctx.fillRect(-w / 2, -h / 2, w, h);
-  ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   const R = rng(9);
   for (let i = 0; i < 900; i++) { ctx.fillStyle = `rgba(90,70,40,${R() * 0.06})`; ctx.fillRect(-w / 2 + R() * w, -h / 2 + R() * h, 2, 2); }
   const serif = 'Liberation Serif, DejaVu Serif, serif';
@@ -3543,7 +3543,7 @@ CARDS.tactic = function (c, ct, cx, cy) {
   // paper
   ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 50; ctx.shadowOffsetY = 20;
   ctx.fillStyle = dark ? '#0f1214' : '#eceef0'; ctx.fillRect(-bw / 2, -bh / 2, bw, bh);
-  ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   const R = rng(4);
   if (!dark) for (let i = 0; i < 500; i++) { ctx.fillStyle = `rgba(120,130,140,${R() * 0.07})`; ctx.fillRect(-bw / 2 + R() * bw, -bh / 2 + R() * bh, 3, 3); }
   // half pitch, goal at the top
@@ -3704,7 +3704,7 @@ CARDS.pcard = function (c, ct, cx, cy) {
   const fl = 1 + Math.min(0.06, 0.012 * ct);   // a slow push-in so a held card never sits still
   ctx.save(); ctx.translate(cx + side * (1 - k) * 700, cy + Math.sin(ct * 1.6 + side) * 6); ctx.rotate((c.tilt != null ? c.tilt : 0.05) * side * (1.4 - 0.4 * k) + Math.sin(ct * 1.1) * 0.01); ctx.scale(fl, fl);
   ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;
-  ctx.fillStyle = c.color || '#f1c453'; rrect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 20, 22); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = c.color || '#f1c453'; rrect(-w / 2 - 10, -h / 2 - 10, w + 20, h + 20, 22); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   const g = ctx.createLinearGradient(0, -h / 2, 0, h / 2); g.addColorStop(0, '#2a2f3a'); g.addColorStop(1, '#0d0f14');
   ctx.fillStyle = g; rrect(-w / 2, -h / 2, w, h, 16); ctx.fill();
   ctx.save(); rrect(-w / 2, -h / 2, w, h, 16); ctx.clip();
@@ -3771,7 +3771,7 @@ CARDS.scard = function (c, ct, cx, cy) {
     ctx.lineTo(w / 2 - 64, -h / 2 + 6); ctx.quadraticCurveTo(w / 2, -h / 2 + 8, w / 2, -h / 2 + 80); ctx.lineTo(w / 2, h / 2 - 70); ctx.quadraticCurveTo(w / 2, h / 2 - 10, w / 2 - 60, h / 2 - 6);
     ctx.lineTo(-w / 2 + 60, h / 2 - 6); ctx.quadraticCurveTo(-w / 2, h / 2 - 10, -w / 2, h / 2 - 70); ctx.closePath(); };
   ctx.shadowColor = 'rgba(0,0,0,0.65)'; ctx.shadowBlur = 44; ctx.shadowOffsetY = 20;
-  const g = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); g.addColorStop(0, pal.a); g.addColorStop(0.5, pal.c); g.addColorStop(1, pal.b); shape(); ctx.fillStyle = g; ctx.fill(); ctx.shadowColor = 'transparent';
+  const g = ctx.createLinearGradient(-w / 2, -h / 2, w / 2, h / 2); g.addColorStop(0, pal.a); g.addColorStop(0.5, pal.c); g.addColorStop(1, pal.b); shape(); ctx.fillStyle = g; ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); shape(); ctx.clip();
   // inner field: a darker panel with a faint pattern so the card has depth
   const ig = ctx.createLinearGradient(0, -h / 2, 0, h / 2); ig.addColorStop(0, rgba(pal.b, 0.55)); ig.addColorStop(1, rgba(pal.b, 0.9));
@@ -3794,13 +3794,13 @@ CARDS.scard = function (c, ct, cx, cy) {
   ctx.save(); ctx.translate(0, 0); ctx.scale(0.965, 0.975); shape(); ctx.lineWidth = 2.5; ctx.strokeStyle = rgba(pal.c, 0.6); ctx.stroke(); ctx.restore();
   if (c.mini) {   // a legend chip: the rating range and the rarity name, nothing else
     const mk = pr(ct, 0.25, 0.3); ctx.save(); ctx.globalAlpha *= mk; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
-    font(900, 190, 'Inter', '-6px'); ctx.fillStyle = pal.c; ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 16; ctx.fillText(String(c.ovr), 0, -40); ctx.shadowColor = 'transparent';
+    font(900, 190, 'Inter', '-6px'); ctx.fillStyle = pal.c; ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 16; ctx.fillText(String(c.ovr), 0, -40); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     font(800, 66, 'Inter', '4px'); ctx.fillText((c.pos || '').toUpperCase(), 0, 118); ctx.restore(); ctx.restore(); return;
   }
   // rating column
   const lx = -w / 2 + 78, ink = pal.ink, tl = pr(ct, 0.3, 0.3); ctx.globalAlpha *= 1;
   ctx.save(); ctx.globalAlpha *= tl; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
-  font(900, 128, 'Inter', '-4px'); ctx.fillStyle = pal.c; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 12; ctx.fillText(String(shown), lx, -h / 2 + 150); ctx.shadowColor = 'transparent';
+  font(900, 128, 'Inter', '-4px'); ctx.fillStyle = pal.c; ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 12; ctx.fillText(String(shown), lx, -h / 2 + 150); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   font(800, 44, 'Inter', '2px'); ctx.fillStyle = pal.c; ctx.fillText(c.pos || '', lx, -h / 2 + 202);
   ctx.fillStyle = rgba(pal.c, 0.7); ctx.fillRect(lx - 34, -h / 2 + 222, 68, 4);
   if (c.badge) drawBadge(lx, -h / 2 + 292, 84, c.badge);
@@ -3898,7 +3898,7 @@ function drawBadge(x, y, h, b) {
   const shield = () => { ctx.beginPath(); ctx.moveTo(-w / 2, -h / 2); ctx.lineTo(w / 2, -h / 2); ctx.lineTo(w / 2, h * 0.05);
     ctx.quadraticCurveTo(w / 2, h * 0.35, 0, h / 2); ctx.quadraticCurveTo(-w / 2, h * 0.35, -w / 2, h * 0.05); ctx.closePath(); };
   ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 16; ctx.shadowOffsetY = 6;
-  shield(); ctx.fillStyle = c1; ctx.fill(); ctx.shadowColor = 'transparent';
+  shield(); ctx.fillStyle = c1; ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.save(); shield(); ctx.clip();
   if (b.style === 'stripes') { ctx.fillStyle = c2; for (let i = -3; i <= 3; i += 2) ctx.fillRect(i * w / 7 - w / 14, -h / 2, w / 7, h); }
   else if (b.style === 'diamond') { ctx.fillStyle = c2; ctx.beginPath(); ctx.moveTo(0, -h * 0.4); ctx.lineTo(w * 0.28, -h * 0.14); ctx.lineTo(0, h * 0.12); ctx.lineTo(-w * 0.28, -h * 0.14); ctx.closePath(); ctx.fill();
@@ -4200,7 +4200,7 @@ CARDS.tickets = function (c, ct, cx, cy) {
     const ang = (i - (n - 1) / 2) * 0.09, ox = (i - (n - 1) / 2) * 52 + (c.dx || 40), oy = Math.abs(i - (n - 1) / 2) * 12 + (1 - k) * 300;
     ctx.save(); ctx.translate(cx + ox, cy + oy); ctx.rotate(ang);
     ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 10;
-    ctx.fillStyle = '#f3ead2'; rrect(-tw / 2, -th / 2, tw, th, 14); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = '#f3ead2'; rrect(-tw / 2, -th / 2, tw, th, 14); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.fillStyle = tk.color || '#1f3b7a'; ctx.fillRect(-tw / 2, -th / 2, 26, th);
     ctx.strokeStyle = 'rgba(60,40,10,0.35)'; ctx.setLineDash([6, 8]); ctx.lineWidth = 3;
     ctx.beginPath(); ctx.moveTo(tw / 2 - 120, -th / 2 + 10); ctx.lineTo(tw / 2 - 120, th / 2 - 10); ctx.stroke(); ctx.setLineDash([]);
@@ -4291,7 +4291,7 @@ CARDS.photo = function (c, ct, cx, cy) {
     else { ctx.moveTo(W0 / 2 + 2, -H0 / 2 - 2); pts.forEach(p => ctx.lineTo(...p)); ctx.lineTo(W0 / 2 + 2, H0 / 2 + 2); }
     ctx.closePath(); ctx.clip();
     ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 18;
-    ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-W0 / 2, -H0 / 2, W0, H0); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-W0 / 2, -H0 / 2, W0, H0); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.save(); ctx.translate(0, -H0 / 2 + pad + ih / 2); ctx.beginPath(); ctx.rect(-iw / 2, -ih / 2, iw, ih); ctx.clip();
     if (c.scene === 'bath') drawPhotoScene(c, iw, ih, ct);
     else if (c.scene === 'goal') drawPhotoGoal(c, iw, ih, ct);
@@ -4316,7 +4316,7 @@ CARDS.letter = function (c, ct, cx, cy) {
   const w = c.w || 620, h = c.h || 780, a = eOut(pr(ct, 0, 0.6));
   ctx.save(); ctx.globalAlpha *= a; ctx.translate(cx, cy + (1 - a) * 60); ctx.rotate(c.tilt != null ? c.tilt : 0.04);
   ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 16;
-  ctx.fillStyle = '#fbf8f0'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#fbf8f0'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = 'rgba(80,120,190,0.25)'; ctx.lineWidth = 2;
   for (let y = -h / 2 + 140; y < h / 2 - 40; y += 46) { ctx.beginPath(); ctx.moveTo(-w / 2 + 30, y); ctx.lineTo(w / 2 - 30, y); ctx.stroke(); }
   font(400, 34, 'Marker'); ctx.fillStyle = '#1e2a55'; ctx.textAlign = 'right'; ctx.textBaseline = 'alphabetic';
@@ -4344,7 +4344,7 @@ CARDS.calendar = function (c, ct, cx, cy) {
   const page = (yr, x, y, rot, al) => {
     ctx.save(); ctx.translate(x, y); ctx.rotate(rot); ctx.globalAlpha *= al;
     ctx.shadowColor = 'rgba(0,0,0,0.4)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
-    ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent';
+    ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.fillStyle = c.color || '#d6283b'; ctx.fillRect(-w / 2, -h / 2, w, 120);
     font(800, 36, 'Mono', '8px'); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((c.title || 'YEAR').toUpperCase(), 0, -h / 2 + 62);
     font(900, 230, 'Inter', '-8px'); ctx.fillStyle = '#16181d'; ctx.fillText(String(yr), 0, 40);
@@ -4464,7 +4464,7 @@ CARDS.poll = function (c, ct, cx, cy) {
   const a = eBack(pr(ct, 0, 0.45)), w = c.w || 760, opts = c.options, h = 150 + opts.length * 120;
   ctx.save(); ctx.translate(cx, cy); ctx.scale(a, a); ctx.rotate(c.rot != null ? c.rot : -0.03);
   ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = 40; ctx.shadowOffsetY = 14;
-  ctx.fillStyle = '#ffffff'; rrect(-w / 2, -h / 2, w, h, 36); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#ffffff'; rrect(-w / 2, -h / 2, w, h, 36); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   font(800, 44, 'Inter', '-1px'); ctx.fillStyle = '#16181d'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   ctx.fillText(c.question, 0, -h / 2 + 76);
   opts.forEach((o, i) => {
@@ -4516,7 +4516,7 @@ CARDS.pledge = function (c, ct, cx, cy) {
   const ch = 230, ph = 270, gap = 18, h = ch + gap + ph, y0 = -h / 2;
   ctx.save(); ctx.translate(cx + (c.dx || 0), cy + (1 - Math.min(1, k)) * 70); ctx.scale(k, k); ctx.rotate(-0.012);
   // the comment
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14; ctx.fillStyle = '#ffffff'; rrect(-w / 2, y0, w, ch, 32); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14; ctx.fillStyle = '#ffffff'; rrect(-w / 2, y0, w, ch, 32); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = c.avatar || '#3FE0C5'; ctx.beginPath(); ctx.arc(-w / 2 + 78, y0 + 70, 42, 0, 7); ctx.fill();
   font(900, 44, 'Inter'); ctx.fillStyle = '#06201c'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(c.handle || '?').charAt(0).toUpperCase(), -w / 2 + 78, y0 + 74);
   font(800, 32, 'Inter'); ctx.fillStyle = '#16181d'; ctx.textAlign = 'left'; if (c.handle) ctx.fillText('@' + c.handle, -w / 2 + 144, y0 + 54);
@@ -4545,7 +4545,7 @@ CARDS.pledge = function (c, ct, cx, cy) {
   // the outcome stamp, bottom right of the panel
   if (c.result && ct >= rT) { const q = pr(ct, rT, 0.22), sc = 1 + 1.4 * (1 - eOut(q)), shake = ct - rT < 0.4 ? Math.sin(ct * 90) * 9 * (1 - (ct - rT) / 0.4) : 0, col = c.resultColor || '#1f9d55';
     ctx.save(); ctx.globalAlpha *= Math.min(1, q * 3); ctx.translate(w / 2 - 300 + shake, py + 212); ctx.rotate(-0.07); ctx.scale(sc, sc); font(900, c.resultSize || 60, 'Inter', '2px'); const tw = ctx.measureText(c.result).width + 60;
-    ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24; ctx.fillStyle = '#0b0d12'; rrect(-tw / 2, -46, tw, 92, 18); ctx.fill(); ctx.shadowColor = 'transparent';
+    ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 24; ctx.fillStyle = '#0b0d12'; rrect(-tw / 2, -46, tw, 92, 18); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.lineWidth = 8; ctx.strokeStyle = col; rrect(-tw / 2, -46, tw, 92, 18); ctx.stroke(); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.result, 0, 4); ctx.restore(); }
   ctx.restore();
 };
@@ -4759,7 +4759,7 @@ CARDS.subboard = function (c, ct, cx, cy) {
   if (k <= 0) return;
   ctx.save(); ctx.translate(cx, cy + (1 - k) * 700); ctx.rotate(Math.sin(ct * 1.7) * 0.012);
   ctx.fillStyle = '#20242c'; ctx.fillRect(-28, h / 2 - 10, 56, 190);   // handle
-  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40; ctx.fillStyle = '#16191f'; rrect(-w / 2, -h / 2, w, h, 26); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 40; ctx.fillStyle = '#16191f'; rrect(-w / 2, -h / 2, w, h, 26); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.strokeStyle = '#3a3f4a'; ctx.lineWidth = 6; ctx.stroke();
   const led = (txt, x, y, size, col, on) => {   // bright text with a dark dot-matrix grid over it
     font(900, size, 'Mono', '0px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
@@ -4824,7 +4824,7 @@ CARDS.crown = function (c, ct, cx, cy) {
   ctx.shadowColor = 'rgba(0,0,0,0.45)'; ctx.shadowBlur = s * 0.3; ctx.shadowOffsetY = s * 0.08;
   ctx.fillStyle = gr; ctx.beginPath();
   ctx.moveTo(-s * 0.62, 0); ctx.lineTo(-s * 0.7, -s * 0.78); ctx.lineTo(-s * 0.36, -s * 0.42); ctx.lineTo(0, -s * 0.95); ctx.lineTo(s * 0.36, -s * 0.42); ctx.lineTo(s * 0.7, -s * 0.78); ctx.lineTo(s * 0.62, 0); ctx.closePath(); ctx.fill();
-  ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.fillStyle = '#b8862a'; ctx.fillRect(-s * 0.64, -s * 0.16, s * 1.28, s * 0.18);
   for (const [jx, jc] of [[-0.36, '#d6283b'], [0, '#2b6fe0'], [0.36, '#d6283b']]) { ctx.fillStyle = jc; ctx.beginPath(); ctx.arc(jx * s, -s * 0.07, s * 0.07, 0, 7); ctx.fill(); }
   for (const tx of [-0.7, 0, 0.7]) { ctx.fillStyle = '#fff2b8'; ctx.beginPath(); ctx.arc(tx * s, tx === 0 ? -s * 0.98 : -s * 0.8, s * 0.07, 0, 7); ctx.fill(); }
@@ -4839,7 +4839,7 @@ CARDS.seesaw = function (c, ct, cx, cy) {
   const w = c.w || 900, rh = c.rowH || 112, items = c.items || [], n = items.length, h = 150 + n * rh;
   const k = eOut(pr(ct, 0, 0.35)); if (k <= 0) return;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy - h / 2);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.86)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.86)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.fillText(c.title.toUpperCase(), 0, 42); }
   const colX = { left: -w * 0.25, right: w * 0.25 };
@@ -4879,7 +4879,7 @@ CARDS.climb = function (c, ct, cx, cy) {
   const A = map(St[Math.max(0, k - 1)]), Bm = map(St[k]), first = map(St[0]);
   ctx.save(); ctx.globalAlpha *= k0; ctx.translate(cx, cy - h / 2 + (1 - k0) * 30);
   const sc = 1 + 0.012 * ct; ctx.scale(sc, sc);
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.88)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.88)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textBaseline = 'middle';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), 0, 40); }
   const lab = St[k].label;
@@ -4932,7 +4932,7 @@ CARDS.shotline = function (c, ct, cx, cy) {
   const x0 = -w / 2 + 52, x1 = w / 2 - 52, X = m => lerp(x0, x1, m / total), popT = m => t0 + (m / total) * dur;
   const top = 240, bot = h - 78, axis = (top + bot) / 2, ph = Math.max(0, Math.min(1, (ct - t0) / dur));
   ctx.save(); ctx.globalAlpha *= k0; ctx.translate(cx, cy - h / 2 + (1 - k0) * 30); { const pu = 1 + 0.012 * ct; ctx.translate(0, h / 2); ctx.scale(pu, pu); ctx.translate(0, -h / 2); }   // a slow push-in so a held card never sits still
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textBaseline = 'middle';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), 0, 40); }
   // live counters: shots so far and how many were on target
@@ -5011,7 +5011,7 @@ CARDS.form = function (c, ct, cx, cy) {
   const gap = (w - 60) / n, r = Math.min(34, gap * 0.42), X = i => -w / 2 + 30 + gap * (i + 0.5), yc = 150;
   const colOf = ch => ch === 'W' ? '#1f9d55' : ch === 'D' ? '#6f7889' : '#d6283b';
   ctx.save(); ctx.globalAlpha *= k0; ctx.translate(cx, cy - h / 2 + (1 - k0) * 30); { const pu = 1 + 0.012 * ct; ctx.translate(0, h / 2); ctx.scale(pu, pu); ctx.translate(0, -h / 2); }
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textBaseline = 'middle';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), 0, 42); }
   const wi = R.lastIndexOf('W');
@@ -5061,7 +5061,7 @@ CARDS.pace = function (c, ct, cx, cy) {
   const poly = arr => [[X(-1), Y(0)]].concat(arr.map((v, i) => [X(i), Y(v)]));
   const drawn = P => { const out = [P[0]]; for (let j = 1; j < P.length; j++) { const f = Math.max(0, Math.min(1, m - (j - 1))); if (f <= 0) break; out.push([lerp(P[j - 1][0], P[j][0], f), lerp(P[j - 1][1], P[j][1], f)]); } return out; };
   ctx.save(); ctx.globalAlpha *= k0; ctx.translate(cx, cy - h / 2 + (1 - k0) * 30); { const pu = 1 + (c.push != null ? c.push : 0.012) * ct; ctx.translate(0, h / 2); ctx.scale(pu, pu); ctx.translate(0, -h / 2); }
-  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.fillStyle = 'rgba(8,10,15,0.9)'; rrect(-w / 2, 0, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
   ctx.textBaseline = 'middle';
   if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.fillText(c.title.toUpperCase(), 0, 44); }
   // legend
@@ -5683,7 +5683,7 @@ function drawOutro(ot) {
       ctx.save(); ctx.translate(W / 2, y + 190); ctx.scale(sc, sc); ctx.globalAlpha = Math.min(1, pk * 1.5);
       const label = done ? '\u2713  FOLLOWING' : '+  FOLLOW'; font(800, 40, 'Inter', '2px'); const bw = ctx.measureText(label).width + 90;
       ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 24; ctx.shadowOffsetY = 8;
-      rrect(-bw / 2, -42, bw, 84, 42); ctx.fillStyle = done ? '#1b2029' : S.accent; ctx.fill(); ctx.shadowColor = 'transparent';
+      rrect(-bw / 2, -42, bw, 84, 42); ctx.fillStyle = done ? '#1b2029' : S.accent; ctx.fill(); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
       if (done) { ctx.strokeStyle = S.accent; ctx.lineWidth = 3; ctx.stroke(); }
       ctx.fillStyle = done ? '#f4f2ec' : '#0d1016'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(label, 0, 3);
       ctx.restore();

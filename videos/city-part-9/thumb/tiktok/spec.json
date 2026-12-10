@@ -1,0 +1,141 @@
+{
+ "brand": "theo6k",
+ "accent": "#e9b949",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.7,
+   "flashes": 14,
+   "focus": 0.35,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -6,
+     9,
+     -20
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     -6,
+     9,
+     -20
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 0.1,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "lift",
+     "y": 1160,
+     "h": 760,
+     "w": 780,
+     "floorH": 330,
+     "carW": 500,
+     "carH": 300,
+     "delay": -0.2,
+     "floors": 20,
+     "from": 20,
+     "title": "Premier League · position",
+     "clear": false,
+     "steps": [
+      {
+       "to": 4,
+       "t": 0.0,
+       "dur": 1.4,
+       "label": "matchday 11"
+      }
+     ],
+     "zone": {
+      "from": 1,
+      "to": 4,
+      "label": "top four"
+     },
+     "danger": {
+      "from": 18,
+      "to": 20,
+      "label": "relegation"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "color": "#6cabdd",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "skin": "#f1d3bd",
+      "hair": "#d9b46a",
+      "name": "HAALAND",
+      "num": 9
+     }
+    },
+    {
+     "type": "shout",
+     "text": "PART 9",
+     "y": 380,
+     "size": 110,
+     "delay": -3,
+     "rot": -0.04,
+     "clear": false,
+     "color": "#e9b949",
+     "color2": "#c99a2e"
+    },
+    {
+     "type": "shout",
+     "text": "BOTTOM TO\nTOP FOUR",
+     "y": 590,
+     "size": 150,
+     "delay": -3,
+     "rot": -0.03,
+     "clear": false
+    }
+   ]
+  }
+ ],
+ "safeZone": [
+  16,
+  330,
+  1064,
+  1580
+ ]
+}

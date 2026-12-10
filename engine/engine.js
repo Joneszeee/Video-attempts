@@ -2108,16 +2108,18 @@ CARDS.stamp = function (c, ct, cx, cy) {
 CARDS.stamp.noSlide = true;
 
 // Sinking shield: a team's shield floats on water and sinks one notch on every goal against it, with bubbles, while a counter ticks.
-// {type: "sinking", badge, steps: [{t|at}], label: "Goals conceded", w, h, from: 0 (notches already sunk)}
+// {type: "sinking", badge, steps: [{t|at, count: false (no +1 on the counter), drop: true (sinks it the rest of the way, e.g. on "bottom")}], sink (share of the full sink per goal; default 1/steps), label: "Goals conceded", w, h, from: 0 (notches already sunk)}
 CARDS.sinking = function (c, ct, cx, cy) {
   const w = c.w || 440, h = c.h || 560, k = eOut(pr(ct, 0, 0.4)), S0 = c.steps || [], n = S0.length + (c.from || 0);
   if (k <= 0) return;
-  let lvl = c.from || 0, last = -9; S0.forEach(st => { const t = st.t != null ? st.t : 99; if (ct >= t) { lvl += ease(pr(ct, t, 0.45)); last = Math.max(last, t); } });
-  const cnt = (c.from || 0) + S0.filter(st => ct >= (st.t != null ? st.t : 99)).length, bh = c.badgeH || 260, water = -h / 2 + h * 0.42;
+  // each goal sinks it one notch (c.sink = the share of the full sink per notch; default 1/n, so the last notch takes it under); a step with drop: true sends it the rest of the way down
+  const per = c.sink || 1 / Math.max(1, n); let lvl = (c.from || 0) * per, last = -9;
+  S0.forEach(st => { const t = st.t != null ? st.t : 99; if (ct >= t) { lvl += (st.drop ? Math.max(0, 1 - lvl) : per) * ease(pr(ct, t, st.drop ? 0.9 : 0.45)); last = Math.max(last, t); } });
+  const cnt = (c.from || 0) + S0.filter(st => st.count !== false && ct >= (st.t != null ? st.t : 99)).length, bh = c.badgeH || 260, water = -h / 2 + h * 0.42;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy);
   ctx.shadowColor = 'rgba(0,0,0,0.5)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12; ctx.fillStyle = '#0d1420'; rrect(-w / 2, -h / 2, w, h, 28); ctx.fill(); ctx.shadowColor = 'transparent';
   ctx.save(); rrect(-w / 2, -h / 2, w, h, 28); ctx.clip();
-  const by = water - bh * 0.62 + (lvl / Math.max(1, n)) * (bh * 1.05) + Math.sin(ct * 2.2) * 6, tilt = Math.sin(ct * 1.7) * 0.05 + (lvl / Math.max(1, n)) * 0.22;
+  const by = water - bh * 0.62 + lvl * (bh * 1.05) + Math.sin(ct * 2.2) * 6, tilt = Math.sin(ct * 1.7) * 0.05 + lvl * 0.22;
   ctx.save(); ctx.translate(0, by + bh / 2); ctx.rotate(tilt); drawBadge(0, 0, bh, c.badge); ctx.restore();
   const g = ctx.createLinearGradient(0, water, 0, h / 2); g.addColorStop(0, 'rgba(40,120,200,0.78)'); g.addColorStop(1, 'rgba(8,30,70,0.96)'); ctx.fillStyle = g;
   ctx.beginPath(); ctx.moveTo(-w / 2, h / 2); for (let x = -w / 2; x <= w / 2; x += 20) ctx.lineTo(x, water + Math.sin(x * 0.03 + ct * 3) * 8 + Math.sin(x * 0.07 - ct * 2) * 4); ctx.lineTo(w / 2, h / 2); ctx.closePath(); ctx.fill();
@@ -4133,7 +4135,8 @@ function chalkLine(x1, y1, x2, y2, k, seed, w, col) {
 }
 CARDS.chalk = function (c, ct, cx, cy) {
   const bw = c.w || 900, bh = c.h || 560, n = c.n || 6, a = eOut(pr(ct, 0, 0.4));
-  ctx.save(); ctx.globalAlpha *= a; ctx.translate(cx, cy); ctx.rotate(c.tilt != null ? c.tilt : -0.02);
+  const push = 1 + Math.min(c.pushMax || 0.1, (c.push != null ? c.push : 0.022) * ct);   // a slow push-in so a finished tally never sits still
+  ctx.save(); ctx.globalAlpha *= a; ctx.translate(cx, cy); ctx.rotate((c.tilt != null ? c.tilt : -0.02) + Math.sin(ct * 0.9) * 0.006); ctx.scale(push, push);
   ctx.fillStyle = '#5b3a1e'; rrect(-bw / 2 - 22, -bh / 2 - 22, bw + 44, bh + 44, 12); ctx.fill();
   const g = ctx.createRadialGradient(0, 0, 50, 0, 0, bw * 0.7); g.addColorStop(0, '#2c3a33'); g.addColorStop(1, '#1b2420');
   ctx.fillStyle = g; ctx.fillRect(-bw / 2, -bh / 2, bw, bh);
@@ -4144,7 +4147,25 @@ CARDS.chalk = function (c, ct, cx, cy) {
   // tally marks, gates of five
   const done = (c.done || 0) + (c.newT != null && ct >= c.newT ? 1 : 0), mh = 150, sp = 46, top = -40;
   const groups = Math.ceil(n / 5), gw = 4 * sp + 70, total = groups * gw + (groups - 1) * 60;
-  for (let i = 0; i < n; i++) {
+  if (c.rows) {   // several tally rows (built for videos/city-part-9: W / D / L), each with a chalk label and a running count: rows: [{label, n, t|at, step, color}]
+    const rh = c.rowH || 140, top0 = -bh / 2 + (c.title ? 135 : 70), rsp = 40;
+    c.rows.forEach((r, ri) => {
+      const t0 = r.t != null ? r.t : 0.4 + ri * 0.8, st = r.step || 0.14, k0 = pr(ct, t0 - 0.25, 0.3); if (k0 <= 0) return;
+      const y = top0 + ri * rh, col = r.color || 'rgba(245,245,238,0.92)'; let cnt = 0;
+      ctx.save(); ctx.globalAlpha *= k0; font(400, 72, 'Marker'); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(r.label, -bw / 2 + 80, y + rh * 0.42); ctx.restore();
+      for (let i = 0; i < r.n; i++) {
+        const gi = Math.floor(i / 5), j = i % 5, gx = -bw / 2 + 175 + gi * (4 * rsp + 70), k = pr(ct, t0 + i * st, 0.25); if (k <= 0) continue; if (k >= 1) cnt++;
+        if (j < 4) chalkLine(gx + j * rsp, y + 8, gx + j * rsp + 5, y + rh * 0.78, k, 31 + ri * 9 + i);
+        else chalkLine(gx - 20, y + rh * 0.62, gx + 3 * rsp + 24, y + rh * 0.18, k, 31 + ri * 9 + i);
+      }
+      const ck = pr(ct, t0 + Math.max(0, r.n - 1) * st, 0.2); if (ck <= 0) return;
+      const pop = 1 + 0.35 * Math.max(0, 1 - (ct - t0 - Math.max(0, r.n - 1) * st) / 0.35);
+      ctx.save(); ctx.translate(bw / 2 - 80, y + rh * 0.42); ctx.scale(pop, pop); font(400, 84, 'Marker'); ctx.fillStyle = col; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(r.n ? cnt : 0), 0, 0);
+      if (!r.n) { ctx.strokeStyle = col; ctx.lineWidth = 6; ctx.beginPath(); ctx.ellipse(0, 0, 62, 54, -0.2, 0, 6.28 * ck); ctx.stroke(); }
+      ctx.restore();
+    });
+  }
+  for (let i = 0; i < (c.rows ? 0 : n); i++) {
     const gi = Math.floor(i / 5), j = i % 5, gx = -total / 2 + gi * (gw + 60);
     const isNew = c.newT != null && i === (c.done || 0);
     const k = i < (c.done || 0) ? 1 : isNew ? pr(ct, c.newT, 0.35) : c.step ? pr(ct, (c.start || 0.4) + (i - (c.done || 0)) * c.step, 0.3) : 0;
@@ -5189,7 +5210,8 @@ function cardEvents(c) {
     case 'photo': ev.push({ t: 0, type: 'whoosh' }); if (c.ripT != null) ev.push({ t: c.ripT, type: 'impact' }, { t: c.ripT, type: 'swish' }); break;
     case 'calendar': { const n = c.to - c.from; for (let i = 1; i <= n; i++) ev.push({ t: (c.start || 0.5) + Math.pow(i / n, 1 / 1.6) * (c.dur || 2.2), type: 'swipe' }); ev.push({ t: (c.start || 0.5) + (c.dur || 2.2), type: 'impact' }); break; }
     case 'letter': for (let t = 0.5; t < 0.5 + (c.write || 2.5); t += 0.12) ev.push({ t, type: 'tick' }); break;
-    case 'chalk': if (c.newT != null) ev.push({ t: c.newT, type: 'swipe' }); if (c.step) for (let i = c.done || 0; i < c.n; i++) ev.push({ t: (c.start || 0.4) + (i - (c.done || 0)) * c.step, type: 'swipe' }); break;
+    case 'chalk': if (c.newT != null) ev.push({ t: c.newT, type: 'swipe' }); if (c.step && !c.rows) for (let i = c.done || 0; i < c.n; i++) ev.push({ t: (c.start || 0.4) + (i - (c.done || 0)) * c.step, type: 'swipe' });
+      (c.rows || []).forEach((r, ri) => { const t0 = r.t != null ? r.t : 0.4 + ri * 0.8, st = r.step || 0.14; for (let i = 0; i < r.n; i++) ev.push({ t: t0 + i * st, type: 'swipe' }); ev.push({ t: t0 + Math.max(0, r.n - 1) * st + 0.05, type: r.n ? 'tick' : 'pop' }); }); break;
     case 'clock': for (let t = 0.3; t < 0.3 + (c.dur || 2.2); t += 0.075) ev.push({ t, type: 'tick' }); ev.push({ t: 0.3 + (c.dur || 2.2), type: 'impact' }); break;
     case 'tickets': if (c.newT != null) ev.push({ t: c.newT, type: 'swish' }, { t: c.newT + 0.5, type: 'impact' }); break;
     case 'scales': ev.push({ t: 0.3, type: 'swish' }, { t: 0.9, type: 'impact' }); for (let t = 0.3; t < 1.5; t += 0.075) ev.push({ t, type: 'tick' }); break;

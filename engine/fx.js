@@ -7,7 +7,7 @@ function fxCanvas(w, h) { const c = document.createElement('canvas'); c.width = 
 function withCtx(c2, fn) { const keep = ctx, list = S.auditList; ctx = c2; S.auditList = null; try { fn(); } finally { ctx = keep; S.auditList = list; } }
 const eIn = t => t * t * t;
 function pill(text, x, y, fs, bg, fg, align) {   // a rounded label; align: 'center' | 'left'
-  font(800, fs, 'Inter', '1px'); const tw = ctx.measureText(text).width + fs * 1.1, h = fs * 1.6, x0 = align === 'left' ? x : x - tw / 2;
+  font(800, fs, 'Inter', '1px'); const tw = ctx.measureText(text).width + fs * 1.1, h = fs * 1.6, x0 = align === 'left' ? x : align === 'right' ? x - tw : x - tw / 2;
   ctx.fillStyle = bg; rrect(x0, y - h / 2, tw, h, h / 2); ctx.fill();
   ctx.fillStyle = fg; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(text, x0 + tw / 2, y + fs * 0.04);
   return tw;
@@ -523,5 +523,129 @@ CARDS.odometer.events = c => {
   else { const t0 = c.rollT != null ? c.rollT : 0.5, d = c.dur || 2.2, n = Math.abs((c.to || c.from) - c.from);
     for (let i = 1; i <= n; i++) { const u = 1 - Math.pow(1 - i / n, 1 / 2.2); ev.push({ t: t0 + (c.linear ? i / n : u) * d, type: 'tick' }); } }
   if (c.target != null) { const tt = c.steps && c.steps.length ? (c.steps.find(s => s.value >= c.target) || {}).t : (c.to >= c.target ? (c.rollT != null ? c.rollT : 0.5) + (c.dur || 2.2) : null); if (tt != null) ev.push({ t: tt + 0.3, type: 'impact' }, { t: tt + 0.35, type: 'crowd' }); }
+  return ev;
+};
+
+// ---------- lift ----------
+// League lift (built for videos/city-part-9: "bottom, then top four"): a lift shaft where every floor is a league position. The club's glass lift car (a drawn player
+// inside, a stylised shield on the roof) rides between floors on words; the shaft scrolls past with speed streaks, the LED display above counts the floor,
+// each floor passed ticks and the car dings on arrival. A rail on the right shows where the car is in the whole league.
+// {type: "lift", floors: 20, from: 20, steps: [{to, t|at, dur, label, color}], startLabel, zone: {from, to, label, color} (top), danger: {from, to, label, color} (bottom),
+//  player (the look inside the car), badge, color (car), title, w (620), h (1180), floorH (180), rail: true}
+function liftPos(c, ct) {
+  let p = c.from != null ? c.from : (c.floors || 20);
+  for (const s of (c.steps || [])) {
+    const t = s.t != null ? s.t : 99, d = s.dur || liftDur(Math.abs(s.to - p)), u = pr(ct, t, d);
+    if (u <= 0) break;
+    const a = p; p = lerp(a, s.to, ease(u));
+    if (u >= 1) { const since = ct - t - d; p += Math.sign(s.to - a) * 0.07 * Math.sin(since * 16) * Math.exp(-since * 7); }   // the car settles with a small bounce
+  }
+  return p;
+}
+const liftDur = n => Math.max(0.6, 0.3 + 0.1 * n);
+const ordinal = n => { const m = n % 100; return (m > 10 && m < 14) ? 'TH' : (['TH', 'ST', 'ND', 'RD'][n % 10] || 'TH'); };
+CARDS.lift = function (c, ct, cx, cy) {
+  const k = eOut(pr(ct, 0, 0.45)); if (k <= 0) return;
+  const F = c.floors || 20, w = c.w || 620, h = c.h || 1180, fh = c.floorH || 250, dispH = 150, sTop = -h / 2 + dispH + 56, sh = h / 2 - sTop;
+  const zone = c.zone, dang = c.danger, inZ = (f, z) => z && f >= z.from && f <= z.to;
+  const p = liftPos(c, ct), v = (p - liftPos(c, ct - 1 / 60)) * 60, sp = Math.min(1, Math.abs(v) / 9), fl = Math.round(p);
+  const carW = c.carW || 340, carH = c.carH || Math.min(fh - 30, 220), carMid = sTop + sh * 0.55, carBot = carMid + carH / 2;
+  const slabY = f => carBot - (p - f) * fh;   // floor f's slab on screen (the car stands on it when p = f)
+  const zc = (zone && zone.color) || '#21c55d', dc = (dang && dang.color) || '#ff4d5e', carC = c.color || '#6CABDD';
+  const lastStep = (c.steps || []).filter(s => s.t != null && ct >= s.t + (s.dur || 0.6)).pop(), arr = lastStep ? ct - lastStep.t - (lastStep.dur || liftDur(Math.abs(lastStep.to - (c.from || F)))) : 9;
+  const ox = c.rail === false ? 0 : -34;
+  ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx + ox, cy + (1 - k) * 60);
+  // --- LED floor display over the shaft
+  const dw = 470;
+  ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 36; ctx.shadowOffsetY = 14;
+  const mg = ctx.createLinearGradient(0, -h / 2, 0, -h / 2 + dispH); mg.addColorStop(0, '#9aa1ab'); mg.addColorStop(0.5, '#4d535c'); mg.addColorStop(1, '#2a2e35');
+  ctx.fillStyle = mg; rrect(-dw / 2, -h / 2, dw, dispH, 22); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = '#07080b'; rrect(-dw / 2 + 16, -h / 2 + 16, dw - 32, dispH - 32, 14); ctx.fill();
+  const dcol = inZ(fl, zone) ? '#f1c453' : inZ(fl, dang) ? dc : '#ffb347', blink = inZ(fl, dang) && Math.abs(v) < 0.3 ? 0.65 + 0.35 * Math.abs(Math.sin(ct * 5)) : 1;
+  const up = v < -0.3, down = v > 0.3;
+  ctx.save(); ctx.translate(-dw / 2 + 74, -h / 2 + dispH / 2); ctx.fillStyle = up ? '#21c55d' : down ? dc : 'rgba(255,255,255,0.12)';
+  ctx.beginPath(); if (down) { ctx.moveTo(-26, -18); ctx.lineTo(26, -18); ctx.lineTo(0, 22); } else { ctx.moveTo(-26, 18); ctx.lineTo(26, 18); ctx.lineTo(0, -22); } ctx.closePath(); ctx.fill(); ctx.restore();
+  ctx.save(); ctx.globalAlpha *= blink; ctx.shadowColor = dcol; ctx.shadowBlur = 24; font(900, 104, 'Mono', '0px'); ctx.fillStyle = dcol; ctx.textAlign = 'right'; ctx.textBaseline = 'middle';
+  const nx = dw / 2 - 118; ctx.fillText(String(fl), nx, -h / 2 + dispH / 2 + 6); font(900, 38, 'Mono', '2px'); ctx.textAlign = 'left'; ctx.fillText(ordinal(fl), nx + 8, -h / 2 + dispH / 2 - 22); ctx.restore();
+  if (c.title) { font(700, 23, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.title.toUpperCase(), 0, -h / 2 + dispH + 30); }
+  // --- the shaft
+  ctx.save(); rrect(-w / 2, sTop, w, sh, 24); ctx.clip();
+  const bg = ctx.createLinearGradient(-w / 2, 0, w / 2, 0); bg.addColorStop(0, '#171b22'); bg.addColorStop(0.5, '#232833'); bg.addColorStop(1, '#14171d'); ctx.fillStyle = bg; ctx.fillRect(-w / 2, sTop, w, sh);
+  for (let f = 1; f <= F; f++) {
+    const y = slabY(f), top = y - fh; if (top > h / 2 || y < sTop - 20) continue;
+    const zz = inZ(f, zone) ? zc : inZ(f, dang) ? dc : null;
+    if (zz) { ctx.fillStyle = zz; ctx.globalAlpha *= 0.16; ctx.fillRect(-w / 2, top, w, fh); ctx.globalAlpha /= 0.16; }
+    const edge = Math.min(y - fh / 2 - 40 - sTop, h / 2 - (y - fh / 2 + 52));   // the number fades out as it nears the window's edge (never half-clipped)
+    ctx.save(); ctx.translate(-w / 2 + 66, y - fh / 2); ctx.scale(1, 1 + sp * 0.9); ctx.globalAlpha *= (1 - sp * 0.45) * Math.max(0, Math.min(1, edge / 40));
+    font(900, 64, 'Inter', '-2px'); ctx.fillStyle = zz || 'rgba(255,255,255,0.32)'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(String(f), 0, 0);
+    font(800, 18, 'Mono', '2px'); ctx.fillText(ordinal(f), 0, 40); ctx.restore();
+    const sg = ctx.createLinearGradient(0, y - 4, 0, y + 14); sg.addColorStop(0, '#5a616c'); sg.addColorStop(1, '#262a31'); ctx.fillStyle = sg; ctx.fillRect(-w / 2, y - 4, w, 18);
+  }
+  for (const [z, col, ink] of [[zone, zc, '#06140b'], [dang, dc, '#ffffff']]) {   // the zone's name runs up the right wall, beside the car
+    if (!z || !z.label) continue; const ym = (slabY(z.to) + slabY(z.from) - fh) / 2;
+    font(800, 22, 'Inter', '1px'); const half = (ctx.measureText(z.label.toUpperCase()).width + 24) / 2 + 6; if (ym - half < sTop || ym + half > h / 2) continue;   // only when the whole label is in the window
+    ctx.save(); ctx.translate(w / 2 - 34, ym); ctx.rotate(-Math.PI / 2); pill(z.label.toUpperCase(), 0, 0, 22, col, ink); ctx.restore();
+  }
+  { const yb = slabY(F) + 14; if (yb < h / 2) {   // rock bottom: hazard stripes under the last floor
+    ctx.save(); ctx.beginPath(); ctx.rect(-w / 2, yb, w, h / 2 - yb); ctx.clip(); ctx.fillStyle = '#16130a'; ctx.fillRect(-w / 2, yb, w, h / 2 - yb);
+    for (let x = -w / 2 - 80; x < w / 2 + 80; x += 56) { ctx.fillStyle = '#e9b949'; ctx.beginPath(); ctx.moveTo(x, yb); ctx.lineTo(x + 28, yb); ctx.lineTo(x + 28 - 40, yb + 40); ctx.lineTo(x - 40, yb + 40); ctx.closePath(); ctx.fill(); }
+    ctx.restore(); } }
+  for (const s of [-1, 1]) { const rx = s * (carW / 2 + 22); ctx.fillStyle = 'rgba(190,198,210,0.35)'; ctx.fillRect(rx - 4, sTop, 8, sh); ctx.fillStyle = 'rgba(255,255,255,0.18)'; ctx.fillRect(rx - 4, sTop, 2, sh); }
+  if (sp > 0.05) {   // speed streaks
+    const R = rng(c.seed || 11); ctx.strokeStyle = '#ffffff'; ctx.lineCap = 'round';
+    for (let i = 0; i < 26; i++) { const x = -w / 2 + R() * w, L = 120 + R() * 260, yy = ((R() * 2000 + p * fh * 1.3) % (sh + L)) + sTop - L / 2;
+      ctx.globalAlpha = (0.12 + R() * 0.3) * sp * k; ctx.lineWidth = 2 + R() * 3; ctx.beginPath(); ctx.moveTo(x, yy); ctx.lineTo(x, yy + L); ctx.stroke(); }
+    ctx.globalAlpha = k;
+  }
+  // cables
+  const shx = Math.sin(ct * 47) * 2.5 * sp, bob = Math.abs(v) < 0.2 ? Math.sin(ct * 2.4) * 3 : 0;
+  ctx.strokeStyle = 'rgba(200,205,214,0.7)'; ctx.lineWidth = 4; for (const s of [-1, 1]) { ctx.beginPath(); ctx.moveTo(s * 46 + Math.sin(ct * 1.3 + s) * 3, sTop); ctx.lineTo(s * 46 + shx, carMid - carH / 2 - 30 + bob); ctx.stroke(); }
+  // arrival glow
+  if (arr < 0.9) { const g = 1 - arr / 0.9, R2 = carW * (0.6 + arr * 0.5); ctx.save(); ctx.globalCompositeOperation = 'lighter'; const rg = ctx.createRadialGradient(0, carMid, 0, 0, carMid, R2);
+    const gc = (lastStep && lastStep.color) || (inZ(fl, zone) ? zc : inZ(fl, dang) ? dc : '#ffffff'); rg.addColorStop(0, gc); rg.addColorStop(1, 'rgba(0,0,0,0)'); ctx.globalAlpha = 0.55 * g * k; ctx.fillStyle = rg; ctx.fillRect(-w / 2, carMid - R2, w, 2 * R2); ctx.restore(); }
+  // --- the car
+  ctx.save(); ctx.translate(shx, carMid + bob);
+  ctx.shadowColor = 'rgba(0,0,0,0.55)'; ctx.shadowBlur = 30; ctx.shadowOffsetY = 12;
+  ctx.fillStyle = carC; rrect(-carW / 2, -carH / 2, carW, carH, 16); ctx.fill(); ctx.shadowColor = 'transparent';
+  ctx.fillStyle = 'rgba(0,0,0,0.28)'; ctx.fillRect(-carW / 2, -carH / 2, carW, 20);   // roof strip
+  const gx = -carW / 2 + 16, gy = -carH / 2 + 26, gw = carW - 32, gh = carH - 42;
+  ctx.save(); rrect(gx, gy, gw, gh, 10); ctx.clip();
+  const ig = ctx.createLinearGradient(0, gy, 0, gy + gh); ig.addColorStop(0, '#dfe8ef'); ig.addColorStop(1, '#9fb0bf'); ctx.fillStyle = ig; ctx.fillRect(gx, gy, gw, gh);
+  if (c.player) drawPlayer(0, gy + gh * 2.12, gh * 2.0, Object.assign({ front: true, chest: true }, c.player), ct, 0, 1);
+  ctx.globalAlpha *= 0.22; ctx.fillStyle = '#ffffff';
+  for (const o of [-0.3, 0.12]) { ctx.beginPath(); ctx.moveTo(gx + gw * (0.5 + o), gy); ctx.lineTo(gx + gw * (0.62 + o), gy); ctx.lineTo(gx + gw * (0.36 + o), gy + gh); ctx.lineTo(gx + gw * (0.24 + o), gy + gh); ctx.closePath(); ctx.fill(); }
+  ctx.restore();
+  ctx.strokeStyle = 'rgba(0,0,0,0.35)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.moveTo(0, gy); ctx.lineTo(0, gy + gh); ctx.stroke();   // the doors' seam
+  ctx.strokeStyle = 'rgba(255,255,255,0.5)'; ctx.lineWidth = 3; rrect(gx, gy, gw, gh, 10); ctx.stroke();
+  if (c.badge) drawBadge(0, -carH / 2 - 26, 62, c.badge);
+  ctx.restore();
+  // step label under the car
+  const lab = lastStep ? lastStep.label : c.startLabel;
+  if (lab && Math.abs(v) < 0.4) { const lk = lastStep ? eBack(pr(arr, 0.05, 0.35)) : 1; if (lk > 0) { ctx.save(); ctx.translate(0, carMid + carH / 2 + 52); ctx.scale(lk, lk);
+    pill(lab.toUpperCase(), 0, 0, 26, 'rgba(8,10,15,0.92)', inZ(fl, zone) ? '#f1c453' : inZ(fl, dang) ? '#ff8a95' : '#ffffff'); ctx.restore(); } }
+  ctx.restore();
+  ctx.strokeStyle = 'rgba(255,255,255,0.16)'; ctx.lineWidth = 3; rrect(-w / 2, sTop, w, sh, 24); ctx.stroke();
+  // --- the rail: the whole league, with the car's place on it
+  if (c.rail !== false) {
+    const rx = w / 2 + 52, r0 = sTop + 30, r1 = h / 2 - 30, fy = f => lerp(r0, r1, (f - 1) / Math.max(1, F - 1));
+    ctx.fillStyle = 'rgba(8,10,15,0.85)'; rrect(rx - 24, r0 - 30, 48, r1 - r0 + 60, 24); ctx.fill();
+    for (let f = 1; f <= F; f++) { ctx.fillStyle = inZ(f, zone) ? zc : inZ(f, dang) ? dc : 'rgba(255,255,255,0.35)'; ctx.beginPath(); ctx.arc(rx, fy(f), 5, 0, 7); ctx.fill(); }
+    font(800, 20, 'Mono', '0px'); ctx.fillStyle = '#e6e8ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText('1', rx, r0 - 48); ctx.fillText(String(F), rx, r1 + 48);
+    const my = fy(Math.max(1, Math.min(F, p)));
+    ctx.save(); ctx.shadowColor = carC; ctx.shadowBlur = 18; ctx.fillStyle = carC; ctx.beginPath(); ctx.arc(rx, my, 16, 0, 7); ctx.fill(); ctx.shadowColor = 'transparent'; ctx.strokeStyle = '#ffffff'; ctx.lineWidth = 4; ctx.stroke(); ctx.restore();
+  }
+  ctx.restore();
+};
+CARDS.lift.noSlide = true;
+CARDS.lift.events = c => {
+  const ev = [{ t: 0.05, type: 'swish' }];
+  let prev = Math.round(liftPos(c, 0));
+  const steps = (c.steps || []).filter(s => s.t != null);
+  for (const s of steps) {
+    const d = s.dur || liftDur(Math.abs(s.to - prev)); if (Math.abs(s.to - prev) >= 3) ev.push({ t: s.t, type: 'whoosh' });
+    for (let tt = s.t; tt <= s.t + d; tt += 1 / 120) { const f = Math.round(liftPos(c, tt)); if (f !== prev) { ev.push({ t: tt, type: 'tick' }); prev = f; } }
+    ev.push({ t: s.t + d, type: 'ding' }); if (s.impact) ev.push({ t: s.t + d, type: 'impact' });
+    prev = s.to;
+  }
   return ev;
 };

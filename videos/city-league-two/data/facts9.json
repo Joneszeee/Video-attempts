@@ -1,0 +1,384 @@
+{
+ "asof": "2026-12-10",
+ "championship_cb_goals": [
+  {
+   "name": "Konstantinos Mavropanos",
+   "club": "West Ham United",
+   "g": 7
+  },
+  {
+   "name": "Ladislav Krejcí",
+   "club": "Wolverhampton Wanderers",
+   "g": 3
+  },
+  {
+   "name": "Jimmy Dunne",
+   "club": "Queens Park Rangers",
+   "g": 3
+  },
+  {
+   "name": "Japhet Tanganga",
+   "club": "Sheffield United",
+   "g": 3
+  },
+  {
+   "name": "Ben Wilmot",
+   "club": "Stoke City",
+   "g": 3
+  },
+  {
+   "name": "Ruairi McConville",
+   "club": "Norwich City",
+   "g": 2
+  }
+ ],
+ "pl_gain_by_slot": {
+  "McCracken": 0.0477,
+  "Lewis": -0.0616,
+  "Doyle": 0.0798,
+  "Mavropanos": 0.05,
+  "O'Reilly": 0.0017,
+  "Iroegbunam": -0.0846,
+  "Ward-Prowse": 0.0991,
+  "Bowen": -0.1079,
+  "Foden": -0.1499,
+  "Rogers": -0.076,
+  "Haaland": -0.242
+ },
+ "weakest": "Ward-Prowse",
+ "dm_candidates": [
+  {
+   "name": "Pascal Gross",
+   "club": "Brighton & Hove Albion",
+   "starts": 14,
+   "g": 4,
+   "a": 4,
+   "ga_per_start": 0.71,
+   "adds": 0.35015
+  },
+  {
+   "name": "Declan Rice",
+   "club": "Arsenal",
+   "starts": 12,
+   "g": 0,
+   "a": 6,
+   "ga_per_start": 0.67,
+   "adds": 0.34427
+  },
+  {
+   "name": "Dominik Szoboszlai",
+   "club": "Liverpool",
+   "starts": 11,
+   "g": 3,
+   "a": 1,
+   "ga_per_start": 1.0,
+   "adds": 0.24543
+  },
+  {
+   "name": "Chema Andrés",
+   "club": "Brighton & Hove Albion",
+   "starts": 10,
+   "g": 1,
+   "a": 1,
+   "ga_per_start": 0.5,
+   "adds": 0.24459
+  },
+  {
+   "name": "Bruno Guimarães",
+   "club": "Arsenal",
+   "starts": 8,
+   "g": 2,
+   "a": 0,
+   "ga_per_start": 1.12,
+   "adds": 0.21145
+  },
+  {
+   "name": "Vitaly Janelt",
+   "club": "Brentford",
+   "starts": 13,
+   "g": 3,
+   "a": 0,
+   "ga_per_start": 0.92,
+   "adds": 0.20847
+  },
+  {
+   "name": "Regan Slater",
+   "club": "Hull City",
+   "starts": 14,
+   "g": 1,
+   "a": 2,
+   "ga_per_start": 1.0,
+   "adds": 0.19168
+  },
+  {
+   "name": "João Gomes",
+   "club": "Aston Villa",
+   "starts": 8,
+   "g": 2,
+   "a": 1,
+   "ga_per_start": 1.88,
+   "adds": 0.1721
+  },
+  {
+   "name": "Moisés Caicedo",
+   "club": "Chelsea",
+   "starts": 9,
+   "g": 1,
+   "a": 1,
+   "ga_per_start": 1.33,
+   "adds": 0.16931
+  },
+  {
+   "name": "Xaver Schlager",
+   "club": "Nottingham Forest",
+   "starts": 12,
+   "g": 0,
+   "a": 2,
+   "ga_per_start": 1.25,
+   "adds": 0.1277
+  },
+  {
+   "name": "Mamadou Sangare",
+   "club": "Brentford",
+   "starts": 10,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 0.9,
+   "adds": 0.12747
+  },
+  {
+   "name": "Romeo Lavia",
+   "club": "Chelsea",
+   "starts": 10,
+   "g": 1,
+   "a": 1,
+   "ga_per_start": 1.8,
+   "adds": 0.11648
+  },
+  {
+   "name": "Alexis Mac Allister",
+   "club": "Liverpool",
+   "starts": 11,
+   "g": 1,
+   "a": 0,
+   "ga_per_start": 1.09,
+   "adds": 0.10324
+  },
+  {
+   "name": "Ao Tanaka",
+   "club": "Leeds United",
+   "starts": 12,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 0.92,
+   "adds": 0.10242
+  },
+  {
+   "name": "Nico González",
+   "club": "Newcastle United",
+   "starts": 8,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.62,
+   "adds": 0.07654
+  },
+  {
+   "name": "Sandro Tonali",
+   "club": "Tottenham Hotspur",
+   "starts": 13,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.0,
+   "adds": 0.07229
+  },
+  {
+   "name": "Ethan Ampadu",
+   "club": "Leeds United",
+   "starts": 14,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 0.86,
+   "adds": 0.07144
+  },
+  {
+   "name": "Harrison Armstrong",
+   "club": "Everton",
+   "starts": 11,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.27,
+   "adds": 0.07073
+  },
+  {
+   "name": "Shea Charles",
+   "club": "Fulham",
+   "starts": 12,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.17,
+   "adds": 0.06945
+  },
+  {
+   "name": "Sander Berge",
+   "club": "Fulham",
+   "starts": 12,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.25,
+   "adds": 0.05694
+  },
+  {
+   "name": "Boubacar Kamara",
+   "club": "Aston Villa",
+   "starts": 13,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 1.54,
+   "adds": 0.04093
+  },
+  {
+   "name": "Youri Tielemans",
+   "club": "Manchester United",
+   "starts": 13,
+   "g": 1,
+   "a": 1,
+   "ga_per_start": 2.15,
+   "adds": 0.03896
+  },
+  {
+   "name": "Kobbie Mainoo",
+   "club": "Manchester United",
+   "starts": 9,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 2.33,
+   "adds": 0.03031
+  },
+  {
+   "name": "Adam Wharton",
+   "club": "Crystal Palace",
+   "starts": 14,
+   "g": 1,
+   "a": 1,
+   "ga_per_start": 2.5,
+   "adds": 0.02573
+  },
+  {
+   "name": "Sasa Lukic",
+   "club": "Ipswich Town",
+   "starts": 10,
+   "g": 0,
+   "a": 1,
+   "ga_per_start": 2.0,
+   "adds": 0.02119
+  },
+  {
+   "name": "Matt Crooks",
+   "club": "Hull City",
+   "starts": 8,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.0,
+   "adds": 0.01657
+  },
+  {
+   "name": "Daichi Kamada",
+   "club": "Crystal Palace",
+   "starts": 14,
+   "g": 1,
+   "a": 3,
+   "ga_per_start": 2.5,
+   "adds": 0.01553
+  },
+  {
+   "name": "Mateus Fernandes",
+   "club": "Tottenham Hotspur",
+   "starts": 8,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 0.88,
+   "adds": 0.00209
+  },
+  {
+   "name": "Tyler Adams",
+   "club": "AFC Bournemouth",
+   "starts": 12,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.17,
+   "adds": -0.02652
+  },
+  {
+   "name": "Lewis Miley",
+   "club": "Newcastle United",
+   "starts": 11,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.64,
+   "adds": -0.06777
+  },
+  {
+   "name": "Caleb Yirenkyi",
+   "club": "Coventry City",
+   "starts": 8,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.62,
+   "adds": -0.06858
+  },
+  {
+   "name": "James McAtee",
+   "club": "Nottingham Forest",
+   "starts": 12,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.42,
+   "adds": -0.07899
+  },
+  {
+   "name": "James Garner",
+   "club": "Everton",
+   "starts": 13,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.46,
+   "adds": -0.08457
+  },
+  {
+   "name": "Exequiel Palacios",
+   "club": "Ipswich Town",
+   "starts": 10,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.9,
+   "adds": -0.09136
+  },
+  {
+   "name": "Granit Xhaka",
+   "club": "Sunderland",
+   "starts": 10,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.7,
+   "adds": -0.10089
+  },
+  {
+   "name": "Matt Grimes",
+   "club": "Coventry City",
+   "starts": 11,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.82,
+   "adds": -0.10383
+  },
+  {
+   "name": "Noah Sadiki",
+   "club": "Sunderland",
+   "starts": 14,
+   "g": 0,
+   "a": 0,
+   "ga_per_start": 1.5,
+   "adds": -0.11774
+  }
+ ]
+}

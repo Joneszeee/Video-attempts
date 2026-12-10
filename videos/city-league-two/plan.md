@@ -233,3 +233,12 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
   with the wide attackers as "AM-L"/"AM-R". The first run grouped every LM/RM as a wide player, so Ward-Prowse (LM/RM at Southampton) was judged against wingers' goal output and the winger averages were diluted.
   Now a team's LM/RM count as central midfielders when the same team starts an AM-L or AM-R, and as wide players otherwise. The model was rebuilt and **the season re-run on the same seed (2040)**, with the same odds and scorer seeds.
   For the record, the first run (discarded): City lost at Old Trafford on matchday 1, were 20th after matchday 3, 1st after matchday 11 and 5th on 32 points after matchday 19; pre-season top four 28.9% with Rogers, 32.8% with Moylan.
+
+### Part 9 result (official run, seed 2040; built 10 Dec 2026)
+- Matchday 1: United 1–0 City at Old Trafford (Haaland out; Matheus Cunha 46', squad9 seed 2042). Matchday 2: City 1–6 Arsenal. **20th after matchday 3**, 13th after matchday 1.
+- Matchdays 4–11: W6 D2 L0; **4th after matchday 11** (City 1–0 Spurs, Haaland). Matchdays 12–19: defeats to Liverpool, Bournemouth, Chelsea and Brentford.
+- **Halfway: 6th on 30 (W9 D3 L7, 32–26)**; Bournemouth 38, Arsenal 37, Liverpool 34, Brentford 34, Everton 31. Man United 18th on 16; Leeds 19th, Ipswich 20th.
+- Odds (10,000 runs): pre-season top four 25% with Rogers, 30% with Moylan (seed 7); after matchday 19 City top four 22%, United relegated 28% (seed 9).
+- City's scorers: Haaland 12 goals + 3 assists, Bowen 5 + 3, Rogers 4 + 7, Foden 4 + 3, Mavropanos 2 + 1.
+- The model's weakest slot after matchday 19 is Ward-Prowse's (central midfield); the January poll is the model's top three for it from the real Premier League (8+ starts, not at the real Man City; `facts9.json`):
+  Pascal Gross (Brighton), Declan Rice (Arsenal), Dominik Szoboszlai (Liverpool). **Part 10 = matchdays 20–38: ask the user the length first, then continue seed 2040.**

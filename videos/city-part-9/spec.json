@@ -1,0 +1,2649 @@
+{
+ "title": "Man City in League Two · Part 9",
+ "brand": "theo6k",
+ "accent": "#e9b949",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Man City in League Two, Part 9 · a football simulation",
+   "headline": "City: [bottom]. Then [top four].",
+   "hookWords": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.45,
+   "flashes": 8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -20,
+     18,
+     -30
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "camera": {
+    "pos": [
+     16,
+     12,
+     -22
+    ],
+    "tgt": [
+     0,
+     0,
+     6
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "lift",
+     "y": 1130,
+     "delay": -1.1,
+     "floors": 20,
+     "from": 13,
+     "title": "Premier League · position",
+     "clear": false,
+     "steps": [
+      {
+       "to": 20,
+       "at": "bottom",
+       "lag": -0.95,
+       "dur": 1.0,
+       "label": "after 3 games",
+       "impact": true
+      },
+      {
+       "to": 4,
+       "at": "Eight games later",
+       "lag": -0.05,
+       "dur": 1.6,
+       "label": "matchday 11"
+      }
+     ],
+     "zone": {
+      "from": 1,
+      "to": 4,
+      "label": "top four"
+     },
+     "danger": {
+      "from": 18,
+      "to": 20,
+      "label": "relegation"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "color": "#6cabdd",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "skin": "#f1d3bd",
+      "hair": "#d9b46a",
+      "name": "HAALAND",
+      "num": 9,
+      "foot": "left"
+     }
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · season 5",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shake": [
+    {
+     "at": "bottom",
+     "lag": 0.05,
+     "amount": 16
+    }
+   ],
+   "speedlines": [
+    {
+     "t": 0.0,
+     "dur": 0.9,
+     "amount": 0.7
+    },
+    {
+     "at": "Eight games later",
+     "lag": 0.1,
+     "dur": 1.3,
+     "amount": 0.5
+    }
+   ],
+   "vo": "Man City were bottom of the Premier League. Eight games later, they were in the top four."
+  },
+  {
+   "kicker": "Man City in League Two, Part 9 · Premier League",
+   "headline": "You voted: [Rogers].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.4,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -9,
+     6,
+     -16
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     6,
+     3,
+     -8
+    ],
+    "tgt": [
+     0,
+     1.3,
+     10
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "poll",
+     "y": 1020,
+     "delay": 0.1,
+     "question": "Who should City sign next?",
+     "clear": false,
+     "hideAt": "signed",
+     "hideLag": -0.4,
+     "options": [
+      {
+       "label": "Barnes",
+       "color": "#9aa0a8",
+       "fill": 0.17,
+       "pct": "17%"
+      },
+      {
+       "label": "Rogers",
+       "color": "#e9b949",
+       "fill": 0.68,
+       "pct": "68%"
+      },
+      {
+       "label": "Barcola",
+       "color": "#9aa0a8",
+       "fill": 0.15,
+       "pct": "15%"
+      }
+     ]
+    },
+    {
+     "type": "flytext",
+     "text": "89 VOTES",
+     "at": "You voted",
+     "lag": -0.1,
+     "color": "#e9b949",
+     "size": 120,
+     "y": 1480,
+     "endScale": 0.7,
+     "hideAt": "signed",
+     "hideLag": -0.4
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 5 · the summer window",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "signed",
+     "lag": -0.35,
+     "cut": true,
+     "headline": "City signed [Rogers].",
+     "scene": {
+      "type": "stadium",
+      "crowd": [
+       "#6cabdd",
+       "#ffffff",
+       "#6cabdd",
+       "#1c2c5b"
+      ],
+      "seed": 6
+     },
+     "lights": 0.9,
+     "focus": 0,
+     "flashes": 18,
+     "camFrom": {
+      "pos": [
+       0.6,
+       1.5,
+       -3.4
+      ],
+      "tgt": [
+       0,
+       1.35,
+       8
+      ]
+     },
+     "camera": {
+      "pos": [
+       -0.4,
+       1.5,
+       -2.3
+      ],
+      "tgt": [
+       0,
+       1.4,
+       8
+      ]
+     },
+     "move": 3,
+     "moveEase": "linear",
+     "players": [
+      {
+       "name": "ROGERS",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "x": 0,
+       "z": 1.0,
+       "front": true,
+       "chest": true,
+       "enter": "walk",
+       "fromZ": 6.0,
+       "delay": 0.0,
+       "label": "Morgan Rogers",
+       "labelDelay": 0.35,
+       "tag": 68,
+       "tagLabel": "% of your votes",
+       "tagDelay": 0.8,
+       "skin": "#7a4e32",
+       "hair": "#141010"
+      }
+     ],
+     "card": [
+      {
+       "type": "flytext",
+       "text": "FROM CHELSEA",
+       "at": "from Chelsea",
+       "lag": -0.15,
+       "color": "#5b9bff",
+       "size": 110,
+       "y": 1560,
+       "endScale": 0.8
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Season 5 · the summer window",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "A football simulation, Part nine. You voted, and City signed Morgan Rogers from Chelsea."
+  },
+  {
+   "kicker": "Part 8 · the ratings",
+   "headline": "Rated [too low]?",
+   "cut": true,
+   "transition": "polaroid",
+   "polaroidLabel": "Part 8",
+   "scene": {
+    "type": "studio",
+    "glow": "#6cabdd"
+   },
+   "accent": "#ff4d5e",
+   "players": [],
+   "card": [
+    {
+     "type": "scard",
+     "y": 1080,
+     "name": "Mavropanos",
+     "pos": "CB",
+     "ovr": 61,
+     "rarity": "bronze",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "name": "",
+      "num": null,
+      "skin": "#d9a988",
+      "hair": "#2a1d14"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "rows": [
+      {
+       "label": "West Ham · real",
+       "cells": [
+        [
+         7,
+         "goals"
+        ],
+        [
+         18,
+         "starts"
+        ]
+       ]
+      }
+     ],
+     "foot": "Part 8 rating",
+     "dx": -235,
+     "scale": 0.8,
+     "clear": false,
+     "snap": true,
+     "delay": -0.4,
+     "tilt": -0.05
+    },
+    {
+     "type": "scard",
+     "y": 1080,
+     "name": "Doyle",
+     "pos": "CB",
+     "ovr": 61,
+     "rarity": "bronze",
+     "player": {
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#1c2c5b"
+      },
+      "name": "",
+      "num": null,
+      "skin": "#f0c8a8",
+      "hair": "#3a2a1a"
+     },
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "rows": [
+      {
+       "label": "Wrexham · real",
+       "cells": [
+        [
+         19,
+         "starts"
+        ],
+        [
+         2,
+         "goals"
+        ]
+       ]
+      }
+     ],
+     "foot": "Part 8 rating",
+     "dx": 235,
+     "scale": 0.8,
+     "clear": false,
+     "snap": true,
+     "delay": -0.3,
+     "tilt": 0.05,
+     "seed": 17
+    },
+    {
+     "type": "pen",
+     "delay": 0.0,
+     "color": "#ff4d5e",
+     "strokes": [
+      {
+       "kind": "ellipse",
+       "cx": 190,
+       "cy": 880,
+       "rx": 80,
+       "ry": 66,
+       "at": "rated too low",
+       "lag": -0.3,
+       "dur": 0.5
+      },
+      {
+       "kind": "ellipse",
+       "cx": 660,
+       "cy": 880,
+       "rx": 80,
+       "ry": 66,
+       "at": "too low",
+       "lag": -0.1,
+       "dur": 0.5
+      },
+      {
+       "kind": "text",
+       "text": "too low?",
+       "x": 540,
+       "y": 1520,
+       "size": 76,
+       "at": "too low",
+       "lag": 0.2,
+       "dur": 0.5
+      }
+     ]
+    }
+   ],
+   "vo": "Were Mavropanos and Doyle rated too low? Now every player is rated on his own numbers."
+  },
+  {
+   "kicker": "Rated on his own numbers · Championship scale",
+   "headline": "Mavropanos: [70].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#2ecc71",
+   "lights": 0.55,
+   "focus": 0.45,
+   "players": [],
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -14,
+     9,
+     -20
+    ],
+    "tgt": [
+     0,
+     1,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     12,
+     7,
+     -16
+    ],
+    "tgt": [
+     0,
+     1,
+     10
+    ]
+   },
+   "move": 7,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "swing",
+     "y": 760,
+     "delay": 0.0,
+     "rowH": 150,
+     "title": "Rating · Part 8 → own numbers",
+     "leftHead": "Part 8",
+     "rightHead": "now",
+     "clear": false,
+     "rows": [
+      {
+       "label": "Mavropanos",
+       "from": 61,
+       "to": 70,
+       "toAt": "seventy",
+       "toLag": 0.35,
+       "good": true
+      },
+      {
+       "label": "Doyle",
+       "from": 61,
+       "to": 64,
+       "toAt": "sixty-four",
+       "toLag": -0.2,
+       "good": true
+      }
+     ]
+    },
+    {
+     "type": "bars",
+     "y": 1370,
+     "at": "Seven goals",
+     "lag": -0.4,
+     "label": "Championship centre-backs · league goals · real",
+     "clear": false,
+     "rows": [
+      {
+       "name": "Mavropanos",
+       "value": 7,
+       "accent": true
+      },
+      {
+       "name": "Krejčí",
+       "value": 3,
+       "accent": false
+      },
+      {
+       "name": "Dunne",
+       "value": 3,
+       "accent": false
+      }
+     ]
+    }
+   ],
+   "vo": "Mavropanos: sixty-one becomes seventy. Seven goals, the most of any Championship centre-back. Doyle: sixty-four."
+  },
+  {
+   "kicker": "Pre-season · 10,000 seasons simulated",
+   "headline": "The model: [Moylan].",
+   "cut": true,
+   "scene": {
+    "type": "stage"
+   },
+   "accent": "#e9b949",
+   "zoomFrom": 1.0,
+   "zoom": 1.1,
+   "lights": 0.85,
+   "players": [
+    {
+     "name": "MOYLAN",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "front": true,
+     "sx": 0.3,
+     "sy": 1420,
+     "scale": 0.95,
+     "label": "Moylan",
+     "labelDelay": 0.15,
+     "tag": 30,
+     "tagLabel": "% top four",
+     "tagAt": "thirty percent",
+     "skin": "#f0c8a8",
+     "hair": "#6a4a2a"
+    },
+    {
+     "name": "ROGERS",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "front": true,
+     "sx": 0.7,
+     "sy": 1420,
+     "scale": 0.95,
+     "label": "Rogers",
+     "labelDelay": 0.3,
+     "tag": 25,
+     "tagLabel": "% top four",
+     "tagAt": "twenty-five",
+     "skin": "#7a4e32",
+     "hair": "#141010"
+    }
+   ],
+   "card": [
+    {
+     "type": "crown",
+     "on": 0,
+     "at": "preferred Moylan",
+     "lag": 0.0
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "pre-season odds",
+     "dur": 1.2,
+     "clear": false,
+     "runs": 10000,
+     "countAt": "thirty percent"
+    }
+   ],
+   "vo": "But the model preferred Moylan: thirty percent for the top four with him. With Rogers, twenty-five."
+  },
+  {
+   "kicker": "Matchday 1 · Old Trafford · simulated",
+   "headline": "Opening day: [no Haaland].",
+   "cut": true,
+   "transition": "vhs",
+   "vhsLabel": "MATCHDAY 1",
+   "vhsDur": 1.0,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#111111",
+     "#d6283b"
+    ],
+    "seed": 41
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.8,
+   "flashes": 8,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0.5,
+     1.5,
+     -3.2
+    ],
+    "tgt": [
+     0,
+     1.35,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.4,
+     1.5,
+     -2.4
+    ],
+    "tgt": [
+     0,
+     1.4,
+     8
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0,
+     "z": 0.8,
+     "front": true,
+     "chest": true,
+     "label": "Haaland",
+     "labelDelay": 0.2,
+     "vanishAt": "No Haaland",
+     "vanishLag": -0.1,
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MUN",
+      "color": "#d6283b"
+     },
+     "away": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "score": [
+      0,
+      0
+     ],
+     "min": "KO"
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchday 1",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Cunha scored",
+     "lag": -0.25,
+     "cut": true,
+     "headline": "46': [Cunha].",
+     "camTrack": {
+      "player": 0,
+      "off": [
+       -2.2,
+       1.55,
+       -5.4
+      ],
+      "tgt": [
+       0.7,
+       1.0,
+       9.0
+      ],
+      "look": [
+       0.0,
+       1.0,
+       50.0
+      ],
+      "lookW": 0.3,
+      "smooth": 0.35,
+      "to": {
+       "at": "half-time",
+       "lag": 0.25,
+       "dur": 0.8,
+       "off": [
+        -4.7,
+        1.3,
+        -2.1
+       ],
+       "tgt": [
+        0.0,
+        1.25,
+        0.0
+       ],
+       "lookW": 0.0
+      }
+     },
+     "hype": false,
+     "punch": [
+      {
+       "at": "half-time",
+       "lag": -0.59,
+       "amount": 0.12,
+       "dur": 1.1,
+       "anchor": 0
+      }
+     ],
+     "shake": [
+      {
+       "at": "half-time",
+       "lag": 0.0,
+       "amount": 14
+      }
+     ],
+     "speedlines": [
+      {
+       "at": "half-time",
+       "lag": -0.6,
+       "dur": 0.6,
+       "amount": 0.4
+      }
+     ],
+     "flashes": 12,
+     "confetti": false,
+     "players": [
+      {
+       "name": "CUNHA",
+       "num": 10,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "foot": "right",
+       "dribble": true,
+       "dribbleUntil": 3.3,
+       "path": [
+        [
+         -7.5,
+         20.0
+        ],
+        [
+         -5.4,
+         26.0
+        ],
+        [
+         -3.4,
+         31.5
+        ],
+        [
+         -1.8,
+         34.2
+        ],
+        [
+         0.1,
+         36.7
+        ],
+        [
+         0.1,
+         36.7
+        ],
+        [
+         -2.8,
+         35.4
+        ],
+        [
+         -5.9,
+         33.6
+        ],
+        [
+         -8.2,
+         32.0
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.0,
+        2.6,
+        3.3,
+        4.65,
+        5.65,
+        6.65,
+        7.3500000000000005
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "frontT": 4.65,
+       "actions": [
+        {
+         "at": "half-time",
+         "lag": -0.886,
+         "action": "kick",
+         "dur": 0.8,
+         "foot": "right"
+        },
+        {
+         "at": "half-time",
+         "lag": 0.0,
+         "loop": "celebrate"
+        }
+       ],
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hops": [
+        {
+         "at": "half-time",
+         "lag": -2.05,
+         "dur": 0.5,
+         "height": 0.22
+        }
+       ],
+       "label": "Cunha",
+       "labelDelay": 0.2,
+       "labelUntilAt": "half-time",
+       "labelUntilLag": 0.25
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#2ecc71",
+        "shorts": "#111111",
+        "socks": "#2ecc71",
+        "text": "#111111"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "gloves": "#f2f2f2",
+       "front": true,
+       "pose": "keeper",
+       "path": [
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.0,
+         52.0
+        ],
+        [
+         0.15,
+         50.4
+        ],
+        [
+         0.15,
+         50.4
+        ]
+       ],
+       "pathT": [
+        0,
+        2.9,
+        3.75,
+        9.0
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "actions": [
+        {
+         "at": "half-time",
+         "lag": -0.43,
+         "action": "dive",
+         "dir": -1
+        },
+        {
+         "at": "half-time",
+         "lag": 1.55,
+         "action": "getup",
+         "dir": -1
+        }
+       ]
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#e7b593",
+       "hair": "#141010",
+       "front": true,
+       "path": [
+        [
+         3.8,
+         37.8
+        ],
+        [
+         1.6,
+         34.8
+        ],
+        [
+         -0.6,
+         33.4
+        ]
+       ],
+       "pathT": [
+        0,
+        1.75,
+        2.55
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "action": "slide",
+       "dir": 1,
+       "actionAt": "half-time",
+       "actionLag": -2.35,
+       "actionDur": 1.1
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "path": [
+        [
+         -4.7,
+         17.0
+        ],
+        [
+         -2.6,
+         23.0
+        ],
+        [
+         -0.6,
+         28.6
+        ],
+        [
+         0.9,
+         33.6
+        ],
+        [
+         1.5,
+         36.2
+        ]
+       ],
+       "pathT": [
+        0,
+        1.0,
+        2.0,
+        3.0,
+        3.6
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "action": "dive",
+       "dir": 1,
+       "actionAt": "half-time",
+       "actionLag": -0.4
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "front": true,
+       "path": [
+        [
+         -2.6,
+         44.2
+        ],
+        [
+         -1.5,
+         43.4
+        ],
+        [
+         -0.9,
+         44.0
+        ]
+       ],
+       "pathT": [
+        0,
+        3.0,
+        3.9
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "action": "dive",
+       "dir": 1,
+       "actionAt": "half-time",
+       "actionLag": -0.45,
+       "actionDur": 0.7
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "skin": "#e7b593",
+       "hair": "#3a2a1a",
+       "path": [
+        [
+         5.6,
+         19.0
+        ],
+        [
+         5.0,
+         29.0
+        ],
+        [
+         4.4,
+         37.5
+        ],
+        [
+         4.0,
+         42.5
+        ],
+        [
+         4.0,
+         42.5
+        ],
+        [
+         1.0,
+         40.0
+        ],
+        [
+         -3.2,
+         37.4
+        ],
+        [
+         -6.4,
+         34.8
+        ]
+       ],
+       "pathT": [
+        0,
+        2.0,
+        3.4,
+        4.0,
+        4.6000000000000005,
+        5.65,
+        6.65,
+        7.3500000000000005
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "action": "celebrate",
+       "actionAt": "half-time",
+       "actionLag": 2.95,
+       "frontT": 4.65
+      },
+      {
+       "name": "",
+       "num": null,
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#111111",
+        "text": "#ffffff"
+       },
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "path": [
+        [
+         -12.0,
+         27.5
+        ],
+        [
+         -12.0,
+         27.5
+        ],
+        [
+         -10.6,
+         29.0
+        ],
+        [
+         -9.6,
+         30.2
+        ],
+        [
+         -9.0,
+         30.8
+        ]
+       ],
+       "pathT": [
+        0,
+        4.6000000000000005,
+        5.550000000000001,
+        6.550000000000001,
+        7.3500000000000005
+       ],
+       "at": "half-time",
+       "lag": -4.4,
+       "action": "celebrate",
+       "actionAt": "half-time",
+       "actionLag": 2.95,
+       "frontT": 4.65
+      }
+     ],
+     "card": [
+      {
+       "type": "ball",
+       "point": [
+        0.516,
+        0.11,
+        36.949
+       ],
+       "at": "half-time",
+       "lag": -1.1,
+       "untilAt": "half-time",
+       "untilLag": -0.55
+      },
+      {
+       "type": "ballpath",
+       "world": true,
+       "dur": 0.55,
+       "points": [
+        [
+         0.516,
+         0.11,
+         36.949
+        ],
+        [
+         1.827,
+         0.9,
+         45.392
+        ],
+        [
+         2.9,
+         0.5,
+         52.3
+        ]
+       ],
+       "at": "half-time",
+       "lag": -0.55,
+       "slowmo": false
+      },
+      {
+       "type": "scorebug",
+       "y": 560,
+       "delay": 0,
+       "home": {
+        "name": "MUN",
+        "color": "#d6283b"
+       },
+       "away": {
+        "name": "MCI",
+        "color": "#6cabdd"
+       },
+       "score": [
+        1,
+        0
+       ],
+       "min": "46'",
+       "from": [
+        0,
+        0
+       ],
+       "goalAt": "half-time",
+       "goalLag": 0.3
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Premier League · matchday 1",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "Opening day at Old Trafford. No Haaland. Cunha scored just after half-time. One-nil United."
+  },
+  {
+   "kicker": "Matchday 2 · the Etihad · simulated",
+   "headline": "Arsenal: [six].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#ff4d5e",
+   "lights": 0.45,
+   "focus": 0.4,
+   "players": [],
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0,
+     6,
+     -26
+    ],
+    "tgt": [
+     0,
+     3,
+     40
+    ]
+   },
+   "camera": {
+    "pos": [
+     0,
+     4.5,
+     -16
+    ],
+    "tgt": [
+     0,
+     3,
+     40
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "away": {
+      "name": "ARS",
+      "color": "#db0007"
+     },
+     "score": [
+      1,
+      6
+     ],
+     "min": "FT"
+    },
+    {
+     "type": "sinking",
+     "y": 1130,
+     "delay": 0.0,
+     "badge": {
+      "colors": [
+       "#6cabdd",
+       "#1c2c5b",
+       "#ffffff"
+      ],
+      "text": "MCI"
+     },
+     "steps": [
+      {
+       "at": "Arsenal won",
+       "lag": -0.05
+      },
+      {
+       "at": "Arsenal won",
+       "lag": 0.16999999999999998
+      },
+      {
+       "at": "Arsenal won",
+       "lag": 0.39
+      },
+      {
+       "at": "Arsenal won",
+       "lag": 0.61
+      },
+      {
+       "at": "Arsenal won",
+       "lag": 0.83
+      },
+      {
+       "at": "Arsenal won",
+       "lag": 1.05
+      },
+      {
+       "at": "bottom",
+       "lag": -0.15,
+       "count": false,
+       "drop": true
+      }
+     ],
+     "sink": 0.05,
+     "label": "Arsenal goals",
+     "w": 520,
+     "h": 660,
+     "badgeH": 280,
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchday 2",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "crackAt": "bottom",
+   "crackLag": 0.2,
+   "vo": "Then Arsenal won six-one at the Etihad. After three games, City were bottom."
+  },
+  {
+   "kicker": "Matchdays 4–11 · simulated",
+   "headline": "Then it [clicked].",
+   "cut": true,
+   "transition": "shatter",
+   "shatterPoint": [
+    540,
+    1000
+   ],
+   "scene": {
+    "type": "studio",
+    "glow": "#2ecc71"
+   },
+   "accent": "#2ecc71",
+   "players": [],
+   "zoomFrom": 1.0,
+   "zoom": 1.2,
+   "punch": [
+    {
+     "at": "no defeats",
+     "lag": 0.1,
+     "amount": 0.08,
+     "dur": 1.0
+    }
+   ],
+   "card": [
+    {
+     "type": "chalk",
+     "y": 1050,
+     "delay": 0.0,
+     "w": 880,
+     "h": 620,
+     "push": 0.035,
+     "pushMax": 0.16,
+     "title": "Matchdays 4–11",
+     "clear": false,
+     "rows": [
+      {
+       "label": "W",
+       "n": 6,
+       "at": "Six wins",
+       "lag": -0.15,
+       "step": 0.13,
+       "color": "#9be7a8"
+      },
+      {
+       "label": "D",
+       "n": 2,
+       "at": "two draws",
+       "lag": -0.1,
+       "step": 0.16
+      },
+      {
+       "label": "L",
+       "n": 0,
+       "at": "no defeats",
+       "lag": 0.0,
+       "color": "#ff8a8a"
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchdays 4–11",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Then something clicked. Six wins, two draws, no defeats."
+  },
+  {
+   "kicker": "Matchday 11 · Spurs at home · simulated",
+   "headline": "Haaland: [1–0].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#6cabdd",
+   "camFrom": {
+    "pos": [
+     -9.5,
+     1.6,
+     43.5
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -8.6,
+     1.6,
+     44.2
+    ],
+    "tgt": [
+     0.4,
+     1.4,
+     49.7
+    ]
+   },
+   "move": 5.0,
+   "moveEase": "linear",
+   "hype": false,
+   "punch": [
+    {
+     "at": "goal beats",
+     "lag": -0.35,
+     "amount": 0.12,
+     "dur": 1.2
+    }
+   ],
+   "shake": [
+    {
+     "at": "goal beats",
+     "lag": 0.0,
+     "amount": 14
+    }
+   ],
+   "speedlines": [
+    {
+     "at": "goal beats",
+     "lag": -0.3,
+     "dur": 0.5,
+     "amount": 0.35
+    }
+   ],
+   "flashes": 14,
+   "players": [
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "path": [
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.8,
+       45.9
+      ],
+      [
+       0.9,
+       48.8
+      ],
+      [
+       0.9,
+       48.8
+      ]
+     ],
+     "pathT": [
+      0,
+      2.15,
+      2.8,
+      12.0
+     ],
+     "at": "goal beats",
+     "lag": -3.4,
+     "hops": [
+      {
+       "at": "goal beats",
+       "lag": -0.57,
+       "dur": 0.6,
+       "height": 0.5
+      }
+     ],
+     "actions": [
+      {
+       "at": "goal beats",
+       "lag": 0.45,
+       "loop": "celebrate"
+      }
+     ],
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left",
+     "frontT": 3.85,
+     "label": "Haaland",
+     "labelDelay": 0.3,
+     "labelUntilAt": "goal beats",
+     "labelUntilLag": 0.9
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#2b2b2b",
+      "shorts": "#2b2b2b",
+      "socks": "#2b2b2b",
+      "text": "#ffffff"
+     },
+     "skin": "#f0c8a8",
+     "hair": "#3a2a1a",
+     "gloves": "#f2f2f2",
+     "front": true,
+     "pose": "keeper",
+     "path": [
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.0,
+       52.0
+      ],
+      [
+       0.35,
+       51.5
+      ],
+      [
+       0.35,
+       51.5
+      ]
+     ],
+     "pathT": [
+      0,
+      1.0,
+      2.95,
+      12.0
+     ],
+     "at": "goal beats",
+     "lag": -3.4,
+     "hops": [],
+     "actions": [
+      {
+       "at": "goal beats",
+       "lag": -0.17,
+       "action": "dive",
+       "dir": -1
+      }
+     ]
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#ffffff",
+      "shorts": "#132257",
+      "socks": "#ffffff",
+      "text": "#132257"
+     },
+     "skin": "#e7b593",
+     "hair": "#141010",
+     "front": true,
+     "x": -2.7,
+     "z": 50.5,
+     "action": "idle"
+    },
+    {
+     "name": "",
+     "num": null,
+     "kit": {
+      "shirt": "#ffffff",
+      "shorts": "#132257",
+      "socks": "#ffffff",
+      "text": "#132257"
+     },
+     "skin": "#8a5a3c",
+     "hair": "#141010",
+     "front": true,
+     "x": 3.2,
+     "z": 47.0,
+     "action": "idle"
+    }
+   ],
+   "card": [
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 1.5,
+     "points": [
+      [
+       -8.5,
+       3.0,
+       44.0
+      ],
+      [
+       -3.6,
+       6.0,
+       47.2
+      ],
+      [
+       0.95,
+       2.15,
+       48.9
+      ]
+     ],
+     "at": "goal beats",
+     "lag": -1.75,
+     "slowmo": false,
+     "flash": false
+    },
+    {
+     "type": "ballpath",
+     "world": true,
+     "dur": 0.25,
+     "points": [
+      [
+       0.95,
+       2.15,
+       48.9
+      ],
+      [
+       0.3,
+       0.9,
+       51.0
+      ],
+      [
+       0.0,
+       1.9,
+       52.3
+      ]
+     ],
+     "at": "goal beats",
+     "lag": -0.25,
+     "slowmo": false
+    },
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "away": {
+      "name": "TOT",
+      "color": "#ffffff"
+     },
+     "score": [
+      1,
+      0
+     ],
+     "min": "FT",
+     "from": [
+      0,
+      0
+     ],
+     "goalAt": "goal beats",
+     "goalLag": 0.25
+    },
+    {
+     "type": "rank",
+     "n": 4,
+     "name": "Man City",
+     "sub": "after matchday 11",
+     "y": 1540,
+     "at": "fourth",
+     "lag": -0.25
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchday 11",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "Matchday eleven: Haaland's goal beats Spurs. City go fourth."
+  },
+  {
+   "kicker": "Matchdays 12–19 · simulated",
+   "headline": "Four defeats in [eight].",
+   "cut": true,
+   "scene": {
+    "type": "booth",
+    "crowd": [
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "screenLeft": [
+     "MD 12–19",
+     "4 L"
+    ],
+    "screenRight": [
+     "MAN CITY",
+     "SIM"
+    ]
+   },
+   "accent": "#ff4d5e",
+   "players": [],
+   "card": [
+    {
+     "type": "board",
+     "y": 1060,
+     "delay": 0.0,
+     "label": "Matchdays 12–19 · the defeats",
+     "cols": 11,
+     "vcols": 3,
+     "clear": false,
+     "rows": [
+      {
+       "name": "LIVERPOOL",
+       "value": "0–1"
+      },
+      {
+       "name": "BOURNEMOUTH",
+       "value": "0–2"
+      },
+      {
+       "name": "CHELSEA",
+       "value": "2–4"
+      },
+      {
+       "name": "BRENTFORD",
+       "value": "0–2"
+      }
+     ],
+     "focusPath": [
+      {
+       "t": 0,
+       "row": 0
+      },
+      {
+       "at": "Bournemouth",
+       "row": 1
+      },
+      {
+       "at": "Chelsea",
+       "row": 2
+      },
+      {
+       "at": "Brentford",
+       "row": 3
+      }
+     ]
+    },
+    {
+     "type": "flytext",
+     "text": "4 IN 8",
+     "at": "four defeats",
+     "lag": -0.1,
+     "color": "#ff4d5e",
+     "size": 150,
+     "y": 1560,
+     "endScale": 0.8
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchdays 12–19",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "It didn't last. Liverpool, Bournemouth, Chelsea, Brentford: four defeats in eight."
+  },
+  {
+   "kicker": "Morgan Rogers · matchdays 1–19 · simulated",
+   "headline": "Rogers: [11].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.8,
+   "flashes": 12,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     0.5,
+     1.5,
+     -3.1
+    ],
+    "tgt": [
+     0,
+     1.35,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -0.3,
+     1.5,
+     -2.8
+    ],
+    "tgt": [
+     0,
+     1.35,
+     8
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [
+    {
+     "name": "ROGERS",
+     "num": null,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": -0.62,
+     "z": 0.6,
+     "front": true,
+     "chest": true,
+     "label": "Rogers",
+     "labelDelay": 0.1,
+     "skin": "#7a4e32",
+     "hair": "#141010"
+    },
+    {
+     "name": "HAALAND",
+     "num": 9,
+     "kit": {
+      "shirt": "#6cabdd",
+      "shorts": "#ffffff",
+      "socks": "#6cabdd",
+      "text": "#1c2c5b"
+     },
+     "x": 0.15,
+     "z": 3.4,
+     "front": true,
+     "chest": true,
+     "enter": "walk",
+     "fromZ": 8.0,
+     "at": "Only Haaland",
+     "lag": -0.6,
+     "label": "Haaland",
+     "labelAt": "Only Haaland",
+     "tag": 15,
+     "tagLabel": "goals + assists",
+     "tagAt": "has more",
+     "skin": "#f1d3bd",
+     "hair": "#d9b46a",
+     "foot": "left"
+    }
+   ],
+   "card": [
+    {
+     "type": "rain",
+     "y": 1300,
+     "shiftX": 280,
+     "delay": 0.0,
+     "cols": 4,
+     "cell": 80,
+     "icon": "ball",
+     "label": "goals + assists",
+     "clear": false,
+     "groups": [
+      {
+       "n": 4,
+       "color": "#e9b949",
+       "at": "Four goals",
+       "lag": -0.2,
+       "dur": 0.5
+      },
+      {
+       "n": 7,
+       "color": "#6cabdd",
+       "at": "seven assists",
+       "lag": -0.2,
+       "dur": 0.7
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchdays 1–19",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "And Rogers? Four goals, seven assists. Only Haaland has more."
+  },
+  {
+   "kicker": "Premier League · after matchday 19 · simulated",
+   "headline": "Halfway: [sixth].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#ffffff",
+     "#1c2c5b",
+     "#6cabdd"
+    ],
+    "seed": 9
+   },
+   "accent": "#6cabdd",
+   "players": [],
+   "lights": 0.55,
+   "focus": 0.45,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     18,
+     14,
+     -26
+    ],
+    "tgt": [
+     0,
+     0,
+     8
+    ]
+   },
+   "camera": {
+    "pos": [
+     -14,
+     9,
+     -18
+    ],
+    "tgt": [
+     0,
+     0,
+     8
+    ]
+   },
+   "move": 4,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "table",
+     "y": 1060,
+     "delay": 0.0,
+     "scale": 1.12,
+     "label": "The top six · halfway",
+     "pill": "−4",
+     "pillRow": 5,
+     "clear": false,
+     "rows": [
+      {
+       "pos": 1,
+       "name": "Bournemouth",
+       "pts": 38,
+       "color": "#da291c",
+       "color2": "#111111",
+       "highlight": false
+      },
+      {
+       "pos": 2,
+       "name": "Arsenal",
+       "pts": 37,
+       "color": "#db0007",
+       "color2": "#ffffff",
+       "highlight": false
+      },
+      {
+       "pos": 3,
+       "name": "Liverpool",
+       "pts": 34,
+       "color": "#c8102e",
+       "color2": null,
+       "highlight": false
+      },
+      {
+       "pos": 4,
+       "name": "Brentford",
+       "pts": 34,
+       "color": "#e30613",
+       "color2": "#ffffff",
+       "highlight": false
+      },
+      {
+       "pos": 5,
+       "name": "Everton",
+       "pts": 31,
+       "color": "#003399",
+       "color2": null,
+       "highlight": false
+      },
+      {
+       "pos": 6,
+       "name": "Man City",
+       "pts": 30,
+       "color": "#6cabdd",
+       "color2": null,
+       "highlight": true
+      }
+     ]
+    },
+    {
+     "type": "pen",
+     "delay": 0.0,
+     "color": "#e9b949",
+     "strokes": [
+      {
+       "kind": "ellipse",
+       "cx": 540,
+       "cy": 1308,
+       "rx": 440,
+       "ry": 62,
+       "at": "four points off",
+       "lag": -0.2,
+       "dur": 0.6
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · matchday 19",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "vo": "At halfway, City are sixth, four points off the top four."
+  },
+  {
+   "kicker": "10,000 second halves simulated",
+   "headline": "Top four: [22%].",
+   "cut": true,
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#2a2f3a",
+     "#3a4356",
+     "#1c2029",
+     "#2c5a66"
+    ],
+    "seed": 21
+   },
+   "accent": "#2ecc71",
+   "lights": 0.5,
+   "focus": 0.35,
+   "players": [],
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     -16,
+     30,
+     -40
+    ],
+    "tgt": [
+     0,
+     0,
+     10
+    ]
+   },
+   "camera": {
+    "pos": [
+     10,
+     10,
+     -16
+    ],
+    "tgt": [
+     0,
+     0,
+     16
+    ]
+   },
+   "move": 6,
+   "moveEase": "linear",
+   "card": [
+    {
+     "type": "simrun",
+     "y": 1080,
+     "delay": 0.0,
+     "dist": {
+      "1": 0.55,
+      "2": 4.05,
+      "3": 7.53,
+      "4": 9.98,
+      "5": 12.0,
+      "6": 13.53,
+      "7": 12.3,
+      "8": 11.54,
+      "9": 8.88,
+      "10": 7.77,
+      "11": 5.34,
+      "12": 3.45,
+      "13": 1.78,
+      "14": 0.8,
+      "15": 0.3,
+      "16": 0.12,
+      "17": 0.07,
+      "18": 0.01
+     },
+     "positions": [
+      1,
+      20
+     ],
+     "zone": {
+      "from": 1,
+      "to": 4,
+      "label": "top four",
+      "color": "#2ecc71"
+     },
+     "title": "Where Man City finish",
+     "countT": 0.1,
+     "dur": 1.6,
+     "stamp": {
+      "text": "22%",
+      "sub": "TOP-FOUR CHANCE"
+     },
+     "stampAt": "twenty-two percent",
+     "stampLag": -0.2,
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "10,000 second halves · season form only",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "And United",
+     "lag": -0.15,
+     "cut": true,
+     "headline": "United: [28%] down.",
+     "kicker": "10,000 second halves simulated",
+     "lights": 0.4,
+     "focus": 0.45,
+     "camFrom": {
+      "pos": [
+       0,
+       7,
+       -30
+      ],
+      "tgt": [
+       0,
+       3,
+       40
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       4.5,
+       -16
+      ],
+      "tgt": [
+       0,
+       3,
+       40
+      ]
+     },
+     "move": 4,
+     "moveEase": "linear",
+     "card": [
+      {
+       "type": "trapdoor",
+       "y": 1250,
+       "scale": 1.25,
+       "delay": 0.0,
+       "clear": false,
+       "items": [
+        {
+         "name": "Man United",
+         "badge": {
+          "colors": [
+           "#da291c",
+           "#111111",
+           "#f7d117"
+          ],
+          "text": "MU",
+          "style": "band"
+         },
+         "at": "Twenty-eight percent",
+         "lag": -0.3,
+         "stay": true,
+         "rattle": 4.0,
+         "glow": false,
+         "tag": "28% DOWN",
+         "tagColor": "#ff4d5e"
+        }
+       ]
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "10,000 second halves · season form only",
+       "dur": 0,
+       "clear": false,
+       "counter": false
+      }
+     ]
+    }
+   ],
+   "vo": "City's top-four chance: twenty-two percent. And United? Twenty-eight percent to go straight back down."
+  },
+  {
+   "kicker": "January window · the model's weakest spot",
+   "headline": "City need a [midfielder].",
+   "cut": true,
+   "transition": "whip",
+   "scene": {
+    "type": "stadium",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "seed": 6
+   },
+   "accent": "#e9b949",
+   "lights": 0.6,
+   "focus": 0.35,
+   "hype": false,
+   "camFrom": {
+    "pos": [
+     26,
+     24,
+     -38
+    ],
+    "tgt": [
+     0,
+     0,
+     5
+    ]
+   },
+   "camera": {
+    "pos": [
+     -20,
+     18,
+     -30
+    ],
+    "tgt": [
+     0,
+     0,
+     5
+    ]
+   },
+   "move": 5,
+   "moveEase": "linear",
+   "players": [],
+   "card": [
+    {
+     "type": "lineup",
+     "y": 1080,
+     "delay": 0.0,
+     "w": 700,
+     "title": "Man City · the XI",
+     "clear": false,
+     "instant": true,
+     "items": [
+      {
+       "name": "McCracken",
+       "x": 0.5,
+       "y": 0.9,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Lewis",
+       "x": 0.86,
+       "y": 0.66,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Doyle",
+       "x": 0.36,
+       "y": 0.72,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Mavropanos",
+       "x": 0.64,
+       "y": 0.72,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "O'Reilly",
+       "x": 0.14,
+       "y": 0.66,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Iroegbunam",
+       "x": 0.35,
+       "y": 0.5,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Ward-Prowse",
+       "x": 0.65,
+       "y": 0.5,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b",
+       "warnAt": "Ward-Prowse",
+       "warnLag": -0.3
+      },
+      {
+       "name": "Bowen",
+       "x": 0.82,
+       "y": 0.3,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Foden",
+       "x": 0.5,
+       "y": 0.32,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Rogers",
+       "x": 0.18,
+       "y": 0.3,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      },
+      {
+       "name": "Haaland",
+       "x": 0.5,
+       "y": 0.12,
+       "color": "#6cabdd",
+       "ink": "#1c2c5b"
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 5 · the January window",
+     "dur": 0,
+     "clear": false,
+     "counter": false
+    }
+   ],
+   "shots": [
+    {
+     "at": "Gross",
+     "lag": -0.9,
+     "cut": true,
+     "headline": "Who should City [sign]?",
+     "kicker": "Your vote · a central midfielder",
+     "lights": 0.55,
+     "focus": 0.3,
+     "camFrom": {
+      "pos": [
+       0,
+       1.6,
+       -3.0
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "camera": {
+      "pos": [
+       0,
+       1.6,
+       -1.8
+      ],
+      "tgt": [
+       0,
+       1.3,
+       10
+      ]
+     },
+     "move": 5,
+     "moveEase": "linear",
+     "players": [],
+     "card": [
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": -335,
+       "side": "left",
+       "at": "Gross",
+       "lag": -0.2,
+       "player": {
+        "kit": {
+         "shirt": "#0057b8",
+         "shorts": "#ffffff",
+         "socks": "#0057b8",
+         "text": "#ffffff",
+         "stripes": [
+          "#0057b8",
+          "#ffffff"
+         ]
+        },
+        "skin": "#f0c8a8",
+        "hair": "#6b4a2a",
+        "name": ""
+       },
+       "tag": "BRIGHTON",
+       "caption": "Pascal Gross",
+       "stats": [
+        [
+         4,
+         "goals"
+        ],
+        [
+         4,
+         "assists"
+        ]
+       ],
+       "statsNote": "14 starts · real",
+       "clear": false
+      },
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": 0,
+       "side": "right",
+       "at": "Rice",
+       "lag": -0.2,
+       "player": {
+        "kit": {
+         "shirt": "#db0007",
+         "shorts": "#ffffff",
+         "socks": "#db0007",
+         "text": "#ffffff"
+        },
+        "skin": "#e8b896",
+        "hair": "#2a1d14",
+        "name": ""
+       },
+       "tag": "ARSENAL",
+       "caption": "Declan Rice",
+       "stats": [
+        [
+         0,
+         "goals"
+        ],
+        [
+         6,
+         "assists"
+        ]
+       ],
+       "statsNote": "12 starts · real",
+       "clear": false
+      },
+      {
+       "type": "pcard",
+       "y": 960,
+       "w": 290,
+       "h": 400,
+       "shiftX": 335,
+       "side": "right",
+       "at": "Szoboszlai",
+       "lag": -0.2,
+       "player": {
+        "kit": {
+         "shirt": "#c8102e",
+         "shorts": "#c8102e",
+         "socks": "#c8102e",
+         "text": "#ffffff"
+        },
+        "skin": "#f1d3bd",
+        "hair": "#a07a4a",
+        "name": ""
+       },
+       "tag": "LIVERPOOL",
+       "caption": "Dominik Szoboszlai",
+       "stats": [
+        [
+         3,
+         "goals"
+        ],
+        [
+         1,
+         "assists"
+        ]
+       ],
+       "statsNote": "11 starts · real",
+       "clear": false
+      },
+      {
+       "type": "poll",
+       "y": 1560,
+       "delay": 0.15,
+       "question": "Who should City sign?",
+       "clear": false,
+       "options": [
+        {
+         "label": "Gross",
+         "color": "#0057b8",
+         "fill": 0.45
+        },
+        {
+         "label": "Rice",
+         "color": "#db0007",
+         "fill": 0.45
+        },
+        {
+         "label": "Szoboszlai",
+         "color": "#c8102e",
+         "fill": 0.45
+        }
+       ]
+      }
+     ]
+    }
+   ],
+   "vo": "January window. The weakest spot is Ward-Prowse in midfield. Gross, Rice or Szoboszlai? Vote in the poll."
+  }
+ ],
+ "outroVo": "Follow for more.",
+ "hookPattern": "clash",
+ "newBuild": "lift card (a league table as a lift shaft: the car rides between position floors with a floor display, ticks and an arrival ding) + chalk tally rows",
+ "vote": true
+}

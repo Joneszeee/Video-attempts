@@ -124,6 +124,9 @@ Built so far from the idea list (reuse them):
   A resting `ball` can now vanish on a word with `untilAt` (+ `untilLag`), so the kick and the shot both sync to the voice.
 - **Chalkboard tally:** the `chalk` card. A wooden-framed blackboard; tally marks (gates of five) scratch in one by one (`step` seconds apart from `start`,
   or `done` + `newAt`), `title` and `score` in chalk handwriting. User liked it.
+  **Rows mode** (built for `videos/city-part-9`): `rows: [{label, n, t|at, step, color}]` draws one chalk row per result type ("W 6 / D 2 / L 0"): each row's marks
+  scratch in from its word, the count pops at the end, and a 0 gets a chalk circle. The board pushes in slowly (`push`, default 0.022 a second, capped by `pushMax`, default 0.1)
+  so a held board is never a still frame.
 - **Matchday tickets** (idea list, built): the `tickets` card. A fanned stack of paper tickets `[{comp, teams, score, date, color}]`, each stamped (`stamp: "LOST"`)
   as it lands (`done` + `newAt`), or all at once; `count` caption underneath. User liked it.
 - **Face-off:** two `front` players side by side under low lights with a giant `vs` number card between them (e.g. 6–0). User liked it.
@@ -236,6 +239,14 @@ Built so far from the idea list (reuse them):
   `left`/`right` take `sub` (the line under the name; without it the card prints "N PTS") and `text` must be a colour.
 - **Sinking shield** (built for `videos/germany-five`): the `sinking` card. A team's shield floats on water and sinks one notch per goal against it, with bubbles and a
   red counter: `badge`, `steps: [{t|at}]`, `from` (notches already sunk), `label`, `w`, `h`, `badgeH`. For heavy defeats and collapses.
+  `sink` sets how far each goal sinks it (a share of the full depth; default 1/number of steps), so a 6–1 can bob down six small notches and stay visible; a step with
+  `drop: true` sinks it the rest of the way (0.9 s) on a later word ("City were bottom"), and `count: false` on a step leaves the counter alone.
+- **League lift** (built for `videos/city-part-9`, "bottom, then top four"): the `lift` card. A lift shaft where every floor is a league position: a glass car with the drawn
+  player inside (chest-up) rides between floors, an LED display shows the floor ("20TH", amber; gold in the top zone, blinking red in the danger zone), a tick for every floor
+  passed, a whoosh on long moves, a bell `ding` on arrival and a shake-worthy `impact` option. Keys: `floors` (20), `from`, `steps: [{to, t|at, lag, dur, label, impact}]`,
+  `zone: {from, to, label, color}` (top, green), `danger: {...}` (bottom, red, hazard stripes under the last floor), `player`, `badge` (on the car roof), `color` (the car),
+  `title` (under the display), `w` 620, `h` 1180, `floorH` 250, `carW` 340, `carH`, `rail: false` (no mini-map on the right). Floor numbers fade out at the window's edge.
+  Good for any climb or fall in a table, in one move or several (example: Part 9's hook and thumbnail).
 - **History stories:** check the club's own site and at least one other source; drop quotes and details only one retelling has; say "the story goes"
   for parts that are legend.
 - **"What if" simulation kit** (built for `videos/bruno-whatif`):

@@ -117,6 +117,15 @@ def glass(gain=0.5):
     return x / np.abs(x).max() * gain
 
 
+def ding(gain=0.3):
+    # a lift's arrival bell: two bright partials (E6 + a slightly sharp octave), soft strike, long ring
+    n = int(1.1 * SR); t = np.arange(n) / SR
+    x = np.sin(2 * np.pi * 1319 * t) + 0.45 * np.sin(2 * np.pi * 2645 * t) + 0.18 * np.sin(2 * np.pi * 3960 * t) * np.exp(-t * 9)
+    e = np.minimum(1, t / 0.004) * np.exp(-t * 3.2)
+    x = x * e
+    return x / np.abs(x).max() * gain
+
+
 def crowd(dur=4.0, gain=0.35):
     n = int(dur * SR)
     x = lowpass(rng.standard_normal(n), 1400)
@@ -151,6 +160,7 @@ def main():
         'whistle': whistle,
         'thud': thud,
         'glass': glass,
+        'ding': ding,
     }
     for e in data['events']:
         if e['type'] not in cache:

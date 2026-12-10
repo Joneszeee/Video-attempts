@@ -170,7 +170,7 @@ def _cards(b):
     return [x for x in (c if isinstance(c, list) else [c]) if isinstance(x, dict)]
 
 
-GENERIC = ('plinko', 'route', 'heatcal', 'odometer')
+GENERIC = ('plinko', 'route', 'heatcal', 'odometer', 'lift')
 
 
 def _generic(c, rel, base):
@@ -285,6 +285,10 @@ def _resolve_beat(b, rel):
                     c[out] = round(max(0, rel(c.pop(key)) - base), 3)
         if c.get('type') in ('tally', 'chalk', 'tickets') and isinstance(c.get('newAt'), str):
             c['newT'] = round(max(0, rel(c.pop('newAt')) + c.pop('newLag', 0) - base), 3)
+        if c.get('type') == 'chalk':   # tally rows, each starting on its word
+            for r in c.get('rows') or []:
+                if 'at' in r:
+                    r['t'] = round(max(0, rel(r.pop('at')) + r.pop('lag', 0) - base), 3)
         if c.get('type') == 'ball' and isinstance(c.get('untilAt'), str):
             c['until'] = round(max(0, rel(c.pop('untilAt')) + c.pop('untilLag', 0) - base), 3)
         if c.get('type') == 'photo' and isinstance(c.get('ripAt'), str):

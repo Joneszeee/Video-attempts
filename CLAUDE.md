@@ -23,15 +23,16 @@ virality: surprise, conflict, a record, a big name, and a clear hook number. For
 visuals (which tools or backlog items), and what still needs fact-checking. End with your top pick and why, and list the sources.
 
 ## Series in progress
-- **Man City in League Two** (everything part by part, with seeds, scripts and results: `SERIES.md`; plans and seeds: `videos/city-league-two/plan.md`). Parts 1–8 are built;
+- **Man City in League Two** (everything part by part, with seeds, scripts and results: `SERIES.md`; plans and seeds: `videos/city-league-two/plan.md`). Parts 1–9 are built;
   City won the Championship in Part 8 (102 points) and are in the Premier League for season 5.
-  - **Ask the user the length before every new part** (they asked for this reminder). Before Part 9, also ask whether the series goes on.
+  - **Ask the user the length before every new part** (they asked for this reminder). The series goes on (user, 10 Dec 2026).
   - **Every season-ending episode says and shows who else went up and who went down** (user, 25 Nov 2026, after a viewer asked "who else went up?"), even when City win the title,
     so the sim always plays the play-offs for the other clubs. Show it with the `fates` tiles.
   - Seeds and plans are fixed in `plan.md` before anything runs; each new part replays the earlier ones and asserts them.
   - **One season engine from Part 9 on:** `videos/city-league-two/data/season.py` (the sim) + `parts.py` (a config per part: season, seed, matchdays, City's model by matchday, signings).
     `python3 season.py verify` replays Parts 6–8 and every saved odds number exactly; a new part is a `PARTS` entry (and a `SEASONS` entry for a new league), never a new copy of the loop. A league with no play-offs (the Premier League) is `playoffs=False, auto=4`.
-  - Part 8 ended on a left-winger poll (Barnes, Rogers, Barcola). **Part 9 rates players on their own numbers** (user, 8 Dec 2026) and shows the re-rated cards answering the comments.
+  - **Players are rated on their own numbers from Part 9 on** (user, 8 Dec 2026; `p9model.py`). Part 9 (matchdays 1–19 of season 5, City 6th at halfway) ended on a January midfield poll
+    (Gross, Rice, Szoboszlai); **Part 10 plays matchdays 20–38** with the poll's winner.
 
 ## When the user sends a script (or a story)
 1. Create `videos/<slug>/spec.json` (format below) and `videos/<slug>/vo.txt`.
@@ -262,7 +263,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Transitions and effects:** whip, vhs, polaroid, shatter (+ `crackAt`), tv dive, flytext `through`; freeze frame, glitch, speed lines, letterbox drone replay, orbit, punch, shake, confetti, flashes, pixel vanish/appear, captions.
 - **Numbers:** big, flip, stack, odometer, ballnumber, claynum, balls, rain, meter, orb, stopwatch, clock, coin.
 - **Comparisons:** tape, scales, photofinish, vs, bars, swing, xg, ladder, gauge, crown, ruler.
-- **Tables and seasons:** table, climb, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline.
+- **Tables and seasons:** table, climb, lift, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline.
 - **Simulation:** simhud, simrun, plinko, odds.
 - **Match:** scorebug, ballpath, ball, shotmap, passweb, tactic, whiteboard, lineup, varcheck, varlines, pentrack, puff, redcard, subboard, pen.
 - **People and props:** pcard, scard, photo, phone, letter, newspaper, shelf, trophies, shirtflip, career, route, ledger, receipt, leak, vehicle, dog, ballot, pledge, drawpot, rank, poll, comments, stamp, shout, sound.

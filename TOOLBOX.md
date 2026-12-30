@@ -407,6 +407,23 @@ From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not
 - **Shot map on the pitch:** the `shotmap` card (stadium). `shots: [{x, z, blocked, goal, at}]` in metres, `step`, `blockedAt` (blocked shots turn red with an X), `color`.
   Use a high camera looking down at the box.
 
+- **Real 3D worlds (30 Dec 2026, user: "apply all things listed in this video", a reel of eight 3D techniques; example `videos/raphinha-messi`):** scene `{"type": "world3d"}` + a `"world"` block on the beat or shot.
+  `engine/world3d.js` is the core (three.js + cannon-es in `engine/vendor/three.bundle.js`), `engine/world3d_sets.js` the sets, cameras, runners and cards. It loads only when a beat asks for it. Headlines, cards and tags stay on top as usual.
+  - **The eight techniques:** procedural terrain (boxes grow into a mountain: `form`), GPU instancing (10,000 runners, crowd, trees, flags), HDR lighting (`mood`, `sun`, bloom, ACES), shadow mapping (`shadow`), particles (dust, sparks, snow, confetti),
+    motion blur (`blur`), destruction physics (`smash`, `collapse`), character animation (jointed players: run, kick, dive, poses).
+  - **`world` keys** (times in seconds from the beat or shot start; inside it, `at` + `lag` pins to a phrase, and so do `fromAt`, `untilAt`, `fooAt`): `set: "stadium"` (default: the mountain, one step per goal, a golden 50 on top);
+    `mood` gold | front | storm | dusk | night | cold, or `[{t, m, dur}]`; `sun: [x, y, z]`; `shadow` (half-size in m); `bloom`, `sat`, `blur`, `fill`; `fans`, `flags`, `jump`, `snow`, `wind`, `clouds`, `lightning`; `form` 0–1;
+    `actors`; `cam`; `smash {t, hit: [x, y], rate: [{t, r}]}` (slow motion, or a negative `r` to rewind it); `collapse {t, from, to}`; `swarm {hist, from, t, dur, max}` (one runner per simulated season, gold past the record);
+    `lightPath {t, from, to, dur}`; `ball` / `balls`, `nets`, `confettiT`, `flares`, `shakes`, `noTags`.
+  - **Actors:** `{who: raphinha | messi | keeper | def1 | def2, ghost, goals: [{t, g}] + side (climbs the steps) or pos: [{t, x, y, z}], yaw, idle, acts: [{t, a: kick | dive | arms | hips | lookUp | slump | set | lookBack | tired}], fade, eyes, tag {text, num, count, t, t1}}`.
+    A new player needs an entry in the looks table. Give every `pos` key a `y` on the mountain. A tag hides itself when its player is out of shot.
+  - **Cameras:** fixed (`pos`, `tgt`), or `rail`: a runner's id or a step number with pos / tgt as [metres right, metres up, steps ahead], in the runner's own heading. The view is only about 30° wide in portrait, so aim at the runner, not up the trail.
+    To light faces when the camera looks back down the trail, use a sun with a negative z.
+  - **Speed (software-rendered, no GPU here):** about 0.25 s a frame for a draft and 0.35–0.5 s for full size, over four parallel chunks. `build.py` picks 4 jobs and a 15 fps, half-size draft by itself for these videos: a 1-minute draft takes about 4 minutes; `--fps 30` for a preview.
+    Run it in the background. Everything is a pure function of time (physics is baked at first use), so stills and chunks can start anywhere.
+  - **`race` card (accent):** a progress bar with one numbered runner each: `max` (the end of the track), `runners: [{num, color, keys: [{t, g}]}]`, `games: [{t, g}]` (the game counter), `total`, `label`, `gap: {t, from, to}` (a dashed stretch still to run). **`dial` card:** a number wheel that spins and settles for "comment your number" endings: `from`, `to`, `record`, `title`, `stops`.
+    **`"transition": "sweep"`:** a golden light wipe. SFX `rumble`. `xg` takes `decimals` and `pills: true` (number and label on dark pills); `big` takes `labelPill: true` for busy backgrounds.
+
 **Idea backlog: don't forget it (user asked).** Every video should use at least one backlog item, or invent a new one, and build it into the engine:
 - A calendar or season heatmap of goals.
 - A world map with a route line, for transfers or tournaments.

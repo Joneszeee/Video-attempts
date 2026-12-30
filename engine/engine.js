@@ -4640,6 +4640,7 @@ CARDS.simhud = function (c, ct, cx, cy) {
   // the label sits bottom-left, the run counter bottom-right, so nothing fights the headline or the cards
   const runs = c.runs || 10000, c0 = c.countT != null ? c.countT : 0.1, k = c.dur === 0 ? 1 : Math.pow(pr(ct, c0, c.dur || 2.2), 1.6);
   const n = Math.round(runs * k), y = c.counter === false ? bot - 38 : Math.min(c.y || bot - 75, bot - 75);   // always inside the corner brackets (user: the brackets ran through SIM and the counter)
+  if (c.plate) { ctx.fillStyle = 'rgba(8,11,20,.84)'; rrect(m + 6, y - 70, W - 2 * m - 12, 124, 20); ctx.fill(); }   // a dark plate for busy 3D backgrounds
   font(800, 30, 'Mono', '5px'); ctx.textBaseline = 'middle'; ctx.textAlign = 'left';
   if (Math.floor(ct * 2.5) % 2 === 0) { ctx.fillStyle = '#ff3b4e'; ctx.beginPath(); ctx.arc(m + 42, y, 10, 0, 7); ctx.fill(); }
   ctx.fillStyle = col; ctx.fillText(c.label || 'SIM', m + 62, y + 2);

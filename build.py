@@ -236,7 +236,8 @@ def main():
     ap.add_argument('--audio-only', action='store_true', help='reuse the last render (silent.mp4, sfx.wav) and only redo the audio mix')
     ap.add_argument('--draft', action='store_true', help='fast draft: 30fps, half size (about 6x faster than a full preview); runs the automatic check')
     ap.add_argument('--range', help='a,b seconds: render only that section (e.g. to show a fix with the real voice)')
-    ap.add_argument('--jobs', type=int, default=2, help='render this many chunks in parallel (2 is fastest on 4 cores)')
+    ap.add_argument('--jobs', type=int, default=0, help='render this many chunks in parallel (default 2, or 4 for 3D world videos: measured fastest on 4 cores)')
+    ap.add_argument('--fps', type=int, default=0, help='override the frame rate (e.g. 30 for a 3D preview)')
     ap.add_argument('--no-check', action='store_true', help='skip the automatic check after a draft')
     a = ap.parse_args()
 
@@ -279,12 +280,14 @@ def main():
         return
 
     silent, events, sfx = outdir / 'silent.mp4', outdir / 'events.json', outdir / 'sfx.wav'
-    fps, scale = (30, 0.5) if a.draft else (spec.get('fps', 60), 1)
+    w3d = any(b.get('scene', {}).get('type') == 'world3d' for b in spec['beats'])   # real 3D: every frame is software-rendered, so drafts use half the frames and a smaller 3D picture
+    fps, scale = (15 if w3d else 30, 0.5) if a.draft else (spec.get('fps', 60), 1)
+    fps, a.jobs = a.fps or fps, a.jobs or (4 if w3d else 2)
     rng = [float(x) for x in a.range.split(',')] if a.range else None
     if rng:   # a section never overwrites the full render's files
         silent, events, sfx = outdir / 'silent_section.mp4', outdir / 'events_section.json', outdir / 'sfx_section.wav'
     if not (a.audio_only and silent.exists() and sfx.exists()):
-        render_video(render, silent, events, fps, scale, rng, a.jobs)
+        render_video(render, silent, events, fps, scale, rng, a.jobs, ['--w3scale', '0.35'] if w3d and a.draft else [])
         run([sys.executable, ROOT / 'engine' / 'sfx.py', events, sfx])
 
     final = Path(a.out) if a.out else outdir / (spec_path.parent.name + ('_draft' if a.draft else '' if a.vo else '_preview') + ('_section' if rng else '') + '.mp4')
@@ -327,9 +330,9 @@ def main():
         run([sys.executable, ROOT / 'engine' / 'check.py', spec_path.parent, '--video', final])
 
 
-def render_video(render, out, events, fps, scale, rng, jobs):
+def render_video(render, out, events, fps, scale, rng, jobs, more=()):
     """Render the silent video, split into `jobs` chunks rendered in parallel, then joined without re-encoding."""
-    extra = ['--fps', str(fps), '--scale', str(scale)]
+    extra = ['--fps', str(fps), '--scale', str(scale), *more]
     # duration (and the SFX cue list) come from one quick pass that writes events.json
     run(render + [out.parent / '_probe', '--stills', '0', '--events', events])
     dur = json.loads(Path(events).read_text())['duration']

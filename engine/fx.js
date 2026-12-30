@@ -493,6 +493,7 @@ CARDS.odometer = function (c, ct, cx, cy) {
     if (!hide) {
       font(900, dh * 0.62, 'Inter', '0px'); ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
       for (let j = -1; j <= 1; j++) { const dd = (digit + j + 10) % 10, yy = (j - frac) * dh * 0.78, f = 1 - Math.min(1, Math.abs(yy) / (dh * 0.9));
+        if (S.auditList && Math.abs(yy) > dh * 0.5) continue;   // outside the digit window: clipped, so the layout check must not count it
         ctx.save(); ctx.translate(x, yy); ctx.scale(1, 0.55 + 0.45 * f); ctx.fillStyle = hit ? `rgba(255,214,110,${0.25 + 0.75 * f})` : `rgba(255,255,255,${0.2 + 0.8 * f})`; ctx.fillText(String(dd), 0, 4); ctx.restore(); }
     }
     const sh = ctx.createLinearGradient(0, -dh / 2, 0, dh / 2); sh.addColorStop(0, 'rgba(0,0,0,0.85)'); sh.addColorStop(0.28, 'rgba(0,0,0,0)'); sh.addColorStop(0.72, 'rgba(0,0,0,0)'); sh.addColorStop(1, 'rgba(0,0,0,0.85)');

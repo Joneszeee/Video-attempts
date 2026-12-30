@@ -1,0 +1,110 @@
+{
+ "brand": "theo6k",
+ "accent": "#E9B949",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#E9B949",
+   "world": {
+    "mood": "gold",
+    "sun": [
+     0.75,
+     0.5,
+     0.6
+    ],
+    "shadow": 15,
+    "fans": false,
+    "bloom": 0.8,
+    "noTags": true,
+    "actors": [
+     {
+      "who": "raphinha",
+      "pos": [
+       {
+        "t": 0,
+        "x": -0.08,
+        "y": 51.46864,
+        "z": -100.30000000000001
+       }
+      ],
+      "yaw": 12,
+      "idle": "hips"
+     },
+     {
+      "who": "messi",
+      "ghost": true,
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.45,
+        "y": 51.46864,
+        "z": -103.80000000000001
+       }
+      ],
+      "yaw": -10,
+      "idle": "arms",
+      "eyes": 1,
+      "brow": -10
+     }
+    ],
+    "cam": [
+     {
+      "t": 0,
+      "pos": [
+       0.35,
+       52.71864,
+       -96.4
+      ],
+      "tgt": [
+       0.1,
+       54.46864,
+       -113.4
+      ],
+      "fov": 54
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "shout",
+     "text": "+5 GOALS",
+     "y": 470,
+     "size": 190,
+     "delay": -3,
+     "rot": -0.04,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "RAPHINHA V MESSI",
+     "sub": "After 18 games: 24 v 19",
+     "delay": -3,
+     "color": "#ffd34d",
+     "rot": -0.05,
+     "size": 82,
+     "y": 1470,
+     "clear": false,
+     "plate": 0.85
+    }
+   ]
+  }
+ ],
+ "safeZone": [
+  16,
+  330,
+  1064,
+  1580
+ ]
+}

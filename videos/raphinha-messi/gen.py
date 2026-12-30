@@ -110,12 +110,12 @@ B.append({"headline": "The race: [one step] for every goal.", "transition": "swe
 
 # 4. AFTER 18 GAMES: Messi's real climb to 19, then Raphinha goes past him to 24
 tM, tR = 2.35, 1.75
-B.append({"headline": "After 18 games: [24] v 19.",
+B.append({"headline": "After [18 games]…",
           "card": [{"type": "race", "id": "race", "y": 1690, "delay": 0, "max": 50, "total": 38, "label": "RECORD: 50", "games": [{"t": 0, "g": 1}] + [{"t": round(0.1 + tM * (i + 1) / 18, 3), "g": i + 1} for i in range(18)],
                     "runners": [{**RUNM, "keys": count(MC, 0.1, tM, 1, 18)}, {**RUNR, "keys": count(RC, 0.1, tM, 1, 18)}]}],
           "world": {"mood": "gold", "sun": LEFT, "shadow": 13, "actors": [messi(smooth_run(MC, 0.0, tM + 0.35, 1, 18), 0.0, tag=hd("Messi", count=count(MC, 0.1, tM, 1, 18)), acts=[{"t": tM + 0.45, "a": "tired", "in": 0.3}])],
                     "cam": [rail("messi", [0.7, 2.0, 2.6], [0, 1.15, -0.6], fov=50), rail("messi", [-0.5, 1.6, 2.1], [0, 1.2, -0.6], t=3.2, fov=48, ease="lin")]},
-          "shots": [{"at": "Raphinha's", "lag": -0.12, "transition": "whip", "scene": W3,
+          "shots": [{"at": "Raphinha's", "lag": -0.12, "headline": "After 18 games: [24] v 19.", "transition": "whip", "scene": W3,
                      "world": {"mood": "gold", "shadow": 13, "actors": [messi(19, 0.95, acts=[{"t": -1, "a": "tired"}], tag=hd("Messi", "19")), raph([{"t": 0, "g": 13.5}, {"at": "twenty-four", "lag": 0.35, "g": 24, "ease": "out"}], -0.85, acts=[{"at": "twenty-four", "lag": 0.4, "a": "arms", "in": 0.3}], tag=hd("Raphinha", count=[{"t": 0, "g": 15}, {"t": 0.3, "g": 18}, {"t": 0.55, "g": 19}, {"t": 0.75, "g": 21}, {"t": 0.95, "g": 22}, {"at": "twenty-four", "lag": 0.1, "g": 24}]))],
                                "cam": [rail("raphinha", [1.5, 2.2, -2.4], [0.45, 1.6, 2.5], fov=54), rail("raphinha", [1.1, 1.5, -1.9], [0.45, 1.75, 2.5], t=2.2, fov=52, ease="lin")]}}]})
 
@@ -131,7 +131,7 @@ play = lambda dt=0, tag=hd("Raphinha"): {"actors": [
 B.append({"headline": "And he needs [fewer shots].", "transition": "sweep",
           "world": {"set": "stadium", "shadow": 17, "jump": [{"t": 1.4, "v": 0.45}, {"t": 1.7, "v": 1.5}], "shadowAt": [-1.5, 0, 10], "shakes": [{"t": 1.53, "amp": 0.12}], **play(),
                     "cam": [{"t": 0, "pos": [-6.9, 1.25, 25.6], "tgt": [-2.6, 1.5, 8.0], "fov": 48}, {"t": 0.95, "pos": [-4.9, 1.2, 20.6], "tgt": [-1.0, 1.5, 2.0], "fov": 46, "ease": "lin"}, {"t": 2.2, "pos": [-3.3, 1.5, 17.8], "tgt": [0.6, 1.6, -1.0], "fov": 40}]},
-          "shots": [{"at": "Messi took", "lag": -0.1, "headline": "Shots per goal: [2.4] v 3.9.", "transition": "whip", "scene": W3,
+          "shots": [{"at": "Messi took", "lag": -0.1, "headline": "Shots needed [per goal]", "transition": "whip", "scene": W3,
                      "card": [{"type": "xg", "y": 1590, "delay": 0, "max": 3.9, "decimals": 1, "gap": 470, "pills": True, "dur": 0.7, "items": [{"label": "Messi, 2011–12", "value": 3.9, "color": "#4f9be8", "textColor": ICE, "at": "almost four", "lag": -0.25}, {"label": "Raphinha, this season", "value": 2.4, "color": "#d9a21b", "textColor": GOLD_, "at": "two point four", "lag": -0.25}]}],
                      "world": {"set": "stadium", "shadow": 13, "jump": 1.6, "shadowAt": [0, 0, 9], "confettiT": 0, **play(2.35, None),
                                "cam": [{"t": 0, "pos": [2.0, 1.5, 5.9], "tgt": [-1.7, 0.05, 13.0], "fov": 48}, {"t": 4.2, "pos": [3.0, 1.6, 0.6], "tgt": [0.5, 0.0, 7.6], "fov": 48, "ease": "lin"}]}}]})
@@ -145,7 +145,7 @@ B.append({"headline": "But the ghost is about to [speed up].", "transition": "sh
 
 # 7. THE GHOST RUNS: his real last 20 games, 19 to 50
 t7 = 2.3
-B.append({"headline": "His last 20 games: [31 goals].",
+B.append({"headline": "Messi's [last 20 games].",
           "card": [{"type": "race", "id": "race2", "y": 1690, "delay": 0, "max": 50, "total": 38, "label": "RECORD: 50", "games": count(list(range(1, 39)), 0.1, t7, 19, 38, 18), "runners": [{**RUNR, "keys": [{"t": 0, "g": 24}]}, {**RUNM, "keys": count(MC, 0.1, t7, 19, 38, 19)}]},
                    {"type": "big", "at": "thirty-one", "lag": -0.35, "from": 0, "value": 31, "prefix": "+", "countDur": 0.5, "label": "Messi, last 20 games of 2011–12", "labelPill": True, "y": 1330, "size": 210}],
           "world": {"mood": "storm", "sun": [0.4, 0.45, 0.8], "shadow": 13, "snow": 0.9, "wind": 11, "jump": 0.1, "blur": 1.5, "lightning": [{"t": 1.2, "amp": 0.8}, {"t": t7 + 0.1, "amp": 1.2}], "shakes": [{"t": 0.45, "amp": 0.14, "dur": 0.5}],
@@ -161,26 +161,26 @@ B.append({"headline": "He needs [27 more] in 20 games.", "transition": "vhs", "v
 
 # 9. 10,000 RAPHINHAS (simulated): each one stops on the total he finishes that run with
 sw = lambda S, **k: {"hist": S['hist'], "from": 24, "max": 64, **k}
-SIMA = hud("Raphinha's last 20 games", at="We simulated", lag=0.0, dur=1.6, countT=0.3, runs=10000)
+SIMA = hud("Raphinha's last 20 games", at="We simulated", lag=0.0, dur=1.6, countT=0.3, runs=10000, plate=True)
 B.append({"headline": "[10,000] simulated seasons.", "transition": "sweep",
           "card": [{**SIMA, "id": "simA"}],
           "world": {"mood": "gold", "sun": [0.35, 0.42, 0.8], "shadow": 30, "fans": False, "swarm": sw(A, t=-0.5, dur=6.6), "actors": [], "blur": 1.3,
                     "cam": [rail(19, [2.6, 2.4, -1.5], [0.3, 1.6, 5.0], fov=56), rail(28, [3.0, 7.0, -5.0], [0, 0.8, 7.0], t=2.9, fov=56, ease="lin")]},
-          "shots": [{"at": "If he keeps", "lag": -0.1, "headline": "If he keeps finishing like this: [51%].", "transition": "whip", "scene": W3,
-                     "card": [{"type": "simhud", "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"},
+          "shots": [{"at": "If he keeps", "lag": -0.1, "headline": "If he keeps [finishing like this]…", "transition": "whip", "scene": W3,
+                     "card": [{"type": "simhud", "plate": True, "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"},
                               {"type": "big", "at": "fifty-one", "lag": -0.3, "value": 51, "suffix": "%", "countDur": 0.6, "label": "of runs beat 50 (simulated)", "labelPill": True, "y": 1420, "size": 240}],
                      "world": {"mood": "gold", "sun": [0.35, 0.42, 0.8], "shadow": 30, "fans": False, "swarm": sw(A, at="We simulated", lag=-0.5, dur=6.6), "actors": [], "bloom": 1.1,
                                "cam": [rail(44, [8.0, 11.0, -5.5], [0, 0.5, 3.0], fov=54), rail(47, [-2.5, 14.5, -6.0], [0.0, 0.5, 5.2], t=4.8, fov=54, ease="lin")]}}]})
 
 # 10. THE CATCH: Messi's finishing (1%), then his own last four seasons (0%), and the trail breaks away
-ODO = {"type": "odometer", "id": "odo", "y": 1420, "delay": 0, "digits": 2, "scale": 0.92, "from": 51, "label": "% of runs beat 50 · simulated", "dur": 0.7}
-B.append({"headline": "If he finishes like [Messi did]: 1%.",
-          "card": [{"type": "simhud", "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"}, {**ODO, "from": 51, "steps": [{"value": 51, "t": 0}, {"at": "One percent", "lag": -0.15, "value": 1}]}],
+ODO = {"type": "odometer", "id": "odo", "y": 1375, "delay": 0, "digits": 2, "scale": 0.92, "from": 51, "label": "% of runs beat 50 · simulated", "dur": 0.7}
+B.append({"headline": "If he finishes like [Messi did]…",
+          "card": [{"type": "simhud", "plate": True, "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"}, {**ODO, "from": 51, "steps": [{"value": 51, "t": 0}, {"at": "One percent", "lag": -0.15, "value": 1}]}],
           "transition": "sweep",
           "world": {"mood": "cold", "sun": [0.4, 0.4, 0.75], "shadow": 30, "fans": False, "snow": 0.5, "wind": 5, "swarm": sw(Bs, t=-2.2, dur=5.2), "actors": [],
                     "cam": [rail(38, [-8.0, 10.5, -6.0], [0, 0.4, 5.0], fov=54), rail(42, [-5.0, 9.0, -6.5], [0.2, 0.0, 6.0], t=3.7, fov=54, ease="lin")]},
-          "shots": [{"at": "And like his own", "lag": -0.1, "headline": "Like his [last four seasons]: 0%.", "scene": W3, "transition": "shatter",
-                     "card": [{"type": "simhud", "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"}, {**ODO, "id": "odo2", "from": 1, "steps": [{"value": 1, "t": 0}, {"at": "Zero", "lag": -0.2, "value": 0}], "dur": 0.4}],
+          "shots": [{"at": "And like his own", "lag": -0.1, "headline": "Like his own [last four seasons]…", "scene": W3, "transition": "shatter",
+                     "card": [{"type": "simhud", "plate": True, "delay": 0, "dur": 0, "clear": False, "sub": "Raphinha's last 20 games"}, {**ODO, "id": "odo2", "from": 1, "steps": [{"value": 1, "t": 0}, {"at": "Zero", "lag": -0.2, "value": 0}], "dur": 0.4}],
                      "world": {"mood": "storm", "sun": [0.4, 0.45, 0.75], "shadow": 22, "fans": False, "snow": 0.9, "wind": 9, "swarm": sw(C, t=-6, dur=4.2), "actors": [], "lightning": [{"at": "Zero", "lag": -0.1, "amp": 1.2}],
                                "collapse": {"at": "last four", "lag": -0.2, "from": 38, "to": 50}, "shakes": [{"at": "last four", "lag": -0.2, "amp": 0.16, "dur": 1.6}],
                                "cam": [rail(38, [7.0, 8.5, -5.5], [0, 0.6, 4.0], fov=54), rail(40, [5.0, 7.0, -5.5], [0, 0.2, 4.5], t=3.4, fov=52, ease="lin")]}}]})
@@ -201,7 +201,7 @@ w11 = B[-1]["shots"][0]["world"]
 for i, (x, z, ex, ey) in enumerate(spots):
     t0 = 0.75 + i * 0.5                                   # one strike every half second, on "scored four against"
     w11["actors"].append({"id": f"echo{i}", "who": "messi", "ghost": True, "ph": i * 1.7, "pos": [{"t": t0 - 1.4, "x": x * 1.25, "z": z + 6.5}, {"t": t0, "x": x, "z": z, "ease": "lin"}, {"t": t0 + 0.5, "x": x * 0.96, "z": z - 0.9, "ease": "out"}], "yaw": math.degrees(math.atan2(ex - x, -(z + 1))),
-                          "acts": [{"t": t0, "a": "kick"}, {"t": t0 + 0.75, "a": "arms", "in": 0.3}], "tag": hd("", str(47 + i), t=t0 + 0.32, scale=1.0)})
+                          "acts": [{"t": t0, "a": "kick"}, {"t": t0 + 0.75, "a": "arms", "in": 0.3}], "tag": hd("", str(47 + i), t=t0 + 0.32, scale=0.85)})
     w11["balls"].append([{"t": t0, "x": x - 0.1, "y": 0.13, "z": z - 0.75}, {"t": t0 + 0.38, "x": ex, "y": ey, "z": -1.2, "ease": "lin"}, {"t": t0 + 0.75, "x": ex * 0.95, "y": 0.13, "z": -1.4, "ease": "in"}])
     w11["nets"].append({"t": t0 + 0.37, "hit": [ex, ey]})
 w11["actors"] += [{"id": "ek", "who": "keeper", "pos": [{"t": 0.9, "x": 0.2, "y": 0, "z": 0.8}, {"t": 1.35, "x": -1.3, "y": 0.35, "z": 0.7, "ease": "out"}, {"t": 1.7, "x": -1.5, "y": 0.12, "z": 0.7}], "yaw": 0, "roll": [{"t": 0.9, "v": 0}, {"t": 1.35, "v": 75, "ease": "out"}], "acts": [{"t": 0.9, "a": "dive"}]},

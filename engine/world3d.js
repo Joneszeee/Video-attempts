@@ -189,12 +189,12 @@ const W3 = { ready: false };
     return root;
   }
   // poses: joint angles in degrees. sh/th: + = forward (flexion), shz: + = arm away from the body; el, kn: + = bent.
-  const REST = { hx: 0, hy: 0, bob: 0, sp: 4, spy: 0, spz: 0, nk: 0, nky: 0, shL: 6, shR: 6, szL: 9, szR: 9, elL: 18, elR: 18, thL: 0, thR: 0, tzL: 3, tzR: 3, knL: 4, knR: 4, anL: 0, anR: 0, brow: 0, eye: 1, mouth: 0.3, gaze: 0 };
+  const REST = { hx: 0, hy: 0, bob: 0, sp: 4, spy: 0, spz: 0, nk: 0, nky: 0, shL: 6, shR: 6, szL: 9, szR: 9, elL: 18, elR: 18, twL: 0, twR: 0, thL: 0, thR: 0, tzL: 3, tzR: 3, knL: 4, knR: 4, anL: 0, anR: 0, brow: 0, eye: 1, mouth: 0.3, gaze: 0 };
   const POSES = {
     idle: {}, kickBack: { sp: 6, spy: 28, shL: -30, shR: 40, szL: 35, szR: 62, elL: 35, elR: 25, thL: -42, thR: 12, knL: 98, knR: 22, anL: -25, hy: 14 },
     kickHit: { sp: 2, spy: -14, shL: 30, shR: -28, szL: 30, szR: 60, elL: 30, elR: 25, thL: 32, thR: -4, knL: 24, knR: 14, anL: -32, hy: -10 },
     kickThru: { sp: -10, spy: -34, shL: 52, shR: -46, szL: 26, szR: 66, elL: 35, elR: 30, thL: 92, thR: -10, knL: 16, knR: 10, anL: -30, hy: -26, bob: 0.03 },
-    lookUp: { sp: -4, nk: -26, shL: 4, shR: 4, szL: 14, szR: 14, elL: 14, elR: 14, brow: 6 }, hips: { sp: 0, shL: -14, shR: -14, szL: 46, szR: 46, elL: 92, elR: 92, tzL: 8, tzR: 8 },
+    lookUp: { sp: -4, nk: -26, shL: 4, shR: 4, szL: 14, szR: 14, elL: 14, elR: 14, brow: 6 }, hips: { sp: 0, shL: -14, shR: -14, szL: 50, szR: 50, twL: 74, twR: 74, elL: 104, elR: 104, tzL: 8, tzR: 8 },
     arms: { sp: -8, shL: 20, shR: 20, szL: 140, szR: 140, elL: 14, elR: 14, tzL: 12, tzR: 12, nk: -14, mouth: 1.7, brow: 8 }, slump: { sp: 24, nk: 30, shL: 16, shR: 16, szL: 4, szR: 4, elL: 8, elR: 8, knL: 10, knR: 10, thL: 8, thR: 8, brow: 14, mouth: 0.4 },
   };
   function runPose(ph, k = 1, steep = 0.35) {   // k: effort (jog 0.7, sprint 1.25)
@@ -206,7 +206,7 @@ const W3 = { ready: false };
   function applyPose(pl, p) {
     const J = pl.userData.J, d = Math.PI / 180;
     J.hips.position.y = 0.93 + p.bob; J.hips.rotation.set(p.hx * d, p.hy * d, 0); J.spine.rotation.set(p.sp * d * 0.55, p.spy * d * 0.5, p.spz * d); J.chest.rotation.set(p.sp * d * 0.0, p.spy * d * 0.0, 0); J.neck.rotation.set((p.nk + 0) * d, p.nky * d, 0); J.head.rotation.set(p.nk * d * 0.3, p.nky * d * 0.35, 0);
-    for (const [n, s] of [['L', 1], ['R', -1]]) { J['sh' + n].rotation.set(-(p['sh' + n]) * d, 0, s * p['sz' + n] * d, 'ZXY'); J['el' + n].rotation.set(-p['el' + n] * d, 0, 0); J['th' + n].rotation.set(-p['th' + n] * d, 0, s * p['tz' + n] * d); J['kn' + n].rotation.set(p['kn' + n] * d, 0, 0); J['an' + n].rotation.set(p['an' + n] * d, 0, 0); J['brow' + n].rotation.z = s * -p.brow * 1.6 * d; J['brow' + n].position.y = 0.133 + p.brow * 0.0009; J['eye' + n].scale.set(1, p.eye, 1); J['pup' + n].position.x = p.gaze * 0.009; }
+    for (const [n, s] of [['L', 1], ['R', -1]]) { J['sh' + n].rotation.set(-(p['sh' + n]) * d, -s * (p['tw' + n] || 0) * d, s * p['sz' + n] * d, 'ZXY'); J['el' + n].rotation.set(-p['el' + n] * d, 0, 0); J['th' + n].rotation.set(-p['th' + n] * d, 0, s * p['tz' + n] * d); J['kn' + n].rotation.set(p['kn' + n] * d, 0, 0); J['an' + n].rotation.set(p['an' + n] * d, 0, 0); J['brow' + n].rotation.z = s * -p.brow * 1.6 * d; J['brow' + n].position.y = 0.133 + p.brow * 0.0009; J['eye' + n].scale.set(1, p.eye, 1); J['pup' + n].position.x = p.gaze * 0.009; }
     J.mouth.scale.set(1 + (p.mouth - 0.3) * 0.12, 0.6 + p.mouth * 1.35, 1);
   }
 

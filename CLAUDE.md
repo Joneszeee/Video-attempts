@@ -262,11 +262,11 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Never invent stats**; `gen.py` asserts every number it uses.
 
 ## Tool index (keys, examples and test specs in `TOOLBOX.md`; a picture of each graphic in `videos/_gallery/`)
-- **Scenes:** stadium (big ground; `ground: "small"` = lower-league ground), stage, booth, studio, split screen, toy (unproven).
-- **Transitions and effects:** whip, vhs, polaroid, shatter (+ `crackAt`), tv dive, flytext `through`; freeze frame, glitch, speed lines, letterbox drone replay, orbit, punch, shake, confetti, flashes, pixel vanish/appear, captions.
-- **Numbers:** big, flip, stack, odometer, ballnumber, claynum, balls, rain, meter, orb, stopwatch, clock, coin.
+- **Scenes:** stadium (big ground; `ground: "small"` = lower-league ground), stage, booth, studio, split screen, toy (unproven), **world3d** (real 3D: a mountain climb or a night stadium with physics, crowds, smoke and motion blur; first used in `videos/raphinha-messi`).
+- **Transitions and effects:** whip, vhs, polaroid, shatter (+ `crackAt`), tv dive, flytext `through`, sweep (golden light wipe); freeze frame, glitch, speed lines, letterbox drone replay, orbit, punch, shake, confetti, flashes, pixel vanish/appear, captions.
+- **Numbers:** dial (guess wheel), big, flip, stack, odometer, ballnumber, claynum, balls, rain, meter, orb, stopwatch, clock, coin.
 - **Comparisons:** tape, scales, photofinish, vs, bars, swing, xg, ladder, gauge, crown, ruler.
-- **Tables and seasons:** table, climb, lift, rerate, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline.
+- **Tables and seasons:** table, climb, lift, rerate, board, form, pace, fates, trapdoor, divisions, sinking, streak, tally, chalk, tickets, heatcal, calendar, crossoff, timeline, seesaw, shotline, race (accent: a two-runner progress bar).
 - **Simulation:** simhud, simrun, plinko, odds.
 - **Match:** scorebug, ballpath, ball, shotmap, passweb, tactic, whiteboard, lineup, varcheck, varlines, pentrack, puff, redcard, subboard, pen.
 - **People and props:** pcard, scard, photo, phone, letter, newspaper, shelf, trophies, shirtflip, career, route, ledger, receipt, leak, vehicle, dog, ballot, pledge, drawpot, rank, poll, comments, stamp, shout, sound.
@@ -277,6 +277,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 ## Files
 - `engine/engine.js`: the canvas renderer (scenes, players, cards, text, timeline, SFX cue list)
 - `engine/render.js`: Playwright frame capture to ffmpeg
+- `engine/world3d.js`, `engine/world3d_sets.js`, `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
 - `engine/sfx.py`: synthesises the whoosh/tick/pop/impact/crowd track
 - `build.py`: VO alignment, render, SFX and final mux. Outputs go to `videos/<slug>/out/` (gitignored).
 - `engine/posts.py`: checks a video's `youtube.md` and `social.md` against the platform rules in step 5.

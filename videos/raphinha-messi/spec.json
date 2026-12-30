@@ -488,7 +488,7 @@
    "vo": "So let's race them. Same club. One step for every goal."
   },
   {
-   "headline": "After 18 games: [24] v 19.",
+   "headline": "After [18 games]…",
    "card": [
     {
      "type": "race",
@@ -1092,6 +1092,7 @@
     {
      "at": "Raphinha's",
      "lag": -0.12,
+     "headline": "After 18 games: [24] v 19.",
      "transition": "whip",
      "scene": {
       "type": "world3d"
@@ -1491,7 +1492,7 @@
     {
      "at": "Messi took",
      "lag": -0.1,
-     "headline": "Shots per goal: [2.4] v 3.9.",
+     "headline": "Shots needed [per goal]",
      "transition": "whip",
      "scene": {
       "type": "world3d"
@@ -1935,7 +1936,7 @@
    "vo": "But here's the problem. Messi's about to speed up."
   },
   {
-   "headline": "His last 20 games: [31 goals].",
+   "headline": "Messi's [last 20 games].",
    "card": [
     {
      "type": "race",
@@ -2693,6 +2694,7 @@
      "lag": 0.0,
      "countT": 0.3,
      "runs": 10000,
+     "plate": true,
      "id": "simA"
     }
    ],
@@ -2794,7 +2796,7 @@
     {
      "at": "If he keeps",
      "lag": -0.1,
-     "headline": "If he keeps finishing like this: [51%].",
+     "headline": "If he keeps [finishing like this]…",
      "transition": "whip",
      "scene": {
       "type": "world3d"
@@ -2802,6 +2804,7 @@
      "card": [
       {
        "type": "simhud",
+       "plate": true,
        "delay": 0,
        "dur": 0,
        "clear": false,
@@ -2920,10 +2923,11 @@
    "vo": "We simulated it ten thousand times. If he keeps finishing like this, he breaks the record in fifty-one percent."
   },
   {
-   "headline": "If he finishes like [Messi did]: 1%.",
+   "headline": "If he finishes like [Messi did]…",
    "card": [
     {
      "type": "simhud",
+     "plate": true,
      "delay": 0,
      "dur": 0,
      "clear": false,
@@ -2932,7 +2936,7 @@
     {
      "type": "odometer",
      "id": "odo",
-     "y": 1420,
+     "y": 1375,
      "delay": 0,
      "digits": 2,
      "scale": 0.92,
@@ -3041,7 +3045,7 @@
     {
      "at": "And like his own",
      "lag": -0.1,
-     "headline": "Like his [last four seasons]: 0%.",
+     "headline": "Like his own [last four seasons]…",
      "scene": {
       "type": "world3d"
      },
@@ -3049,6 +3053,7 @@
      "card": [
       {
        "type": "simhud",
+       "plate": true,
        "delay": 0,
        "dur": 0,
        "clear": false,
@@ -3057,7 +3062,7 @@
       {
        "type": "odometer",
        "id": "odo2",
-       "y": 1420,
+       "y": 1375,
        "delay": 0,
        "digits": 2,
        "scale": 0.92,
@@ -3401,7 +3406,7 @@
          "text": "",
          "num": "47",
          "t": 1.07,
-         "scale": 1.0
+         "scale": 0.85
         }
        },
        {
@@ -3444,7 +3449,7 @@
          "text": "",
          "num": "48",
          "t": 1.57,
-         "scale": 1.0
+         "scale": 0.85
         }
        },
        {
@@ -3487,7 +3492,7 @@
          "text": "",
          "num": "49",
          "t": 2.07,
-         "scale": 1.0
+         "scale": 0.85
         }
        },
        {
@@ -3530,7 +3535,7 @@
          "text": "",
          "num": "50",
          "t": 2.57,
-         "scale": 1.0
+         "scale": 0.85
         }
        },
        {

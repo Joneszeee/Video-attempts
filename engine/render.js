@@ -24,10 +24,12 @@ function arg(name, def) {
   const spec = JSON.parse(fs.readFileSync(specPath, 'utf8'));
   const fps = Number(arg('--fps', spec.fps || 60));
   const scale = Number(arg('--scale', 1));   // --scale 0.5: half-size draft frames
-  const browser = await chromium.launch();
+  const w3d = spec.beats.some(b => b.scene && b.scene.type === 'world3d');   // real 3D scenes need WebGL (software-rendered here, so no GPU is needed)
+  const browser = await chromium.launch(w3d ? { args: ['--use-angle=swiftshader', '--enable-unsafe-swiftshader', '--ignore-gpu-blocklist'] } : {});
   const page = await browser.newPage({ viewport: { width: 1080, height: 1920 } });
   page.on('pageerror', e => { console.error('page error:', e.message); process.exit(1); });
   await page.goto('file://' + path.join(__dirname, 'index.html'));
+  if (w3d) { page.on('console', m => { if (m.type() === 'error') console.error('page:', m.text().slice(0, 1500)); }); await page.evaluate(([k, skip]) => { window.W3_SCALE = k; window.W3_SKIP = skip; }, [Number(arg('--w3scale', scale)), !!arg('--audit')]); }
   const info = await page.evaluate(s => window.loadSpec(s), spec);
   console.log(`duration ${info.duration.toFixed(2)}s, ${info.beats.length} beats`);
   info.beats.forEach((b, i) => console.log(`  beat ${i + 1}: ${b.start.toFixed(2)}s +${b.dur.toFixed(2)}s  ${b.headline || ''}`));

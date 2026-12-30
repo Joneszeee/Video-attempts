@@ -5269,7 +5269,7 @@ window.loadSpec = async function (spec) {
     if (i === spec.beats.length - 1) B.dur += spec.tail != null ? spec.tail : 0.8;
     B.start = t; t += B.dur;
     B.sceneObj = b.scene || (prev ? prev.sceneObj : { type: 'stadium' });
-    B.world = B.sceneObj.type === 'stadium' || B.sceneObj.type === 'booth' ? buildWorld(B.sceneObj) : null;
+    B.world = B.sceneObj.type === 'world3d' ? b.world : B.sceneObj.type === 'stadium' || B.sceneObj.type === 'booth' ? buildWorld(B.sceneObj) : null;
     if (B.sceneObj.type === 'stage') buildStage(B.sceneObj);
     if (b.split) B.splitWorld = buildWorld(b.split.scene);
     if (b.players === undefined && prev) { B.playersArr = prev.playersArr; B.playersStart = prev.playersStart; }
@@ -5292,6 +5292,7 @@ window.loadSpec = async function (spec) {
     prev = B;
     return B;
   });
+  await prepWorld3D(spec, S.beats);   // loads three.js only when a beat uses a "world3d" scene
   // short, subtle end screen after the last beat
   // the hook always opens with a burst of speed lines on frame 0 (unless the beat sets its own)
   if (S.beats[0] && !S.beats[0].speedlines && spec.hookZoom !== false) S.beats[0].speedlines = [{ t: 0, dur: 0.8, amount: 0.5 }];
@@ -5343,6 +5344,7 @@ window.loadSpec = async function (spec) {
     for (const p of b.playersArr || []) if (p.action === 'kick' && p.actionDelay != null && b.playersStart === b.start) S.events.push({ t: b.start + p.actionDelay + 0.42 * (p.actionDur || 1), type: 'pop' });
     for (const p of b.playersArr || []) for (const a of p.actions || []) if (a.action === 'kick' && a.delay != null && b.playersStart === b.start) S.events.push({ t: b.start + a.delay + 0.42 * (a.dur || ACTIONS.kick.dur), type: 'pop' });
   });
+  S.beats.forEach(b => { if (b.sceneObj.type === 'world3d') S.events.push(...W3.events(b)); });
   // hype (default on; spec or beat "hype": false to turn off): every goal-bound shot in a stadium gets a run-up, a punch-in at the strike,
   // speed lines, a camera that follows the ball and a shake when it hits the net. Hand-made punch/shake on the beat are kept.
   S.beats.forEach((b, i) => {
@@ -5514,6 +5516,7 @@ function renderAt(t) {
   }
   else if (scene.type === 'studio') drawStudio(ts, scene);
   else if (scene.type === 'toy') drawToyScene(ts, b, i, lts);   // one-off toy/clay look (toy.js)
+  else if (scene.type === 'world3d') { drawWorld3D(ctx, b, lts); if (!b.world.noTags) W3.drawTags(b, lts); }   // real 3D (world3d.js, world3d_sets.js)
   else {
     const c = camInBeat(i, lts), cam = mkCam(c.pos, c.tgt);
     S.cam = cam;
@@ -5595,10 +5598,11 @@ function renderAt(t) {
   // legibility overlays
   const tc = scene.type === 'stage' ? '16,6,8' : '8,10,15';
   let g = ctx.createLinearGradient(0, 0, 0, H * 0.4);
-  g.addColorStop(0, `rgba(${tc},0.92)`); g.addColorStop(0.6, `rgba(${tc},0.55)`); g.addColorStop(1, `rgba(${tc},0)`);
+  const lk = scene.type === 'world3d' ? 0.6 : 1;   // the 3D sky stays visible behind the headline
+  g.addColorStop(0, `rgba(${tc},${0.92 * lk})`); g.addColorStop(0.6, `rgba(${tc},${0.55 * lk})`); g.addColorStop(1, `rgba(${tc},0)`);
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H * 0.4);
   g = ctx.createRadialGradient(W / 2, H * 0.55, W * 0.45, W / 2, H * 0.55, H * 0.75);
-  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, 'rgba(0,0,0,0.55)');
+  g.addColorStop(0, 'rgba(0,0,0,0)'); g.addColorStop(1, `rgba(0,0,0,${scene.type === 'world3d' ? 0.3 : 0.55})`);
   ctx.fillStyle = g; ctx.fillRect(0, 0, W, H);
 
   // cards

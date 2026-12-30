@@ -182,7 +182,23 @@ def _generic(c, rel, base):
                 it['t'] = round(max(0, rel(it.pop('at')) + it.pop('lag', 0) - base), 3)
 
 
+def _world(o, rel):
+    """world3d beats: anywhere inside "world", "at": phrase -> "t", "fromAt"/"untilAt" -> "t0"/"t1", "xxxAt" -> "xxxT" ("lag"/"xxxLag" nudge), all from the beat's start."""
+    if isinstance(o, list):
+        for x in o:
+            _world(x, rel)
+    elif isinstance(o, dict):
+        if isinstance(o.get('at'), str):
+            o['t'] = round(rel(o.pop('at')) + o.pop('lag', 0), 3)
+        for k in [k for k in o if k.endswith('At') and isinstance(o[k], str)]:
+            o[{'fromAt': 't0', 'untilAt': 't1'}.get(k, k[:-2] + 'T')] = round(rel(o.pop(k)) + o.pop(k[:-2] + 'Lag', 0), 3)
+        for x in o.values():
+            _world(x, rel)
+
+
 def _resolve_beat(b, rel):
+    if 'world' in b:
+        _world(b['world'], rel)
     for c in _cards(b):
         if 'at' in c:
             c['delay'] = round(rel(c.pop('at')) + c.pop('lag', 0), 3)

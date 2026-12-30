@@ -102,6 +102,16 @@ def thud(gain=0.4):
     return x / np.abs(x).max() * gain
 
 
+def rumble(dur=2.2, gain=0.55):
+    # falling rock: a low rolling body with stone knocks thinning out
+    n = int(dur * SR); t = np.arange(n) / SR
+    x = lowpass(rng.standard_normal(n), 110) * 9 * np.minimum(1, t * 18) * np.exp(-t * 1.5)
+    for _ in range(26):
+        k = int(min(0.92, rng.exponential(0.28)) * n); m = min(n - k, int(0.12 * SR)); u = np.arange(m) / SR
+        x[k:k + m] += np.sin(2 * np.pi * rng.uniform(130, 420) * u) * np.exp(-u * 48) * rng.uniform(0.4, 1.6)
+    return x / np.abs(x).max() * gain
+
+
 def glass(gain=0.5):
     # a pane breaking: a sharp crack, a bright shatter of noise and a scatter of high tinkles as the shards land
     r = np.random.default_rng(8)
@@ -159,6 +169,7 @@ def main():
         'glitch': glitch,
         'whistle': whistle,
         'thud': thud,
+        'rumble': rumble,
         'glass': glass,
         'ding': ding,
     }

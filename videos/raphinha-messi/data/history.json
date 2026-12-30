@@ -1,0 +1,38 @@
+{
+ "2022": {
+  "games": 38,
+  "apps": 36,
+  "starts": 25,
+  "goals": 7,
+  "goals_roster": 7.0,
+  "shots": 78.0,
+  "pens": 0
+ },
+ "2023": {
+  "games": 38,
+  "apps": 28,
+  "starts": 17,
+  "goals": 6,
+  "goals_roster": 6.0,
+  "shots": 58.0,
+  "pens": 1
+ },
+ "2024": {
+  "games": 38,
+  "apps": 36,
+  "starts": 32,
+  "goals": 18,
+  "goals_roster": 18.0,
+  "shots": 109.0,
+  "pens": 2
+ },
+ "2025": {
+  "games": 38,
+  "apps": 22,
+  "starts": 18,
+  "goals": 13,
+  "goals_roster": 13.0,
+  "shots": 65.0,
+  "pens": 3
+ }
+}

@@ -21,13 +21,13 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent.parent
 
 # small overlays that sit on top of a beat's real graphic: repeating them beat to beat is not a layout repeat
-ACCENTS = {'stamp', 'flytext', 'pen', 'sound', 'simhud', 'scorebug', 'ball', 'ballpath', 'puff', 'shout'}
+ACCENTS = {'stamp', 'flytext', 'pen', 'sound', 'simhud', 'scorebug', 'ball', 'ballpath', 'puff', 'shout', 'race'}
 BEAT_FX = ['freezeAt', 'glitch', 'speedlines', 'letterbox', 'orbit', 'crackAt', 'punch', 'shake', 'confetti', 'flashes', 'camTrack', 'replayTag', 'split']
 PLAYER_FX = ['vanishAt', 'appearAt', 'vanishDelay', 'appearDelay']
 
 
 def defined_cards():
-    src = ''.join((ROOT / 'engine' / f).read_text() for f in ('engine.js', 'fx.js', 'toy.js') if (ROOT / 'engine' / f).exists())
+    src = ''.join((ROOT / 'engine' / f).read_text() for f in ('engine.js', 'fx.js', 'toy.js', 'world3d_sets.js') if (ROOT / 'engine' / f).exists())
     return sorted(set(re.findall(r'CARDS\.(\w+)\s*=\s*function', src)))
 
 

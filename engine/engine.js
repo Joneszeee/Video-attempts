@@ -1445,7 +1445,10 @@ const CARDS = {
     ctx.fillStyle = g;
     ctx.fillText(fmt(v, c), 0, 0);
     ctx.restore();
-    if (c.label) {
+    if (c.label && c.labelPill) {   // the label on a dark pill, for busy backgrounds
+      font(700, 32, 'Inter'); const lw = ctx.measureText(c.label).width + 56, ly = cy + size * 0.55 + 22; ctx.fillStyle = 'rgba(8,11,20,.86)'; rrect(cx - lw / 2, ly - 31, lw, 62, 31); ctx.fill();
+      ctx.fillStyle = '#f4f2ec'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(c.label, cx, ly + 2);
+    } else if (c.label) {
       font(600, 24, 'Mono', '6px'); ctx.fillStyle = '#c3c8d1'; ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
       ctx.fillText(c.label.toUpperCase(), cx, cy + size * 0.55 + 20);
     }
@@ -3650,8 +3653,11 @@ CARDS.xg = function (c, ct, cx, cy) {
     ctx.save(); ctx.beginPath(); ctx.arc(bx, by, r, 0, 7); ctx.clip(); ctx.fillStyle = rim; ctx.fillRect(bx - r, by, 2 * r, r); ctx.restore();
     // number + label above
     const ny = cy - 2 * r - 46;
+    if (c.pills) {   // number and label on one dark pill, for busy backgrounds
+      font(700, 30, 'Inter'); const lt = it.label || '', pw = Math.max(200, ctx.measureText(lt).width + 56); ctx.fillStyle = 'rgba(8,11,20,.88)'; rrect(x - pw / 2, ny - 92, pw, 150, 30); ctx.fill(); ctx.strokeStyle = col; ctx.lineWidth = 4; ctx.stroke();
+      ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = '#e6e9ef'; ctx.fillText(lt, x, ny + 34); font(900, 92, 'Inter', '-2px'); ctx.fillStyle = it.textColor || '#fff'; ctx.fillText(v.toFixed(c.decimals ?? 2), x, ny - 8); ctx.restore(); return; }
     font(700, 76, 'Mono'); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic'; ctx.fillStyle = it.textColor || (i ? '#f1c453' : '#ffffff');
-    ctx.fillText(v.toFixed(2), x, ny);
+    ctx.fillText(v.toFixed(c.decimals ?? 2), x, ny);
     font(600, 22, 'Mono', '4px'); ctx.fillStyle = '#9aa3b2'; ctx.fillText((it.label || '').toUpperCase(), x, ny + 34);
     if (it.badge) drawBadge(x, ny - 100, 56, it.badge);
     ctx.restore();
@@ -4347,7 +4353,7 @@ CARDS.calendar = function (c, ct, cx, cy) {
     ctx.fillStyle = '#f7f4ec'; ctx.fillRect(-w / 2, -h / 2, w, h); ctx.shadowColor = 'transparent'; ctx.shadowOffsetX = ctx.shadowOffsetY = 0;
     ctx.fillStyle = c.color || '#d6283b'; ctx.fillRect(-w / 2, -h / 2, w, 120);
     font(800, 36, 'Mono', '8px'); ctx.fillStyle = '#fff'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText((c.title || 'YEAR').toUpperCase(), 0, -h / 2 + 62);
-    font(900, 230, 'Inter', '-8px'); ctx.fillStyle = '#16181d'; ctx.fillText(String(yr), 0, 40);
+    font(900, Math.min(230, w * 0.34), 'Inter', '-6px'); ctx.fillStyle = '#16181d'; ctx.fillText(String(yr), 0, 40);
     ctx.fillStyle = 'rgba(22,24,29,0.12)'; for (let i = 0; i < 4; i++) ctx.fillRect(-w / 2 + 50, h / 2 - 150 + i * 30, w - 100, 10);
     ctx.restore();
   };
@@ -5335,6 +5341,7 @@ window.loadSpec = async function (spec) {
     if (b.freeze != null) S.events.push({ t: b.start + b.freeze, type: 'impact' });
     for (const g of b.glitch || []) S.events.push({ t: b.start + (g.t || 0), type: 'glitch' });
     if ((b.transition === 'shatter' || b.shatter) && i > 0) S.events.push({ t: b.start, type: 'glass' });
+    if (b.transition === 'sweep' && i > 0) S.events.push({ t: b.start, type: 'whoosh' });
     if (b.crackT != null) S.events.push({ t: b.start + b.crackT, type: 'impact' });
     if (b.transition === 'tv') { const tv = b.tv || {}, d = tv.dur || 1.0, t0 = tv.diveT != null ? tv.diveT : Math.max(0.4, b.dur - d - 0.2); S.events.push({ t: b.start + t0, type: 'whoosh' }, { t: b.start + t0 + d * 0.85, type: 'pop' }); }
     for (const p of b.playersArr || []) {   // a player breaking into pixels (or building back up)
@@ -5500,6 +5507,7 @@ function whipPan(lt, dir) {
 function renderAt(t) {
   const i = beatIdx(t), b = S.beats[i], lt = t - b.start, next = S.beats[i + 1];
   if ((b.transition === 'shatter' || b.shatter) && i > 0 && lt < SHATTER_DUR && !b._oldFrame) shatterPrep(i);   // the previous picture, kept to break into shards (fx.js)
+  if (b.transition === 'sweep' && i > 0 && lt < SWEEP_DUR && !b._oldFrame) shatterPrep(i);   // ...or to be wiped away by a bar of light (world3d_sets.js)
   const scene = b.sceneObj;
   ctx.save();
   ctx.setTransform(1, 0, 0, 1, 0, 0);
@@ -5649,6 +5657,7 @@ function renderAt(t) {
   S.owner = 'outro';
   if (S.outro && t >= S.outro.start) drawOutro(t - S.outro.start);
   if (b.crackT != null && lt >= b.crackT) crackFX(b, i, lt - b.crackT);   // the picture cracks on a word, before a shatter into the next beat (fx.js)
+  if (b.transition === 'sweep' && i > 0) sweepFX(b, lt);   // a bar of golden light wipes the old picture away
   if (b.transition === 'shatter' || b.shatter) shatterFX(b, lt);   // shards of the old picture fall away over the new frame (fx.js)
 
   ctx.restore();

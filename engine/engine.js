@@ -4364,7 +4364,7 @@ CARDS.calendar = function (c, ct, cx, cy) {
     page(cur, sub * 700, -sub * 500, sub * 0.9, 1 - sub);
   } else {
     const lk = pr(ct, (c.start || 0.5) + (c.dur || 2.2), 0.3);
-    if (c.caption && lk > 0) { font(800, 42, 'Inter'); ctx.fillStyle = c.captionColor || '#f1c453'; ctx.textAlign = 'center'; ctx.globalAlpha *= lk; ctx.fillText(c.caption, 0, h / 2 + 70); }
+    if (c.caption && lk > 0) { font(800, 42, 'Inter'); ctx.fillStyle = c.captionColor || '#f1c453'; ctx.textAlign = 'center'; ctx.globalAlpha *= lk; if (c.captionPill) { const cw = ctx.measureText(c.caption).width + 56; ctx.save(); ctx.fillStyle = 'rgba(8,11,20,.88)'; rrect(-cw / 2, h / 2 + 22, cw, 70, 35); ctx.fill(); ctx.restore(); } ctx.fillText(c.caption, 0, h / 2 + 70); }
   }
   ctx.fillStyle = '#9aa1ad'; for (const x of [-w / 3, 0, w / 3]) { ctx.beginPath(); ctx.arc(x, -h / 2 + 8, 12, 0, 7); ctx.fill(); }
   ctx.restore();

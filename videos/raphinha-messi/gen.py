@@ -95,7 +95,7 @@ B.append({"headline": "Raphinha is [5 ahead] of Messi's 50-goal season.", "hookW
 
 # 2. THE RECORD: the smash rewinds, the 50 stands again; the calendar runs from 2012 to today
 B.append({"headline": "The record: [50 league goals] in one season.", "transition": "sweep",
-          "card": [{"type": "calendar", "y": 1430, "shiftX": 225, "w": 440, "h": 440, "from": 2012, "to": 2026, "start": 0.1, "dur": 1.5, "title": "Since", "color": "#a50044", "caption": "STILL THE RECORD", "at": "Nobody", "lag": -0.25}],
+          "card": [{"type": "calendar", "y": 1430, "shiftX": 225, "w": 440, "h": 440, "from": 2012, "to": 2026, "start": 0.1, "dur": 1.5, "title": "Since", "color": "#a50044", "caption": "STILL THE RECORD", "captionPill": True, "at": "Nobody", "lag": -0.25}],
           "world": {"mood": "gold", "sun": [0.75, 0.5, 0.6], "shadow": 15, "fans": False, "bloom": 0.8,
                     "actors": [{"who": "messi", "ghost": True, "pos": [{"t": 0, "x": -1.75, "y": YT, "z": MZ + 7.2}], "yaw": 14, "acts": [{"at": "Fifty", "lag": 0.5, "a": "arms", "in": 0.5}], "tag": hd("Messi, 2011–12")}],
                     "smash": {"t": 0, "hit": [0.4, 2.6], "tau0": 2.5, "rate": [{"t": 0, "r": -2.1}]}, "shakes": [{"t": 1.2, "amp": 0.16, "dur": 0.4}],

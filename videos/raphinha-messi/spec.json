@@ -225,6 +225,7 @@
      "title": "Since",
      "color": "#a50044",
      "caption": "STILL THE RECORD",
+     "captionPill": true,
      "at": "Nobody",
      "lag": -0.25
     }

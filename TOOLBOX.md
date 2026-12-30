@@ -420,9 +420,10 @@ From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not
   - **Cameras:** fixed (`pos`, `tgt`), or `rail`: a runner's id or a step number with pos / tgt as [metres right, metres up, steps ahead], in the runner's own heading. The view is only about 30° wide in portrait, so aim at the runner, not up the trail.
     To light faces when the camera looks back down the trail, use a sun with a negative z.
   - **Speed (software-rendered, no GPU here):** about 0.25 s a frame for a draft and 0.35–0.5 s for full size, over four parallel chunks. `build.py` picks 4 jobs and a 15 fps, half-size draft by itself for these videos: a 1-minute draft takes about 4 minutes; `--fps 30` for a preview.
+    A 60 fps final of a 51 s video takes about 25 minutes. When the real voice arrives, retime the fixed numbers in `gen.py` (`tM`, `t7`, the swarm's `dur`, the four strikes) to it, then render one draft before the final.
     Run it in the background. Everything is a pure function of time (physics is baked at first use), so stills and chunks can start anywhere.
   - **`race` card (accent):** a progress bar with one numbered runner each: `max` (the end of the track), `runners: [{num, color, keys: [{t, g}]}]`, `games: [{t, g}]` (the game counter), `total`, `label`, `gap: {t, from, to}` (a dashed stretch still to run). **`dial` card:** a number wheel that spins and settles for "comment your number" endings: `from`, `to`, `record`, `title`, `stops`.
-    **`"transition": "sweep"`:** a golden light wipe. SFX `rumble`. `xg` takes `decimals` and `pills: true` (number and label on dark pills); `big` takes `labelPill: true` for busy backgrounds.
+    **`"transition": "sweep"`:** a golden light wipe. SFX `rumble`. `xg` takes `decimals` and `pills: true` (number and label on dark pills); `big` takes `labelPill: true`, `calendar` `captionPill: true` and `simhud` `plate: true` for busy backgrounds.
 
 **Idea backlog: don't forget it (user asked).** Every video should use at least one backlog item, or invent a new one, and build it into the engine:
 - A calendar or season heatmap of goals.

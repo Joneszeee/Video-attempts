@@ -17,11 +17,11 @@ function pill(text, x, y, fs, bg, fg, align) {   // a rounded label; align: 'cen
 // Beat "transition": "shatter" (+ "shatterPoint": [x, y], default the centre). The last picture of the previous beat cracks from the
 // impact point like a pane of glass, then breaks into shards that fly out and fall away, revealing the new scene underneath.
 const SHATTER_DUR = 1.15;
-function shatterPrep(i) {   // render the previous beat's last clean frame (before its cards and headline fade out) once, and keep it
+function shatterPrep(i) {   // render the previous beat's last frame once, and keep it (its cards and headline don't fade before a shatter or a sweep: `hold` in engine.js)
   const b = S.beats[i];
   if (b._oldFrame) return b._oldFrame;
   const p = S.beats[i - 1]; if (!p) return null;
-  const t = Math.max(p.start, b.start - 0.32), list = S.auditList;
+  const t = Math.max(p.start, b.start - 0.02), list = S.auditList;
   S.auditList = null; renderAt(t); S.auditList = list;
   const oc = fxCanvas(W, H); oc.getContext('2d').drawImage(cv, 0, 0);
   b._oldFrame = oc;

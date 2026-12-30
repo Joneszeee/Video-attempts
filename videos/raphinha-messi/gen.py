@@ -82,7 +82,7 @@ hd = lambda who, num=None, **k: {"text": who, **({"num": num} if num else {}), *
 B = []
 
 # 1. HOOK: his shot smashes the giant golden 50, and Messi's ghost is standing behind it
-B.append({"headline": "Raphinha is [5 goals ahead] of Messi's 50.", "hookWords": True, "kicker": "", "scene": W3,
+B.append({"headline": "Raphinha is [5 ahead] of Messi's 50-goal season.", "hookWords": True, "kicker": "", "scene": W3,
           "world": {"mood": "gold", "sun": [0.75, 0.5, 0.6], "shadow": 15, "fans": False, "bloom": 0.8,
                     "actors": [{"who": "raphinha", "pos": [{"t": -1, "x": 0.35, "y": YT, "z": MZ + 15.0}, {"t": 0.1, "x": 0.02, "y": YT, "z": MZ + 11.6, "ease": "lin"}, {"t": 0.7, "x": -0.05, "y": YT, "z": MZ + 10.9, "ease": "out"}], "yaw": 176,
                                 "acts": [{"t": 0.1, "a": "kick"}, {"t": 1.3, "a": "arms", "in": 0.35}], "tag": hd("Raphinha", "+5", at="five goals", lag=-0.1)},

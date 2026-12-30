@@ -5616,6 +5616,7 @@ function renderAt(t) {
 
   // cards
   S.hlBottom = !S.spec.captions && b.headline ? HL.y + (layoutHL(b.headline).length - 1) * HL.lh + 24 : null;
+  const hold = next && (next.transition === 'shatter' || next.shatter || next.transition === 'sweep');   // the next beat breaks or wipes this picture away whole, so nothing fades out first (it used to vanish, then pop back)
   for (const it of b.cards) {
     const ct = t - it.start;
     if (ct < 0) continue;
@@ -5623,7 +5624,7 @@ function renderAt(t) {
     const fn = CARDS[it.obj.type];
     if (it.obj.type === 'ball' || it.obj.type === 'vehicle' || (it.obj.type === 'ballpath' && it.obj.world)) continue; // drawn with the players
     const cont = next && it.obj.id && next.cards.some(n => n.obj.id === it.obj.id);
-    const leaving = next && !next.cards.includes(it) && !cont;
+    const leaving = next && !hold && !next.cards.includes(it) && !cont;
     const ek = leaving ? pr(lt, b.dur - 0.45, 0.45) : 0;
     const outA = leaving && !fn.selfExit ? 1 - pr(lt, b.dur - 0.25, 0.25) : 1;
     const inA = fn.selfExit || it.obj._prev ? 1 : eOut(pr(ct, 0, 0.45));
@@ -5647,12 +5648,12 @@ function renderAt(t) {
   drawBrand();
   const prevB = S.beats[i - 1];
   const kChanged = !prevB || prevB.kickerText !== b.kickerText;
-  const kOut = next && next.kickerText !== b.kickerText ? pr(lt, b.dur - 0.22, 0.22) : 0;
+  const kOut = next && !hold && next.kickerText !== b.kickerText ? pr(lt, b.dur - 0.22, 0.22) : 0;
   // beat 1 is the hook: kicker and headline are fully visible from frame 1
   S.owner = 'headline';
   drawKicker(b.kickerText, (kChanged && i > 0 ? eOut(pr(lt, 0, 0.4)) : 1) * (1 - kOut));
   const hChanged = i > 0 && prevB.headline !== b.headline;
-  const hOut = next && next.headline !== b.headline ? lt - (b.dur - 0.22) : null;
+  const hOut = next && !hold && next.headline !== b.headline ? lt - (b.dur - 0.22) : null;
   if (S.spec.captions) drawCaptions(t);   // word-by-word captions take the headline's place
   else if (b.headline) drawHeadline(b.headline, hChanged ? lt : 99, hOut != null && hOut >= 0 ? hOut : null, b.accent, i === 0 && b.hookWords ? t : null);
   S.owner = 'outro';

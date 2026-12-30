@@ -4425,9 +4425,10 @@ function vhsRewind(lt, label, dur) {
   const by = (lt * 900) % (H + 200) - 100; ctx.fillStyle = `rgba(255,255,255,${0.12 * k})`; ctx.fillRect(0, by, W, 60);
   for (let i = 0; i < 300; i++) { ctx.fillStyle = `rgba(255,255,255,${R() * 0.3 * k})`; ctx.fillRect(R() * W, by + R() * 60, 3, 2); }
   // on-screen display
-  ctx.globalAlpha = k; font(800, 110, 'Mono', '6px'); ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
+  const osd = '◀◀ ' + (label || 'REWIND'); ctx.globalAlpha = k; font(800, 110, 'Mono', '6px'); const osdW = ctx.measureText(osd).width; if (osdW > W - 130) font(800, Math.floor(110 * (W - 130) / osdW), 'Mono', '4px');   // a long label shrinks to stay on the page
+  ctx.textAlign = 'center'; ctx.textBaseline = 'alphabetic';
   ctx.fillStyle = '#ffffff'; ctx.shadowColor = 'rgba(0,0,0,0.6)'; ctx.shadowBlur = 8;
-  if (Math.floor(lt * 4) % 2 === 0) ctx.fillText('◀◀ ' + (label || 'REWIND'), W / 2 + (R() - 0.5) * 16, H * 0.62);
+  if (Math.floor(lt * 4) % 2 === 0) ctx.fillText(osd, W / 2 + (R() - 0.5) * 16, H * 0.62);
   ctx.restore();
 }
 

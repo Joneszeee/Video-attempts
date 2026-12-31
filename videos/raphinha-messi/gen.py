@@ -222,4 +222,6 @@ for b in B:   # rail(..., t=None, at=...) keys: the phrase sets the time
         for a in (w or {}).get("actors", []):
             if a.get("goals", 0) is None: a.pop("goals"); a.pop("side", None)
 
-save(F, B, VO, "Raphinha v Messi's 50", accent="#E9B949", hook="breaks", new_build="real 3D scenes (three.js): procedural mountain, 10,000 instanced runners, physics smash, ghost player, light-sweep wipe, race bar, guess dial")
+save(F, B, VO, "Raphinha v Messi's 50", accent="#E9B949", hook="breaks",
+     music={"style": "chase", "levels": [4, 2, 2, 3, 3, 0, 4, 1, 2, 1, 3, 2]},   # opens on the drop; a held chord on "here's the problem"; everything back in as the ghost runs
+     new_build="real 3D scenes (three.js): procedural mountain, 10,000 instanced runners, physics smash, ghost player, light-sweep wipe, race bar, guess dial")

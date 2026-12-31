@@ -101,6 +101,10 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
    **Eleven v4 ignores the `<break>` tags** and runs lines together (about 0.3 s apart), so a short line can leave a shot under 2 s. `build.py` fixes this itself
    (`fit_short_shots`, first used on `videos/real-arsenal`): it stretches only the pause at the end of each short shot with just enough silence (at most 0.6 s), then syncs again.
 
+   **Background music is on by default (user, 31 Dec 2026: "a little background music… in your stage of creation").** `engine/music.py` writes an original track for every video (all synthesised, no samples,
+   so there is nothing to claim) and `build.py` mixes it 14 dB under the voice, dipping while the voice speaks. Give each spec `lib.save(..., music={"style": "chase", "levels": [one 0–4 per beat]})`: see `TOOLBOX.md`, "Background music".
+   **Every final comes out twice:** `<slug>_final.mp4` (with music: YouTube, Instagram) and `<slug>_final_nomusic.mp4` (TikTok: the user adds a trending sound in the app). **Never a TikTok download on another platform**
+   (it carries the watermark, and TikTok's sounds are licensed for TikTok), and never put a copyrighted song in the video ourselves. Previews carry the music too, so the user can judge it.
 5. **With every final, give the YouTube post** (also saved as `videos/<slug>/youtube.md`) **and the TikTok + Instagram captions** (`videos/<slug>/social.md`,
    added to `SOCIAL.md`), every piece in its own code block so it can be copied in one tap. Re-check any fact that may have changed (a table, a
    player's stats) before the final, then run **`python3 engine/posts.py videos/<slug>`**: it checks every rule below and must say "all rules met".
@@ -279,6 +283,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - `engine/render.js`: Playwright frame capture to ffmpeg
 - `engine/world3d.js`, `engine/world3d_sets.js`, `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
 - `engine/sfx.py`: synthesises the whoosh/tick/pop/impact/crowd track
+- `engine/music.py`: writes the original background track from the spec's beats (styles chase, phonk, story)
 - `build.py`: VO alignment, render, SFX and final mux. Outputs go to `videos/<slug>/out/` (gitignored).
 - `engine/posts.py`: checks a video's `youtube.md` and `social.md` against the platform rules in step 5.
 - `videos/<slug>/data/fetch.py` (match videos): pulls ESPN's feed into `data/*.json`; `gen.py` asserts on it.

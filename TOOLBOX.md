@@ -72,6 +72,15 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
   - **Portrait framing:** the frame is only ~5 m wide at 5 m, so stage the action in depth (a chase camera behind the runner, defenders coming at the camera) and keep every other player
     away from the camera's path (a chaser or a beaten defender beside the camera turns into a giant blob). Seen from behind the net, world +x is **screen-left**: a keeper's `dir` is screen-side.
 
+## Background music (`engine/music.py`, first used in `videos/raphinha-messi`)
+An original track per video, on by default. Keys in the spec (`lib.save(..., music={...})`): `style`, `levels` (one number per beat; left out = a sensible default), `seed` (default: the folder name; a new seed gives a new key,
+chords and tune). `"music": false` or `--music none` turns it off; `--music track.mp3` uses the user's own track; `--music-style phonk` tries another style; `--audio-only` changes the music without re-rendering.
+- **Styles:** `chase` (cinematic trap: races, records, comebacks), `phonk` (cowbell and heavy bass: rivalries, goals), `story` (piano and strings: history, heartbreak, farewells). Pick by the story, and don't use the same style three videos running.
+- **Levels:** 4 = everything with the tune (the hook, the biggest moment) · 3 = full drums and bass · 2 = light drums · 1 = chord and pulse · 0 = a held chord and a heartbeat (the line before a turn). A jump of 2 or more gets a riser before it,
+  one beat of air and a boom on the cut. Open on 4, drop to 0 or 1 before the re-hook, come back at 4, and settle at 2 for the question.
+- **Timing:** the changes of level are pinned to the picture's cuts (the tempo bends by 2% or so between them), and the track ends on a last chord over the end screen. `music.wav.json` lists each section's distance from its cut.
+- **Mix:** `MUSIC_UNDER` in `build.py` (14 dB under the voice, about 17 dB in the speech range once it dips). The balance favours strings, bells and chords because a phone plays almost nothing under 250 Hz.
+
 ## Toolbox so far (reuse, combine, extend)
 - **Constant small motion:** camera moves and zooms (`move`, `zoom`), built-in sway, counting numbers, scrambling flaps.
 - **Depth:** blur and darken behind a card with `focus`, and add blurred foreground fans on stadium shots with `fans`.

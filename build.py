@@ -4,7 +4,7 @@
 usage:
   python3 build.py videos/<name>/spec.json                 # preview with estimated timing + SFX
   python3 build.py videos/<name>/spec.json --vo vo.mp3     # sync beats to the voiceover and mix it in
-  python3 build.py videos/<name>/spec.json --vo vo.mp3 --music track.mp3
+  python3 build.py videos/<name>/spec.json --vo vo.mp3 --music none        # an original track (engine/music.py) is on by default; or --music track.mp3
   python3 build.py videos/<name>/spec.json --stills 1,5,9  # PNG frames only (quick look)
   python3 build.py videos/<name>/spec.json --vo out/vo.wav --mute-vo --draft   # fast draft (30fps, half size) + automatic check
   python3 build.py videos/<name>/spec.json --vo voice.mp3 --range 12,20       # one section only, with the real voice
@@ -26,6 +26,7 @@ import cues  # noqa: E402
 VO_DELAY = 0.08  # seconds of picture before the voice starts (the first word must land within ~0.1s: half of viewers swipe in the first second)
 VO_LUFS = -16    # the voice is levelled to this before mixing
 SFX_UNDER = 12   # effects sit this many dB below the voice (user: the voice was drowned out)
+MUSIC_UNDER = 14   # background music sits this many dB below the voice, and dips further while the voice speaks (user, 31 Dec 2026: "a little background music")
 
 
 def loudness(path):
@@ -227,10 +228,11 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument('spec')
     ap.add_argument('--vo')
-    ap.add_argument('--music')
+    ap.add_argument('--music', help="'none', or a track of your own (default: the original track engine/music.py writes for this video; \"music\": false in the spec turns it off)")
+    ap.add_argument('--music-style', help='chase, phonk or story (default: the spec\'s "music": {"style": ...}, else chase)')
     ap.add_argument('--mute-vo', action='store_true', help='use the voice only for timing; mix SFX only (previews)')
     ap.add_argument('--vo-speed', type=float, default=1.0, help='speed up an uploaded voiceover without changing pitch, e.g. 1.08')
-    ap.add_argument('--music-volume', type=float, default=0.14)
+    ap.add_argument('--music-under', type=float, default=MUSIC_UNDER, help='how many dB the music sits below the voice')
     ap.add_argument('--stills')
     ap.add_argument('--out')
     ap.add_argument('--audio-only', action='store_true', help='reuse the last render (silent.mp4, sfx.wav) and only redo the audio mix')
@@ -307,16 +309,37 @@ def main():
     else:
         mix = ['[1:a]volume=0.55[s]']
         labels = ['[s]']
-    if a.music:
-        inputs += ['-stream_loop', '-1', '-i', a.music]
-        mix.append(f'[{3 if with_vo else 2}:a]volume={a.music_volume}[m]')
-        labels.append('[m]')
-    mix.append(''.join(labels) + f'amix=inputs={len(labels)}:normalize=0:duration=first[a]')
-    mixed = outdir / 'mix.wav'
+    dry = (list(inputs), list(mix), list(labels))   # the same mix without music
+    if a.music != 'none' and (a.music or spec.get('music') is not False):
+        track = a.music
+        if not track:
+            track = outdir / 'music.wav'
+            run([sys.executable, ROOT / 'engine' / 'music.py', resolved, track, '--seed', spec_path.resolve().parent.name] + (['--style', a.music_style] if a.music_style else []))
+        gain_m = (VO_LUFS if with_vo else -20) - (a.music_under if with_vo else 4) - loudness(track)
+        inputs += ['-stream_loop', '-1', '-i', track]
+        i = 3 if with_vo else 2
+        if with_vo:   # dips about 4 dB while the voice speaks and comes back up in the gaps
+            mix[1] = mix[1].replace('asplit=2[v][key]', 'asplit=3[v][key][key2]')
+            mix += [f'[{i}:a]volume={gain_m:.2f}dB,aformat=channel_layouts=stereo[m0]', '[m0][key2]sidechaincompress=threshold=0.06:ratio=2:attack=40:release=420[m]']
+        else:
+            mix.append(f'[{i}:a]volume={gain_m:.2f}dB[m]')
+        labels = labels + ['[m]']
+        print(f'music {gain_m:+.1f} dB')
+        if with_vo and not a.draft and not rng:   # TikTok: the same video with no music, so a trending sound can be added in the app
+            finish(silent, outdir / 'mix_nomusic.wav', *dry, None, final.with_name(final.stem + '_nomusic.mp4'))
+    finish(silent, outdir / 'mix.wav', inputs, mix, labels, rng, final)
+    print('done ->', final)
+    if a.draft and not a.no_check and not rng:
+        run([sys.executable, ROOT / 'engine' / 'check.py', spec_path.parent, '--video', final])
+
+
+def finish(silent, mixed, inputs, mix, labels, rng, final):
+    """Mix the tracks, bring the result to -14 LUFS and put it on the picture."""
+    mix = mix + [''.join(labels) + f'amix=inputs={len(labels)}:normalize=0:duration=first[a]']
     run(['ffmpeg', '-y', '-v', 'error', *inputs, '-filter_complex', ';'.join(mix), '-map', '[a]', '-ar', '48000', mixed])
     # One fixed gain to reach -14 LUFS (Instagram). Dynamic loudnorm pumped the background noise up in pauses.
     if rng:   # a section: cut the full mix to the same stretch as the picture
-        cut = outdir / 'mix_section.wav'
+        cut = mixed.with_name('mix_section.wav')
         run(['ffmpeg', '-y', '-v', 'error', '-ss', str(rng[0]), '-t', str(rng[1] - rng[0]), '-i', mixed, cut])
         mixed = cut
     measured = loudness(mixed)
@@ -325,9 +348,6 @@ def main():
     run(['ffmpeg', '-y', '-v', 'error', '-i', silent, '-i', mixed, '-filter_complex',
          f'[1:a]volume={gain:.2f}dB,alimiter=limit=0.89:level=false[a]', '-map', '0:v', '-map', '[a]',
          '-c:v', 'copy', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-shortest', '-movflags', '+faststart', final])
-    print('done ->', final)
-    if a.draft and not a.no_check and not rng:
-        run([sys.executable, ROOT / 'engine' / 'check.py', spec_path.parent, '--video', final])
 
 
 def render_video(render, out, events, fps, scale, rng, jobs, more=()):

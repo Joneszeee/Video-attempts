@@ -147,7 +147,7 @@
       "acts": [
        {
         "t": -1,
-        "a": "folded",
+        "a": "shrug",
         "in": 0.1
        }
       ]
@@ -199,7 +199,7 @@
      "color": "#ff5a5a",
      "rot": -0.05,
      "size": 100,
-     "y": 1490,
+     "y": 1462,
      "clear": false,
      "plate": 0.85
     }

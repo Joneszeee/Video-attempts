@@ -255,3 +255,14 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
 - **Scorers, assists and the minutes: seed 2044** (`data/squad10.py`, squad9.py's method, matchdays 20-38): first the season's scorers and assists, then the minutes of the derby (matchday 20) and of any other City game the video shows, in matchday order;
   United's scorers weighted by their real Premier League goals this season from `p10_games.json`, any other club's scorers are not named. Matchdays 1-19 keep squad9's scorers (seed 2042).
 - Any other detail the video needs that is not in the sim gets **seed 2045**, written here before it is drawn. Everything simulated is said on screen as simulated.
+
+### Part 10 results (run 31 Dec 2026; `season.py verify` still replays Parts 6-9 exactly)
+- **Final table:** Arsenal 73 (champions), **City 69 (2nd, 71-46)**, Brentford 69, Liverpool 67 (the Champions League places), Brighton 67 ... Forest 43 (17th), **Man United 41 (18th), Ipswich 37, Wolves 32 relegated**.
+- **City, matchdays 20-38:** United H 3-0 (Rice's debut; Rogers 35', Doyle 39', Iroegbunam 46'), Arsenal A 1-1 (Rogers 57', Arsenal 82'), Newcastle A 1-0, Everton H 2-0, Ipswich A 0-0, Coventry H 2-3, Villa A 0-1 (6th), then nine wins in ten
+  (Wolves 5-0, West Ham 4-1, Hull 1-0, Spurs 1-0, Liverpool 1-3, Leeds 5-1, Bournemouth 3-2, Chelsea 4-1, Forest 3-1, Fulham 2-1: **1st after matchday 36**), Brentford A **0-4** (no Foden; 1', 40', 70', 78'), Brighton H 1-1.
+- **Before the last day:** Arsenal 70 (+41), City 68 (+25), Brentford 68 (+14); United 17th on 41. City needed a win and an Arsenal defeat at home to United; a United win kept them up for certain. Arsenal 3-0 United, City 1-1 Brighton.
+- **Odds (seed 9):** after matchday 19 the top four 51% with Rice, 25% with Ward-Prowse kept; the title 3.7% v 0.9%; after matchday 36 City 36%, Arsenal 60%; after matchday 37 City 4.5%.
+- **Season numbers:** Haaland 24 goals + 6 assists, Rogers 11 + 11, Bowen 11 + 6, Rice 4 + 1 in 19 games, 13 clean sheets.
+- **Ratings (Part 8's scale, cap 99), Part 9 -> 10:** McCracken 65-65, Lewis 75-75, Doyle 64-65, Mavropanos 70-73, O'Reilly 67-65, Iroegbunam 78-78, Rice NEW 90, Bowen 90-93, Foden 92-95, Rogers 85-93, Haaland 99-99 (121 uncapped); bench Ward-Prowse 61-56, Moylan 94-99 (106 uncapped).
+- **The summer poll (`data/facts10.py` -> `facts10.json`):** City's three weakest places are all on 65, and for each the model's best real Premier League player (10+ starts in that position, not at the real Man City): Doyle -> Gabriel Magalhaes (Arsenal, 80),
+  McCracken -> Bart Verbruggen (Brighton, 74), O'Reilly -> Keane Lewis-Potter (Brentford, 87). They play for the three clubs that stopped City. **Part 11 (if the user wants it): ask the length first.**

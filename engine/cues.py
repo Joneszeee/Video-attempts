@@ -210,7 +210,7 @@ def _resolve_beat(b, rel):
             if isinstance(c.get(key), str):
                 c[key] = round(max(0, rel(c[key]) - base), 3)
         if c.get('type') == 'receipt' and isinstance(c.get('totalAt'), str):
-            n = len(c.get('lines', [])) + 1
+            n = max(1, len(c.get('lines', [])))   # the total prints n steps after the first line
             c['step'] = round(max(0.15, (rel(c.pop('totalAt')) - base - 0.2) / n), 3)
         if c.get('type') == 'rain':
             for g in c['groups']:

@@ -1,0 +1,31 @@
+{
+ "heading": "Man City in League Two, Part 10",
+ "notes": [
+  "Figures are the simulation's (seed 2040 continued, Premier League matchdays 20 to 38; scorers and minutes seed 2044; odds seed 9, 10,000 runs); the January midfield poll is the user's screenshot (31 Dec 2026: Rice 46%, Szoboszlai 35%, Gross 19%, 46 votes);",
+  "the ratings are `p10model.py` (each player on his own real numbers, ESPN to 30 Dec 2026, `citymodel_p10.json`) on Part 8's scale, capped at 99; the three weakest places and the candidates are `facts10.py` → `facts10.json`."
+ ],
+ "titles": [
+  "Man City Need Man United to Win on the Final Day (Part 10)",
+  "Man City Were Top With 2 Games Left… (Part 10)",
+  "You Signed Rice. Then Arsenal Beat City to the Title"
+ ],
+ "description": [
+  "Man City in League Two, Part 10: Man City can win the Premier League on the final day. But they need Man United to win 🏆",
+  "You voted (46% of 46 votes), and in our football simulation City signed Declan Rice from Arsenal in January. His debut was the Manchester derby: 3–0, with Rogers, Doyle and Iroegbunam scoring. Then 1–1 at Arsenal, his old club. The whole team was rated again on their own real numbers (Part 8's scale, capped at 99): Rice comes in at 90, Rogers is up 8 to 93, Foden 95, Bowen 93 and Haaland still 99.\nCity were sixth after matchday 26, won nine of the next ten and went top with two games left. Then Brentford beat them 4–0. On the final day City had to win and Arsenal had to lose to Man United, who were 17th and safe with a win. Arsenal won 3–0 and are champions on 73 points. Man United went down with Ipswich and Wolves. City drew 1–1 with Brighton and finished second on 69, so they are in the Champions League with Arsenal, Brentford and Liverpool, four seasons after League Two. Haaland: 24 league goals.\nA simulation, not a real season. Parts 1 to 9 are on the channel.",
+  "Three City players are still on 65. Who should go: Doyle for Arsenal's Gabriel (80), McCracken for Brighton's Verbruggen (74) or O'Reilly for Brentford's Lewis-Potter (87)? Vote in the poll on TikTok or comment your pick 👇"
+ ],
+ "hashtags": ["#ManCity", "#ManUnited"],
+ "names": ["man city", "manchester city", "declan rice", "man united", "manchester united", "arsenal", "haaland", "erling haaland", "halland", "haland", "morgan rogers", "gabriel magalhaes", "verbruggen", "lewis-potter", "lewis potter", "callum doyle", "mccracken", "nico o'reilly"],
+ "topics": ["man city part 10", "man city league two", "man city premier league", "man city simulation", "football simulation", "premier league simulation", "man united relegation", "arsenal champions", "premier league final day", "manchester derby", "man city title race", "man city transfers", "arsenal vs man united", "man city vs brentford", "champions league"],
+ "pin": "Three City players are still on 65 🧠 Doyle out for Gabriel (Arsenal, 80), McCracken out for Verbruggen (Brighton, 74) or O'Reilly out for Lewis-Potter (Brentford, 87)? Who goes? Vote in the poll on TikTok or comment your pick 👇",
+ "tiktok": "Man City in League Two, Part 10: Man City can win the Premier League on the final day. But they need Man United to win 🏆 Top with two games left… then Brentford. Three players are still on 65, so who goes? Vote in the poll 👆",
+ "tiktok_tags": ["#mancity", "#manunited", "#footballtiktok", "#whatif"],
+ "instagram": [
+  "Man City can win the Premier League on the final day. But they need Man United to win 🏆 Part 10 of Man City in League Two.",
+  "You voted, and in our football simulation City signed Declan Rice from Arsenal in January. His debut was the Manchester derby, 3–0, then 1–1 at Arsenal, his old club. City were sixth, won nine of the next ten and went top with two games left. Then Brentford beat them 4–0. On the final day Arsenal beat Man United 3–0: Arsenal are champions, and Man United are relegated with Ipswich and Wolves. City drew 1–1 with Brighton and finished second, so they are in the Champions League, four seasons after League Two. The whole team, rated again: Rice in at 90, Rogers up 8 to 93, Haaland still 99. (A simulation, not a real season. Parts 1 to 9 are on the page.)",
+  "Three players are still on 65. Who goes: Doyle for Arsenal's Gabriel, McCracken for Brighton's Verbruggen or O'Reilly for Brentford's Lewis-Potter? Comment your pick 👇"
+ ],
+ "send": "Send this to a United fan who thinks it can't happen 😅",
+ "ig_tags": ["#mancity", "#manunited", "#premierleague", "#footballsimulation"],
+ "poll": {"question": "Who should City replace?", "options": ["Doyle → Gabriel", "McCracken → Verbruggen", "O'Reilly → Lewis-Potter"]}
+}

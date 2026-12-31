@@ -23,7 +23,7 @@ virality: surprise, conflict, a record, a big name, and a clear hook number. For
 visuals (which tools or backlog items), and what still needs fact-checking. End with your top pick and why, and list the sources.
 
 ## Series in progress
-- **Man City in League Two** (everything part by part, with seeds, scripts and results: `SERIES.md`; plans and seeds: `videos/city-league-two/plan.md`). Parts 1–9 are built;
+- **Man City in League Two** (everything part by part, with seeds, scripts and results: `SERIES.md`; plans and seeds: `videos/city-league-two/plan.md`). Parts 1–10 are built;
   City won the Championship in Part 8 (102 points) and are in the Premier League for season 5.
   - **Ask the user the length before every new part** (they asked for this reminder). The series goes on (user, 10 Dec 2026).
   - **Every season-ending episode says and shows who else went up and who went down** (user, 25 Nov 2026, after a viewer asked "who else went up?"), even when City win the title,
@@ -34,8 +34,9 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
   - **Every part shows the whole team's ratings** (user, 10 Dec 2026: "keeps the viewer updated on who's in the team and what rating they are"): a `rerate` beat with every player's
     last-part rating → this part's (▲/▼, new signings NEW, the bench under a divider), narrated ("The whole team… Haaland: ninety-nine. Bowen: up eighteen."), and the closing line-up shows the
     same ratings. **Scale: Part 8's (Championship) scale, capped at 99** (the user's choice; Haaland is 109 uncapped), said on the card. A full preview always comes before the final.
-  - **Players are rated on their own numbers from Part 9 on** (user, 8 Dec 2026; `p9model.py`). Part 9 (matchdays 1–19 of season 5, City 6th at halfway) ended on a January midfield poll
-    (Gross, Rice, Szoboszlai); **Part 10 plays matchdays 20–38** with the poll's winner.
+  - **Players are rated on their own numbers from Part 9 on** (user, 8 Dec 2026; `p9model.py`, `p10model.py`). Part 10 (matchdays 20–38, Rice signed) finished season 5: **City 2nd, Arsenal champions, Man United relegated**; it ends on a summer poll
+    (Doyle → Gabriel, McCracken → Verbruggen, or O'Reilly → Lewis-Potter). **Part 11 = season 6, City in the Champions League**, with the poll's winner.
+  - **Part 10 is in real 3D** (user, 31 Dec 2026: "make part 10 with new style"; carry on in 3D unless the user says otherwise): scene `world3d`, `set: "stadium"`, with the 3D league props (staircase, trapdoor, trophy, rating tags) in `TOOLBOX.md`.
 
 ## When the user sends a script (or a story)
 1. Create `videos/<slug>/spec.json` (format below) and `videos/<slug>/vo.txt`.
@@ -51,6 +52,7 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
    - **Drafts:** `python3 build.py videos/<slug>/spec.json --vo videos/<slug>/out/vo.wav --mute-vo --draft` renders at 30fps, half size, in 2 parallel
      chunks (a 65 s video in about 1.5 min instead of 10–15), then runs **`engine/check.py` automatically**. Iterate on drafts; only the version you
      send the user is a full render (60fps, also split into 2 parallel chunks: about 2x faster than before; `--jobs` changes the split).
+     **Rendering is done in pieces that are kept (31 Dec 2026, user: "optimise rendering times"):** after a fix, the same command only renders the beats that changed and their neighbours (`out/_pieces`), so re-run the whole draft or preview freely. 3D videos: a 1-minute draft takes about a minute.
    - **The check** (`python3 engine/check.py videos/<slug> --video <mp4>`) writes `out/check.txt` and `out/check_sheet.jpg` (a frame every 2 s):
      text cut off at an edge (on the stage, behind the drapes), text overlapping (stamp v label, label v label, or piled up inside one card), any card within 10 px of the headline,
      shots under 2 s, and still moments. Issues must last 1 s to count. Fix everything it lists before sending a preview; then look at the sheet once.
@@ -281,7 +283,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 ## Files
 - `engine/engine.js`: the canvas renderer (scenes, players, cards, text, timeline, SFX cue list)
 - `engine/render.js`: Playwright frame capture to ffmpeg
-- `engine/world3d.js`, `engine/world3d_sets.js`, `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
+- `engine/world3d.js`, `engine/world3d_sets.js`, `engine/world3d_league.js` (trophy, staircase, trapdoor, rating tags), `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
 - `engine/sfx.py`: synthesises the whoosh/tick/pop/impact/crowd track
 - `engine/music.py`: writes the original background track from the spec's beats (styles chase, phonk, story)
 - `build.py`: VO alignment, render, SFX and final mux. Outputs go to `videos/<slug>/out/` (gitignored).

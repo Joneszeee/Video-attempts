@@ -2058,7 +2058,7 @@ CARDS.receipt = function (c, ct, cx, cy) {
   const w = c.w || 640, lh = 64, lines = c.lines || [], step = c.step || 0.45;
   const fullH = 210 + lines.length * lh + (c.total ? 130 : 0) + 120;
   const shown = Math.min(lines.length + (c.total ? 1 : 0) + 1, (ct - 0.2) / step + 1);
-  const h = Math.max(150, Math.min(fullH, 200 + Math.max(0, shown) * lh + (shown > lines.length ? 140 : 0)));
+  const h = Math.max(150, Math.min(fullH, 200 + Math.max(0, shown) * lh + (shown >= lines.length + 1 ? 140 : 0)));
   const top = cy - fullH / 2;
   ctx.save();
   ctx.translate(cx, top); ctx.rotate(c.tilt != null ? c.tilt : -0.025);
@@ -2081,7 +2081,7 @@ CARDS.receipt = function (c, ct, cx, cy) {
     font(600, 26, 'Mono', '1px'); ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.fillText(String(ln[0]).toUpperCase(), -w / 2 + 34, y);
     font(800, 30, 'Mono', '1px'); ctx.textAlign = 'right'; ctx.fillStyle = ln[2] ? '#c41e2e' : ink; ctx.fillText(String(ln[1]), w / 2 - 34, y);
   });
-  if (c.total && shown > lines.length) {
+  if (c.total && shown >= lines.length + 1) {   // the total prints one step after the last line
     const y = 200 + lines.length * lh + 10;
     dash(y - 30);
     font(800, 30, 'Mono', '2px'); ctx.textAlign = 'left'; ctx.fillStyle = ink; ctx.fillText(String(c.total[0]).toUpperCase(), -w / 2 + 34, y + 30);

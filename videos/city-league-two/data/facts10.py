@@ -22,7 +22,10 @@ for w in weakest:
         if o['club'] == 'Manchester City': continue
         T['cand'] = o['pl']; gf, ga = M.L.team(M.L.swap(P.XI, slot, 'cand'), T)
         c.append({'name': nm, 'club': o['club'], 'starts': o['starts'], 'g': o['g'], 'a': o['a'], 'ga': o['ga'], 'adds': round((gf - base[0]) + (base[1] - ga), 5)})
-    c.sort(key=lambda d: -d['adds']); out['cands'][w] = {'position': label, 'slot': slot, 'top': c[:6]}
+    c.sort(key=lambda d: -d['adds'])
+    top = M.tier(c[0]['name'], slot_has_attack=label != 'goalkeeper')['pl']   # his rating on the board's scale (Championship, uncapped), standing in this place
+    c[0]['ovr'] = M.ratings({k: M.down_ch(v) for k, v in {**P.TIERS, 'cand': top}.items()}, M.L.swap(P.XI, slot, 'cand'), M.avgC)['cand']['ovr']
+    out['cands'][w] = {'position': label, 'slot': slot, 'top': c[:6]}
 json.dump(out, open('facts10.json', 'w'), indent=1, ensure_ascii=False)
 if __name__ == '__main__':
     print('goal difference a game an average Premier League player adds:', {k: gain[k] for k in order})

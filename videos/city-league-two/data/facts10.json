@@ -30,7 +30,8 @@
      "g": 2,
      "a": 1,
      "ga": 16,
-     "adds": 0.19773
+     "adds": 0.19773,
+     "ovr": 80
     },
     {
      "name": "Tarik Muharemovic",
@@ -90,7 +91,8 @@
      "g": 0,
      "a": 0,
      "ga": 12,
-     "adds": 0.19798
+     "adds": 0.19798,
+     "ovr": 74
     },
     {
      "name": "James Trafford",
@@ -150,7 +152,8 @@
      "g": 5,
      "a": 1,
      "ga": 18,
-     "adds": 0.16443
+     "adds": 0.16443,
+     "ovr": 87
     },
     {
      "name": "Riccardo Calafiori",

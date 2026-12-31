@@ -1,0 +1,209 @@
+{
+ "brand": "theo6k",
+ "accent": "#E9B949",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#E9B949",
+   "world": {
+    "set": "stadium",
+    "mood": "night",
+    "shadow": 9,
+    "noTags": true,
+    "jump": 1.6,
+    "bloom": 0.9,
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "confettiT": -2.5,
+    "confettiZ": 6,
+    "confettiC": [
+     [
+      0.35,
+      1.1,
+      2.0
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2.1,
+      0.1,
+      0.12
+     ]
+    ],
+    "trophies": [
+     {
+      "glow": true,
+      "keys": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 19,
+        "s": 2.7,
+        "spin": 14
+       }
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "boots": "#f4f4f4",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.22,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": 24,
+      "acts": [
+       {
+        "t": -1,
+        "a": "despair",
+        "in": 0.1
+       }
+      ]
+     },
+     {
+      "who": "utd",
+      "id": "utd",
+      "look": {
+       "name": "",
+       "num": 8,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.22,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": -20,
+      "acts": [
+       {
+        "t": -1,
+        "a": "folded",
+        "in": 0.1
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "t": 0,
+      "pos": [
+       0.0,
+       1.15,
+       27.4
+      ],
+      "tgt": [
+       0,
+       1.95,
+       19
+      ],
+      "fov": 48
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "shout",
+     "text": "PART 10",
+     "y": 250,
+     "size": 110,
+     "delay": -3,
+     "rot": -0.04,
+     "clear": false,
+     "color": "#ffd34d",
+     "color2": "#c99a2e"
+    },
+    {
+     "type": "shout",
+     "text": "CITY NEED\nMAN UNITED",
+     "y": 500,
+     "size": 150,
+     "delay": -3,
+     "rot": -0.03,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "FINAL DAY",
+     "sub": "Premier League · simulated",
+     "delay": -3,
+     "color": "#ff5a5a",
+     "rot": -0.05,
+     "size": 100,
+     "y": 1690,
+     "clear": false,
+     "plate": 0.85
+    }
+   ]
+  }
+ ]
+}

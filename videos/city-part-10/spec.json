@@ -1,0 +1,7073 @@
+{
+ "title": "Man City in League Two, Part 10",
+ "brand": "theo6k",
+ "accent": "#6cabdd",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Man City in League Two, Part 10 · a football simulation",
+   "headline": "City can win the league… if [Man United] win.",
+   "hookWords": true,
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#ff4d5e",
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · final day",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": [
+     {
+      "t": 0,
+      "m": "night"
+     },
+     {
+      "at": "But they",
+      "lag": 0.55,
+      "m": "nightred",
+      "dur": 0.6
+     }
+    ],
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "shadow": 9,
+    "bloom": 0.9,
+    "jump": [
+     {
+      "t": 0,
+      "v": 1.3
+     },
+     {
+      "t": 2.6,
+      "v": 0.5
+     }
+    ],
+    "trophies": [
+     {
+      "glow": true,
+      "slams": [
+       0.3
+      ],
+      "keys": [
+       {
+        "t": -0.5,
+        "x": 0,
+        "y": 5.0,
+        "z": 19,
+        "s": 3.1,
+        "spin": -260,
+        "rz": 9
+       },
+       {
+        "t": 0.3,
+        "x": 0,
+        "y": 0,
+        "z": 19,
+        "s": 3.1,
+        "spin": 0,
+        "rz": 0,
+        "ease": "in"
+       },
+       {
+        "at": "But they",
+        "lag": 0.05,
+        "x": 0,
+        "y": 0,
+        "z": 19,
+        "s": 3.1,
+        "spin": 25,
+        "ease": "lin"
+       },
+       {
+        "at": "But they",
+        "lag": 0.75,
+        "x": 1.35,
+        "y": 0,
+        "z": 18.2,
+        "s": 3.1,
+        "spin": 330,
+        "ease": "io"
+       },
+       {
+        "t": 6,
+        "x": 1.35,
+        "y": 0,
+        "z": 18.2,
+        "s": 3.1,
+        "spin": 360,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": 150
+       },
+       {
+        "t": 0.75,
+        "v": 150
+       },
+       {
+        "t": 1.15,
+        "v": 28
+       },
+       {
+        "at": "But they",
+        "lag": 0.1,
+        "v": 28
+       },
+       {
+        "at": "But they",
+        "lag": 0.6,
+        "v": 70
+       }
+      ],
+      "pos": [
+       {
+        "t": -0.6,
+        "x": -2.9,
+        "y": 0,
+        "z": 24.6
+       },
+       {
+        "t": 0.8,
+        "x": -1.25,
+        "y": 0,
+        "z": 20.9,
+        "ease": "lin"
+       }
+      ],
+      "acts": [
+       {
+        "at": "win the",
+        "lag": -0.15,
+        "a": "arms",
+        "in": 0.28,
+        "hold": 1.15,
+        "out": 0.25
+       },
+       {
+        "at": "But they",
+        "lag": 0.35,
+        "a": "despair",
+        "in": 0.35
+       }
+      ]
+     },
+     {
+      "who": "mu1",
+      "id": "mu1",
+      "look": {
+       "name": "",
+       "num": 8,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": -8
+       }
+      ],
+      "t0": 1.2,
+      "pos": [
+       {
+        "at": "But they",
+        "lag": -0.25,
+        "x": 4.4,
+        "y": 0,
+        "z": 20.6
+       },
+       {
+        "at": "But they",
+        "lag": 0.75,
+        "x": 1.75,
+        "y": 0,
+        "z": 20.4,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "But they",
+        "lag": 0.6,
+        "a": "folded",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Man United",
+       "color": "#d6283b",
+       "at": "Man United",
+       "lag": -0.1,
+       "scale": 1.0
+      }
+     }
+    ],
+    "shakes": [
+     {
+      "t": 0.3,
+      "amp": 0.34,
+      "dur": 0.7
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       0.75,
+       28.2
+      ],
+      "tgt": [
+       0.0,
+       2.0,
+       18.6
+      ],
+      "fov": 47,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.25,
+       0.85,
+       26.9
+      ],
+      "tgt": [
+       -0.1,
+       1.75,
+       18.8
+      ],
+      "fov": 47,
+      "at": "But they",
+      "lag": -0.1,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.95,
+       1.05,
+       26.4
+      ],
+      "tgt": [
+       0.75,
+       1.7,
+       18.9
+      ],
+      "fov": 46,
+      "at": "But they",
+      "lag": 0.85
+     },
+     {
+      "pos": [
+       1.15,
+       1.1,
+       25.5
+      ],
+      "tgt": [
+       0.95,
+       1.65,
+       19
+      ],
+      "fov": 45,
+      "t": 6.4,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Man City can win the Premier League today. But they need Man United to win."
+  },
+  {
+   "kicker": "Man City in League Two, Part 10 · Premier League",
+   "headline": "January: you voted [Rice].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "vhs",
+   "vhsLabel": "JANUARY",
+   "vhsDur": 1.0,
+   "accent": "#ffd34d",
+   "card": [
+    {
+     "type": "phone",
+     "y": 1080,
+     "delay": 0.05,
+     "w": 500,
+     "h": 900,
+     "tag": "Poll",
+     "caption": "Declan Rice to City\n46% of your votes",
+     "bg": [
+      "#3a1218",
+      "#0d0f14"
+     ],
+     "clear": false,
+     "player": {
+      "kit": {
+       "shirt": "#e0141e",
+       "shorts": "#ffffff",
+       "socks": "#e0141e",
+       "text": "#ffffff"
+      },
+      "skin": "#f0c8a8",
+      "hair": "#4b3526",
+      "name": "",
+      "num": 41
+     }
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Season 5 · the January window",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": {
+     "left": [
+      "#e0141e",
+      "#ffffff",
+      "#e0141e",
+      "#e0141e"
+     ],
+     "right": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ]
+    },
+    "shadow": 9,
+    "blur": 1,
+    "actors": [],
+    "cam": [
+     {
+      "pos": [
+       -3.5,
+       5.0,
+       34
+      ],
+      "tgt": [
+       -1,
+       4.5,
+       0
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       3.0,
+       4.2,
+       27
+      ],
+      "tgt": [
+       0.6,
+       4.0,
+       0
+      ],
+      "fov": 46,
+      "t": 4.4,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "and City took",
+     "lag": -0.25,
+     "transition": "whip",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "City took [Rice] from Arsenal.",
+     "card": [
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Season 5 · the January window",
+       "dur": 0,
+       "clear": false,
+       "counter": false,
+       "plate": true
+      }
+     ],
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K",
+        "PART 10"
+       ],
+       "colors": [
+        "#ffd34d",
+        "#8fd0ff"
+       ],
+       "bg": "#04102c"
+      },
+      "mood": "night",
+      "crowd": {
+       "left": [
+        "#e0141e",
+        "#ffffff",
+        "#e0141e",
+        "#e0141e"
+       ],
+       "right": [
+        "#6cabdd",
+        "#ffffff",
+        "#6cabdd",
+        "#1c2c5b"
+       ]
+      },
+      "shadow": 6,
+      "jump": 1.2,
+      "confettiAt": "Rice from",
+      "confettiC": [
+       [
+        0.35,
+        1.1,
+        2.0
+       ],
+       [
+        2,
+        2,
+        2
+       ],
+       [
+        0.35,
+        1.1,
+        2.0
+       ]
+      ],
+      "actors": [
+       {
+        "who": "riceA",
+        "id": "riceA",
+        "look": {
+         "name": "Rice",
+         "num": 41,
+         "skin": "#f0c8a8",
+         "hair": "#4b3526",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         },
+         "beard": "#a5795c",
+         "boots": "#f4f4f4"
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 0,
+          "y": 0,
+          "z": 14
+         }
+        ],
+        "yaw": [
+         {
+          "t": 0,
+          "v": 0
+         },
+         {
+          "at": "Declan",
+          "lag": -0.1,
+          "v": 0,
+          "ease": "lin"
+         },
+         {
+          "at": "Declan",
+          "lag": 0.45,
+          "v": 540,
+          "ease": "io"
+         }
+        ],
+        "t1At": "Declan",
+        "t1Lag": 0.17,
+        "idle": "hips"
+       },
+       {
+        "who": "Rice",
+        "id": "Rice",
+        "look": {
+         "name": "Rice",
+         "num": 41,
+         "skin": "#f0c8a8",
+         "hair": "#4b3526",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#6cabdd",
+          "shorts": "#ffffff",
+          "socks": "#6cabdd",
+          "text": "#1c2c5b",
+          "trim": "#ffffff"
+         },
+         "beard": "#a5795c",
+         "boots": "#f4f4f4"
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 0,
+          "y": 0,
+          "z": 14
+         }
+        ],
+        "yaw": [
+         {
+          "t": 0,
+          "v": 0
+         },
+         {
+          "at": "Declan",
+          "lag": -0.1,
+          "v": 0,
+          "ease": "lin"
+         },
+         {
+          "at": "Declan",
+          "lag": 0.45,
+          "v": 720,
+          "ease": "io"
+         }
+        ],
+        "t0At": "Declan",
+        "t0Lag": 0.17,
+        "idle": "hips",
+        "acts": [
+         {
+          "at": "Rice from",
+          "lag": 0.0,
+          "a": "arms",
+          "in": 0.3
+         }
+        ],
+        "tag": {
+         "text": "Declan Rice",
+         "color": "#6cabdd",
+         "at": "Rice from",
+         "lag": -0.1
+        }
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         0.5,
+         1.35,
+         17.6
+        ],
+        "tgt": [
+         0,
+         1.22,
+         14
+        ],
+        "fov": 46,
+        "t": 0
+       },
+       {
+        "pos": [
+         -0.35,
+         1.3,
+         16.9
+        ],
+        "tgt": [
+         0,
+         1.28,
+         14
+        ],
+        "fov": 45,
+        "t": 3.2,
+        "ease": "lin"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "A football simulation, Part ten. In January, you voted, and City took Declan Rice from Arsenal."
+  },
+  {
+   "kicker": "Matchday 20 · Man City v Man United",
+   "headline": "Rice's debut: the [derby].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#6cabdd",
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 1560,
+     "delay": 0,
+     "home": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "away": {
+      "name": "MUN",
+      "color": "#d6283b"
+     },
+     "score": [
+      3,
+      0
+     ],
+     "min": "",
+     "seq": [
+      {
+       "at": "Manchester",
+       "lag": 0.47,
+       "score": [
+        1,
+        0
+       ],
+       "min": "35'"
+      },
+      {
+       "at": "Manchester",
+       "lag": 1.14,
+       "score": [
+        2,
+        0
+       ],
+       "min": "39'"
+      },
+      {
+       "at": "Three nil",
+       "lag": 0.54,
+       "score": [
+        3,
+        0
+       ],
+       "min": "46'"
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Matchday 20 · one simulated match",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 15,
+    "shadowAt": [
+     0,
+     0,
+     9
+    ],
+    "jump": [
+     {
+      "at": "Manchester",
+      "lag": 0.4,
+      "v": 0.5
+     },
+     {
+      "at": "Manchester",
+      "lag": 0.8,
+      "v": 1.8
+     }
+    ],
+    "actors": [
+     {
+      "who": "Rice",
+      "id": "Rice",
+      "look": {
+       "name": "Rice",
+       "num": 41,
+       "skin": "#f0c8a8",
+       "hair": "#4b3526",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#a5795c",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": -0.3,
+        "x": 1.3,
+        "y": 0,
+        "z": 24.0
+       },
+       {
+        "t": 2.6,
+        "x": 3.4,
+        "y": 0,
+        "z": 12.5,
+        "ease": "lin"
+       }
+      ],
+      "tag": {
+       "text": "Rice",
+       "color": "#6cabdd",
+       "t": 0,
+       "t1": 1.0
+      }
+     },
+     {
+      "who": "Rogers",
+      "id": "Rogers",
+      "look": {
+       "name": "Rogers",
+       "num": 27,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff7a36"
+      },
+      "pos": [
+       {
+        "at": "Manchester",
+        "lag": -0.95,
+        "x": -3.1999999999999997,
+        "y": 0,
+        "z": 19.4
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.05,
+        "x": -2.3,
+        "y": 0,
+        "z": 14.2,
+        "ease": "lin"
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.5,
+        "x": -2.1199999999999997,
+        "y": 0,
+        "z": 13.2,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Manchester",
+        "lag": 0.05,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.8,
+        "a": "arms",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "Rogers 35'",
+       "color": "#6cabdd",
+       "at": "Manchester",
+       "lag": 0.39999999999999997
+      }
+     },
+     {
+      "who": "Doyle",
+      "id": "Doyle",
+      "look": {
+       "name": "Doyle",
+       "num": 5,
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#4fd1ff"
+      },
+      "pos": [
+       {
+        "at": "Manchester",
+        "lag": -0.28,
+        "x": 1.25,
+        "y": 0,
+        "z": 17.6
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.72,
+        "x": 0.35,
+        "y": 0,
+        "z": 12.4,
+        "ease": "lin"
+       },
+       {
+        "at": "Manchester",
+        "lag": 1.17,
+        "x": 0.16999999999999996,
+        "y": 0,
+        "z": 11.4,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Manchester",
+        "lag": 0.72,
+        "a": "kick",
+        "foot": "L"
+       },
+       {
+        "at": "Manchester",
+        "lag": 1.47,
+        "a": "arms",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "Doyle 39'",
+       "color": "#6cabdd",
+       "at": "Manchester",
+       "lag": 1.0699999999999998
+      }
+     },
+     {
+      "who": "Iroegbunam",
+      "id": "Iroegbunam",
+      "look": {
+       "name": "Iroegbunam",
+       "num": 42,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "at": "Three nil",
+        "lag": -0.88,
+        "x": 1.7000000000000002,
+        "y": 0,
+        "z": 18.8
+       },
+       {
+        "at": "Three nil",
+        "lag": 0.12,
+        "x": 2.6,
+        "y": 0,
+        "z": 13.6,
+        "ease": "lin"
+       },
+       {
+        "at": "Three nil",
+        "lag": 0.5700000000000001,
+        "x": 2.7800000000000002,
+        "y": 0,
+        "z": 12.6,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Three nil",
+        "lag": 0.12,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "at": "Three nil",
+        "lag": 0.87,
+        "a": "arms",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "Iroegbunam 46'",
+       "color": "#6cabdd",
+       "at": "Three nil",
+       "lag": 0.47
+      }
+     },
+     {
+      "who": "mugk",
+      "id": "mugk",
+      "look": {
+       "name": "",
+       "num": 1,
+       "skin": "#d9a57f",
+       "hair": "#2b1b12",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#4bd07a",
+        "shorts": "#15161c",
+        "socks": "#4bd07a",
+        "text": "#15161c",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 0,
+      "pos": [
+       {
+        "t": -1,
+        "x": 0,
+        "y": 0,
+        "z": 0.7
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.1,
+        "x": -0.1,
+        "y": 0,
+        "z": 0.7
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.55,
+        "x": -1.7,
+        "y": 0.35,
+        "z": 0.7,
+        "ease": "out"
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.8500000000000001,
+        "x": -1.9,
+        "y": 0.12,
+        "z": 0.7,
+        "ease": "in"
+       }
+      ],
+      "roll": [
+       {
+        "at": "Manchester",
+        "lag": 0.1,
+        "v": 0
+       },
+       {
+        "at": "Manchester",
+        "lag": 0.55,
+        "v": 78,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Manchester",
+        "lag": 0.1,
+        "a": "dive"
+       }
+      ]
+     },
+     {
+      "who": "mu2",
+      "id": "mu2",
+      "look": {
+       "name": "",
+       "num": 10,
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 20,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": 1.2,
+        "y": 0,
+        "z": 6.5
+       },
+       {
+        "t": 1.6,
+        "x": -0.7,
+        "y": 0,
+        "z": 8.6,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "mu3",
+      "id": "mu3",
+      "look": {
+       "name": "",
+       "num": 19,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": -10,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": -3.4,
+        "y": 0,
+        "z": 5.6
+       },
+       {
+        "t": 1.6,
+        "x": -2.9,
+        "y": 0,
+        "z": 7.0,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "mu4",
+      "id": "mu4",
+      "look": {
+       "name": "",
+       "num": 4,
+       "skin": "#f0c8a8",
+       "hair": "#7a5433",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 5,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": 3.6,
+        "y": 0,
+        "z": 5.0
+       },
+       {
+        "t": 1.6,
+        "x": 2.7,
+        "y": 0,
+        "z": 7.6,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "balls": [
+     [
+      {
+       "at": "Manchester",
+       "lag": -0.85,
+       "x": -2.0599999999999996,
+       "y": 0.13,
+       "z": 13.479999999999999
+      },
+      {
+       "at": "Manchester",
+       "lag": 0.05,
+       "x": -2.0599999999999996,
+       "y": 0.13,
+       "z": 13.479999999999999,
+       "ease": "lin"
+      },
+      {
+       "at": "Manchester",
+       "lag": 0.47,
+       "x": 2.7,
+       "y": 1.75,
+       "z": -0.9,
+       "ease": "lin"
+      },
+      {
+       "at": "Manchester",
+       "lag": 0.9199999999999999,
+       "x": 2.592,
+       "y": 0.13,
+       "z": -1.1,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "Manchester",
+       "lag": -0.18000000000000005,
+       "x": 0.10999999999999999,
+       "y": 0.13,
+       "z": 11.68
+      },
+      {
+       "at": "Manchester",
+       "lag": 0.72,
+       "x": 0.10999999999999999,
+       "y": 0.13,
+       "z": 11.68,
+       "ease": "lin"
+      },
+      {
+       "at": "Manchester",
+       "lag": 1.14,
+       "x": -2.6,
+       "y": 0.55,
+       "z": -1.0,
+       "ease": "lin"
+      },
+      {
+       "at": "Manchester",
+       "lag": 1.5899999999999999,
+       "x": -2.496,
+       "y": 0.13,
+       "z": -1.2,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "Three nil",
+       "lag": -0.78,
+       "x": 2.84,
+       "y": 0.13,
+       "z": 12.879999999999999
+      },
+      {
+       "at": "Three nil",
+       "lag": 0.12,
+       "x": 2.84,
+       "y": 0.13,
+       "z": 12.879999999999999,
+       "ease": "lin"
+      },
+      {
+       "at": "Three nil",
+       "lag": 0.54,
+       "x": -1.1,
+       "y": 2.0,
+       "z": -0.8,
+       "ease": "lin"
+      },
+      {
+       "at": "Three nil",
+       "lag": 0.99,
+       "x": -1.056,
+       "y": 0.13,
+       "z": -1.0,
+       "ease": "in"
+      }
+     ]
+    ],
+    "nets": [
+     {
+      "at": "Manchester",
+      "lag": 0.45999999999999996,
+      "hit": [
+       2.7,
+       1.75
+      ]
+     },
+     {
+      "at": "Manchester",
+      "lag": 1.13,
+      "hit": [
+       -2.6,
+       0.55
+      ]
+     },
+     {
+      "at": "Three nil",
+      "lag": 0.53,
+      "hit": [
+       -1.1,
+       2.0
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "Manchester",
+      "lag": 0.45999999999999996,
+      "amp": 0.12,
+      "dur": 0.4
+     },
+     {
+      "at": "Manchester",
+      "lag": 1.13,
+      "amp": 0.12,
+      "dur": 0.4
+     },
+     {
+      "at": "Three nil",
+      "lag": 0.53,
+      "amp": 0.12,
+      "dur": 0.4
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.6,
+       1.9,
+       27.5
+      ],
+      "tgt": [
+       0.3,
+       1.3,
+       10
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       -0.9,
+       2.2,
+       22.6
+      ],
+      "tgt": [
+       0.0,
+       1.35,
+       5
+      ],
+      "fov": 50,
+      "at": "Manchester",
+      "lag": 0.0,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.3,
+       2.3,
+       21.4
+      ],
+      "tgt": [
+       0.0,
+       1.35,
+       4
+      ],
+      "fov": 50,
+      "at": "Three nil",
+      "lag": 0.0,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.8,
+       2.2,
+       20.4
+      ],
+      "tgt": [
+       0.2,
+       1.4,
+       4
+      ],
+      "fov": 49,
+      "t": 4.6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "His debut? The Manchester derby. Three nil."
+  },
+  {
+   "kicker": "Matchday 21 · Arsenal v Man City",
+   "headline": "Next: Rice's [old club].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "whipDir": -1,
+   "accent": "#ff4d5e",
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Matchday 21 · one simulated match",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "nightred",
+    "crowd": [
+     "#e0141e",
+     "#ffffff",
+     "#e0141e",
+     "#e0141e"
+    ],
+    "shadow": 8,
+    "jump": 0.9,
+    "flares": [
+     [
+      -7,
+      0,
+      -5,
+      [
+       1.5,
+       0.16,
+       0.12
+      ]
+     ],
+     [
+      7,
+      0,
+      -5,
+      [
+       1.5,
+       0.16,
+       0.12
+      ]
+     ]
+    ],
+    "fill": 1.7,
+    "actors": [
+     {
+      "who": "Rice",
+      "id": "Rice",
+      "look": {
+       "name": "Rice",
+       "num": 41,
+       "skin": "#f0c8a8",
+       "hair": "#4b3526",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#a5795c",
+       "boots": "#f4f4f4"
+      },
+      "yaw": 0,
+      "pos": [
+       {
+        "t": -0.4,
+        "x": 0.25,
+        "y": 0,
+        "z": 10.5
+       },
+       {
+        "t": 3.2,
+        "x": -0.1,
+        "y": 0,
+        "z": 14.6,
+        "ease": "lin"
+       }
+      ],
+      "lookYaw": [
+       {
+        "t": 0.4,
+        "v": 0
+       },
+       {
+        "t": 0.9,
+        "v": 38
+       },
+       {
+        "t": 1.5,
+        "v": 34
+       },
+       {
+        "t": 2.0,
+        "v": -30
+       }
+      ],
+      "tag": {
+       "text": "Rice",
+       "color": "#6cabdd",
+       "at": "His old",
+       "lag": -0.1
+      }
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.6,
+       0.95,
+       16.9
+      ],
+      "tgt": [
+       0.1,
+       1.55,
+       11
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.5,
+       1.0,
+       18.6
+      ],
+      "tgt": [
+       0,
+       1.5,
+       13
+      ],
+      "fov": 47,
+      "t": 3.4,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "One all",
+     "lag": -0.55,
+     "transition": "whip",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "82nd minute: [one all].",
+     "card": [
+      {
+       "type": "scorebug",
+       "y": 1560,
+       "delay": 0,
+       "home": {
+        "name": "ARS",
+        "color": "#e0141e"
+       },
+       "away": {
+        "name": "MCI",
+        "color": "#6cabdd"
+       },
+       "score": [
+        1,
+        1
+       ],
+       "min": "57'",
+       "from": [
+        0,
+        1
+       ],
+       "goalAt": null,
+       "goalLag": 0.3,
+       "seq": [
+        {
+         "at": "One all",
+         "lag": 0.18,
+         "score": [
+          1,
+          1
+         ],
+         "min": "82'"
+        }
+       ]
+      },
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Matchday 21 · one simulated match",
+       "dur": 0,
+       "clear": false,
+       "counter": false,
+       "plate": true
+      }
+     ],
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K",
+        "PART 10"
+       ],
+       "colors": [
+        "#ffd34d",
+        "#8fd0ff"
+       ],
+       "bg": "#04102c"
+      },
+      "mood": "night",
+      "crowd": [
+       "#e0141e",
+       "#ffffff",
+       "#e0141e",
+       "#e0141e"
+      ],
+      "shadow": 13,
+      "shadowAt": [
+       0,
+       0,
+       8
+      ],
+      "jump": [
+       {
+        "at": "One all",
+        "lag": 0.1,
+        "v": 0.5
+       },
+       {
+        "at": "One all",
+        "lag": 0.4,
+        "v": 1.8
+       }
+      ],
+      "actors": [
+       {
+        "who": "ar1",
+        "id": "ar1",
+        "look": {
+         "name": "",
+         "num": 7,
+         "skin": "#7a4e32",
+         "hair": "#141010",
+         "hairStyle": "curly",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         }
+        },
+        "pos": [
+         {
+          "at": "One all",
+          "lag": -1.25,
+          "x": -0.29999999999999993,
+          "y": 0,
+          "z": 18.2
+         },
+         {
+          "at": "One all",
+          "lag": -0.25,
+          "x": -1.2,
+          "y": 0,
+          "z": 13.0,
+          "ease": "lin"
+         },
+         {
+          "at": "One all",
+          "lag": 0.2,
+          "x": -1.38,
+          "y": 0,
+          "z": 12.0,
+          "ease": "out"
+         }
+        ],
+        "acts": [
+         {
+          "at": "One all",
+          "lag": -0.25,
+          "a": "kick",
+          "foot": "L"
+         },
+         {
+          "at": "One all",
+          "lag": 0.5,
+          "a": "arms",
+          "in": 0.25
+         }
+        ]
+       },
+       {
+        "who": "McCracken",
+        "id": "McCracken",
+        "look": {
+         "name": "McCracken",
+         "num": 1,
+         "skin": "#f0c8a8",
+         "hair": "#7a5433",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#f2c230",
+          "shorts": "#22252d",
+          "socks": "#f2c230",
+          "text": "#22252d",
+          "trim": "#22252d"
+         }
+        },
+        "yaw": 0,
+        "pos": [
+         {
+          "t": -1,
+          "x": 0,
+          "y": 0,
+          "z": 0.7
+         },
+         {
+          "at": "One all",
+          "lag": -0.2,
+          "x": 0.1,
+          "y": 0,
+          "z": 0.7
+         },
+         {
+          "at": "One all",
+          "lag": 0.25,
+          "x": 1.7,
+          "y": 0.35,
+          "z": 0.7,
+          "ease": "out"
+         },
+         {
+          "at": "One all",
+          "lag": 0.55,
+          "x": 1.9,
+          "y": 0.12,
+          "z": 0.7,
+          "ease": "in"
+         }
+        ],
+        "roll": [
+         {
+          "at": "One all",
+          "lag": -0.2,
+          "v": 0
+         },
+         {
+          "at": "One all",
+          "lag": 0.25,
+          "v": -78,
+          "ease": "out"
+         }
+        ],
+        "acts": [
+         {
+          "at": "One all",
+          "lag": -0.2,
+          "a": "dive"
+         }
+        ]
+       },
+       {
+        "who": "ar2",
+        "id": "ar2",
+        "look": {
+         "name": "",
+         "num": 8,
+         "skin": "#f1cdb4",
+         "hair": "#d8b06a",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         }
+        },
+        "yaw": 170,
+        "pos": [
+         {
+          "t": -0.4,
+          "x": 3.2,
+          "y": 0,
+          "z": 16
+         },
+         {
+          "t": 2.6,
+          "x": 1.6,
+          "y": 0,
+          "z": 8.6,
+          "ease": "lin"
+         }
+        ]
+       },
+       {
+        "who": "Mavropanos",
+        "id": "Mavropanos",
+        "look": {
+         "name": "Mavropanos",
+         "num": 15,
+         "skin": "#d9a988",
+         "hair": "#231810",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#6cabdd",
+          "shorts": "#ffffff",
+          "socks": "#6cabdd",
+          "text": "#1c2c5b",
+          "trim": "#ffffff"
+         },
+         "beard": "#4a3528",
+         "boots": "#f4f4f4"
+        },
+        "yaw": 0,
+        "pos": [
+         {
+          "t": -0.5,
+          "x": 0.2,
+          "y": 0,
+          "z": 7.0
+         },
+         {
+          "t": 1.6,
+          "x": -0.9,
+          "y": 0,
+          "z": 10.2,
+          "ease": "lin"
+         }
+        ]
+       },
+       {
+        "who": "Doyle",
+        "id": "Doyle",
+        "look": {
+         "name": "Doyle",
+         "num": 5,
+         "skin": "#f0c8a8",
+         "hair": "#3a2a1a",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#6cabdd",
+          "shorts": "#ffffff",
+          "socks": "#6cabdd",
+          "text": "#1c2c5b",
+          "trim": "#ffffff"
+         },
+         "boots": "#4fd1ff"
+        },
+        "yaw": 0,
+        "pos": [
+         {
+          "t": -0.5,
+          "x": 2.4,
+          "y": 0,
+          "z": 5.0
+         },
+         {
+          "t": 1.6,
+          "x": 1.6,
+          "y": 0,
+          "z": 6.8,
+          "ease": "lin"
+         }
+        ]
+       }
+      ],
+      "balls": [
+       [
+        {
+         "at": "One all",
+         "lag": -1.15,
+         "x": -1.44,
+         "y": 0.13,
+         "z": 12.28
+        },
+        {
+         "at": "One all",
+         "lag": -0.25,
+         "x": -1.44,
+         "y": 0.13,
+         "z": 12.28,
+         "ease": "lin"
+        },
+        {
+         "at": "One all",
+         "lag": 0.19,
+         "x": -1.55,
+         "y": 1.35,
+         "z": -1.05,
+         "ease": "lin"
+        },
+        {
+         "at": "One all",
+         "lag": 0.64,
+         "x": -1.488,
+         "y": 0.13,
+         "z": -1.25,
+         "ease": "in"
+        }
+       ]
+      ],
+      "nets": [
+       {
+        "at": "One all",
+        "lag": 0.18,
+        "hit": [
+         -1.55,
+         1.35
+        ]
+       }
+      ],
+      "shakes": [
+       {
+        "at": "One all",
+        "lag": 0.18,
+        "amp": 0.2,
+        "dur": 0.5
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         -0.1,
+         1.15,
+         -3.6
+        ],
+        "tgt": [
+         -0.6,
+         1.2,
+         9
+        ],
+        "fov": 60,
+        "t": 0
+       },
+       {
+        "pos": [
+         -0.5,
+         1.2,
+         -3.1
+        ],
+        "tgt": [
+         -0.8,
+         1.35,
+         9
+        ],
+        "fov": 56,
+        "t": 2.6,
+        "ease": "lin"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "Next: Arsenal away. His old club. One all."
+  },
+  {
+   "kicker": "Every player's own numbers · Part 8's scale, capped at 99",
+   "headline": "The whole team, [re-rated].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "sweep",
+   "accent": "#ffd34d",
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Ratings from real stats, 30 Dec 2026",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 21,
+    "shadowAt": [
+     0,
+     0,
+     20
+    ],
+    "fill": 1.6,
+    "blur": 0.8,
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 9.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 0.0,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Haaland",
+        "to": 99,
+        "delta": "=",
+        "from": 99,
+        "at": "whole team",
+        "lag": 0.25
+       }
+      },
+      "acts": [
+       {
+        "at": "Haaland",
+        "lag": 0.0,
+        "a": "arms",
+        "in": 0.35
+       }
+      ]
+     },
+     {
+      "who": "Rogers",
+      "id": "Rogers",
+      "look": {
+       "name": "Rogers",
+       "num": 27,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff7a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -3.7,
+        "y": 0,
+        "z": 13.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 1.7,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Rogers",
+        "to": 93,
+        "delta": "▲8",
+        "from": 85,
+        "at": "whole team",
+        "lag": 0.295
+       }
+      },
+      "acts": [
+       {
+        "at": "Rogers",
+        "lag": 0.1,
+        "a": "fist",
+        "in": 0.25
+       }
+      ]
+     },
+     {
+      "who": "Foden",
+      "id": "Foden",
+      "look": {
+       "name": "Foden",
+       "num": 47,
+       "skin": "#f0c8a8",
+       "hair": "#4a3524",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 14.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 3.4,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Foden",
+        "to": 95,
+        "delta": "▲3",
+        "from": 92,
+        "at": "whole team",
+        "lag": 0.33999999999999997
+       }
+      }
+     },
+     {
+      "who": "Bowen",
+      "id": "Bowen",
+      "look": {
+       "name": "Bowen",
+       "num": 20,
+       "skin": "#ecc3a2",
+       "hair": "#4a3220",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#7a5a44",
+       "boots": "#e8f04a"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 3.7,
+        "y": 0,
+        "z": 13.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 5.1,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Bowen",
+        "to": 93,
+        "delta": "▲3",
+        "from": 90,
+        "at": "whole team",
+        "lag": 0.385
+       }
+      }
+     },
+     {
+      "who": "Iroegbunam",
+      "id": "Iroegbunam",
+      "look": {
+       "name": "Iroegbunam",
+       "num": 42,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.9,
+        "y": 0,
+        "z": 18.6
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 6.8,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Iroegbunam",
+        "to": 78,
+        "delta": "=",
+        "from": 78,
+        "at": "whole team",
+        "lag": 0.43
+       }
+      }
+     },
+     {
+      "who": "Rice",
+      "id": "Rice",
+      "look": {
+       "name": "Rice",
+       "num": 41,
+       "skin": "#f0c8a8",
+       "hair": "#4b3526",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#a5795c",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.9,
+        "y": 0,
+        "z": 18.6
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 8.5,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Rice",
+        "to": 90,
+        "delta": "NEW",
+        "from": 0,
+        "at": "whole team",
+        "lag": 0.475
+       }
+      },
+      "acts": [
+       {
+        "at": "Rice",
+        "lag": 0.1,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "O'Reilly",
+      "id": "O'Reilly",
+      "look": {
+       "name": "O'Reilly",
+       "num": 33,
+       "skin": "#d8a67f",
+       "hair": "#3a2718",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff5a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -4.35,
+        "y": 0,
+        "z": 23.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 10.2,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "O'Reilly",
+        "to": 65,
+        "delta": "▼2",
+        "from": 67,
+        "at": "whole team",
+        "lag": 0.52
+       }
+      }
+     },
+     {
+      "who": "Doyle",
+      "id": "Doyle",
+      "look": {
+       "name": "Doyle",
+       "num": 5,
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#4fd1ff"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.5,
+        "y": 0,
+        "z": 23.8
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 11.9,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Doyle",
+        "to": 65,
+        "delta": "▲1",
+        "from": 64,
+        "at": "whole team",
+        "lag": 0.565
+       }
+      }
+     },
+     {
+      "who": "Mavropanos",
+      "id": "Mavropanos",
+      "look": {
+       "name": "Mavropanos",
+       "num": 15,
+       "skin": "#d9a988",
+       "hair": "#231810",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#4a3528",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.5,
+        "y": 0,
+        "z": 23.8
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 13.6,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Mavropanos",
+        "to": 73,
+        "delta": "▲3",
+        "from": 70,
+        "at": "whole team",
+        "lag": 0.61
+       }
+      }
+     },
+     {
+      "who": "Lewis",
+      "id": "Lewis",
+      "look": {
+       "name": "Lewis",
+       "num": 82,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff5a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 4.35,
+        "y": 0,
+        "z": 23.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 15.299999999999999,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Lewis",
+        "to": 75,
+        "delta": "=",
+        "from": 75,
+        "at": "whole team",
+        "lag": 0.655
+       }
+      }
+     },
+     {
+      "who": "McCracken",
+      "id": "McCracken",
+      "look": {
+       "name": "McCracken",
+       "num": 1,
+       "skin": "#f0c8a8",
+       "hair": "#7a5433",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#f2c230",
+        "shorts": "#22252d",
+        "socks": "#f2c230",
+        "text": "#22252d",
+        "trim": "#22252d"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 28.0
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 17.0,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "McCracken",
+        "to": 65,
+        "delta": "=",
+        "from": 65,
+        "at": "whole team",
+        "lag": 0.7
+       }
+      }
+     },
+     {
+      "who": "Ward-Prowse",
+      "id": "Ward-Prowse",
+      "look": {
+       "name": "Ward-Prowse",
+       "num": 8,
+       "skin": "#f0c8a8",
+       "hair": "#6b4a2e",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.7,
+        "y": 0,
+        "z": 32.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 18.7,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Ward-Prowse",
+        "to": 56,
+        "delta": "▼5",
+        "from": 61,
+        "at": "whole team",
+        "lag": 0.745,
+        "sub": "BENCH"
+       }
+      }
+     },
+     {
+      "who": "Moylan",
+      "id": "Moylan",
+      "look": {
+       "name": "Moylan",
+       "num": 11,
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.7,
+        "y": 0,
+        "z": 32.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 20.4,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Moylan",
+        "to": 99,
+        "delta": "▲5",
+        "from": 94,
+        "at": "whole team",
+        "lag": 0.79,
+        "sub": "BENCH"
+       }
+      }
+     }
+    ],
+    "bars": [
+     {
+      "z": 30.1,
+      "w": 10.5
+     }
+    ],
+    "rings": [
+     {
+      "x": -1.9,
+      "z": 18.6,
+      "r": 0.75,
+      "color": "#ffd34d",
+      "at": "Rice",
+      "lag": -0.1
+     },
+     {
+      "x": -3.7,
+      "z": 13.4,
+      "r": 0.75,
+      "color": "#ffd34d",
+      "at": "Rogers",
+      "lag": -0.1
+     },
+     {
+      "x": 0,
+      "z": 9.4,
+      "r": 0.75,
+      "color": "#ffd34d",
+      "at": "Haaland",
+      "lag": -0.1
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0,
+       17.5,
+       50
+      ],
+      "tgt": [
+       0,
+       0.4,
+       20.6
+      ],
+      "fov": 38,
+      "t": 0
+     },
+     {
+      "pos": [
+       0,
+       19.5,
+       47.5
+      ],
+      "tgt": [
+       0,
+       0.4,
+       20.6
+      ],
+      "fov": 38,
+      "at": "Rice",
+      "lag": -0.45,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -1.2,
+       1.75,
+       23.0
+      ],
+      "tgt": [
+       -1.9,
+       1.42,
+       18.6
+      ],
+      "fov": 46,
+      "at": "Rice",
+      "lag": 0.3
+     },
+     {
+      "pos": [
+       -1.4,
+       1.75,
+       22.700000000000003
+      ],
+      "tgt": [
+       -1.9,
+       1.42,
+       18.6
+      ],
+      "fov": 46,
+      "at": "Rogers",
+      "lag": -0.35,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -3.1,
+       1.75,
+       17.8
+      ],
+      "tgt": [
+       -3.7,
+       1.42,
+       13.4
+      ],
+      "fov": 46,
+      "at": "Rogers",
+      "lag": 0.3
+     },
+     {
+      "pos": [
+       -3.4000000000000004,
+       1.75,
+       17.5
+      ],
+      "tgt": [
+       -3.7,
+       1.42,
+       13.4
+      ],
+      "fov": 46,
+      "at": "Haaland",
+      "lag": -0.35,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.4,
+       1.75,
+       14.0
+      ],
+      "tgt": [
+       0,
+       1.42,
+       9.4
+      ],
+      "fov": 46,
+      "at": "Haaland",
+      "lag": 0.35
+     },
+     {
+      "pos": [
+       -0.3,
+       1.75,
+       13.100000000000001
+      ],
+      "tgt": [
+       0,
+       1.42,
+       9.4
+      ],
+      "fov": 45,
+      "t": 8.5,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "The whole team, re-rated. Rice: ninety. Rogers: up eight. Haaland: still ninety-nine."
+  },
+  {
+   "kicker": "Matchdays 27 to 36",
+   "headline": "Then it got [weird].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#6cabdd",
+   "card": [
+    {
+     "type": "form",
+     "y": 1640,
+     "w": 1000,
+     "h": 250,
+     "at": "won nine",
+     "lag": 0.0,
+     "step": 0.21,
+     "results": "WWWWLWWWWW",
+     "opps": [
+      "WOL",
+      "WHU",
+      "HUL",
+      "TOT",
+      "LIV",
+      "LEE",
+      "BOU",
+      "CHE",
+      "NFO",
+      "FUL"
+     ],
+     "title": "Man City · matchdays 27–36",
+     "clear": false
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · one simulated season",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": [
+     {
+      "t": 0,
+      "m": "night"
+     },
+     {
+      "at": "Top of",
+      "lag": 0.5,
+      "m": "nightgold",
+      "dur": 0.5
+     }
+    ],
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 9,
+    "jump": [
+     {
+      "at": "won nine",
+      "v": 0.4
+     },
+     {
+      "at": "Top of",
+      "lag": 0.3,
+      "v": 1.9
+     }
+    ],
+    "confettiAt": "Top of",
+    "confettiLag": 0.2,
+    "confettiZ": 8,
+    "confettiC": [
+     [
+      0.35,
+      1.1,
+      2.0
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2.2,
+      1.6,
+      0.3
+     ]
+    ],
+    "steps": {
+     "n": 6,
+     "z": 26,
+     "lit": [
+      {
+       "t": 0,
+       "v": 6
+      },
+      {
+       "at": "won nine",
+       "lag": 0.45999999999999996,
+       "v": 4,
+       "ease": "step"
+      },
+      {
+       "at": "won nine",
+       "lag": 0.6699999999999999,
+       "v": 3,
+       "ease": "step"
+      },
+      {
+       "at": "won nine",
+       "lag": 0.88,
+       "v": 2,
+       "ease": "step"
+      },
+      {
+       "at": "won nine",
+       "lag": 1.0899999999999999,
+       "v": 3,
+       "ease": "step"
+      },
+      {
+       "at": "won nine",
+       "lag": 1.72,
+       "v": 2,
+       "ease": "step"
+      },
+      {
+       "at": "Top of",
+       "lag": 0.05,
+       "v": 1,
+       "ease": "step"
+      }
+     ]
+    },
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": 180
+       },
+       {
+        "at": "Top of",
+        "lag": 0.15,
+        "v": 180
+       },
+       {
+        "at": "Top of",
+        "lag": 0.55,
+        "v": 370
+       }
+      ],
+      "pos": [
+       {
+        "t": 0,
+        "x": 0.0,
+        "y": 0.35,
+        "z": 26.1
+       },
+       {
+        "at": "won nine",
+        "lag": 0.29,
+        "x": 0.0,
+        "y": 0.35,
+        "z": 26.1,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.332,
+        "x": 0.0,
+        "y": 1.163,
+        "z": 25.225,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.375,
+        "x": 0.0,
+        "y": 1.7,
+        "z": 24.35,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.417,
+        "x": 0.0,
+        "y": 1.963,
+        "z": 23.475,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.46,
+        "x": 0.0,
+        "y": 1.95,
+        "z": 22.6,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.5,
+        "x": 0.0,
+        "y": 1.95,
+        "z": 22.6,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.542,
+        "x": 0.0,
+        "y": 2.563,
+        "z": 22.163,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.585,
+        "x": 0.0,
+        "y": 2.9,
+        "z": 21.725,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.627,
+        "x": 0.0,
+        "y": 2.963,
+        "z": 21.288,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.67,
+        "x": 0.0,
+        "y": 2.75,
+        "z": 20.85,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.71,
+        "x": 0.0,
+        "y": 2.75,
+        "z": 20.85,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.752,
+        "x": 0.0,
+        "y": 3.363,
+        "z": 20.413,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.795,
+        "x": 0.0,
+        "y": 3.7,
+        "z": 19.975,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.837,
+        "x": 0.0,
+        "y": 3.763,
+        "z": 19.538,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.88,
+        "x": 0.0,
+        "y": 3.55,
+        "z": 19.1,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.92,
+        "x": 0.0,
+        "y": 3.55,
+        "z": 19.1,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 0.962,
+        "x": 0.0,
+        "y": 3.763,
+        "z": 19.538,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.005,
+        "x": 0.0,
+        "y": 3.7,
+        "z": 19.975,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.047,
+        "x": 0.0,
+        "y": 3.363,
+        "z": 20.413,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.09,
+        "x": 0.0,
+        "y": 2.75,
+        "z": 20.85,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.55,
+        "x": 0.0,
+        "y": 2.75,
+        "z": 20.85,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.593,
+        "x": 0.0,
+        "y": 3.363,
+        "z": 20.413,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.635,
+        "x": 0.0,
+        "y": 3.7,
+        "z": 19.975,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.677,
+        "x": 0.0,
+        "y": 3.763,
+        "z": 19.538,
+        "ease": "lin"
+       },
+       {
+        "at": "won nine",
+        "lag": 1.72,
+        "x": 0.0,
+        "y": 3.55,
+        "z": 19.1,
+        "ease": "lin"
+       },
+       {
+        "at": "Top of",
+        "lag": -0.12,
+        "x": 0.0,
+        "y": 3.55,
+        "z": 19.1,
+        "ease": "lin"
+       },
+       {
+        "at": "Top of",
+        "lag": -0.078,
+        "x": 0.0,
+        "y": 4.162,
+        "z": 18.663,
+        "ease": "lin"
+       },
+       {
+        "at": "Top of",
+        "lag": -0.035,
+        "x": 0.0,
+        "y": 4.5,
+        "z": 18.225,
+        "ease": "lin"
+       },
+       {
+        "at": "Top of",
+        "lag": 0.007,
+        "x": 0.0,
+        "y": 4.562,
+        "z": 17.788,
+        "ease": "lin"
+       },
+       {
+        "at": "Top of",
+        "lag": 0.05,
+        "x": 0.0,
+        "y": 4.35,
+        "z": 17.35,
+        "ease": "lin"
+       }
+      ],
+      "dust": false,
+      "hop": true,
+      "acts": [
+       {
+        "at": "City were",
+        "lag": 0.2,
+        "a": "hips",
+        "in": 0.3,
+        "hold": 0.9
+       },
+       {
+        "at": "Top of",
+        "lag": 0.5,
+        "a": "arms",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Man City",
+       "color": "#6cabdd",
+       "at": "City were",
+       "lag": -0.1
+      }
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       2.6,
+       1.5,
+       34.5
+      ],
+      "tgt": [
+       0.1,
+       1.7,
+       25.5
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       2.3,
+       2.2,
+       33.6
+      ],
+      "tgt": [
+       0,
+       1.9,
+       25.4
+      ],
+      "fov": 48,
+      "at": "won nine",
+      "lag": 0.0,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       1.4,
+       5.0,
+       28.6
+      ],
+      "tgt": [
+       0,
+       4.4,
+       18.5
+      ],
+      "fov": 50,
+      "at": "Two games",
+      "lag": 0.2,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.9,
+       5.6,
+       24.4
+      ],
+      "tgt": [
+       0,
+       5.35,
+       17.3
+      ],
+      "fov": 48,
+      "at": "Top of",
+      "lag": 0.6
+     }
+    ]
+   },
+   "vo": "Then it got weird. City were sixth… and won nine of the next ten. Two games left. Top of the league."
+  },
+  {
+   "kicker": "Matchday 37 · Brentford v Man City",
+   "headline": "Then [Brentford].",
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#ff4d5e",
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 1600,
+     "delay": 0,
+     "home": {
+      "name": "BRE",
+      "color": "#e30613"
+     },
+     "away": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "score": [
+      4,
+      0
+     ],
+     "min": "",
+     "seq": [
+      {
+       "at": "Brentford",
+       "lag": 0.42,
+       "score": [
+        1,
+        0
+       ],
+       "min": "1'"
+      },
+      {
+       "at": "beat",
+       "lag": 0.42,
+       "score": [
+        2,
+        0
+       ],
+       "min": "40'"
+      },
+      {
+       "at": "four",
+       "lag": 0.05,
+       "score": [
+        3,
+        0
+       ],
+       "min": "70'"
+      },
+      {
+       "at": "four",
+       "lag": 0.5,
+       "score": [
+        4,
+        0
+       ],
+       "min": "78'"
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Matchday 37 · one simulated match",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": [
+     {
+      "t": 0,
+      "m": "nightgold"
+     },
+     {
+      "at": "Brentford",
+      "lag": 0.4,
+      "m": "nightred",
+      "dur": 0.5
+     }
+    ],
+    "crowd": [
+     "#e30613",
+     "#ffffff",
+     "#e30613",
+     "#15161c"
+    ],
+    "shadow": 9,
+    "jump": 1.4,
+    "steps": {
+     "n": 6,
+     "z": 26,
+     "lit": [
+      {
+       "t": 0,
+       "v": 1
+      },
+      {
+       "at": "four",
+       "lag": 0.95,
+       "v": 2,
+       "ease": "step"
+      }
+     ],
+     "hits": [
+      {
+       "at": "Brentford",
+       "lag": 0.42
+      },
+      {
+       "at": "beat",
+       "lag": 0.42
+      },
+      {
+       "at": "four",
+       "lag": 0.05
+      }
+     ],
+     "smashAt": "four",
+     "smashLag": 0.5
+    },
+    "balls": [
+     [
+      {
+       "at": "Brentford",
+       "lag": 0.07999999999999996,
+       "x": 2.6,
+       "y": 2.0,
+       "z": 31.0
+      },
+      {
+       "at": "Brentford",
+       "lag": 0.24999999999999997,
+       "x": 0.8500000000000001,
+       "y": 4.1,
+       "z": 24.6,
+       "ease": "lin"
+      },
+      {
+       "at": "Brentford",
+       "lag": 0.42,
+       "x": -0.9,
+       "y": 3.9999999999999996,
+       "z": 18.2,
+       "ease": "lin"
+      },
+      {
+       "at": "Brentford",
+       "lag": 0.87,
+       "x": -1.7400000000000002,
+       "y": 1.2,
+       "z": 21.25,
+       "ease": "out"
+      },
+      {
+       "at": "Brentford",
+       "lag": 1.22,
+       "x": -1.8000000000000003,
+       "y": -0.6,
+       "z": 22.75,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "beat",
+       "lag": 0.07999999999999996,
+       "x": -1.6,
+       "y": 2.0,
+       "z": 31.0
+      },
+      {
+       "at": "beat",
+       "lag": 0.24999999999999997,
+       "x": -0.32500000000000007,
+       "y": 4.1,
+       "z": 24.6,
+       "ease": "lin"
+      },
+      {
+       "at": "beat",
+       "lag": 0.42,
+       "x": 0.95,
+       "y": 3.9999999999999996,
+       "z": 18.2,
+       "ease": "lin"
+      },
+      {
+       "at": "beat",
+       "lag": 0.87,
+       "x": 3.07,
+       "y": 1.2,
+       "z": 21.25,
+       "ease": "out"
+      },
+      {
+       "at": "beat",
+       "lag": 1.22,
+       "x": 3.7499999999999996,
+       "y": -0.6,
+       "z": 22.75,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "four",
+       "lag": -0.29000000000000004,
+       "x": 2.2,
+       "y": 2.0,
+       "z": 31.0
+      },
+      {
+       "at": "four",
+       "lag": -0.12000000000000001,
+       "x": 0.9500000000000001,
+       "y": 4.1,
+       "z": 24.6,
+       "ease": "lin"
+      },
+      {
+       "at": "four",
+       "lag": 0.05,
+       "x": -0.3,
+       "y": 3.9999999999999996,
+       "z": 18.2,
+       "ease": "lin"
+      },
+      {
+       "at": "four",
+       "lag": 0.5,
+       "x": -0.18000000000000005,
+       "y": 1.2,
+       "z": 21.25,
+       "ease": "out"
+      },
+      {
+       "at": "four",
+       "lag": 0.8500000000000001,
+       "x": 1.1102230246251565e-16,
+       "y": -0.6,
+       "z": 22.75,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "four",
+       "lag": 0.15999999999999998,
+       "x": 0.8,
+       "y": 2.0,
+       "z": 31.0
+      },
+      {
+       "at": "four",
+       "lag": 0.32999999999999996,
+       "x": 0.625,
+       "y": 4.1,
+       "z": 24.6,
+       "ease": "lin"
+      },
+      {
+       "at": "four",
+       "lag": 0.5,
+       "x": 0.45,
+       "y": 3.9999999999999996,
+       "z": 18.2,
+       "ease": "lin"
+      },
+      {
+       "at": "four",
+       "lag": 0.95,
+       "x": 1.77,
+       "y": 1.2,
+       "z": 21.25,
+       "ease": "out"
+      },
+      {
+       "at": "four",
+       "lag": 1.3,
+       "x": 2.25,
+       "y": -0.6,
+       "z": 22.75,
+       "ease": "in"
+      }
+     ]
+    ],
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": 0,
+      "dust": false,
+      "hop": true,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 4.35,
+        "z": 17.35
+       },
+       {
+        "at": "four",
+        "lag": 0.5,
+        "x": 0,
+        "y": 4.35,
+        "z": 17.35
+       },
+       {
+        "at": "four",
+        "lag": 0.68,
+        "x": 0.05,
+        "y": 4.8,
+        "z": 18.05,
+        "ease": "out"
+       },
+       {
+        "at": "four",
+        "lag": 0.98,
+        "x": 0.1,
+        "y": 3.5500000000000003,
+        "z": 19.1,
+        "ease": "in"
+       }
+      ],
+      "pitch": [
+       {
+        "at": "four",
+        "lag": 0.5,
+        "v": 0
+       },
+       {
+        "at": "four",
+        "lag": 0.75,
+        "v": 26
+       },
+       {
+        "at": "four",
+        "lag": 1.05,
+        "v": 0
+       }
+      ],
+      "acts": [
+       {
+        "at": "Brentford",
+        "lag": 0.4,
+        "a": "lookBack",
+        "in": 0.2,
+        "hold": 0.7
+       },
+       {
+        "at": "four",
+        "lag": 0.5,
+        "a": "flail",
+        "in": 0.12,
+        "hold": 0.35,
+        "out": 0.2
+       },
+       {
+        "at": "four",
+        "lag": 1.0,
+        "a": "despair",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Man City",
+       "color": "#6cabdd",
+       "t": 0
+      }
+     }
+    ],
+    "shakes": [
+     {
+      "at": "Brentford",
+      "lag": 0.42,
+      "amp": 0.1,
+      "dur": 0.4
+     },
+     {
+      "at": "beat",
+      "lag": 0.42,
+      "amp": 0.18,
+      "dur": 0.4
+     },
+     {
+      "at": "four",
+      "lag": 0.05,
+      "amp": 0.26,
+      "dur": 0.4
+     },
+     {
+      "at": "four",
+      "lag": 0.5,
+      "amp": 0.33999999999999997,
+      "dur": 0.4
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       1.9,
+       5.0,
+       26.8
+      ],
+      "tgt": [
+       0,
+       4.6,
+       17.4
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       1.5,
+       4.9,
+       26.2
+      ],
+      "tgt": [
+       0,
+       4.45,
+       17.6
+      ],
+      "fov": 50,
+      "t": 4.0,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Then Brentford beat them four nil."
+  },
+  {
+   "kicker": "The final day · matchday 38",
+   "headline": "The [final day].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "shatter",
+   "accent": "#ffd34d",
+   "card": [
+    {
+     "type": "table",
+     "y": 1500,
+     "delay": 0.0,
+     "scale": 0.8,
+     "clear": false,
+     "title": "Before kick-off",
+     "hideAt": "City must",
+     "hideLag": -0.2,
+     "rows": [
+      [
+       1,
+       "Arsenal",
+       70
+      ],
+      [
+       2,
+       "Man City",
+       68
+      ],
+      [
+       3,
+       "Brentford",
+       68
+      ]
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Matchday 38 · one simulated match each",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "shadow": 13,
+    "jump": 0.7,
+    "trophies": [
+     {
+      "glow": true,
+      "keys": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 19.6,
+        "s": 1.9,
+        "spin": 0
+       },
+       {
+        "t": 10,
+        "x": 0,
+        "y": 0,
+        "z": 19.6,
+        "s": 1.9,
+        "spin": 300,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -9.0,
+        "y": 0,
+        "z": 22.0
+       }
+      ],
+      "yaw": [
+       {
+        "t": 0,
+        "v": 40
+       },
+       {
+        "at": "City must",
+        "lag": -0.1,
+        "v": 40
+       },
+       {
+        "at": "City must",
+        "lag": 0.4,
+        "v": 4
+       }
+      ],
+      "acts": [
+       {
+        "at": "City must",
+        "lag": 0.1,
+        "a": "fist",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "City: must win",
+       "color": "#6cabdd",
+       "at": "City must",
+       "lag": 0.0
+      }
+     },
+     {
+      "who": "Rogers",
+      "id": "Rogers",
+      "look": {
+       "name": "Rogers",
+       "num": 27,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff7a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -10.35,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": 14,
+      "idle": "hips",
+      "ph": 2
+     },
+     {
+      "who": "Bowen",
+      "id": "Bowen",
+      "look": {
+       "name": "Bowen",
+       "num": 20,
+       "skin": "#ecc3a2",
+       "hair": "#4a3220",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#7a5a44",
+       "boots": "#e8f04a"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -7.65,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": -6,
+      "idle": "idle",
+      "ph": 4
+     },
+     {
+      "who": "ar1",
+      "id": "ar1",
+      "look": {
+       "name": "",
+       "num": 7,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.15,
+        "y": 0,
+        "z": 21.0
+       }
+      ],
+      "yaw": 10,
+      "idle": "folded",
+      "tag": {
+       "text": "Arsenal: must lose",
+       "color": "#e0141e",
+       "at": "Arsenal must",
+       "lag": 0.0,
+       "dx": 95
+      }
+     },
+     {
+      "who": "ar2",
+      "id": "ar2",
+      "look": {
+       "name": "",
+       "num": 8,
+       "skin": "#f1cdb4",
+       "hair": "#d8b06a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.2,
+        "y": 0,
+        "z": 20.9
+       }
+      ],
+      "yaw": -10,
+      "idle": "hips",
+      "ph": 3
+     },
+     {
+      "who": "mu1",
+      "id": "mu1",
+      "look": {
+       "name": "",
+       "num": 8,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 9.0,
+        "y": 0,
+        "z": 22.0
+       }
+      ],
+      "yaw": [
+       {
+        "t": 0,
+        "v": -30
+       },
+       {
+        "at": "to Man United",
+        "lag": 0.2,
+        "v": 0
+       }
+      ],
+      "idle": "idle",
+      "acts": [
+       {
+        "at": "A win",
+        "lag": 0.0,
+        "a": "fist",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "United: 17th",
+       "color": "#d6283b",
+       "at": "to Man United",
+       "lag": 0.1
+      }
+     },
+     {
+      "who": "mu2",
+      "id": "mu2",
+      "look": {
+       "name": "",
+       "num": 10,
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 7.65,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": 8,
+      "idle": "hips",
+      "ph": 1
+     },
+     {
+      "who": "mu3",
+      "id": "mu3",
+      "look": {
+       "name": "",
+       "num": 19,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 10.35,
+        "y": 0,
+        "z": 21.2
+       }
+      ],
+      "yaw": -8,
+      "idle": "idle",
+      "ph": 5
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -6.5,
+       5.4,
+       38
+      ],
+      "tgt": [
+       -1.2,
+       1.6,
+       20
+      ],
+      "fov": 48,
+      "t": 0
+     },
+     {
+      "pos": [
+       -7.6,
+       3.2,
+       32
+      ],
+      "tgt": [
+       -4.5,
+       1.4,
+       21
+      ],
+      "fov": 47,
+      "at": "City must",
+      "lag": -0.35,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -8.5,
+       1.35,
+       27.4
+      ],
+      "tgt": [
+       -8.85,
+       1.35,
+       22.0
+      ],
+      "fov": 46,
+      "at": "City must",
+      "lag": 0.35
+     },
+     {
+      "pos": [
+       -8.8,
+       1.35,
+       27.0
+      ],
+      "tgt": [
+       -8.94,
+       1.35,
+       22.0
+      ],
+      "fov": 46,
+      "at": "And Arsenal",
+      "lag": -0.1,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.3,
+       1.35,
+       26.8
+      ],
+      "tgt": [
+       -0.09,
+       1.35,
+       21.0
+      ],
+      "fov": 47,
+      "at": "Arsenal must",
+      "lag": 0.35
+     },
+     {
+      "pos": [
+       0.3,
+       1.35,
+       26.4
+      ],
+      "tgt": [
+       0.09,
+       1.35,
+       21.0
+      ],
+      "fov": 47,
+      "at": "to Man United",
+      "lag": -0.15,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       8.6,
+       1.35,
+       27.6
+      ],
+      "tgt": [
+       8.88,
+       1.35,
+       22.0
+      ],
+      "fov": 46,
+      "at": "to Man United",
+      "lag": 0.55
+     },
+     {
+      "pos": [
+       9.3,
+       1.35,
+       26.5
+      ],
+      "tgt": [
+       9.09,
+       1.35,
+       22.0
+      ],
+      "fov": 45,
+      "t": 9.6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "So, the final day. City must win. And Arsenal must lose… to Man United. And United? A win keeps them up."
+  },
+  {
+   "kicker": "Final day · Arsenal v Man United",
+   "headline": "Arsenal [3–0] United.",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ff4d5e",
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 1560,
+     "delay": 0,
+     "home": {
+      "name": "ARS",
+      "color": "#e0141e"
+     },
+     "away": {
+      "name": "MUN",
+      "color": "#d6283b"
+     },
+     "score": [
+      3,
+      0
+     ],
+     "min": "",
+     "seq": [
+      {
+       "at": "Arsenal three",
+       "lag": 0.52,
+       "score": [
+        1,
+        0
+       ],
+       "min": ""
+      },
+      {
+       "at": "three",
+       "lag": 0.6000000000000001,
+       "score": [
+        2,
+        0
+       ],
+       "min": ""
+      },
+      {
+       "at": "United nil",
+       "lag": 0.45,
+       "score": [
+        3,
+        0
+       ],
+       "min": ""
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Matchday 38 · one simulated match",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#e0141e",
+     "#ffffff",
+     "#e0141e",
+     "#e0141e"
+    ],
+    "shadow": 15,
+    "shadowAt": [
+     0,
+     0,
+     9
+    ],
+    "jump": 1.7,
+    "actors": [
+     {
+      "who": "ar1",
+      "id": "ar1",
+      "look": {
+       "name": "",
+       "num": 7,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "at": "Arsenal three",
+        "lag": -0.88,
+        "x": -0.9999999999999999,
+        "y": 0,
+        "z": 18.8
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.12,
+        "x": -1.9,
+        "y": 0,
+        "z": 13.6,
+        "ease": "lin"
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.5700000000000001,
+        "x": -2.08,
+        "y": 0,
+        "z": 12.6,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Arsenal three",
+        "lag": 0.12,
+        "a": "kick",
+        "foot": "L"
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.87,
+        "a": "arms",
+        "in": 0.25
+       }
+      ]
+     },
+     {
+      "who": "ar2",
+      "id": "ar2",
+      "look": {
+       "name": "",
+       "num": 8,
+       "skin": "#f1cdb4",
+       "hair": "#d8b06a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "at": "three",
+        "lag": -0.8,
+        "x": -0.4,
+        "y": 0,
+        "z": 17.2
+       },
+       {
+        "at": "three",
+        "lag": 0.2,
+        "x": 0.5,
+        "y": 0,
+        "z": 12.0,
+        "ease": "lin"
+       },
+       {
+        "at": "three",
+        "lag": 0.65,
+        "x": 0.68,
+        "y": 0,
+        "z": 11.0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "three",
+        "lag": 0.2,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "at": "three",
+        "lag": 0.95,
+        "a": "arms",
+        "in": 0.25
+       }
+      ]
+     },
+     {
+      "who": "ar3",
+      "id": "ar3",
+      "look": {
+       "name": "",
+       "num": 11,
+       "skin": "#c68d66",
+       "hair": "#1c120d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       }
+      },
+      "pos": [
+       {
+        "at": "United nil",
+        "lag": -0.95,
+        "x": 3.4,
+        "y": 0,
+        "z": 19.0
+       },
+       {
+        "at": "United nil",
+        "lag": 0.05,
+        "x": 2.5,
+        "y": 0,
+        "z": 13.8,
+        "ease": "lin"
+       },
+       {
+        "at": "United nil",
+        "lag": 0.5,
+        "x": 2.32,
+        "y": 0,
+        "z": 12.8,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "United nil",
+        "lag": 0.05,
+        "a": "kick",
+        "foot": "L"
+       },
+       {
+        "at": "United nil",
+        "lag": 0.8,
+        "a": "arms",
+        "in": 0.25
+       }
+      ]
+     },
+     {
+      "who": "mugk",
+      "id": "mugk",
+      "look": {
+       "name": "",
+       "num": 1,
+       "skin": "#d9a57f",
+       "hair": "#2b1b12",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#4bd07a",
+        "shorts": "#15161c",
+        "socks": "#4bd07a",
+        "text": "#15161c",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 0,
+      "pos": [
+       {
+        "t": -1,
+        "x": 0,
+        "y": 0,
+        "z": 0.7
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.16999999999999998,
+        "x": -0.1,
+        "y": 0,
+        "z": 0.7
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.62,
+        "x": -1.7,
+        "y": 0.35,
+        "z": 0.7,
+        "ease": "out"
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.92,
+        "x": -1.9,
+        "y": 0.12,
+        "z": 0.7,
+        "ease": "in"
+       }
+      ],
+      "roll": [
+       {
+        "at": "Arsenal three",
+        "lag": 0.16999999999999998,
+        "v": 0
+       },
+       {
+        "at": "Arsenal three",
+        "lag": 0.62,
+        "v": 78,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Arsenal three",
+        "lag": 0.16999999999999998,
+        "a": "dive"
+       }
+      ]
+     },
+     {
+      "who": "mu2",
+      "id": "mu2",
+      "look": {
+       "name": "",
+       "num": 10,
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 20,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": 1.2,
+        "y": 0,
+        "z": 6.5
+       },
+       {
+        "t": 1.6,
+        "x": -0.6,
+        "y": 0,
+        "z": 8.4,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "mu3",
+      "id": "mu3",
+      "look": {
+       "name": "",
+       "num": 19,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": -10,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": -3.2,
+        "y": 0,
+        "z": 5.6
+       },
+       {
+        "t": 1.6,
+        "x": -2.7,
+        "y": 0,
+        "z": 7.2,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "mu4",
+      "id": "mu4",
+      "look": {
+       "name": "",
+       "num": 4,
+       "skin": "#f0c8a8",
+       "hair": "#7a5433",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 5,
+      "pos": [
+       {
+        "t": -0.5,
+        "x": 3.4,
+        "y": 0,
+        "z": 5.0
+       },
+       {
+        "t": 1.6,
+        "x": 2.5,
+        "y": 0,
+        "z": 7.4,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "balls": [
+     [
+      {
+       "at": "Arsenal three",
+       "lag": -0.78,
+       "x": -2.1399999999999997,
+       "y": 0.13,
+       "z": 12.879999999999999
+      },
+      {
+       "at": "Arsenal three",
+       "lag": 0.12,
+       "x": -2.1399999999999997,
+       "y": 0.13,
+       "z": 12.879999999999999,
+       "ease": "lin"
+      },
+      {
+       "at": "Arsenal three",
+       "lag": 0.52,
+       "x": 2.6,
+       "y": 1.9,
+       "z": -0.9,
+       "ease": "lin"
+      },
+      {
+       "at": "Arsenal three",
+       "lag": 0.97,
+       "x": 2.496,
+       "y": 0.13,
+       "z": -1.1,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "three",
+       "lag": -0.7,
+       "x": 0.74,
+       "y": 0.13,
+       "z": 11.28
+      },
+      {
+       "at": "three",
+       "lag": 0.2,
+       "x": 0.74,
+       "y": 0.13,
+       "z": 11.28,
+       "ease": "lin"
+      },
+      {
+       "at": "three",
+       "lag": 0.6000000000000001,
+       "x": -2.7,
+       "y": 0.5,
+       "z": -1.0,
+       "ease": "lin"
+      },
+      {
+       "at": "three",
+       "lag": 1.05,
+       "x": -2.592,
+       "y": 0.13,
+       "z": -1.2,
+       "ease": "in"
+      }
+     ],
+     [
+      {
+       "at": "United nil",
+       "lag": -0.85,
+       "x": 2.26,
+       "y": 0.13,
+       "z": 13.08
+      },
+      {
+       "at": "United nil",
+       "lag": 0.05,
+       "x": 2.26,
+       "y": 0.13,
+       "z": 13.08,
+       "ease": "lin"
+      },
+      {
+       "at": "United nil",
+       "lag": 0.45,
+       "x": -0.9,
+       "y": 2.05,
+       "z": -0.8,
+       "ease": "lin"
+      },
+      {
+       "at": "United nil",
+       "lag": 0.9,
+       "x": -0.864,
+       "y": 0.13,
+       "z": -1.0,
+       "ease": "in"
+      }
+     ]
+    ],
+    "nets": [
+     {
+      "at": "Arsenal three",
+      "lag": 0.51,
+      "hit": [
+       2.6,
+       1.9
+      ]
+     },
+     {
+      "at": "three",
+      "lag": 0.5900000000000001,
+      "hit": [
+       -2.7,
+       0.5
+      ]
+     },
+     {
+      "at": "United nil",
+      "lag": 0.44,
+      "hit": [
+       -0.9,
+       2.05
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "Arsenal three",
+      "lag": 0.51,
+      "amp": 0.12,
+      "dur": 0.4
+     },
+     {
+      "at": "three",
+      "lag": 0.5900000000000001,
+      "amp": 0.12,
+      "dur": 0.4
+     },
+     {
+      "at": "United nil",
+      "lag": 0.44,
+      "amp": 0.12,
+      "dur": 0.4
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       4.9,
+       1.5,
+       21.5
+      ],
+      "tgt": [
+       0.2,
+       1.4,
+       5
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       3.6,
+       1.7,
+       20.2
+      ],
+      "tgt": [
+       0.0,
+       1.4,
+       4
+      ],
+      "fov": 49,
+      "t": 2.6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "Arsenal are",
+     "lag": -0.2,
+     "transition": "whip",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "Arsenal are [champions].",
+     "accent": "#ffd34d",
+     "card": [
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Premier League · final table",
+       "dur": 0,
+       "clear": false,
+       "counter": false,
+       "plate": true
+      }
+     ],
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K",
+        "PART 10"
+       ],
+       "colors": [
+        "#ffd34d",
+        "#8fd0ff"
+       ],
+       "bg": "#04102c"
+      },
+      "mood": "nightgold",
+      "crowd": [
+       "#e0141e",
+       "#ffffff",
+       "#e0141e",
+       "#e0141e"
+      ],
+      "shadow": 7,
+      "jump": 2.0,
+      "confettiT": -0.4,
+      "confettiC": [
+       [
+        2.1,
+        0.1,
+        0.12
+       ],
+       [
+        2,
+        2,
+        2
+       ],
+       [
+        2.2,
+        1.6,
+        0.3
+       ]
+      ],
+      "trophies": [
+       {
+        "glow": true,
+        "keys": [
+         {
+          "t": 0,
+          "x": 0,
+          "y": 1.3,
+          "z": 14.35,
+          "s": 0.8,
+          "spin": 0
+         },
+         {
+          "at": "champions",
+          "lag": -0.05,
+          "x": 0,
+          "y": 1.35,
+          "z": 14.35,
+          "s": 0.8,
+          "spin": 10
+         },
+         {
+          "at": "champions",
+          "lag": 0.25,
+          "x": 0,
+          "y": 2.02,
+          "z": 14.1,
+          "s": 0.8,
+          "spin": 20,
+          "ease": "out"
+         },
+         {
+          "t": 4,
+          "x": 0,
+          "y": 2.06,
+          "z": 14.1,
+          "s": 0.8,
+          "spin": 60,
+          "ease": "lin"
+         }
+        ]
+       }
+      ],
+      "actors": [
+       {
+        "who": "ar1",
+        "id": "ar1",
+        "look": {
+         "name": "",
+         "num": 7,
+         "skin": "#7a4e32",
+         "hair": "#141010",
+         "hairStyle": "curly",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 0,
+          "y": 0,
+          "z": 14
+         }
+        ],
+        "yaw": 0,
+        "acts": [
+         {
+          "at": "champions",
+          "lag": -0.05,
+          "a": "lift",
+          "in": 0.28
+         }
+        ],
+        "idle": "idle",
+        "tag": {
+         "text": "Arsenal",
+         "color": "#e0141e",
+         "at": "champions",
+         "lag": 0.2,
+         "dy": -150
+        }
+       },
+       {
+        "who": "ar2",
+        "id": "ar2",
+        "look": {
+         "name": "",
+         "num": 8,
+         "skin": "#f1cdb4",
+         "hair": "#d8b06a",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": -1.15,
+          "y": 0,
+          "z": 13.3
+         }
+        ],
+        "yaw": 16,
+        "acts": [
+         {
+          "at": "champions",
+          "lag": 0.05,
+          "a": "arms",
+          "in": 0.25
+         }
+        ],
+        "ph": 2
+       },
+       {
+        "who": "ar3",
+        "id": "ar3",
+        "look": {
+         "name": "",
+         "num": 11,
+         "skin": "#c68d66",
+         "hair": "#1c120d",
+         "hairStyle": "crop",
+         "kit": {
+          "shirt": "#e0141e",
+          "shorts": "#ffffff",
+          "socks": "#e0141e",
+          "text": "#ffffff",
+          "trim": "#ffffff",
+          "sleeve": "#ffffff"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 1.15,
+          "y": 0,
+          "z": 13.3
+         }
+        ],
+        "yaw": -16,
+        "acts": [
+         {
+          "at": "champions",
+          "lag": 0.15,
+          "a": "fist",
+          "in": 0.25
+         }
+        ],
+        "ph": 4
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         0.7,
+         0.9,
+         19.0
+        ],
+        "tgt": [
+         0,
+         1.75,
+         14
+        ],
+        "fov": 47,
+        "t": 0
+       },
+       {
+        "pos": [
+         -0.5,
+         0.95,
+         17.9
+        ],
+        "tgt": [
+         0,
+         1.85,
+         14
+        ],
+        "fov": 46,
+        "t": 3.0,
+        "ease": "lin"
+       }
+      ]
+     }
+    },
+    {
+     "at": "And Man",
+     "lag": -0.2,
+     "cut": true,
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "And [Man United]…",
+     "accent": "#ff4d5e",
+     "card": [
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Premier League · final table",
+       "dur": 0,
+       "clear": false,
+       "counter": false,
+       "plate": true
+      }
+     ],
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K",
+        "PART 10"
+       ],
+       "colors": [
+        "#ffd34d",
+        "#8fd0ff"
+       ],
+       "bg": "#04102c"
+      },
+      "mood": [
+       {
+        "t": 0,
+        "m": "nightred"
+       }
+      ],
+      "crowd": [
+       "#d6283b",
+       "#ffffff",
+       "#d6283b",
+       "#15161c"
+      ],
+      "shadow": 10,
+      "shadowAt": [
+       0,
+       0,
+       20.0
+      ],
+      "jump": [
+       {
+        "at": "are relegated",
+        "v": 0.05
+       },
+       {
+        "at": "are relegated",
+        "lag": 0.6,
+        "v": 0.0
+       }
+      ],
+      "fill": 1.6,
+      "trapdoor": {
+       "x": 0,
+       "z": 20.0,
+       "w": 5,
+       "d": 6,
+       "at": "relegated",
+       "lag": 0.05,
+       "wide": {
+        "at": "With Ipswich",
+        "lag": 0.12,
+        "w": 9
+       }
+      },
+      "shakes": [
+       {
+        "at": "relegated",
+        "lag": 0.05,
+        "amp": 0.32,
+        "dur": 0.9
+       },
+       {
+        "at": "With Ipswich",
+        "lag": 0.12,
+        "amp": 0.2,
+        "dur": 0.6
+       }
+      ],
+      "actors": [
+       {
+        "who": "mu1",
+        "id": "mu1",
+        "look": {
+         "name": "",
+         "num": 8,
+         "skin": "#e6b793",
+         "hair": "#2c1e15",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#d6283b",
+          "shorts": "#ffffff",
+          "socks": "#15161c",
+          "text": "#ffffff",
+          "trim": "#15161c"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": -0.55,
+          "y": 0,
+          "z": 20.9
+         }
+        ],
+        "yaw": 6,
+        "idle": "idle",
+        "ph": 0,
+        "dust": false,
+        "fall": {
+         "at": "relegated",
+         "lag": 0.16,
+         "side": -1,
+         "spin": 40,
+         "tip": 45
+        },
+        "acts": [
+         {
+          "at": "And Man",
+          "lag": 0.3,
+          "a": "despair",
+          "in": 0.3
+         }
+        ],
+        "tag": {
+         "text": "Man United",
+         "color": "#d6283b",
+         "at": "Man United",
+         "lag": 0.0,
+         "t1At": "relegated",
+         "t1Lag": 0.4
+        }
+       },
+       {
+        "who": "mu2",
+        "id": "mu2",
+        "look": {
+         "name": "",
+         "num": 10,
+         "skin": "#8a5a3c",
+         "hair": "#141010",
+         "hairStyle": "curly",
+         "kit": {
+          "shirt": "#d6283b",
+          "shorts": "#ffffff",
+          "socks": "#15161c",
+          "text": "#ffffff",
+          "trim": "#15161c"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 0.95,
+          "y": 0,
+          "z": 20.3
+         }
+        ],
+        "yaw": -12,
+        "idle": "hips",
+        "ph": 2,
+        "dust": false,
+        "fall": {
+         "at": "relegated",
+         "lag": 0.23,
+         "side": 1,
+         "spin": 52,
+         "tip": -35
+        },
+        "acts": [
+         {
+          "at": "And Man",
+          "lag": 0.4,
+          "a": "slump",
+          "in": 0.3
+         }
+        ]
+       },
+       {
+        "who": "mu3",
+        "id": "mu3",
+        "look": {
+         "name": "",
+         "num": 19,
+         "skin": "#6d452c",
+         "hair": "#120e0d",
+         "hairStyle": "crop",
+         "kit": {
+          "shirt": "#d6283b",
+          "shorts": "#ffffff",
+          "socks": "#15161c",
+          "text": "#ffffff",
+          "trim": "#15161c"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": -1.75,
+          "y": 0,
+          "z": 19.3
+         }
+        ],
+        "yaw": 14,
+        "idle": "idle",
+        "ph": 4,
+        "dust": false,
+        "fall": {
+         "at": "relegated",
+         "lag": 0.30000000000000004,
+         "side": -1,
+         "spin": 64,
+         "tip": 45
+        },
+        "acts": [
+         {
+          "at": "And Man",
+          "lag": 0.5,
+          "a": "despair",
+          "in": 0.3
+         }
+        ]
+       },
+       {
+        "who": "mu4",
+        "id": "mu4",
+        "look": {
+         "name": "",
+         "num": 4,
+         "skin": "#f0c8a8",
+         "hair": "#7a5433",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#d6283b",
+          "shorts": "#ffffff",
+          "socks": "#15161c",
+          "text": "#ffffff",
+          "trim": "#15161c"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 1.9,
+          "y": 0,
+          "z": 18.8
+         }
+        ],
+        "yaw": -10,
+        "idle": "idle",
+        "ph": 6,
+        "dust": false,
+        "fall": {
+         "at": "relegated",
+         "lag": 0.37,
+         "side": 1,
+         "spin": 76,
+         "tip": -35
+        },
+        "acts": [
+         {
+          "at": "And Man",
+          "lag": 0.6000000000000001,
+          "a": "despair",
+          "in": 0.3
+         }
+        ]
+       },
+       {
+        "who": "ips",
+        "id": "ips",
+        "look": {
+         "name": "",
+         "num": 7,
+         "skin": "#e6b793",
+         "hair": "#6a4526",
+         "hairStyle": "short",
+         "kit": {
+          "shirt": "#2a4fb8",
+          "shorts": "#ffffff",
+          "socks": "#2a4fb8",
+          "text": "#ffffff",
+          "trim": "#ffffff"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": -3.5,
+          "y": 0,
+          "z": 20.6
+         }
+        ],
+        "yaw": 24,
+        "dust": false,
+        "fall": {
+         "at": "With Ipswich",
+         "lag": 0.24,
+         "side": -1
+        },
+        "acts": [
+         {
+          "at": "relegated",
+          "lag": 0.1,
+          "a": "lookBack",
+          "in": 0.2
+         }
+        ],
+        "tag": {
+         "text": "Ipswich",
+         "color": "#5b82ff",
+         "at": "With Ipswich",
+         "lag": -0.25,
+         "t1At": "and Wolves",
+         "t1Lag": 0.7
+        }
+       },
+       {
+        "who": "wol",
+        "id": "wol",
+        "look": {
+         "name": "",
+         "num": 9,
+         "skin": "#8a5a3c",
+         "hair": "#141010",
+         "hairStyle": "crop",
+         "kit": {
+          "shirt": "#fdb913",
+          "shorts": "#15161c",
+          "socks": "#fdb913",
+          "text": "#15161c",
+          "trim": "#15161c"
+         }
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 3.5,
+          "y": 0,
+          "z": 20.6
+         }
+        ],
+        "yaw": -24,
+        "dust": false,
+        "fall": {
+         "at": "and Wolves",
+         "lag": 0.12,
+         "side": 1
+        },
+        "acts": [
+         {
+          "at": "relegated",
+          "lag": 0.15,
+          "a": "despair",
+          "in": 0.2
+         }
+        ],
+        "tag": {
+         "text": "Wolves",
+         "color": "#fdb913",
+         "at": "and Wolves",
+         "lag": -0.25,
+         "t1At": "and Wolves",
+         "t1Lag": 0.8
+        }
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         0.4,
+         1.6,
+         27.6
+        ],
+        "tgt": [
+         0,
+         1.25,
+         20.0
+        ],
+        "fov": 46,
+        "t": 0
+       },
+       {
+        "pos": [
+         0.2,
+         1.7,
+         26.6
+        ],
+        "tgt": [
+         0,
+         1.2,
+         20.0
+        ],
+        "fov": 46,
+        "at": "relegated",
+        "lag": -0.15,
+        "ease": "lin"
+       },
+       {
+        "pos": [
+         0.0,
+         6.4,
+         29.0
+        ],
+        "tgt": [
+         0,
+         -0.6,
+         20.4
+        ],
+        "fov": 47,
+        "at": "relegated",
+        "lag": 0.75
+       },
+       {
+        "pos": [
+         0.0,
+         7.6,
+         28.4
+        ],
+        "tgt": [
+         0,
+         -1.6,
+         20.4
+        ],
+        "fov": 48,
+        "t": 5.6,
+        "ease": "lin"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "Arsenal three. United nil. Arsenal are champions. And Man United… are relegated. With Ipswich and Wolves."
+  },
+  {
+   "kicker": "Final day · Man City v Brighton",
+   "headline": "City only [drew].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "sweep",
+   "accent": "#6cabdd",
+   "card": [
+    {
+     "type": "scorebug",
+     "y": 560,
+     "delay": 0,
+     "home": {
+      "name": "MCI",
+      "color": "#6cabdd"
+     },
+     "away": {
+      "name": "BHA",
+      "color": "#2a6fd6"
+     },
+     "score": [
+      1,
+      1
+     ],
+     "min": "FT",
+     "t1": 99
+    },
+    {
+     "type": "fates",
+     "y": 1330,
+     "title": "Into the Champions League",
+     "delay": 0.0,
+     "at": "Second",
+     "lag": -0.1,
+     "clear": false,
+     "items": [
+      {
+       "name": "Arsenal",
+       "sub": "1st · 73 pts",
+       "badge": {
+        "colors": [
+         "#e0141e",
+         "#ffffff",
+         "#ffffff"
+        ],
+        "text": "ARS"
+       },
+       "fate": "win",
+       "label": "CHAMPIONS",
+       "at": "the Champions",
+       "lag": -0.1
+      },
+      {
+       "name": "Man City",
+       "sub": "2nd · 69 pts",
+       "badge": {
+        "colors": [
+         "#6cabdd",
+         "#1c2c5b",
+         "#ffffff"
+        ],
+        "text": "MCI"
+       },
+       "fate": "up",
+       "label": "IN",
+       "at": "the Champions",
+       "lag": -0.020000000000000004
+      },
+      {
+       "name": "Brentford",
+       "sub": "3rd · 69 pts",
+       "badge": {
+        "colors": [
+         "#e30613",
+         "#ffffff",
+         "#15161c"
+        ],
+        "text": "BRE",
+        "style": "stripes"
+       },
+       "fate": "up",
+       "label": "IN",
+       "at": "the Champions",
+       "lag": 0.06
+      },
+      {
+       "name": "Liverpool",
+       "sub": "4th · 67 pts",
+       "badge": {
+        "colors": [
+         "#c8102e",
+         "#c8102e",
+         "#f6eb61"
+        ],
+        "text": "LIV"
+       },
+       "fate": "up",
+       "label": "IN",
+       "at": "the Champions",
+       "lag": 0.13999999999999999
+      }
+     ]
+    },
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Premier League · final table",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 8,
+    "jump": [
+     {
+      "at": "Second",
+      "v": 0.2
+     },
+     {
+      "at": "the Champions",
+      "lag": 0.1,
+      "v": 1.8
+     }
+    ],
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 14
+       }
+      ],
+      "yaw": 0,
+      "acts": [
+       {
+        "t": -0.5,
+        "a": "slump",
+        "in": 0.1,
+        "hold": 2.0,
+        "out": 0.3
+       },
+       {
+        "at": "the Champions",
+        "lag": 0.0,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "Rice",
+      "id": "Rice",
+      "look": {
+       "name": "Rice",
+       "num": 41,
+       "skin": "#f0c8a8",
+       "hair": "#4b3526",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#a5795c",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.15,
+        "y": 0,
+        "z": 13.2
+       }
+      ],
+      "yaw": 14,
+      "ph": 2,
+      "acts": [
+       {
+        "t": -0.5,
+        "a": "despair",
+        "in": 0.1,
+        "hold": 2.0,
+        "out": 0.3
+       },
+       {
+        "at": "the Champions",
+        "lag": 0.12,
+        "a": "fist",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "Rogers",
+      "id": "Rogers",
+      "look": {
+       "name": "Rogers",
+       "num": 27,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff7a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.15,
+        "y": 0,
+        "z": 13.2
+       }
+      ],
+      "yaw": -14,
+      "ph": 4,
+      "idle": "hips",
+      "acts": [
+       {
+        "at": "the Champions",
+        "lag": 0.06,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.75,
+       19.6
+      ],
+      "tgt": [
+       0,
+       0.35,
+       14
+      ],
+      "fov": 49,
+      "t": 0
+     },
+     {
+      "pos": [
+       -0.4,
+       1.65,
+       18.6
+      ],
+      "tgt": [
+       0,
+       0.45,
+       14
+      ],
+      "fov": 48,
+      "t": 4.2,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "Four seasons",
+     "lag": -0.25,
+     "transition": "whip",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "From [League Two].",
+     "accent": "#ffd34d",
+     "card": [
+      {
+       "type": "simhud",
+       "delay": 0,
+       "sub": "Five simulated seasons",
+       "dur": 0,
+       "clear": false,
+       "counter": false,
+       "plate": true
+      }
+     ],
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K",
+        "PART 10"
+       ],
+       "colors": [
+        "#ffd34d",
+        "#8fd0ff"
+       ],
+       "bg": "#04102c"
+      },
+      "mood": "nightgold",
+      "crowd": [
+       "#6cabdd",
+       "#ffffff",
+       "#6cabdd",
+       "#1c2c5b"
+      ],
+      "shadow": 10,
+      "jump": 1.0,
+      "steps": {
+       "n": 5,
+       "z": 26,
+       "labels": [
+        "LEAGUE TWO",
+        "LEAGUE ONE",
+        "CHAMPIONSHIP",
+        "PREMIER LEAGUE",
+        "CHAMPIONS LEAGUE"
+       ],
+       "lit": [
+        {
+         "t": 0,
+         "v": 1
+        },
+        {
+         "at": "League Two",
+         "lag": -0.1,
+         "v": 5,
+         "ease": "step"
+        }
+       ]
+      },
+      "actors": [
+       {
+        "who": "Haaland",
+        "id": "Haaland",
+        "look": {
+         "name": "Haaland",
+         "num": 9,
+         "skin": "#f1cdb4",
+         "hair": "#e0bd72",
+         "hairStyle": "bun",
+         "kit": {
+          "shirt": "#6cabdd",
+          "shorts": "#ffffff",
+          "socks": "#6cabdd",
+          "text": "#1c2c5b",
+          "trim": "#ffffff"
+         },
+         "boots": "#f4f4f4"
+        },
+        "pos": [
+         {
+          "t": 0,
+          "x": 0,
+          "y": 3.5500000000000003,
+          "z": 19.1
+         }
+        ],
+        "yaw": 8,
+        "dust": false,
+        "acts": [
+         {
+          "t": 0,
+          "a": "arms",
+          "in": 0.1
+         }
+        ]
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         1.2,
+         5.0,
+         26.0
+        ],
+        "tgt": [
+         0,
+         4.3,
+         18.8
+        ],
+        "fov": 47,
+        "t": 0
+       },
+       {
+        "pos": [
+         1.0,
+         4.4,
+         27.6
+        ],
+        "tgt": [
+         0,
+         3.6,
+         20.0
+        ],
+        "fov": 47,
+        "at": "seasons",
+        "lag": 0.1,
+        "ease": "lin"
+       },
+       {
+        "pos": [
+         0.9,
+         1.5,
+         33.2
+        ],
+        "tgt": [
+         0,
+         1.15,
+         25.5
+        ],
+        "fov": 44,
+        "at": "League Two",
+        "lag": 0.15
+       },
+       {
+        "pos": [
+         0.6,
+         1.4,
+         32.0
+        ],
+        "tgt": [
+         0,
+         1.2,
+         25.5
+        ],
+        "fov": 43,
+        "t": 4.6,
+        "ease": "lin"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "City only drew anyway. Second. But it's the Champions League. Four seasons ago, they were in League Two."
+  },
+  {
+   "kicker": "Summer window · you decide",
+   "headline": "Who should City [replace]?",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ffd34d",
+   "card": [
+    {
+     "type": "simhud",
+     "delay": 0,
+     "sub": "Ratings from real stats, 30 Dec 2026",
+     "dur": 0,
+     "clear": false,
+     "counter": false,
+     "plate": true
+    },
+    {
+     "type": "stamp",
+     "text": "VOTE IN THE POLL",
+     "at": "Lewis-Potter",
+     "lag": 1.0,
+     "color": "#ffd34d",
+     "rot": -0.04,
+     "size": 84,
+     "y": 1500,
+     "plate": 0.85
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K",
+      "PART 10"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 21,
+    "shadowAt": [
+     0,
+     0,
+     20
+    ],
+    "fill": 1.6,
+    "blur": 0.8,
+    "actors": [
+     {
+      "who": "Haaland",
+      "id": "Haaland",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 9.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 0.0,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Haaland",
+        "to": 99,
+        "delta": "=",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Rogers",
+      "id": "Rogers",
+      "look": {
+       "name": "Rogers",
+       "num": 27,
+       "skin": "#7a4e32",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff7a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -3.7,
+        "y": 0,
+        "z": 13.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 1.7,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Rogers",
+        "to": 93,
+        "delta": "▲8",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Foden",
+      "id": "Foden",
+      "look": {
+       "name": "Foden",
+       "num": 47,
+       "skin": "#f0c8a8",
+       "hair": "#4a3524",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 14.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 3.4,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Foden",
+        "to": 95,
+        "delta": "▲3",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Bowen",
+      "id": "Bowen",
+      "look": {
+       "name": "Bowen",
+       "num": 20,
+       "skin": "#ecc3a2",
+       "hair": "#4a3220",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#7a5a44",
+       "boots": "#e8f04a"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 3.7,
+        "y": 0,
+        "z": 13.4
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 5.1,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Bowen",
+        "to": 93,
+        "delta": "▲3",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Iroegbunam",
+      "id": "Iroegbunam",
+      "look": {
+       "name": "Iroegbunam",
+       "num": 42,
+       "skin": "#6d452c",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.9,
+        "y": 0,
+        "z": 18.6
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 6.8,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Iroegbunam",
+        "to": 78,
+        "delta": "=",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Rice",
+      "id": "Rice",
+      "look": {
+       "name": "Rice",
+       "num": 41,
+       "skin": "#f0c8a8",
+       "hair": "#4b3526",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#a5795c",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.9,
+        "y": 0,
+        "z": 18.6
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 8.5,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Rice",
+        "to": 90,
+        "delta": "NEW",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "O'Reilly",
+      "id": "O'Reilly",
+      "look": {
+       "name": "O'Reilly",
+       "num": 33,
+       "skin": "#d8a67f",
+       "hair": "#3a2718",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff5a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -4.35,
+        "y": 0,
+        "z": 23.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 10.2,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "O'Reilly",
+        "to": 65,
+        "delta": "▼2",
+        "t": -1,
+        "color": "#ff6b6b"
+       }
+      },
+      "acts": [
+       {
+        "at": "O'Reilly,",
+        "lag": 0.0,
+        "a": "slump",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "Doyle",
+      "id": "Doyle",
+      "look": {
+       "name": "Doyle",
+       "num": 5,
+       "skin": "#f0c8a8",
+       "hair": "#3a2a1a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#4fd1ff"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.5,
+        "y": 0,
+        "z": 23.8
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 11.9,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Doyle",
+        "to": 65,
+        "delta": "▲1",
+        "t": -1,
+        "color": "#ff6b6b"
+       }
+      },
+      "acts": [
+       {
+        "at": "Doyle,",
+        "lag": 0.0,
+        "a": "slump",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "Mavropanos",
+      "id": "Mavropanos",
+      "look": {
+       "name": "Mavropanos",
+       "num": 15,
+       "skin": "#d9a988",
+       "hair": "#231810",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "beard": "#4a3528",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.5,
+        "y": 0,
+        "z": 23.8
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 13.6,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Mavropanos",
+        "to": 73,
+        "delta": "▲3",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "Lewis",
+      "id": "Lewis",
+      "look": {
+       "name": "Lewis",
+       "num": 82,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#ff5a36"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 4.35,
+        "y": 0,
+        "z": 23.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 15.299999999999999,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Lewis",
+        "to": 75,
+        "delta": "=",
+        "t": -1
+       }
+      }
+     },
+     {
+      "who": "McCracken",
+      "id": "McCracken",
+      "look": {
+       "name": "McCracken",
+       "num": 1,
+       "skin": "#f0c8a8",
+       "hair": "#7a5433",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#f2c230",
+        "shorts": "#22252d",
+        "socks": "#f2c230",
+        "text": "#22252d",
+        "trim": "#22252d"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 28.0
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 17.0,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "McCracken",
+        "to": 65,
+        "delta": "=",
+        "t": -1,
+        "color": "#ff6b6b"
+       }
+      },
+      "acts": [
+       {
+        "at": "McCracken,",
+        "lag": 0.0,
+        "a": "slump",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "Ward-Prowse",
+      "id": "Ward-Prowse",
+      "look": {
+       "name": "Ward-Prowse",
+       "num": 8,
+       "skin": "#f0c8a8",
+       "hair": "#6b4a2e",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.7,
+        "y": 0,
+        "z": 32.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "idle",
+      "ph": 18.7,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Ward-Prowse",
+        "to": 56,
+        "delta": "▼5",
+        "t": -1,
+        "sub": "BENCH"
+       }
+      }
+     },
+     {
+      "who": "Moylan",
+      "id": "Moylan",
+      "look": {
+       "name": "Moylan",
+       "num": 11,
+       "skin": "#f0c8a8",
+       "hair": "#6a4a2a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#1c2c5b",
+        "trim": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.7,
+        "y": 0,
+        "z": 32.2
+       }
+      ],
+      "yaw": 0,
+      "idle": "hips",
+      "ph": 20.4,
+      "dust": false,
+      "tag": {
+       "rate": {
+        "name": "Moylan",
+        "to": 99,
+        "delta": "▲5",
+        "t": -1,
+        "sub": "BENCH"
+       }
+      }
+     },
+     {
+      "who": "c_Gabriel",
+      "id": "c_Gabriel",
+      "look": {
+       "name": "Gabriel",
+       "num": 6,
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#e0141e",
+        "shorts": "#ffffff",
+        "socks": "#e0141e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       },
+       "beard": "#241812"
+      },
+      "yaw": 0,
+      "dust": false,
+      "t0At": "Gabriel",
+      "t0Lag": -0.42,
+      "pos": [
+       {
+        "at": "Gabriel",
+        "lag": -0.42,
+        "x": 0.050000000000000044,
+        "y": 0,
+        "z": 21.2
+       },
+       {
+        "at": "Gabriel",
+        "lag": 0.1,
+        "x": 0.050000000000000044,
+        "y": 0,
+        "z": 23.900000000000002,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Gabriel",
+        "lag": 0.05,
+        "a": "folded",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "at": "Gabriel",
+       "lag": -0.1,
+       "rate": {
+        "name": "Gabriel",
+        "to": 80,
+        "delta": "▲15",
+        "t": -1,
+        "color": "#e0141e",
+        "sub": "ARSENAL",
+        "subColor": "#e0141e"
+       }
+      }
+     },
+     {
+      "who": "c_Verbruggen",
+      "id": "c_Verbruggen",
+      "look": {
+       "name": "Verbruggen",
+       "num": 1,
+       "skin": "#f1cdb4",
+       "hair": "#d8b06a",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#ff8a3c",
+        "shorts": "#15161c",
+        "socks": "#ff8a3c",
+        "text": "#15161c",
+        "trim": "#15161c"
+       }
+      },
+      "yaw": 0,
+      "dust": false,
+      "t0At": "Verbruggen",
+      "t0Lag": -0.42,
+      "pos": [
+       {
+        "at": "Verbruggen",
+        "lag": -0.42,
+        "x": 1.55,
+        "y": 0,
+        "z": 25.4
+       },
+       {
+        "at": "Verbruggen",
+        "lag": 0.1,
+        "x": 1.55,
+        "y": 0,
+        "z": 28.1,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Verbruggen",
+        "lag": 0.05,
+        "a": "folded",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "at": "Verbruggen",
+       "lag": -0.1,
+       "rate": {
+        "name": "Verbruggen",
+        "to": 74,
+        "delta": "▲9",
+        "t": -1,
+        "color": "#4f8dff",
+        "sub": "BRIGHTON",
+        "subColor": "#4f8dff"
+       }
+      }
+     },
+     {
+      "who": "c_Lewis-Potter",
+      "id": "c_Lewis-Potter",
+      "look": {
+       "name": "Lewis-Potter",
+       "num": 23,
+       "skin": "#f0c8a8",
+       "hair": "#4a3220",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#e30613",
+        "stripes": [
+         "#e30613",
+         "#ffffff"
+        ],
+        "shorts": "#15161c",
+        "socks": "#15161c",
+        "text": "#15161c",
+        "trim": "#15161c",
+        "sleeve": "#e30613"
+       }
+      },
+      "yaw": 0,
+      "dust": false,
+      "t0At": "Lewis-Potter",
+      "t0Lag": -0.42,
+      "pos": [
+       {
+        "at": "Lewis-Potter",
+        "lag": -0.42,
+        "x": -2.8,
+        "y": 0,
+        "z": 20.599999999999998
+       },
+       {
+        "at": "Lewis-Potter",
+        "lag": 0.1,
+        "x": -2.8,
+        "y": 0,
+        "z": 23.3,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Lewis-Potter",
+        "lag": 0.05,
+        "a": "folded",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "at": "Lewis-Potter",
+       "lag": -0.1,
+       "rate": {
+        "name": "Lewis-Potter",
+        "to": 87,
+        "delta": "▲22",
+        "t": -1,
+        "color": "#ff4b55",
+        "sub": "BRENTFORD",
+        "subColor": "#ff4b55"
+       }
+      }
+     }
+    ],
+    "bars": [
+     {
+      "z": 30.1,
+      "w": 10.5
+     }
+    ],
+    "rings": [
+     {
+      "x": -1.5,
+      "z": 23.8,
+      "r": 0.8,
+      "color": "#ff4d5e",
+      "at": "still on",
+      "lag": 0.0
+     },
+     {
+      "x": 0,
+      "z": 28.0,
+      "r": 0.8,
+      "color": "#ff4d5e",
+      "at": "still on",
+      "lag": 0.0
+     },
+     {
+      "x": -4.35,
+      "z": 23.2,
+      "r": 0.8,
+      "color": "#ff4d5e",
+      "at": "still on",
+      "lag": 0.0
+     },
+     {
+      "x": 0.050000000000000044,
+      "z": 23.900000000000002,
+      "r": 0.8,
+      "color": "#ffd34d",
+      "at": "Gabriel",
+      "lag": 0.0
+     },
+     {
+      "x": 1.55,
+      "z": 28.1,
+      "r": 0.8,
+      "color": "#ffd34d",
+      "at": "Verbruggen",
+      "lag": 0.0
+     },
+     {
+      "x": -2.8,
+      "z": 23.3,
+      "r": 0.8,
+      "color": "#ffd34d",
+      "at": "Lewis-Potter",
+      "lag": 0.0
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0,
+       17.5,
+       50
+      ],
+      "tgt": [
+       0,
+       0.4,
+       20.6
+      ],
+      "fov": 38,
+      "t": 0
+     },
+     {
+      "pos": [
+       0,
+       19.0,
+       47.8
+      ],
+      "tgt": [
+       0,
+       0.4,
+       20.8
+      ],
+      "fov": 38,
+      "at": "So who",
+      "lag": 0.1,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.72,
+       1.9,
+       30.4
+      ],
+      "tgt": [
+       -0.72,
+       1.45,
+       23.8
+      ],
+      "fov": 45,
+      "at": "Doyle,",
+      "lag": 0.2
+     },
+     {
+      "pos": [
+       -0.31999999999999995,
+       1.9,
+       29.5
+      ],
+      "tgt": [
+       -0.72,
+       1.45,
+       23.8
+      ],
+      "fov": 45,
+      "at": "McCracken,",
+      "lag": -0.35,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.78,
+       1.9,
+       34.3
+      ],
+      "tgt": [
+       0.78,
+       1.45,
+       28.0
+      ],
+      "fov": 45,
+      "at": "McCracken,",
+      "lag": 0.3
+     },
+     {
+      "pos": [
+       0.48000000000000004,
+       1.9,
+       33.6
+      ],
+      "tgt": [
+       0.78,
+       1.45,
+       28.0
+      ],
+      "fov": 45,
+      "at": "O'Reilly,",
+      "lag": -0.4,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -3.5699999999999994,
+       1.9,
+       29.5
+      ],
+      "tgt": [
+       -3.5699999999999994,
+       1.45,
+       23.2
+      ],
+      "fov": 45,
+      "at": "O'Reilly,",
+      "lag": 0.35
+     },
+     {
+      "pos": [
+       -3.2699999999999996,
+       1.9,
+       28.9
+      ],
+      "tgt": [
+       -3.5699999999999994,
+       1.45,
+       23.2
+      ],
+      "fov": 45,
+      "at": "Lewis-Potter",
+      "lag": 0.7,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0,
+       11.0,
+       42.0
+      ],
+      "tgt": [
+       0,
+       0.6,
+       25.0
+      ],
+      "fov": 40,
+      "at": "Lewis-Potter",
+      "lag": 1.8
+     },
+     {
+      "pos": [
+       0,
+       11.5,
+       41.0
+      ],
+      "tgt": [
+       0,
+       0.6,
+       25.0
+      ],
+      "fov": 40,
+      "t": 16,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Three players are still on sixty-five. So who goes? Doyle, for Arsenal's Gabriel. McCracken, for Brighton's Verbruggen. Or O'Reilly, for Brentford's Lewis-Potter."
+  }
+ ],
+ "outroVo": "Follow for more.",
+ "hookPattern": "stakes",
+ "newBuild": "3D league props: a trophy, the league as a staircase that players climb and that gets smashed, a trapdoor in the pitch, shirts that change in a spin, rating tags over a 3D line-up",
+ "vote": true,
+ "music": {
+  "style": "chase",
+  "levels": [
+   3,
+   1,
+   3,
+   2,
+   2,
+   4,
+   3,
+   2,
+   4,
+   2,
+   2
+  ]
+ },
+ "outroDur": 2.4
+}

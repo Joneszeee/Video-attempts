@@ -2252,6 +2252,7 @@ CARDS.streak.noSlide = true;
 // TV score bug: two team chips with the score between them and the match minute; a goal pops the changed number, a red card adds a red square.
 // {type: "scorebug", home: {name: "ESP", color}, away: {name: "ENG", color}, score: [0, 1], from: [0, 0], goalAt|goalT, min: "45'", red: "away"}
 CARDS.scorebug = function (c, ct, cx, cy) {
+  if (c.seq) { const i = c.seq.filter(q => ct >= q.t).length, q = c.seq[i - 1]; c = { ...c, seq: null, from: i > 1 ? c.seq[i - 2].score : c.from || [0, 0], score: q ? q.score : c.from || [0, 0], goalT: q ? q.t : 1e9, min: q ? q.min : c.min }; }   // several goals: seq [{at, score, min}]
   const k = eOut(pr(ct, 0, 0.3)), gt = c.goalT != null ? c.goalT : 0.5, sc = c.from && ct < gt ? c.from : c.score, w = 620, h = 104;
   if (k <= 0) return;
   ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy - (1 - k) * 30);

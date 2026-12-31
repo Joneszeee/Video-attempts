@@ -1,0 +1,203 @@
+{
+ "asof": "2026-12-31",
+ "gain_by_slot": {
+  "McCracken": 0.0431,
+  "Lewis": -0.0597,
+  "Doyle": 0.0566,
+  "Mavropanos": 0.0023,
+  "O'Reilly": 0.0108,
+  "Iroegbunam": -0.0742,
+  "Rice": -0.1998,
+  "Bowen": -0.1227,
+  "Foden": -0.1608,
+  "Rogers": -0.1345,
+  "Haaland": -0.3189
+ },
+ "weakest": [
+  "Doyle",
+  "McCracken",
+  "O'Reilly"
+ ],
+ "cands": {
+  "Doyle": {
+   "position": "centre-back",
+   "slot": 2,
+   "top": [
+    {
+     "name": "Gabriel Magalhães",
+     "club": "Arsenal",
+     "starts": 18,
+     "g": 2,
+     "a": 1,
+     "ga": 16,
+     "adds": 0.19773
+    },
+    {
+     "name": "Tarik Muharemovic",
+     "club": "Leeds United",
+     "starts": 18,
+     "g": 0,
+     "a": 2,
+     "ga": 14,
+     "adds": 0.17879
+    },
+    {
+     "name": "Luka Vuskovic",
+     "club": "Brighton & Hove Albion",
+     "starts": 18,
+     "g": 1,
+     "a": 0,
+     "ga": 12,
+     "adds": 0.17258
+    },
+    {
+     "name": "Nico Elvedi",
+     "club": "Leeds United",
+     "starts": 15,
+     "g": 1,
+     "a": 1,
+     "ga": 13,
+     "adds": 0.17242
+    },
+    {
+     "name": "Jan Paul van Hecke",
+     "club": "Tottenham Hotspur",
+     "starts": 17,
+     "g": 2,
+     "a": 0,
+     "ga": 16,
+     "adds": 0.14915
+    },
+    {
+     "name": "James Justin",
+     "club": "Leeds United",
+     "starts": 18,
+     "g": 2,
+     "a": 0,
+     "ga": 14,
+     "adds": 0.14837
+    }
+   ]
+  },
+  "McCracken": {
+   "position": "goalkeeper",
+   "slot": 0,
+   "top": [
+    {
+     "name": "Bart Verbruggen",
+     "club": "Brighton & Hove Albion",
+     "starts": 18,
+     "g": 0,
+     "a": 0,
+     "ga": 12,
+     "adds": 0.19798
+    },
+    {
+     "name": "James Trafford",
+     "club": "Leeds United",
+     "starts": 18,
+     "g": 0,
+     "a": 0,
+     "ga": 14,
+     "adds": 0.16362
+    },
+    {
+     "name": "David Raya",
+     "club": "Arsenal",
+     "starts": 18,
+     "g": 0,
+     "a": 0,
+     "ga": 16,
+     "adds": 0.15575
+    },
+    {
+     "name": "Antonín Kinsky",
+     "club": "Tottenham Hotspur",
+     "starts": 18,
+     "g": 0,
+     "a": 0,
+     "ga": 18,
+     "adds": 0.11302
+    },
+    {
+     "name": "Caoimhín Kelleher",
+     "club": "Brentford",
+     "starts": 17,
+     "g": 0,
+     "a": 0,
+     "ga": 18,
+     "adds": 0.10702
+    },
+    {
+     "name": "Alisson Becker",
+     "club": "Liverpool",
+     "starts": 18,
+     "g": 0,
+     "a": 0,
+     "ga": 19,
+     "adds": 0.10613
+    }
+   ]
+  },
+  "O'Reilly": {
+   "position": "left-back",
+   "slot": 4,
+   "top": [
+    {
+     "name": "Keane Lewis-Potter",
+     "club": "Brentford",
+     "starts": 18,
+     "g": 5,
+     "a": 1,
+     "ga": 18,
+     "adds": 0.16443
+    },
+    {
+     "name": "Riccardo Calafiori",
+     "club": "Arsenal",
+     "starts": 14,
+     "g": 1,
+     "a": 2,
+     "ga": 12,
+     "adds": 0.16434
+    },
+    {
+     "name": "Andy Robertson",
+     "club": "Tottenham Hotspur",
+     "starts": 13,
+     "g": 0,
+     "a": 4,
+     "ga": 16,
+     "adds": 0.12942
+    },
+    {
+     "name": "Olivier Boscagli",
+     "club": "Brighton & Hove Albion",
+     "starts": 15,
+     "g": 0,
+     "a": 2,
+     "ga": 11,
+     "adds": 0.1233
+    },
+    {
+     "name": "Luke Shaw",
+     "club": "Manchester United",
+     "starts": 11,
+     "g": 1,
+     "a": 1,
+     "ga": 16,
+     "adds": 0.06992
+    },
+    {
+     "name": "Lewis Hall",
+     "club": "Newcastle United",
+     "starts": 18,
+     "g": 1,
+     "a": 2,
+     "ga": 25,
+     "adds": 0.06287
+    }
+   ]
+  }
+ }
+}

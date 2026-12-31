@@ -27,13 +27,16 @@ def _xi8():
     return C.variants(xi)
 
 
-SIGNINGS = {'xi8': _xi8}         # Part 8: both centre-backs from matchday 24 (the January window)
+SIGNINGS = {'xi8': _xi8,         # Part 8: both centre-backs from matchday 24 (the January window)
+            'rice': lambda: json.load(open('citymodel_p10.json'))['models']['rice'],               # Part 10: Rice in Ward-Prowse's slot from matchday 20, everyone on refreshed numbers
+            'wardprowse': lambda: json.load(open('citymodel_p10.json'))['models']['wardprowse']}   # ...and the same team without him (for the odds)
 
 PARTS = {
     6: dict(season=4, mds=5, city={1: 'both'}, saved='ep6.json'),
     7: dict(season=4, mds=23, city={1: 'both'}, saved='ep7.json'),
     8: dict(season=4, mds=46, city={1: 'both', 24: 'xi8'}, playoffs_model='xi8', saved='ep8.json'),
-    9: dict(season=5, mds=19, city={1: 'rogers'}),                      # Rogers (the fans' pick) at left wing from matchday 1
+    9: dict(season=5, mds=19, city={1: 'rogers'}, saved='ep9.json'),    # Rogers (the fans' pick) at left wing from matchday 1
+    10: dict(season=5, mds=38, city={1: 'rogers', 20: 'rice'}),         # Rice (the fans' pick) in midfield from matchday 20; the season's end
 }
 
 
@@ -76,7 +79,7 @@ def verify(quick=False):
         e = E[p]
         assert J(out['fixtures']) == e['fixtures'] and {str(k): v for k, v in J(out['results']).items()} == e['results']
         assert J(out['log']) == e['log'] and J(out['snaps']) == e['snaps'] and out['haaland'] == e['haaland'] and out['clean_sheets'] == e['clean_sheets']
-        tkey = {6: 'table_md5', 7: 'table_md23', 8: 'table_final'}[p]
+        tkey = {6: 'table_md5', 7: 'table_md23', 8: 'table_final'}.get(p, 'table')
         assert J(out['table']) == e[tkey], f'Part {p} table'
         if p == 8:
             assert J(out['playoffs']) == e['playoffs'] and out['champions'] == e['champions'] and out['promoted'] == e['promoted'] and out['relegated'] == e['relegated']
@@ -112,7 +115,15 @@ def main(argv):
     part = int(argv[0])
     if part in PARTS and PARTS[part].get('saved'):
         sys.exit(f'Part {part} is already played ({PARTS[part]["saved"]}); "verify" replays it')
-    se, out, models = play(part)
+    checks = {}
+    for q in PARTS:                                        # the season's earlier parts, replayed inside this one and asserted
+        if q < part and PARTS[q]['season'] == PARTS[part]['season'] and PARTS[q].get('saved'):
+            e = json.load(open(PARTS[q]['saved']))
+            def chk(st, e=e, q=q):
+                assert {str(k): v for k, v in J(st['results']).items()} == e['results'] and J(st['log']) == e['log'] and J(st['table']) == e['table'], f'Part {q} not reproduced'
+                print(f'Part {q} replayed exactly: matchdays 1-{len(e["log"])}')
+            checks[PARTS[q]['mds']] = chk
+    se, out, models = play(part, checks)
     out.pop('tab'); out.pop('rounds')
     json.dump({**out, 'part': part, 'city_models': PARTS[part]['city']}, open(f'ep{part}.json', 'w'), indent=1)
     print(f'wrote ep{part}.json')

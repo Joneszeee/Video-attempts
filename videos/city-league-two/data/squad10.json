@@ -1,0 +1,716 @@
+{
+ "seed": 2044,
+ "second_half": {
+  "McCracken": {
+   "apps": 19,
+   "goals": 0,
+   "assists": 0,
+   "cs": 7,
+   "conceded": 20
+  },
+  "Lewis": {
+   "apps": 19,
+   "goals": 4,
+   "assists": 0,
+   "cs": 7,
+   "conceded": 0
+  },
+  "Doyle": {
+   "apps": 19,
+   "goals": 4,
+   "assists": 0,
+   "cs": 7,
+   "conceded": 0
+  },
+  "Mavropanos": {
+   "apps": 19,
+   "goals": 0,
+   "assists": 4,
+   "cs": 7,
+   "conceded": 0
+  },
+  "O'Reilly": {
+   "apps": 19,
+   "goals": 0,
+   "assists": 4,
+   "cs": 7,
+   "conceded": 0
+  },
+  "Iroegbunam": {
+   "apps": 19,
+   "goals": 2,
+   "assists": 2,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Rice": {
+   "apps": 19,
+   "goals": 4,
+   "assists": 1,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Bowen": {
+   "apps": 19,
+   "goals": 6,
+   "assists": 3,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Foden": {
+   "apps": 17,
+   "goals": 0,
+   "assists": 3,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Rogers": {
+   "apps": 19,
+   "goals": 7,
+   "assists": 4,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Haaland": {
+   "apps": 19,
+   "goals": 12,
+   "assists": 3,
+   "cs": 0,
+   "conceded": 0
+  },
+  "stand-in": {
+   "apps": 2,
+   "goals": 0,
+   "assists": 0,
+   "cs": 0,
+   "conceded": 0
+  }
+ },
+ "season": {
+  "McCracken": {
+   "apps": 38,
+   "goals": 0,
+   "assists": 0,
+   "cs": 13,
+   "conceded": 46
+  },
+  "Iroegbunam": {
+   "apps": 38,
+   "goals": 4,
+   "assists": 4,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Haaland": {
+   "apps": 37,
+   "goals": 24,
+   "assists": 6,
+   "cs": 0,
+   "conceded": 0
+  },
+  "stand-in": {
+   "apps": 5,
+   "goals": 1,
+   "assists": 0,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Doyle": {
+   "apps": 38,
+   "goals": 4,
+   "assists": 1,
+   "cs": 13,
+   "conceded": 0
+  },
+  "Bowen": {
+   "apps": 38,
+   "goals": 11,
+   "assists": 6,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Lewis": {
+   "apps": 38,
+   "goals": 4,
+   "assists": 0,
+   "cs": 13,
+   "conceded": 0
+  },
+  "Rice": {
+   "apps": 19,
+   "goals": 4,
+   "assists": 1,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Foden": {
+   "apps": 34,
+   "goals": 4,
+   "assists": 6,
+   "cs": 0,
+   "conceded": 0
+  },
+  "Ward-Prowse": {
+   "apps": 19,
+   "goals": 2,
+   "assists": 2,
+   "cs": 0,
+   "conceded": 0
+  },
+  "O'Reilly": {
+   "apps": 38,
+   "goals": 0,
+   "assists": 4,
+   "cs": 13,
+   "conceded": 0
+  },
+  "Mavropanos": {
+   "apps": 38,
+   "goals": 2,
+   "assists": 5,
+   "cs": 13,
+   "conceded": 0
+  },
+  "Rogers": {
+   "apps": 38,
+   "goals": 11,
+   "assists": 11,
+   "cs": 0,
+   "conceded": 0
+  }
+ },
+ "goals": [
+  {
+   "md": 20,
+   "opp": "Manchester United",
+   "venue": "H",
+   "scorer": "Rogers",
+   "assist": null
+  },
+  {
+   "md": 20,
+   "opp": "Manchester United",
+   "venue": "H",
+   "scorer": "Doyle",
+   "assist": null
+  },
+  {
+   "md": 20,
+   "opp": "Manchester United",
+   "venue": "H",
+   "scorer": "Iroegbunam",
+   "assist": "Mavropanos"
+  },
+  {
+   "md": 21,
+   "opp": "Arsenal",
+   "venue": "A",
+   "scorer": "Rogers",
+   "assist": "Haaland"
+  },
+  {
+   "md": 22,
+   "opp": "Newcastle United",
+   "venue": "A",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 23,
+   "opp": "Everton",
+   "venue": "H",
+   "scorer": "Rogers",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 23,
+   "opp": "Everton",
+   "venue": "H",
+   "scorer": "Iroegbunam",
+   "assist": "Foden"
+  },
+  {
+   "md": 25,
+   "opp": "Coventry City",
+   "venue": "H",
+   "scorer": "Bowen",
+   "assist": "Foden"
+  },
+  {
+   "md": 25,
+   "opp": "Coventry City",
+   "venue": "H",
+   "scorer": "Lewis",
+   "assist": null
+  },
+  {
+   "md": 27,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Rogers"
+  },
+  {
+   "md": 27,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 27,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Rogers"
+  },
+  {
+   "md": 27,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "H",
+   "scorer": "Bowen",
+   "assist": "Rice"
+  },
+  {
+   "md": 27,
+   "opp": "Wolverhampton Wanderers",
+   "venue": "H",
+   "scorer": "Rogers",
+   "assist": null
+  },
+  {
+   "md": 28,
+   "opp": "West Ham United",
+   "venue": "A",
+   "scorer": "Lewis",
+   "assist": null
+  },
+  {
+   "md": 28,
+   "opp": "West Ham United",
+   "venue": "A",
+   "scorer": "Rogers",
+   "assist": "Mavropanos"
+  },
+  {
+   "md": 28,
+   "opp": "West Ham United",
+   "venue": "A",
+   "scorer": "Doyle",
+   "assist": null
+  },
+  {
+   "md": 28,
+   "opp": "West Ham United",
+   "venue": "A",
+   "scorer": "Lewis",
+   "assist": null
+  },
+  {
+   "md": 29,
+   "opp": "Hull City",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Iroegbunam"
+  },
+  {
+   "md": 30,
+   "opp": "Tottenham Hotspur",
+   "venue": "A",
+   "scorer": "Haaland",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 31,
+   "opp": "Liverpool",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Rogers"
+  },
+  {
+   "md": 32,
+   "opp": "Leeds United",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 32,
+   "opp": "Leeds United",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 32,
+   "opp": "Leeds United",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": "Bowen"
+  },
+  {
+   "md": 32,
+   "opp": "Leeds United",
+   "venue": "H",
+   "scorer": "Bowen",
+   "assist": "Haaland"
+  },
+  {
+   "md": 32,
+   "opp": "Leeds United",
+   "venue": "H",
+   "scorer": "Rice",
+   "assist": "Rogers"
+  },
+  {
+   "md": 33,
+   "opp": "AFC Bournemouth",
+   "venue": "A",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 33,
+   "opp": "AFC Bournemouth",
+   "venue": "A",
+   "scorer": "Rice",
+   "assist": null
+  },
+  {
+   "md": 33,
+   "opp": "AFC Bournemouth",
+   "venue": "A",
+   "scorer": "Rogers",
+   "assist": "Bowen"
+  },
+  {
+   "md": 34,
+   "opp": "Chelsea",
+   "venue": "H",
+   "scorer": "Haaland",
+   "assist": null
+  },
+  {
+   "md": 34,
+   "opp": "Chelsea",
+   "venue": "H",
+   "scorer": "Rice",
+   "assist": "O'Reilly"
+  },
+  {
+   "md": 34,
+   "opp": "Chelsea",
+   "venue": "H",
+   "scorer": "Rogers",
+   "assist": "Haaland"
+  },
+  {
+   "md": 34,
+   "opp": "Chelsea",
+   "venue": "H",
+   "scorer": "Rice",
+   "assist": "Iroegbunam"
+  },
+  {
+   "md": 35,
+   "opp": "Nottingham Forest",
+   "venue": "A",
+   "scorer": "Bowen",
+   "assist": "Mavropanos"
+  },
+  {
+   "md": 35,
+   "opp": "Nottingham Forest",
+   "venue": "A",
+   "scorer": "Doyle",
+   "assist": null
+  },
+  {
+   "md": 35,
+   "opp": "Nottingham Forest",
+   "venue": "A",
+   "scorer": "Lewis",
+   "assist": null
+  },
+  {
+   "md": 36,
+   "opp": "Fulham",
+   "venue": "H",
+   "scorer": "Doyle",
+   "assist": "Mavropanos"
+  },
+  {
+   "md": 36,
+   "opp": "Fulham",
+   "venue": "H",
+   "scorer": "Bowen",
+   "assist": "Foden"
+  },
+  {
+   "md": 38,
+   "opp": "Brighton & Hove Albion",
+   "venue": "H",
+   "scorer": "Bowen",
+   "assist": null
+  }
+ ],
+ "shown": [
+  {
+   "md": 20,
+   "home": "Manchester City",
+   "away": "Manchester United",
+   "score": [
+    3,
+    0
+   ],
+   "goals": [
+    {
+     "min": 35,
+     "side": "City",
+     "scorer": "Rogers",
+     "assist": null,
+     "score_city_opp": "1-0"
+    },
+    {
+     "min": 39,
+     "side": "City",
+     "scorer": "Doyle",
+     "assist": null,
+     "score_city_opp": "2-0"
+    },
+    {
+     "min": 46,
+     "side": "City",
+     "scorer": "Iroegbunam",
+     "assist": "Mavropanos",
+     "score_city_opp": "3-0"
+    }
+   ]
+  },
+  {
+   "md": 21,
+   "home": "Arsenal",
+   "away": "Manchester City",
+   "score": [
+    1,
+    1
+   ],
+   "goals": [
+    {
+     "min": 57,
+     "side": "City",
+     "scorer": "Rogers",
+     "assist": "Haaland",
+     "score_city_opp": "1-0"
+    },
+    {
+     "min": 82,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "1-1"
+    }
+   ]
+  },
+  {
+   "md": 36,
+   "home": "Manchester City",
+   "away": "Fulham",
+   "score": [
+    2,
+    1
+   ],
+   "goals": [
+    {
+     "min": 44,
+     "side": "City",
+     "scorer": "Doyle",
+     "assist": "Mavropanos",
+     "score_city_opp": "1-0"
+    },
+    {
+     "min": 61,
+     "side": "City",
+     "scorer": "Bowen",
+     "assist": "Foden",
+     "score_city_opp": "2-0"
+    },
+    {
+     "min": 79,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "2-1"
+    }
+   ]
+  },
+  {
+   "md": 37,
+   "home": "Brentford",
+   "away": "Manchester City",
+   "score": [
+    4,
+    0
+   ],
+   "goals": [
+    {
+     "min": 1,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "0-1"
+    },
+    {
+     "min": 40,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "0-2"
+    },
+    {
+     "min": 70,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "0-3"
+    },
+    {
+     "min": 78,
+     "side": "Opp",
+     "scorer": null,
+     "assist": null,
+     "score_city_opp": "0-4"
+    }
+   ]
+  }
+ ],
+ "ratings_ch": {
+  "McCracken": {
+   "impact": 0.0599,
+   "ovr": 65,
+   "slot": "GK"
+  },
+  "Lewis": {
+   "impact": 0.1872,
+   "ovr": 75,
+   "slot": "RB"
+  },
+  "Doyle": {
+   "impact": 0.0687,
+   "ovr": 65,
+   "slot": "CB1"
+  },
+  "Mavropanos": {
+   "impact": 0.1579,
+   "ovr": 73,
+   "slot": "CB2"
+  },
+  "O'Reilly": {
+   "impact": 0.0632,
+   "ovr": 65,
+   "slot": "LB"
+  },
+  "Iroegbunam": {
+   "impact": 0.2262,
+   "ovr": 78,
+   "slot": "DM1"
+  },
+  "Rice": {
+   "impact": 0.38,
+   "ovr": 90,
+   "slot": "DM2"
+  },
+  "Bowen": {
+   "impact": 0.412,
+   "ovr": 93,
+   "slot": "RW"
+  },
+  "Foden": {
+   "impact": 0.4412,
+   "ovr": 95,
+   "slot": "AM"
+  },
+  "Rogers": {
+   "impact": 0.4184,
+   "ovr": 93,
+   "slot": "LW"
+  },
+  "Haaland": {
+   "impact": 0.7596,
+   "ovr": 121,
+   "slot": "ST"
+  },
+  "Ward-Prowse": {
+   "impact": -0.0466,
+   "ovr": 56,
+   "slot": "DM2"
+  },
+  "Moylan": {
+   "impact": 0.5772,
+   "ovr": 106,
+   "slot": "LW"
+  }
+ },
+ "ratings_part9_ch": {
+  "McCracken": {
+   "impact": 0.0674,
+   "ovr": 65,
+   "slot": "GK"
+  },
+  "Lewis": {
+   "impact": 0.1822,
+   "ovr": 75,
+   "slot": "RB"
+  },
+  "Doyle": {
+   "impact": 0.0464,
+   "ovr": 64,
+   "slot": "CB1"
+  },
+  "Mavropanos": {
+   "impact": 0.1241,
+   "ovr": 70,
+   "slot": "CB2"
+  },
+  "O'Reilly": {
+   "impact": 0.0815,
+   "ovr": 67,
+   "slot": "LB"
+  },
+  "Iroegbunam": {
+   "impact": 0.223,
+   "ovr": 78,
+   "slot": "DM1"
+  },
+  "Ward-Prowse": {
+   "impact": 0.01,
+   "ovr": 61,
+   "slot": "DM2"
+  },
+  "Bowen": {
+   "impact": 0.3698,
+   "ovr": 90,
+   "slot": "RW"
+  },
+  "Foden": {
+   "impact": 0.4005,
+   "ovr": 92,
+   "slot": "AM"
+  },
+  "Rogers": {
+   "impact": 0.3108,
+   "ovr": 85,
+   "slot": "LW"
+  },
+  "Haaland": {
+   "impact": 0.6121,
+   "ovr": 109,
+   "slot": "ST"
+  },
+  "Moylan": {
+   "impact": 0.4237,
+   "ovr": 94,
+   "slot": "LW"
+  }
+ }
+}

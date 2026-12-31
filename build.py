@@ -14,10 +14,13 @@ change is placed just before its line starts.
 """
 import argparse
 import copy
+import hashlib
 import json
+import math
 import re
 import subprocess
 import sys
+import time
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent
@@ -351,25 +354,35 @@ def finish(silent, mixed, inputs, mix, labels, rng, final):
 
 
 def render_video(render, out, events, fps, scale, rng, jobs, more=()):
-    """Render the silent video, split into `jobs` chunks rendered in parallel, then joined without re-encoding."""
+    """Render the silent video. It is cut into short pieces (never across two beats) that `jobs` renderers take from one shared list, so no core waits at the end;
+    finished pieces are kept in out/_pieces under a fingerprint of everything they show, so after a fix only the changed scenes render again."""
     extra = ['--fps', str(fps), '--scale', str(scale), *more]
-    # duration (and the SFX cue list) come from one quick pass that writes events.json
-    run(render + [out.parent / '_probe', '--stills', '0', '--events', events])
-    dur = json.loads(Path(events).read_text())['duration']
-    n = round(dur * fps)
-    f0, f1 = (round(rng[0] * fps), min(n, round(rng[1] * fps))) if rng else (0, n)
-    jobs = max(1, min(jobs, (f1 - f0) // (fps * 2) or 1))
-    cuts = [f0 + (f1 - f0) * k // jobs for k in range(jobs + 1)]
-    parts = [out.parent / f'_part{k}.mp4' for k in range(jobs)]
-    procs = [subprocess.Popen(render + [p, '--frames', f'{cuts[k]},{cuts[k + 1]}'] + extra) for k, p in enumerate(parts)]
-    for p in procs:
-        if p.wait():
-            sys.exit('a render chunk failed')
-    lst = out.parent / '_parts.txt'
-    lst.write_text(''.join(f"file '{p.resolve()}'\n" for p in parts))
+    probe = out.parent / '_probe.json'; run(render + [out.parent / '_probe', '--probe', probe, '--events', events])
+    P = json.loads(probe.read_text()); n = round(P['duration'] * fps); f0, f1 = (round(rng[0] * fps), min(n, round(rng[1] * fps))) if rng else (0, n)
+    cache = out.parent / '_pieces'; cache.mkdir(exist_ok=True); size = max(2, round(fps * 1.6)); order = []
+    B = P['beats']; first = [0] + [max(0, min(n, math.ceil(b['start'] * fps - 1e-6))) for b in B[1:]] + [n]
+    for i, b in enumerate(B):
+        a, z = first[i], first[i + 1]; k = max(1, round((z - a) / size)); cuts = [a + (z - a) * j // k for j in range(k + 1)]
+        for x, y in zip(cuts, cuts[1:]):
+            x, y = max(x, f0), min(y, f1)
+            if y > x: order.append(dict(f0=x, f1=y, out=str((cache / (hashlib.sha256(f"{b['key']}|{b['start']:.6f}|{x}|{y}|{extra}".encode()).hexdigest()[:24] + '.mp4')).resolve())))
+    for f in cache.glob('*'):   # leftovers of a render that was stopped
+        if f.name.endswith(('.lock', '.part.mp4')): f.unlink()
+    todo = [p for p in order if not Path(p['out']).exists()]; have = sum(p['f1'] - p['f0'] for p in order) - sum(p['f1'] - p['f0'] for p in todo)
+    print(f"  {len(order)} pieces, {len(order) - len(todo)} unchanged since an earlier render ({have} of {f1 - f0} frames)", flush=True)
+    if todo:
+        plan = out.parent / '_plan.json'; plan.write_text(json.dumps(todo)); t0 = time.time()
+        procs = [subprocess.Popen(render + ['-', '--pieces', plan] + extra) for _ in range(max(1, min(jobs, len(todo))))]
+        if any([p.wait() for p in procs]): sys.exit('a render job failed')
+        nf = sum(p['f1'] - p['f0'] for p in todo); print(f'  {nf} frames in {time.time() - t0:.0f} s ({(time.time() - t0) / nf:.3f} s a frame, {len(procs)} jobs)', flush=True)
+    lst = out.parent / '_parts.txt'; lst.write_text(''.join(f"file '{p['out']}'\n" for p in order))
     run(['ffmpeg', '-y', '-v', 'error', '-f', 'concat', '-safe', '0', '-i', lst, '-c', 'copy', out])
-    for p in parts + [lst]:
-        p.unlink(missing_ok=True)
+    got = int(subprocess.run(['ffprobe', '-v', 'error', '-select_streams', 'v', '-count_packets', '-show_entries', 'stream=nb_read_packets', '-of', 'csv=p=0', out], capture_output=True, text=True).stdout.strip().strip(',') or 0)
+    if got != f1 - f0: sys.exit(f'the joined video has {got} frames, expected {f1 - f0}')
+    for f in cache.glob('*.lock'): f.unlink()
+    keep = {p['out'] for p in order}; old = sorted((f for f in cache.glob('*.mp4') if str(f.resolve()) not in keep), key=lambda f: -f.stat().st_mtime)   # keep the current pieces and the newest 250 others
+    for f in old[250:]: f.unlink()
+    for f in (lst, probe): f.unlink(missing_ok=True)
 
 
 if __name__ == '__main__':

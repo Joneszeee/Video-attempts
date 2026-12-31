@@ -64,7 +64,7 @@ const W3 = { ready: false };
           c = mix(c, mix(hor, vec3(1.), .35) * (1. + pow(s, 6.)*1.6), cl*.6*(1.-stars*.7));
           vec2 gp = n.xz / max(.2,h) * 46., g = floor(gp), gf = fract(gp) - .5; float hs = fract(sin(dot(g, vec2(12.98,78.23))) * 43758.5); float st = step(.95, hs) * smoothstep(.11,.03,length(gf)) * smoothstep(.12,.45,h) * fract(hs*77.); c += st * stars * 1.6;
           gl_FragColor = vec4(c, 1.); }` }));
-    sky.frustumCulled = false; sky.renderOrder = -10; scene.add(sky);
+    sky.frustumCulled = false; sky.renderOrder = 3; scene.add(sky);
   }
   function setMood(m, m2, k, dir) {   // blend two moods
     const A = MOODS[m] || MOODS.gold, B = m2 ? MOODS[m2] : A; k = m2 ? k : 0;
@@ -127,7 +127,7 @@ const W3 = { ready: false };
     const m = new T.MeshStandardMaterial(o || { vertexColors: true, roughness: 0.85 });
     const f = sh => { sh.uniforms.uT = uni.uT; sh.uniforms.uJump = uni.uJump; sh.uniforms.uGrow = uni.uGrow;
       sh.vertexShader = 'uniform float uT, uJump, uGrow;\n' + sh.vertexShader.replace('#include <begin_vertex>', `vec3 transformed = vec3(position);
-        vec3 ip = instanceMatrix[3].xyz; float ph = fract(sin(dot(ip.xz, vec2(12.9898, 78.233))) * 43758.5453) * 6.283; float gk = smoothstep(0., 1., clamp((uGrow * 1.5 - clamp((-ip.z / 2.1 + 14.) / 80., 0., 1.)) / .16 - .6, 0., 1.)); transformed *= gk;` +
+        vec3 ip = instanceMatrix[3].xyz; vec3 hp = fract(ip.xzx * .1031 + .5); hp += dot(hp, hp.yzx + 33.33); float ph = fract((hp.x + hp.y) * hp.z) * 6.283; float gk = smoothstep(0., 1., clamp((uGrow * 1.5 - clamp((-ip.z / 2.1 + 14.) / 80., 0., 1.)) / .16 - .6, 0., 1.)); transformed *= gk;` +
         (kind === 'fan' ? 'float jp = max(0., sin(uT * (6.5 + fract(ph) * 2.5) + ph)); transformed.y += jp * uJump * .42; transformed.x += sin(uT * 3. + ph) * .05 * transformed.y;'
           : kind === 'tree' ? 'transformed.x += sin(uT * 1.4 + ph + transformed.y * .6) * .035 * transformed.y;' : '')); };
     m.onBeforeCompile = f; const d = new T.MeshDepthMaterial({ depthPacking: T.RGBADepthPacking }); d.onBeforeCompile = f; m.customProgramCacheKey = d.customProgramCacheKey = () => 'sway-' + kind; m.userData.depth = d; return m;   // its own key: three.js would otherwise share one shader between fans, trees and rocks
@@ -242,12 +242,13 @@ const W3 = { ready: false };
       float lin(float d){ return near * far / (far - d * (far - near)); } float ign(vec2 p){ return fract(52.9829189 * fract(dot(p, vec2(.06711056,.00583715)))); }
       void main(){ float d = texture2D(tD, u).r; vec4 v = texture2D(tV, u); vec2 vel; float mine = 0.; if (v.a > .5 && v.z < lin(d) + .12) { vel = v.xy; mine = 1.; } else { vec4 w = uInv * vec4(vec3(u, d) * 2. - 1., 1.); w /= w.w; vec4 p = uPVP * w; vel = u - (p.xy / p.w * .5 + .5); if (d >= .99999) vel *= .6; }
         vel *= uAmt; float L = length(vel * vec2(1., 1.7778)); if (L > .075) vel *= .075 / L; vec3 c = texture2D(tC, u).rgb; if (L < .0012) { gl_FragColor = vec4(c, 1.); return; }
-        float j = ign(gl_FragCoord.xy) - .5, W = 1.; for (int i = 0; i < 11; i++) { float k = (float(i) + .5 + j) / 11. - .5; vec2 q = clamp(u + vel * k, 0., 1.); vec4 vv = texture2D(tV, q); float same = 1.; if (mine < .5 && vv.a > .5) same = .08; if (mine > .5 && vv.a < .5) same = .35; c += texture2D(tC, q).rgb * same; W += same; } gl_FragColor = vec4(c / W, 1.); }`);
+        float n = clamp(ceil(L * 420.), 3., 11.), j = ign(gl_FragCoord.xy) - .5, W = 1.; for (int i = 0; i < 11; i++) { if (float(i) >= n) break; float k = (float(i) + .5 + j) / n - .5; vec2 q = clamp(u + vel * k, 0., 1.); vec4 vv = texture2D(tV, q); float same = 1.; if (mine < .5 && vv.a > .5) same = .08; if (mine > .5 && vv.a < .5) same = .35; c += texture2D(tC, q).rgb * same; W += same; } gl_FragColor = vec4(c / W, 1.); }`);
     mats.bright = mk({ t: { value: null }, th: { value: 1.05 } }, 'varying vec2 u; uniform sampler2D t; uniform float th; void main(){ vec3 c = min(texture2D(t, u).rgb, vec3(24.)); float l = max(c.r, max(c.g, c.b)); gl_FragColor = vec4(c * smoothstep(th, th * 1.8, l), 1.); }');
     mats.gauss = mk({ t: { value: null }, d: { value: new T.Vector2() } }, 'varying vec2 u; uniform sampler2D t; uniform vec2 d; void main(){ vec3 c = texture2D(t,u).rgb * .2270270270; c += (texture2D(t,u+d*1.3846153846).rgb + texture2D(t,u-d*1.3846153846).rgb) * .3162162162; c += (texture2D(t,u+d*3.2307692308).rgb + texture2D(t,u-d*3.2307692308).rgb) * .0702702703; gl_FragColor = vec4(c,1.); }');
-    mats.tone = mk({ t: { value: null }, b0: { value: null }, b1: { value: null }, b2: { value: null }, uExp: { value: 1 }, uBloom: { value: 1 }, uSat: { value: 1.08 } }, `varying vec2 u; uniform sampler2D t, b0, b1, b2; uniform float uExp, uBloom, uSat;
+    mats.sum = mk({ b0: { value: null }, b1: { value: null }, b2: { value: null } }, 'varying vec2 u; uniform sampler2D b0, b1, b2; void main(){ gl_FragColor = vec4(texture2D(b0,u).rgb*.42 + texture2D(b1,u).rgb*.34 + texture2D(b2,u).rgb*.3, 1.); }');   // the three bloom sizes added up once at quarter size
+    mats.tone = mk({ t: { value: null }, b0: { value: null }, uExp: { value: 1 }, uBloom: { value: 1 }, uSat: { value: 1.08 } }, `varying vec2 u; uniform sampler2D t, b0; uniform float uExp, uBloom, uSat;
       vec3 aces(vec3 x){ const mat3 A = mat3(.59719,.07600,.02840,.35458,.90834,.13383,.04823,.01566,.83777), B = mat3(1.60475,-.10208,-.00327,-.53108,1.10813,-.07276,-.07367,-.00605,1.07602); x = A * x; x = (x*(x+.0245786)-.000090537)/(x*(.983729*x+.4329510)+.238081); return clamp(B * x, 0., 1.); }
-      void main(){ vec3 c = texture2D(t, u).rgb; c += (texture2D(b0,u).rgb*.42 + texture2D(b1,u).rgb*.34 + texture2D(b2,u).rgb*.3) * uBloom * .62; c = aces(c * uExp * 1.05); float l = dot(c, vec3(.2126,.7152,.0722)); c = mix(vec3(l), c, uSat); vec2 v = u - .5; c = pow(clamp(c,0.,1.), vec3(1./2.2)) * (1. - dot(v, v) * .42); gl_FragColor = vec4(c, dot(c, vec3(.299,.587,.114))); }`);
+      void main(){ vec3 c = texture2D(t, u).rgb; c += texture2D(b0,u).rgb * uBloom * .62; c = aces(c * uExp * 1.05); float l = dot(c, vec3(.2126,.7152,.0722)); c = mix(vec3(l), c, uSat); vec2 v = u - .5; c = pow(clamp(c,0.,1.), vec3(1./2.2)) * (1. - dot(v, v) * .42); gl_FragColor = vec4(c, dot(c, vec3(.299,.587,.114))); }`);
     mats.out = mk({ t: { value: null }, px: { value: new T.Vector2() } }, `varying vec2 u; uniform sampler2D t; uniform vec2 px;
       void main(){ vec4 M = texture2D(t, u); float lm = M.a, a = texture2D(t, u+vec2(-px.x,-px.y)).a, b = texture2D(t, u+vec2(px.x,-px.y)).a, c = texture2D(t, u+vec2(-px.x,px.y)).a, d = texture2D(t, u+px).a, mn = min(lm,min(min(a,b),min(c,d))), mx = max(lm,max(max(a,b),max(c,d))); vec3 m = M.rgb;
         if (mx - mn > .045) { vec2 dir = vec2(-((a+b)-(c+d)), (a+c)-(b+d)); float r = 1./(min(abs(dir.x),abs(dir.y)) + max((a+b+c+d)*.03125, .0078)); dir = clamp(dir*r, -8., 8.) * px; vec4 A = .5*(texture2D(t,u+dir*(-.1667)) + texture2D(t,u+dir*.1667)), B = A*.5 + .25*(texture2D(t,u-dir*.5)+texture2D(t,u+dir*.5)); m = (B.a < mn || B.a > mx) ? A.rgb : B.rgb; }
@@ -255,9 +256,17 @@ const W3 = { ready: false };
   }
   const pass = (m, target) => { quad.material = m; R3.setRenderTarget(target); R3.render(qScene, qCam); };
 
+  // three.js takes 17 samples of the shadow map for every pixel. Five (the centre and the corners) already agree everywhere except along an edge, so only edges get all 17: same picture, far less work.
+  function fastShadows() {
+    const C = T.ShaderChunk, k = 'shadowmap_pars_fragment', s = C[k]; if (s.includes('fastSum')) return; const i = s.indexOf('shadow = (', s.indexOf('SHADOWMAP_TYPE_PCF )')), j = s.indexOf(';', s.indexOf('( 1.0 / 17.0 )', i)) + 1; if (i < 0 || j < 1) throw new Error('fastShadows: three.js changed its shadow code');
+    const q = (x, y) => `texture2DCompare( shadowMap, shadowCoord.xy + vec2( ${x}, ${y} ), shadowCoord.z )`;
+    C[k] = s.slice(0, i) + `float fastSum = texture2DCompare( shadowMap, shadowCoord.xy, shadowCoord.z ) + ${q('dx0', 'dy0')} + ${q('dx1', 'dy0')} + ${q('dx0', 'dy1')} + ${q('dx1', 'dy1')};
+			if ( fastSum < 0.5 ) shadow = 0.0; else if ( fastSum > 4.5 ) shadow = 1.0; else shadow = ( fastSum + ${[['0.0', 'dy0'], ['dx2', 'dy2'], ['0.0', 'dy2'], ['dx3', 'dy2'], ['dx0', '0.0'], ['dx2', '0.0'], ['dx3', '0.0'], ['dx1', '0.0'], ['dx2', 'dy3'], ['0.0', 'dy3'], ['dx3', 'dy3'], ['0.0', 'dy1']].map(a => q(...a)).join(' + ')} ) * ( 1.0 / 17.0 );` + s.slice(j);
+  }
+
   // ---------- setup ----------
   function init(scale) {
-    T = window.THREE; X = window.THREEX; IW = Math.round(1080 * scale); IH = Math.round(1920 * scale);
+    T = window.THREE; X = window.THREEX; fastShadows(); IW = Math.round(1080 * scale); IH = Math.round(1920 * scale);
     R3 = new T.WebGLRenderer({ canvas: document.createElement('canvas'), antialias: false, preserveDrawingBuffer: true, powerPreference: 'high-performance' }); R3.setPixelRatio(1); R3.setSize(IW, IH, false); R3.shadowMap.enabled = true; R3.shadowMap.type = T.PCFShadowMap; R3.toneMapping = T.NoToneMapping; R3.outputColorSpace = T.LinearSRGBColorSpace; R3.debug.checkShaderErrors = true;
     scene = new T.Scene(); scene.fog = new T.FogExp2('#fff', 0.004); cam = new T.PerspectiveCamera(48, IW / IH, 0.12, 1200); prevCam = cam.clone();
     sun = new T.DirectionalLight('#fff', 4); sun.castShadow = true; sun.shadow.mapSize.set(2048, 2048); sun.shadow.bias = -0.0006; sun.shadow.normalBias = 0.05; hemi = new T.HemisphereLight('#fff', '#444', 1); fill = new T.DirectionalLight('#fff', 0.5); scene.add(sun, sun.target, hemi, fill, fill.target);   // fill: a soft light from the camera, no shadow, so faces read when the sun is behind them

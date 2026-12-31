@@ -5782,6 +5782,14 @@ window.audit = function (t) {
   return issues;
 };
 let smallCv = null;
+// everything a beat's picture depends on, as one string per beat: the processed beats back to the last cut (cameras and cards carry over), the beat after it, and the spec's own settings.
+// build.py keeps rendered pieces under this key, so a fix in one scene re-renders only that scene. Call it before the first frame is drawn.
+window.beatKeys = function () {
+  const txt = S.beats.map(b => { const seen = new Set(); return JSON.stringify(b, function (k, v) { if (k === 'splitWorld' || (k === 'world' && b.sceneObj.type !== 'world3d') || k === 'vo') return undefined; if (v && typeof v === 'object') { if (seen.has(v) && !Array.isArray(v)) return '~' + (v.type || '') + (v.id || ''); seen.add(v); } return typeof v === 'function' ? String(v) : v; }); });
+  const g = { ...S.spec }; for (const k of ['beats', 'music', 'title', 'voSpeed', 'hookPattern', 'newBuild', 'timings', 'newBuilds']) delete g[k]; const G = JSON.stringify(g) + S.dur;
+  return S.beats.map((b, i) => { let k = Math.max(0, i - 1); const w3 = j => S.beats[j].sceneObj.type === 'world3d'; while (k > 0 && !S.beats[k].cut && !(w3(i) && w3(k))) k--;   // a 3D scene has its own camera, so only its neighbours matter
+    return G + txt.slice(k, i + 2).join('|'); });
+};
 window.frame = function (t, type = 'jpeg', scale = 1) {
   renderAt(t);
   let src = cv;

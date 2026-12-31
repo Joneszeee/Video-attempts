@@ -197,16 +197,16 @@ B.append({"kicker": "Matchdays 27 to 36", "headline": "Then it got [weird].", "s
 
 # 7 Brentford: four footballs smash the top step under him (1', 40', 70', 78') and he drops to second
 G37 = [x['min'] for x in Q['shown'][3]['goals']]; assert G37 == [1, 40, 70, 78]
-HB = [("Brentford", 0.42), ("beat", 0.42), ("four", 0.05), ("four", 0.5)]
+HB = [("Brentford", 0.2), ("beat", 0.12), ("four", -0.05), ("four", 0.25)]
 def cannon(ph, lg, x, y, x0):
     p = stp(1); return [{"at": ph, "lag": lg - 0.34, "x": x0, "y": 2.0, "z": 31.0}, {"at": ph, "lag": lg - 0.17, "x": (x0 + x) / 2, "y": (2.0 + y) / 2 + 1.1, "z": 24.6, "ease": "lin"}, {"at": ph, "lag": lg, "x": x, "y": y, "z": p[2] + 0.95, "ease": "lin"}, {"at": ph, "lag": lg + 0.45, "x": x * 2.6 + 0.6, "y": 1.2, "z": p[2] + 4.0, "ease": "out"}, {"at": ph, "lag": lg + 0.8, "x": x * 3 + 0.9, "y": -0.6, "z": p[2] + 5.5, "ease": "in"}]
 t2, t1 = stp(2), stp(1)
-B.append({"kicker": "Matchday 37 · Brentford v Man City", "headline": "Then [Brentford].", "scene": W3, "accent": RED,
+B.append({"kicker": "Matchday 37 · Brentford v Man City", "headline": "Then [Brentford].", "hold": 0.55, "scene": W3, "accent": RED,
   "card": [bug(BREB, MCI, [4, 0], "", y=1550, seq=[{"at": ph, "lag": lg, "score": [i + 1, 0], "min": f"{G37[i]}'"} for i, (ph, lg) in enumerate(HB)]), HUD("Matchday 37 · one simulated match")],
-  "world": stad(mood=[{"t": 0, "m": "nightgold"}, {"at": "Brentford", "lag": 0.4, "m": "nightred", "dur": 0.5}], crowd=['#e30613', '#ffffff', '#e30613', '#15161c'], shadow=9, jump=1.4, steps={"n": 6, "z": SZ, "lit": [{"t": 0, "v": 1}, {"at": "four", "lag": 0.95, "v": 2, "ease": "step"}], "hits": [{"at": ph, "lag": lg} for ph, lg in HB[:3]], "smashAt": "four", "smashLag": 0.5},
+  "world": stad(mood=[{"t": 0, "m": "nightgold"}, {"at": "Brentford", "lag": 0.15, "m": "nightred", "dur": 0.4}], crowd=['#e30613', '#ffffff', '#e30613', '#15161c'], shadow=9, jump=1.4, steps={"n": 6, "z": SZ, "lit": [{"t": 0, "v": 1}, {"at": "four", "lag": 0.70, "v": 2, "ease": "step"}], "hits": [{"at": ph, "lag": lg} for ph, lg in HB[:3]], "smashAt": "four", "smashLag": 0.25},
     balls=[cannon(ph, lg, x, stp(1)[1] - 0.35, x0) for (ph, lg), x, x0 in zip(HB, (-0.9, 0.95, -0.3, 0.45), (2.6, -1.6, 2.2, 0.8))],
-    actors=[pl('Haaland', LK['Haaland'], yaw=0, dust=False, hop=True, pos=[{"t": 0, "x": 0, "y": t1[1], "z": t1[2] + 0.1}, {"at": "four", "lag": 0.5, "x": 0, "y": t1[1], "z": t1[2] + 0.1}, {"at": "four", "lag": 0.68, "x": 0.05, "y": t1[1] + 0.45, "z": t1[2] + 0.8, "ease": "out"}, {"at": "four", "lag": 0.98, "x": 0.1, "y": t2[1], "z": t2[2] + 0.1, "ease": "in"}],
-               pitch=[{"at": "four", "lag": 0.5, "v": 0}, {"at": "four", "lag": 0.75, "v": 26}, {"at": "four", "lag": 1.05, "v": 0}], acts=[{"at": "Brentford", "lag": 0.4, "a": "lookBack", "in": 0.2, "hold": 0.7}, {"at": "four", "lag": 0.5, "a": "flail", "in": 0.12, "hold": 0.35, "out": 0.2}, {"at": "four", "lag": 1.0, "a": "despair", "in": 0.3}], tag=tg("Man City", t=0))],
+    actors=[pl('Haaland', LK['Haaland'], yaw=0, dust=False, hop=True, pos=[{"t": 0, "x": 0, "y": t1[1], "z": t1[2] + 0.1}, {"at": "four", "lag": 0.25, "x": 0, "y": t1[1], "z": t1[2] + 0.1}, {"at": "four", "lag": 0.43, "x": 0.05, "y": t1[1] + 0.45, "z": t1[2] + 0.8, "ease": "out"}, {"at": "four", "lag": 0.73, "x": 0.1, "y": t2[1], "z": t2[2] + 0.1, "ease": "in"}],
+               pitch=[{"at": "four", "lag": 0.25, "v": 0}, {"at": "four", "lag": 0.50, "v": 26}, {"at": "four", "lag": 0.80, "v": 0}], acts=[{"at": "Brentford", "lag": 0.4, "a": "lookBack", "in": 0.2, "hold": 0.7}, {"at": "four", "lag": 0.25, "a": "flail", "in": 0.12, "hold": 0.35, "out": 0.2}, {"at": "four", "lag": 0.75, "a": "despair", "in": 0.3}], tag=tg("Man City", t=0))],
     shakes=[{"at": ph, "lag": lg, "amp": 0.1 + 0.08 * i, "dur": 0.4} for i, (ph, lg) in enumerate(HB)],
     cam=[cm([1.9, 5.0, 26.8], [0, 4.6, 17.4], 50), cm([1.5, 4.9, 26.2], [0, 4.45, 17.6], 50, t=4.0, ease="lin")])})
 
@@ -275,7 +275,7 @@ def cand(n):
     return pl('c_' + nm, look(nm, num, skin, hair, 'crop' if nm == 'Gabriel' else 'short', kit=k, **extra), yaw=0, dust=False, fromAt=INP[n], fromLag=-0.42, pos=[{"at": INP[n], "lag": -0.42, "x": x + dx, "y": 0, "z": z - 2.6}, {"at": INP[n], "lag": 0.1, "x": x + dx, "y": 0, "z": z + 0.1, "ease": "out"}],
               acts=[{"at": INP[n], "lag": 0.05, "a": "shrug", "in": 0.3}], tag={"at": INP[n], "lag": -0.1, "rate": {"name": nm, "to": CR[nm], "delta": f"▲{CR[nm] - 65}", "t": -1, "color": CCOL[n], "sub": CLUB[n].upper(), "subColor": CCOL[n]}})
 pair = lambda n, d=6.0, h=1.9, dx=0.0: ([FORM[n][0] + 0.78 + dx, h, FORM[n][1] + d], [FORM[n][0] + 0.78, 1.45, FORM[n][1]])
-B.append({"kicker": "Summer window · you decide", "headline": "Who should City [replace]?", "scene": W3, "transition": "sweep", "accent": GOLD_,
+B.append({"kicker": "Summer window · you decide", "headline": "Who should City [replace]?", "scene": W3, "transition": "sweep", "hold": 0.6, "accent": GOLD_,
   "card": [HUD("Ratings from real stats, 30 Dec 2026"), stamp("VOTE IN THE POLL", "So who", color=GOLD_, y=1500, size=84, rot=-0.04, plate=0.85, lag=0.05, hideAt="Doyle,", hideLag=0.15, clear=False), {"type": "stamp", "text": "VOTE IN THE POLL", "at": "Lewis-Potter", "lag": 0.25, "clear": False, "color": GOLD_, "rot": -0.04, "size": 84, "y": 1500, "plate": 0.85}],
   "world": stad(mood="night", crowd=SK, shadow=21, shadowAt=[0, 0, 20], fill=1.6, blur=0.8, actors=line + [cand(n) for n in LOW],
     bars=[{"z": 28.7, "w": 9.5}], solo=SOLO({"at": "So who", "lag": -0.1, "who": list(LOW)}, *[{"at": CUEP[n], "lag": 0.0, "who": [n, LOW[n][0]]} for n in LOW]), rings=[{"x": FORM[n][0], "z": FORM[n][1], "r": 0.8, "color": '#ff4d5e', "at": "still on", "lag": 0.0} for n in LOW] + [{"x": FORM[n][0] + 1.55, "z": FORM[n][1] + 0.1, "r": 0.8, "color": GOLD_, "at": INP[n], "lag": 0.0} for n in LOW],

@@ -179,6 +179,27 @@ def fit_short_shots(spec, vo, outdir, tries=3):
     return vo
 
 
+def hold_lines(spec, vo, outdir):
+    """A beat with "hold": seconds keeps its last shot on screen that much longer after its line (a payoff that needs time to land),
+    by lengthening the pause that is already in the voice before the next line (at most MAX_PAD)."""
+    held = [(i, min(MAX_PAD, b['hold'])) for i, b in enumerate(spec['beats']) if b.get('hold')]
+    side = Path(str(vo) + '.beats.json')
+    if not held:
+        return vo
+    n = len(spec['beats']) + (1 if spec.get('outroVo') else 0)
+    lines = json.loads(side.read_text())['starts'] if side.exists() else [0.0] + [s - VO_DELAY + 0.12 for s in pause_starts(vo, audio_duration(vo), n)[1:]]
+    pads, sil = [], cues.silences(vo)
+    for i, h in held:
+        near = [(p, q) for p, q in sil if i + 1 < len(lines) and abs(q - lines[i + 1]) < 0.35]
+        if not near:
+            print(f'  line {i + 1}: no pause after it to hold')
+            continue
+        p, q = min(near, key=lambda pq: abs(pq[1] - lines[i + 1]))
+        pads.append(((p + q) / 2, h))
+        print(f'  line {i + 1}: holding the pause at {p:.2f}s for {h:.2f}s more')
+    return pad_voice(vo, pads, outdir) if pads else vo
+
+
 OUTRO_LEAD = 0.35   # the end screen starts this long before the "Follow for more." line, so the brand card lands on the words
 
 
@@ -262,6 +283,7 @@ def main():
         if a.vo_speed != 1.0:
             a.vo = str(speed_up(Path(a.vo), a.vo_speed, outdir))
         a.vo = str(trim_lead(Path(a.vo), outdir))
+        a.vo = str(hold_lines(spec, Path(a.vo), outdir))
         a.vo = str(fit_short_shots(spec, Path(a.vo), outdir))
         speech = align(spec, a.vo)
     for b in spec['beats']:  # no voiceover yet: estimate from the words

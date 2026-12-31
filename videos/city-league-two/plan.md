@@ -242,3 +242,16 @@ Options: José Sá (Wolves), Gavin Bazunu (Bolton, ex-City academy), Jon McCrack
 - City's scorers: Haaland 12 goals + 3 assists, Bowen 5 + 3, Rogers 4 + 7, Foden 4 + 3, Mavropanos 2 + 1.
 - The model's weakest slot after matchday 19 is Ward-Prowse's (central midfield); the January poll is the model's top three for it from the real Premier League (8+ starts, not at the real Man City; `facts9.json`):
   Pascal Gross (Brighton), Declan Rice (Arsenal), Dominik Szoboszlai (Liverpool). **Part 10 = matchdays 20–38: ask the user the length first, then continue seed 2040.**
+
+## Part 10 (season 5: Premier League 2030/31, matchdays 20-38): decisions and seeds, fixed before running (31 Dec 2026)
+- The January midfield poll closed **Rice 46%, Szoboszlai 35%, Gross 19%, 46 votes** (the user's screenshot, 31 Dec 2026): **Declan Rice (Arsenal) signs** and plays in Ward-Prowse's slot from matchday 20; Ward-Prowse goes to the bench.
+  User's words: "Make part 10 with new style optimise rendering times": the real 3D look of `videos/raphinha-messi`. Length asked twice; the user sent the poll without one, so it is the 60-70 s suggested to them.
+- **Known before the run from the fixture list alone** (the second half mirrors the first): matchday 20 is Man City v Man United at the Etihad, matchday 21 is Arsenal v Man City at Arsenal's ground (Rice's old club).
+- **City's players are re-rated on their own real numbers up to the run date** (`data/fetch_p10.py` -> `p10_games.json`, ESPN; `data/p10model.py` -> `citymodel_p10.json`), exactly Part 9's rule (`p9model.py`: goals + assists and goals conceded per start
+  against the league's average for the position, plus 5 starts' worth of the club's level), kept on Part 9's scales (the league averages and bridges of `citymodel_p9.json`), so the board is like for like with Part 9's.
+  Rice is rated by the same rule. The other 19 clubs keep their season-5 ratings (`citymodel_p9.json`), as in Parts 7 and 8: clubs do not move mid-season.
+- **Official run: seed 2040 continued** (`parts.py` PARTS[10]; matchdays 1-19 are replayed and asserted against `ep9.json`), City's model `rice` from matchday 20. Availability and Haaland's share unchanged (90% / 85% / 0.38). Top 4 = the Champions League, bottom 3 go down, no play-offs.
+- **Odds: 10,000 runs, seed 9** from the matchday-19 table, City with Rice and, for what the fans' pick changes, with Ward-Prowse kept (both with the refreshed numbers); any later odds in the video also use seed 9.
+- **Scorers, assists and the minutes: seed 2044** (`data/squad10.py`, squad9.py's method, matchdays 20-38): first the season's scorers and assists, then the minutes of the derby (matchday 20) and of any other City game the video shows, in matchday order;
+  United's scorers weighted by their real Premier League goals this season from `p10_games.json`, any other club's scorers are not named. Matchdays 1-19 keep squad9's scorers (seed 2042).
+- Any other detail the video needs that is not in the sim gets **seed 2045**, written here before it is drawn. Everything simulated is said on screen as simulated.

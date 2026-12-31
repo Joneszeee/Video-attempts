@@ -2088,8 +2088,8 @@
         "to": 99,
         "delta": "=",
         "from": 99,
-        "at": "whole team",
-        "lag": 0.25
+        "at": "The whole",
+        "lag": 0.05
        }
       },
       "acts": [
@@ -2137,8 +2137,8 @@
         "to": 93,
         "delta": "▲8",
         "from": 85,
-        "at": "whole team",
-        "lag": 0.295
+        "at": "The whole",
+        "lag": 0.08
        }
       },
       "acts": [
@@ -2186,8 +2186,8 @@
         "to": 95,
         "delta": "▲3",
         "from": 92,
-        "at": "whole team",
-        "lag": 0.33999999999999997
+        "at": "The whole",
+        "lag": 0.11
        }
       }
      },
@@ -2228,8 +2228,8 @@
         "to": 93,
         "delta": "▲3",
         "from": 90,
-        "at": "whole team",
-        "lag": 0.385
+        "at": "The whole",
+        "lag": 0.14
        }
       }
      },
@@ -2269,8 +2269,8 @@
         "to": 78,
         "delta": "=",
         "from": 78,
-        "at": "whole team",
-        "lag": 0.43
+        "at": "The whole",
+        "lag": 0.16999999999999998
        }
       }
      },
@@ -2311,8 +2311,8 @@
         "to": 90,
         "delta": "NEW",
         "from": 0,
-        "at": "whole team",
-        "lag": 0.475
+        "at": "The whole",
+        "lag": 0.2
        }
       },
       "acts": [
@@ -2360,8 +2360,8 @@
         "to": 65,
         "delta": "▼2",
         "from": 67,
-        "at": "whole team",
-        "lag": 0.52
+        "at": "The whole",
+        "lag": 0.22999999999999998
        }
       }
      },
@@ -2401,8 +2401,8 @@
         "to": 65,
         "delta": "▲1",
         "from": 64,
-        "at": "whole team",
-        "lag": 0.565
+        "at": "The whole",
+        "lag": 0.26
        }
       }
      },
@@ -2443,8 +2443,8 @@
         "to": 73,
         "delta": "▲3",
         "from": 70,
-        "at": "whole team",
-        "lag": 0.61
+        "at": "The whole",
+        "lag": 0.29
        }
       }
      },
@@ -2484,8 +2484,8 @@
         "to": 75,
         "delta": "=",
         "from": 75,
-        "at": "whole team",
-        "lag": 0.655
+        "at": "The whole",
+        "lag": 0.32
        }
       }
      },
@@ -2524,8 +2524,8 @@
         "to": 65,
         "delta": "=",
         "from": 65,
-        "at": "whole team",
-        "lag": 0.7
+        "at": "The whole",
+        "lag": 0.35
        }
       }
      },
@@ -2565,8 +2565,8 @@
         "to": 56,
         "delta": "▼5",
         "from": 61,
-        "at": "whole team",
-        "lag": 0.745,
+        "at": "The whole",
+        "lag": 0.37999999999999995,
         "sub": "BENCH"
        }
       }
@@ -2607,8 +2607,8 @@
         "to": 99,
         "delta": "▲5",
         "from": 94,
-        "at": "whole team",
-        "lag": 0.79,
+        "at": "The whole",
+        "lag": 0.41,
         "sub": "BENCH"
        }
       }
@@ -2701,7 +2701,7 @@
       ],
       "fov": 38,
       "at": "Rice",
-      "lag": -0.45,
+      "lag": -0.1,
       "ease": "lin"
      },
      {
@@ -2717,7 +2717,7 @@
       ],
       "fov": 46,
       "at": "Rice",
-      "lag": 0.3
+      "lag": 0.42
      },
      {
       "pos": [
@@ -6948,8 +6948,8 @@
       "who": null
      },
      {
-      "at": "still on",
-      "lag": 0.0,
+      "at": "So who",
+      "lag": -0.1,
       "who": [
        "Doyle",
        "McCracken",

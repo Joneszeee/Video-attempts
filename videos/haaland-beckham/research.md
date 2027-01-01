@@ -13,3 +13,8 @@
 1. **Rivalry (picked):** "Erling Haaland gave David Beckham a present. A Man City shirt." 0.0 s a red-and-blue present is already rattling between the two of them; 0.5 s the words punch up; 1.2 s the lid jumps with light leaking out; about 2.5 s it bursts and the sky-blue shirt shoots up, Haaland's arms up and Beckham's head in his hands. It works on mute.
 2. **Wrong:** "David Beckham owns a Man City shirt." Funny, but we don't know that he kept it.
 3. **Result:** "Haaland has nine goals against United. Then he bought Beckham a present." Good numbers, but the joke comes second.
+
+## Links
+- ESPN: https://www.espn.com/soccer/story/_/id/50929948/erling-haaland-david-beckham-man-city
+- Yahoo Sports / Goal: https://sports.yahoo.com/soccer/articles/wasnt-too-happy-erling-haaland-091937228.html
+- Premier League hall of fame, Beckham: https://www.premierleague.com/en/events/hall-of-fame/inductees/david-beckham

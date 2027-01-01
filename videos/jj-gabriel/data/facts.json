@@ -29,28 +29,24 @@
    "just over 1 million euros (AS)"
   ],
   "subject_to": "international clearance and registration",
-  "youth_league_2026_27": "not allowed for Madrid: one club per season (UEFA Youth League rule 28.06, per SportBible, Goal, Sports Mole)"
+  "youth_league_2026_27": "not allowed for Madrid: one club per season (UEFA Youth League rule 28.06, per SportBible, Goal, Sports Mole)",
+  "squad_number_first_team": 77,
+  "squad_number_note": "United's official 2026-27 first-team squad list (Yahoo Sports, Tribuna). His under-19 match number is not reported, so it is left blank there",
+  "ucl_a_list": "left off United's Champions League A list, announced 3 September (BBC Sport); at 15 he could only play if he was on it",
+  "ucl_b_list": "from 16 he could have been added automatically on the B list (United in Focus, BBC Sport)",
+  "turned_16": "2026-10-06",
+  "request_date": "2026-09-15",
+  "request": "reports: his family asked United to cancel his registration; BBC Sport: issues in the relationship between the player's family and United",
+  "planned_debut": "2026-09-16",
+  "planned_debut_note": "reports: Michael Carrick planned to put him in the squad v Brighton (Carabao Cup); he would have been United's youngest ever player"
  },
- "pogba": {
-  "left": 2012,
-  "compensation_gbp_reported": 800000,
-  "back": 2016,
-  "fee_gbp": 89300000,
-  "then_world_record": true,
-  "born": "1993-03-15",
-  "age_2012": 19,
-  "left_month": "2012-07"
- },
- "odegaard": {
-  "born": "1998-12-17",
-  "joined_madrid": "2015-01-22",
-  "madrid_games": 11,
-  "loans": [
-   "Heerenveen",
-   "Vitesse",
-   "Real Sociedad"
-  ],
-  "arsenal_permanent": 2021,
-  "arsenal_captain_since": 2022
+ "father": {
+  "name": "Joe O'Cearuill",
+  "career": "former defender, Republic of Ireland international (Yahoo Sports, balls.ie, Daily Mail: two caps)",
+  "role": "his son's agent (SportBible)",
+  "viral_shirt_claim": "an X post (about 3.1 million views) said he told Carrick and the board to retire the No. 77 shirt. A reader note on the post says the quotes are made up; the source account's bio says it is football satire, do not believe. No outlet reports the claim",
+  "viral_views_millions": 3.1,
+  "viral_second_claim": "a second long X quote about talks with Carrick and Wilcox is also flagged by a reader note as made up: not used",
+  "left_out": "unnamed sources insulting him in the tabloids: not used"
  }
 }

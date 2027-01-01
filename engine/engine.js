@@ -4447,7 +4447,7 @@ function vhsRewind(lt, label, dur) {
 CARDS.scales = function (c, ct, cx, cy) {
   const a = eOut(pr(ct, 0, 0.5)), settle = pr(ct, 0.4, 1.6);
   const dir = c.left.value >= c.right.value ? -1 : 1;   // the heavier pan drops
-  const tilt = dir * (c.tilt != null ? c.tilt : 0.12) * (1 - Math.exp(-settle * 5) * Math.cos(settle * 14));
+  const tilt = c.undecided ? (c.tilt != null ? c.tilt : 0.14) * Math.sin(ct * 2.3) * pr(ct, 0.1, 0.5) : dir * (c.tilt != null ? c.tilt : 0.12) * (1 - Math.exp(-settle * 5) * Math.cos(settle * 14));   // undecided: true = it keeps swinging, the viewers decide
   const arm = c.arm || 330, gold = goldGrad(cx - arm, cx + arm);
   ctx.save(); ctx.globalAlpha *= a;
   // pillar and base

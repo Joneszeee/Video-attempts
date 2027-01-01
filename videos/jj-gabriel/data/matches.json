@@ -1,0 +1,22 @@
+{
+ "source": "ESPN match feeds",
+ "fetched": "2027-01-01",
+ "ucl_sabah": {
+  "date": "2026-09-10",
+  "score": {
+   "Manchester United": 4,
+   "Sabah FK": 0
+  },
+  "united_squad_size": 23,
+  "gabriel_in_squad": false
+ },
+ "cup_brighton": {
+  "date": "2026-09-16",
+  "score": {
+   "Manchester United": 2,
+   "Brighton & Hove Albion": 3
+  },
+  "united_squad_size": 20,
+  "gabriel_in_squad": false
+ }
+}

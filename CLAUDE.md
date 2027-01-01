@@ -267,6 +267,9 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Kit clash check:** when two teams' kits are close, use the away kit they actually wore.
 - **History stories:** check the club's own site and at least one other source; drop details only one retelling has; say "the story goes" for legend.
 - **Never invent stats**; `gen.py` asserts every number it uses.
+- **Viral quotes are checked before they go in** (1 Jan 2027, `videos/jj-gabriel`: "his dad asked United to retire the shirt" had 3 million views and came from a satire account). Look for the reader note on the post, the account's own bio and a real
+  outlet reporting it. If it is made up, tell the user, and use it only as the "here's where it gets weird" twist, stamped as what it is.
+- **Keep the ending on the story's own people** (user: "Why the end does it talk about Pogba and Odegaard?"): no closing comparison with players the story isn't about. Tell the whole story, with the people in it.
 
 ## Tool index (keys, examples and test specs in `TOOLBOX.md`; a picture of each graphic in `videos/_gallery/`)
 - **Scenes:** stadium (big ground; `ground: "small"` = lower-league ground), stage, booth, studio, split screen, toy (unproven), **world3d** (real 3D: a mountain climb or a night stadium with physics, crowds, smoke and motion blur; first used in `videos/raphinha-messi`; transfer and story props, including a dressing room, in `videos/jj-gabriel`).

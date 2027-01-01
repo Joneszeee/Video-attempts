@@ -3,28 +3,27 @@
 Rules (CLAUDE.md step 5; check with `python3 engine/posts.py videos/jj-gabriel`): titles under 60 characters with the hook and the subject in the first 40,
 no hashtags in the title; 3 hashtags at the end of the description; tags lead with names and common misspellings.
 Written by `engine/posts_gen.py` from `posts.json`.
-He is 16: nothing in the video or the posts judges him, and the reason for leaving is always "reports say". Facts, sources and the points where outlets differ: `research.md`. Before posting, check that nothing new has been announced about his registration or his Real Madrid team.
+He is 16: nothing in the video or the posts judges him. His dad is an adult and his agent: only what was reported is used, and both sides get the question. The "retire the shirt" story is satire: if a comment states it as fact, point to the video. Facts, sources and the points where outlets differ: `research.md`. Before posting, check that nothing new has been announced about his registration.
 
 ## Title (pick one; option 1 recommended)
 ```
 JJ Gabriel's Hat-Trick, Then He Left Man United
 ```
 ```
-JJ Gabriel to Real Madrid: The Next Pogba?
+Why JJ Gabriel Left Man United for Real Madrid
 ```
 ```
-Man United Lost JJ Gabriel. Pogba All Over Again?
+JJ Gabriel, His Dad and the Man United Exit
 ```
 
 ## Description
 ```
 JJ Gabriel scored a hat-trick for Man United. Then he never played for them again. ⚽
 
-He scored it on 10 September 2026 against Sabah, aged 15, on his UEFA Youth League debut: United's youngest ever hat-trick in the competition. Days later he asked to leave. Reports say it was about his path into the first team; Sky Sports reports that United believe they offered him a clear one. On New Year's Eve both clubs confirmed it: he joins Real Madrid's academy.
-The twist: one club per season, so he can't play in the Youth League for Madrid until next season.
-United let Paul Pogba go in 2012 for a reported £800,000 and paid £89.3m in 2016 to bring him back. Martin Ødegaard joined Madrid at 16, played 11 games and became Arsenal's captain. Goals: ESPN. Transfer details as reported on 1 January 2027.
+He was 15, with 23 goals in 23 under-18 league games (ESPN) and the No. 77 first-team shirt. On 10 September 2026 he scored three against Sabah in the UEFA Youth League. The same night the first team won 4-0 in the Champions League without him: United had left him off their list. Reports say his family, with his dad Joe O'Cearuill as his agent, were unhappy with his path to the first team and asked United to cancel his registration on 15 September, a day before the cup tie with Brighton. Sky Sports reports that United believe they offered him a clear route. On New Year's Eve both clubs confirmed it: he joins Real Madrid's academy.
+The viral claim that his dad asked United to retire the shirt came from a satire account. Transfer details as reported on 1 January 2027.
 
-The next Pogba or the next Ødegaard? 👇
+Who got this wrong: Man United or his dad? 👇
 
 Follow for more football stories in under a minute.
 
@@ -33,10 +32,10 @@ Follow for more football stories in under a minute.
 
 ## Tags
 ```
-jj gabriel, j j gabriel, jay jay gabriel, gabriel man united, man united, man utd, manchester united, real madrid, pogba, paul pogba, odegaard, martin odegaard, jj gabriel real madrid, jj gabriel hat trick, man united academy, real madrid transfer news, man united wonderkid, jj gabriel transfer, youth league hat trick, pogba man united, odegaard real madrid, uefa youth league, january transfer window, man united news, real madrid wonderkid, football shorts, jj gab
+jj gabriel, j j gabriel, jay jay gabriel, gabriel man united, man united, man utd, manchester united, real madrid, jj gabriel dad, joe ocearuill, jj gabriel real madrid, why jj gabriel left man united, jj gabriel hat trick, jj gabriel shirt, jj gabriel 77, man united academy, real madrid transfer news, man united wonderkid, jj gabriel transfer, man united news, uefa youth league, january transfer window, real madrid wonderkid, football shorts, man united transfer
 ```
 
 ## Pinned comment
 ```
-The next Pogba, or the next Ødegaard? Say why.
+Who got this wrong: Man United or his dad? Say why.
 ```

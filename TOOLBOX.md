@@ -370,7 +370,7 @@ Built so far from the idea list (reuse them):
 - **Shots must be visible:** never film a goal straight from behind the shooter along the ball's line (the body hides the ball). Offset the camera a few metres sideways.
 - **Booth push-in:** the booth scene now slowly zooms 1 → 1.15 over each beat (linear, so it never stalls) (`zoomFrom`/`zoom` override), so it's never static.
 - **Scales:** the `scales` card. A golden balance with two name plates (`left`/`right: {name, value, color, text}`); the beam wobbles and settles toward the
-  bigger value (`tilt` exaggerates a small gap, `arm` sets the width). Good for "did X deserve it over Y" endings. Example: `videos/kane-ballon` beat 10.
+  bigger value (`tilt` exaggerates a small gap, `arm` sets the width). Good for "did X deserve it over Y" endings. Example: `videos/kane-ballon` beat 10. `"undecided": true` keeps it swinging and never settles: a verdict the viewers give (`videos/jj-gabriel`).
 - **Poll sticker** (`poll`: `question`, `options: [{label, color, fill, pct}]`, tapping finger) and **comment bubbles** (`comments`: `items: [{text, x, y, color}]`,
   float up like a live chat) are comment-bait endings. Bubbles are example opinions we wrote, never presented as real viewer comments. Mock-ups: `videos/_mock-ending`.
 - **Tale of the tape:** the `tape` card. Two names (`left`/`right: {name, color}`), and for each of `rows: [{label, left, right, at, floor}]` bars slide out
@@ -445,6 +445,8 @@ From statbolthq (FORMAT.md Reference 6; demo `videos/_test-statbolt`). Tips, not
     - Kicks take `foot: "R"` (mirrored); new poses `lift`, `despair`, `fist`, `shrug`, `flail`, `hop`, `point`; hair `bun`, `crop`; `pitch` keys tip a player forward; `ease: "step"` holds a value, then jumps. An actor's `look` gives any player his own skin, hair, kit and number (use a new `id` per look).
     - **Shirt swap:** two actors with the same place and spin, one ending (`untilAt`) and one starting (`fromAt`) in the middle of the turn.
   - **3D story props (`engine/world3d_story.js`, built for `videos/jj-gabriel` and `videos/haaland-beckham`).** Every time key takes `at` + `lag` like the rest of `world`:
+    - **Adults in suits** (managers, agents, club officials; `videos/jj-gabriel`): a look whose kit is `{"suit": true, "shirt", "shorts", "socks": the cloth colour, "tie": "#1f9a5a"}` and `num: ""`. Long sleeves, trousers, a white shirt and a tie.
+    - **A shirt hoisted like a retired one:** a giant cloth shirt (`s: 2.3–2.9`) whose `keys` rise on the word with fireworks and a glow, then drop out of the sky when the claim falls (`videos/jj-gabriel` beat 6).
     - **The dressing room: `set: "room"`** (moods `room`, `roomdark`): wooden bays 1.25 m wide (bay 0 in the middle, rail at y 1.985, bench top y 0.465). `room: {color, wall, led, plates: {"0": "GABRIEL"}, plateY, spot: {x, y, z, tx, ty, tz, i: keys, angle, color}, boots}`
       and `dim: keys` for the lights. Keep `plateY` at 0.9, under the shirts: at 1.42 a hanging shirt covers the name.
     - **Shirts of real cloth** (both sets): `shirts: [{id, kit: {shirt, stripes, sleeve, trim, text, armband}, name, num, sub, x, y, z, yaw, s, sway, hanger: false, keys: [{t, x, y, z, s, spin, rz}], dropAt, fall: {floor, wall, bench, push}}]`. They hang at y 1.885, z 0.36;

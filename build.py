@@ -334,7 +334,6 @@ def main():
     else:
         mix = ['[1:a]volume=0.55[s]']
         labels = ['[s]']
-    dry = (list(inputs), list(mix), list(labels))   # the same mix without music
     if a.music != 'none' and (a.music or spec.get('music') is not False):
         track = a.music
         if not track:
@@ -350,8 +349,6 @@ def main():
             mix.append(f'[{i}:a]volume={gain_m:.2f}dB[m]')
         labels = labels + ['[m]']
         print(f'music {gain_m:+.1f} dB')
-        if with_vo and not a.draft and not rng:   # TikTok: the same video with no music, so a trending sound can be added in the app
-            finish(silent, outdir / 'mix_nomusic.wav', *dry, None, final.with_name(final.stem + '_nomusic.mp4'))
     finish(silent, outdir / 'mix.wav', inputs, mix, labels, rng, final)
     print('done ->', final)
     if a.draft and not a.no_check and not rng:

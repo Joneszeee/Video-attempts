@@ -105,7 +105,8 @@ visuals (which tools or backlog items), and what still needs fact-checking. End 
 
    **Background music is on by default (user, 31 Dec 2026: "a little background music… in your stage of creation").** `engine/music.py` writes an original track for every video (all synthesised, no samples,
    so there is nothing to claim) and `build.py` mixes it 14 dB under the voice, dipping while the voice speaks. Give each spec `lib.save(..., music={"style": "chase", "levels": [one 0–4 per beat]})`: see `TOOLBOX.md`, "Background music".
-   **Every final comes out twice:** `<slug>_final.mp4` (with music: YouTube, Instagram) and `<slug>_final_nomusic.mp4` (TikTok: the user adds a trending sound in the app). **Never a TikTok download on another platform**
+   **One final only, with the music in it** (user, 1 Jan 2027: "In future just one with music please"): `<slug>_final.mp4` goes on YouTube, Instagram and TikTok. Never make or send a music-free copy unless they ask
+   (`--music none` makes one). **Never a TikTok download on another platform**
    (it carries the watermark, and TikTok's sounds are licensed for TikTok), and never put a copyrighted song in the video ourselves. Previews carry the music too, so the user can judge it.
 5. **With every final, give the YouTube post** (also saved as `videos/<slug>/youtube.md`) **and the TikTok + Instagram captions** (`videos/<slug>/social.md`,
    added to `SOCIAL.md`), every piece in its own code block so it can be copied in one tap. Re-check any fact that may have changed (a table, a

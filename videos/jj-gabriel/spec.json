@@ -1,0 +1,3333 @@
+{
+ "title": "JJ Gabriel: Man United to Real Madrid",
+ "brand": "theo6k",
+ "accent": "#ff4d5e",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "10 September 2026 · UEFA Youth League",
+   "headline": "Hat-trick for United. [Then gone].",
+   "hookWords": true,
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#ff4d5e",
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "night",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 9,
+    "bloom": 0.95,
+    "blur": 0.8,
+    "jump": 1.4,
+    "sway": 0.6,
+    "balls": [
+     [
+      {
+       "t": -1,
+       "x": -1.1,
+       "y": 0.13,
+       "z": 5.3
+      },
+      {
+       "t": -0.36,
+       "x": -1.1,
+       "y": 0.13,
+       "z": 5.3,
+       "ease": "lin"
+      },
+      {
+       "t": 0.0,
+       "x": -0.12,
+       "y": 1.02,
+       "z": -1.62,
+       "ease": "lin"
+      },
+      {
+       "t": 0.1,
+       "x": -0.12,
+       "y": 1.04,
+       "z": -2.6,
+       "ease": "out"
+      },
+      {
+       "t": 0.75,
+       "x": -0.156,
+       "y": 0.13,
+       "z": -1.45,
+       "ease": "in"
+      },
+      {
+       "t": 1.5,
+       "x": -0.18,
+       "y": 0.13,
+       "z": -1.1,
+       "ease": "out"
+      }
+     ],
+     [
+      {
+       "t": 0,
+       "x": 0.0,
+       "y": 0.13,
+       "z": 5.3
+      },
+      {
+       "t": 0.5,
+       "x": 0.0,
+       "y": 0.13,
+       "z": 5.3,
+       "ease": "lin"
+      },
+      {
+       "t": 0.94,
+       "x": 0.36,
+       "y": 1.2,
+       "z": -1.62,
+       "ease": "lin"
+      },
+      {
+       "t": 1.04,
+       "x": 0.36,
+       "y": 1.22,
+       "z": -2.6,
+       "ease": "out"
+      },
+      {
+       "t": 1.69,
+       "x": 0.46799999999999997,
+       "y": 0.13,
+       "z": -1.45,
+       "ease": "in"
+      },
+      {
+       "t": 2.44,
+       "x": 0.54,
+       "y": 0.13,
+       "z": -1.1,
+       "ease": "out"
+      }
+     ],
+     [
+      {
+       "t": 0,
+       "x": 1.1,
+       "y": 0.13,
+       "z": 5.3
+      },
+      {
+       "t": 1.3,
+       "x": 1.1,
+       "y": 0.13,
+       "z": 5.3,
+       "ease": "lin"
+      },
+      {
+       "t": 1.74,
+       "x": -0.3,
+       "y": 0.72,
+       "z": -1.62,
+       "ease": "lin"
+      },
+      {
+       "t": 1.84,
+       "x": -0.3,
+       "y": 0.74,
+       "z": -2.6,
+       "ease": "out"
+      },
+      {
+       "t": 2.49,
+       "x": -0.39,
+       "y": 0.13,
+       "z": -1.45,
+       "ease": "in"
+      },
+      {
+       "t": 3.24,
+       "x": -0.44999999999999996,
+       "y": 0.13,
+       "z": -1.1,
+       "ease": "out"
+      }
+     ]
+    ],
+    "nets": [
+     {
+      "t": 0.0,
+      "hit": [
+       -0.12,
+       1.02
+      ]
+     },
+     {
+      "t": 0.94,
+      "hit": [
+       0.36,
+       1.2
+      ]
+     },
+     {
+      "t": 1.74,
+      "hit": [
+       -0.3,
+       0.72
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "t": 0.0,
+      "amp": 0.1,
+      "dur": 0.4
+     },
+     {
+      "t": 0.94,
+      "amp": 0.1,
+      "dur": 0.4
+     },
+     {
+      "t": 1.74,
+      "amp": 0.1,
+      "dur": 0.4
+     }
+    ],
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": 180,
+      "pos": [
+       {
+        "t": -0.8,
+        "x": -1.6500000000000001,
+        "z": 5.8999999999999995,
+        "y": 0
+       },
+       {
+        "t": -0.36,
+        "x": -1.3,
+        "z": 5.6,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "t": 0.5,
+        "x": -0.2,
+        "z": 5.6,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "t": 1.3,
+        "x": 0.9000000000000001,
+        "z": 5.6,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "t": 2.7,
+        "x": 0.6000000000000001,
+        "z": 5.0,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "t": -0.36,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "t": 0.5,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "t": 1.3,
+        "a": "kick",
+        "foot": "R"
+       },
+       {
+        "t": 1.95,
+        "a": "arms",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "count": [
+        {
+         "t": 0.0,
+         "g": 1
+        },
+        {
+         "t": 0.94,
+         "g": 2
+        },
+        {
+         "t": 1.74,
+         "g": 3
+        }
+       ],
+       "t": 0.0,
+       "color": "#ffd34d",
+       "scale": 1.15
+      }
+     },
+     {
+      "who": "gk",
+      "id": "gk",
+      "look": {
+       "name": "",
+       "num": 1,
+       "skin": "#d9a57f",
+       "hair": "#2b1b12",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#f2c230",
+        "shorts": "#22252d",
+        "socks": "#f2c230",
+        "text": "#22252d",
+        "trim": "#22252d"
+       }
+      },
+      "yaw": 0,
+      "pos": [
+       {
+        "t": -0.3,
+        "x": 1.0,
+        "z": 0.9,
+        "y": 0
+       },
+       {
+        "t": 0.35,
+        "x": 2.3,
+        "z": 0.7,
+        "y": 0,
+        "ease": "out"
+       },
+       {
+        "t": 1.2,
+        "x": 2.5,
+        "z": 0.7,
+        "y": 0,
+        "ease": "lin"
+       }
+      ],
+      "acts": [
+       {
+        "t": -0.2,
+        "a": "dive"
+       }
+      ],
+      "roll": [
+       {
+        "t": -0.25,
+        "v": 0
+       },
+       {
+        "t": 0.3,
+        "v": -78
+       }
+      ]
+     },
+     {
+      "who": "d1",
+      "id": "d1",
+      "look": {
+       "name": "",
+       "num": 4,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#2b6fd0",
+        "shorts": "#2b6fd0",
+        "socks": "#2b6fd0",
+        "text": "#ffffff",
+        "trim": "#ffffff"
+       }
+      },
+      "yaw": 180,
+      "pos": [
+       {
+        "t": -0.4,
+        "x": -3.1,
+        "z": 10.6,
+        "y": 0
+       },
+       {
+        "t": 1.5,
+        "x": -1.7,
+        "z": 8.4,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "t": 1.5,
+        "a": "despair",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "d2",
+      "id": "d2",
+      "look": {
+       "name": "",
+       "num": 5,
+       "skin": "#d9a988",
+       "hair": "#231810",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#2b6fd0",
+        "shorts": "#2b6fd0",
+        "socks": "#2b6fd0",
+        "text": "#ffffff",
+        "trim": "#ffffff"
+       }
+      },
+      "yaw": 180,
+      "pos": [
+       {
+        "t": -0.4,
+        "x": 3.9,
+        "z": 11.4,
+        "y": 0
+       },
+       {
+        "t": 1.9,
+        "x": 2.9,
+        "z": 8.6,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "t": 1.9,
+        "a": "slump",
+        "in": 0.3
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.2,
+       1.0,
+       -4.3
+      ],
+      "tgt": [
+       0.0,
+       1.25,
+       6.5
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       -0.1,
+       1.05,
+       -4.05
+      ],
+      "tgt": [
+       0.05,
+       1.25,
+       6.5
+      ],
+      "fov": 44,
+      "t": 2.6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "Then he never",
+     "lag": -0.12,
+     "transition": "cut",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "Hat-trick for United. [Then gone].",
+     "world": {
+      "set": "room",
+      "room": {
+       "color": "#a5152a",
+       "plates": {
+        "0": "GABRIEL"
+       },
+       "plateY": 1.42,
+       "spot": {
+        "x": 0.2,
+        "z": 2.5,
+        "i": [
+         {
+          "at": "never",
+          "lag": 1.5,
+          "v": 11
+         },
+         {
+          "at": "never",
+          "lag": 1.7,
+          "v": 4
+         }
+        ],
+        "angle": 0.42
+       },
+       "boots": [
+        0.34,
+        0.0,
+        0.9
+       ]
+      },
+      "bloom": 0.6,
+      "dim": [
+       {
+        "at": "never",
+        "lag": 1.2,
+        "v": 1
+       },
+       {
+        "at": "never",
+        "lag": 1.45,
+        "v": 0.3,
+        "ease": "step"
+       },
+       {
+        "at": "never",
+        "lag": 1.53,
+        "v": 0.8,
+        "ease": "step"
+       },
+       {
+        "at": "never",
+        "lag": 1.64,
+        "v": 0.3,
+        "ease": "step"
+       }
+      ],
+      "shadow": 4,
+      "shirts": [
+       {
+        "id": "his",
+        "kit": {
+         "shirt": "#d6283b",
+         "shorts": "#ffffff",
+         "socks": "#15161c",
+         "text": "#ffffff",
+         "trim": "#15161c"
+        },
+        "name": "Gabriel",
+        "x": 0,
+        "y": 1.885,
+        "z": 0.36,
+        "dropAt": "never",
+        "dropLag": -0.02
+       },
+       {
+        "id": "n-2",
+        "kit": {
+         "shirt": "#d6283b",
+         "shorts": "#ffffff",
+         "socks": "#15161c",
+         "text": "#ffffff",
+         "trim": "#15161c"
+        },
+        "name": "",
+        "num": 4,
+        "x": -2.5,
+        "y": 1.885,
+        "z": 0.36
+       },
+       {
+        "id": "n-1",
+        "kit": {
+         "shirt": "#d6283b",
+         "shorts": "#ffffff",
+         "socks": "#15161c",
+         "text": "#ffffff",
+         "trim": "#15161c"
+        },
+        "name": "",
+        "num": 8,
+        "x": -1.25,
+        "y": 1.885,
+        "z": 0.36
+       },
+       {
+        "id": "n1",
+        "kit": {
+         "shirt": "#d6283b",
+         "shorts": "#ffffff",
+         "socks": "#15161c",
+         "text": "#ffffff",
+         "trim": "#15161c"
+        },
+        "name": "",
+        "num": 10,
+        "x": 1.25,
+        "y": 1.885,
+        "z": 0.36
+       },
+       {
+        "id": "n2",
+        "kit": {
+         "shirt": "#d6283b",
+         "shorts": "#ffffff",
+         "socks": "#15161c",
+         "text": "#ffffff",
+         "trim": "#15161c"
+        },
+        "name": "",
+        "num": 11,
+        "x": 2.5,
+        "y": 1.885,
+        "z": 0.36
+       }
+      ],
+      "actors": [],
+      "cam": [
+       {
+        "pos": [
+         0.6,
+         1.45,
+         3.75
+        ],
+        "tgt": [
+         0.06,
+         1.42,
+         0.3
+        ],
+        "fov": 47,
+        "t": 0
+       },
+       {
+        "pos": [
+         0.12,
+         1.45,
+         3.3
+        ],
+        "tgt": [
+         0.0,
+         1.36,
+         0.3
+        ],
+        "fov": 47,
+        "t": 3.4,
+        "ease": "lin"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "JJ Gabriel scored a hat-trick for Man United. Then he never played for them again."
+  },
+  {
+   "kicker": "U18 Premier League · 2025-26",
+   "headline": "15 years old. [23 in 23].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ffd34d",
+   "card": [
+    {
+     "type": "claynum",
+     "text": "23",
+     "color": "#ffd34d",
+     "labelDy": 92,
+     "at": "twenty-three goals",
+     "lag": 1.1,
+     "y": 1560,
+     "size": 270,
+     "label": "goals in 23 league games (ESPN)",
+     "clear": false
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "gold",
+    "sun": [
+     0.45,
+     0.5,
+     0.74
+    ],
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 9,
+    "jump": 0.8,
+    "fill": 1.2,
+    "bloom": 0.7,
+    "drops": {
+     "at": "twenty-three goals",
+     "lag": -0.15,
+     "step": 0.075,
+     "spots": [
+      [
+       -1.04,
+       18.99
+      ],
+      [
+       0.0,
+       18.55
+      ],
+      [
+       1.04,
+       18.99
+      ],
+      [
+       -2.07,
+       18.9
+      ],
+      [
+       -1.21,
+       17.99
+      ],
+      [
+       0.0,
+       17.65
+      ],
+      [
+       1.21,
+       17.99
+      ],
+      [
+       2.07,
+       18.9
+      ],
+      [
+       -3.01,
+       18.66
+      ],
+      [
+       -2.29,
+       17.63
+      ],
+      [
+       -1.24,
+       16.94
+      ],
+      [
+       0.0,
+       16.7
+      ],
+      [
+       1.24,
+       16.94
+      ],
+      [
+       2.29,
+       17.63
+      ],
+      [
+       3.01,
+       18.66
+      ],
+      [
+       -3.8,
+       17.98
+      ],
+      [
+       -3.0,
+       16.92
+      ],
+      [
+       -1.92,
+       16.15
+      ],
+      [
+       -0.66,
+       15.75
+      ],
+      [
+       0.66,
+       15.75
+      ],
+      [
+       1.92,
+       16.15
+      ],
+      [
+       3.0,
+       16.92
+      ],
+      [
+       3.8,
+       17.98
+      ]
+     ],
+     "h": 6
+    },
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 20
+       }
+      ],
+      "yaw": [
+       {
+        "t": 0,
+        "v": 30
+       },
+       {
+        "t": 1.0,
+        "v": 0
+       }
+      ],
+      "idle": "hips",
+      "acts": [
+       {
+        "at": "under-eighteens",
+        "lag": 0.0,
+        "a": "arms",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Age 15",
+       "color": "#ffd34d",
+       "at": "fifteen",
+       "lag": -0.15,
+       "scale": 1.1
+      }
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       2.6,
+       1.4,
+       25.2
+      ],
+      "tgt": [
+       0.1,
+       1.35,
+       20
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       1.2,
+       2.3,
+       27.4
+      ],
+      "tgt": [
+       0,
+       1.0,
+       19.4
+      ],
+      "fov": 46,
+      "at": "twenty-three goals",
+      "lag": 0.2
+     },
+     {
+      "pos": [
+       -1.3,
+       3.5,
+       29.2
+      ],
+      "tgt": [
+       0,
+       0.55,
+       19.0
+      ],
+      "fov": 46,
+      "t": 6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "He was fifteen, with twenty-three goals in twenty-three league games for the under-eighteens."
+  },
+  {
+   "kicker": "Man United U19 5-0 Sabah",
+   "headline": "His debut: [hat-trick].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "vhs",
+   "vhsLabel": "10 SEPT 2026",
+   "vhsDur": 0.9,
+   "accent": "#ff4d5e",
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "night",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#2b6fd0",
+     "#d6283b"
+    ],
+    "shadow": 11,
+    "jump": [
+     {
+      "t": 0,
+      "v": 0.5
+     },
+     {
+      "at": "One.",
+      "lag": 0,
+      "v": 1.5
+     }
+    ],
+    "bloom": 0.85,
+    "screen": {
+     "x": 0,
+     "y": 7.3,
+     "z": -3.2,
+     "w": 6.9,
+     "h": 6.5,
+     "title": "GABRIEL HAT-TRICK",
+     "sub": "UEFA YOUTH LEAGUE",
+     "rows": [
+      {
+       "at": "One.",
+       "lag": -0.05,
+       "text": "45'",
+       "sub": "GOAL 1"
+      },
+      {
+       "at": "Two.",
+       "lag": -0.05,
+       "text": "85'",
+       "sub": "GOAL 2"
+      },
+      {
+       "at": "Three.",
+       "lag": -0.05,
+       "text": "87'",
+       "sub": "GOAL 3"
+      }
+     ],
+     "foot": {
+      "at": "United's youngest",
+      "lag": 0,
+      "text": "FULL TIME 5-0"
+     }
+    },
+    "shakes": [
+     {
+      "at": "One.",
+      "lag": 0.0,
+      "amp": 0.22,
+      "dur": 0.45
+     },
+     {
+      "at": "Two.",
+      "lag": 0.0,
+      "amp": 0.22,
+      "dur": 0.45
+     },
+     {
+      "at": "Three.",
+      "lag": 0.0,
+      "amp": 0.22,
+      "dur": 0.45
+     }
+    ],
+    "confettiAt": "United's youngest",
+    "confettiC": [
+     [
+      2.2,
+      0.2,
+      0.3
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2.2,
+      1.6,
+      0.3
+     ]
+    ],
+    "confettiZ": 6,
+    "fireworks": [
+     {
+      "at": "One.",
+      "lag": 0.0,
+      "x": -5.5,
+      "y": 14.5,
+      "z": -16,
+      "s": 0.8,
+      "c": [
+       2.4,
+       0.5,
+       0.5
+      ]
+     },
+     {
+      "at": "Two.",
+      "lag": 0.0,
+      "x": 5.5,
+      "y": 16,
+      "z": -16,
+      "s": 0.8,
+      "c": [
+       2.4,
+       2.2,
+       2.2
+      ]
+     },
+     {
+      "at": "Three.",
+      "lag": 0.0,
+      "x": -4.5,
+      "y": 17.5,
+      "z": -16,
+      "s": 0.8,
+      "c": [
+       2.4,
+       1.6,
+       0.4
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": 172
+       },
+       {
+        "at": "One.",
+        "lag": -0.85,
+        "v": 172
+       },
+       {
+        "at": "One.",
+        "lag": -0.3,
+        "v": 4
+       }
+      ],
+      "pos": [
+       {
+        "t": 0,
+        "x": -0.5,
+        "z": 15.5,
+        "y": 0
+       },
+       {
+        "at": "One.",
+        "lag": -0.5,
+        "x": -0.1,
+        "z": 11.6,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "at": "Three.",
+        "lag": 0.5,
+        "x": 0.15,
+        "z": 14.6,
+        "y": 0,
+        "ease": "io"
+       },
+       {
+        "t": 9,
+        "x": 0.2,
+        "z": 15.0,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "One.",
+        "lag": -0.1,
+        "a": "fist",
+        "in": 0.2,
+        "hold": 0.5
+       },
+       {
+        "at": "Two.",
+        "lag": -0.05,
+        "a": "arms",
+        "in": 0.22
+       }
+      ]
+     },
+     {
+      "who": "m1",
+      "id": "m1",
+      "look": {
+       "name": "",
+       "num": 6,
+       "skin": "#8a5a3c",
+       "hair": "#141010",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -3.4,
+        "z": 13.5,
+        "y": 0
+       },
+       {
+        "at": "Two.",
+        "lag": 0,
+        "x": -3.2,
+        "z": 12.6,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "at": "United's youngest",
+        "lag": 0.7,
+        "x": -0.95,
+        "z": 14.2,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Two.",
+        "lag": 0.1,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     },
+     {
+      "who": "m2",
+      "id": "m2",
+      "look": {
+       "name": "",
+       "num": 11,
+       "skin": "#d8a67f",
+       "hair": "#2b1b12",
+       "hairStyle": "curly",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 3.6,
+        "z": 12.5,
+        "y": 0
+       },
+       {
+        "at": "Two.",
+        "lag": 0,
+        "x": 3.4,
+        "z": 12.0,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "at": "United's youngest",
+        "lag": 0.9,
+        "x": 1.25,
+        "z": 14.0,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Two.",
+        "lag": 0.2,
+        "a": "fist",
+        "in": 0.3
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       1.5,
+       1.5,
+       21.5
+      ],
+      "tgt": [
+       0.2,
+       3.9,
+       4
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.9,
+       1.35,
+       21.6
+      ],
+      "tgt": [
+       0.1,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "at": "One.",
+      "lag": 0.0
+     },
+     {
+      "pos": [
+       0.5,
+       1.35,
+       21.0
+      ],
+      "tgt": [
+       0.1,
+       5.0,
+       0
+      ],
+      "fov": 50,
+      "at": "Three.",
+      "lag": 0.55,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.35,
+       1.5,
+       19.3
+      ],
+      "tgt": [
+       0.1,
+       3.0,
+       8
+      ],
+      "fov": 50,
+      "t": 8.4
+     }
+    ]
+   },
+   "vo": "In September came his Youth League debut. One. Two. Three. United's youngest ever hat-trick in the competition."
+  },
+  {
+   "kicker": "September 2026 · reported by ESPN and Sky",
+   "headline": "Days later, [he asks to leave].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "whipDir": -1,
+   "accent": "#ff4d5e",
+   "hold": 0.3,
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "tunnel",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 9,
+    "shadowAt": [
+     0,
+     1,
+     79
+    ],
+    "fill": 2.6,
+    "bloom": 0.9,
+    "tunnel": {
+     "z0": 60,
+     "z1": 84,
+     "from": "#a5152a",
+     "to": "#f2f3f6",
+     "words": [
+      "UNITED",
+      "MADRID"
+     ],
+     "doors": {
+      "label": "FIRST TEAM",
+      "at": "the first team",
+      "lag": -0.05
+     }
+    },
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": 0
+       },
+       {
+        "at": "he asked",
+        "lag": -0.15,
+        "v": 0
+       },
+       {
+        "at": "he asked",
+        "lag": 0.35,
+        "v": 180
+       }
+      ],
+      "dust": false,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "z": 81.6,
+        "y": 0
+       },
+       {
+        "at": "he asked",
+        "lag": 0.1,
+        "x": 0,
+        "z": 81.6,
+        "y": 0
+       },
+       {
+        "at": "Reports say",
+        "lag": 1.3,
+        "x": -1.15,
+        "z": 73.0,
+        "y": 0,
+        "ease": "lin"
+       }
+      ],
+      "acts": [
+       {
+        "t": 0,
+        "a": "lookUp",
+        "in": 0.1,
+        "hold": 0.5
+       }
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "the first team",
+      "lag": 0,
+      "amp": 0.05,
+      "dur": 0.4
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.75,
+       1.5,
+       76.6
+      ],
+      "tgt": [
+       0.05,
+       1.5,
+       84
+      ],
+      "fov": 48,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.55,
+       1.5,
+       76.0
+      ],
+      "tgt": [
+       0.0,
+       1.5,
+       84
+      ],
+      "fov": 48,
+      "at": "Reports say",
+      "lag": -0.1,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.1,
+       1.5,
+       77.6
+      ],
+      "tgt": [
+       0.0,
+       1.95,
+       84
+      ],
+      "fov": 46,
+      "at": "the first team",
+      "lag": 0.0
+     },
+     {
+      "pos": [
+       0.0,
+       1.5,
+       78.1
+      ],
+      "tgt": [
+       0.0,
+       1.98,
+       84
+      ],
+      "fov": 46,
+      "t": 7,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Days later, he asked to leave. Reports say it was about one thing: the first team."
+  },
+  {
+   "kicker": "31 December 2026 · official",
+   "headline": "JJ Gabriel joins [Real Madrid].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "cut",
+   "accent": "#ffd34d",
+   "hold": 0.3,
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#1b2340",
+      "#b8862a"
+     ],
+     "bg": "#eef0f5"
+    },
+    "mood": [
+     {
+      "t": 0,
+      "m": "tunnel"
+     },
+     {
+      "at": "He's joining",
+      "lag": 0.5,
+      "m": "nightgold",
+      "dur": 0.6
+     }
+    ],
+    "crowd": [
+     "#ffffff",
+     "#f2f3f6",
+     "#ffffff",
+     "#e6c25a",
+     "#dfe3ee"
+    ],
+    "shadow": 9,
+    "fill": 2.4,
+    "bloom": 0.9,
+    "sat": 1.0,
+    "jump": 1.3,
+    "tunnel": {
+     "z0": 60,
+     "z1": 84,
+     "from": "#a5152a",
+     "to": "#f2f3f6",
+     "words": [
+      "UNITED",
+      "MADRID"
+     ]
+    },
+    "fireworks": [
+     {
+      "t": -0.2,
+      "x": -7,
+      "y": 21,
+      "z": -20,
+      "s": 1.5,
+      "c": [
+       2.4,
+       1.8,
+       0.5
+      ]
+     },
+     {
+      "t": 0.5,
+      "x": 6,
+      "y": 25,
+      "z": -24,
+      "s": 1.5,
+      "c": [
+       2.2,
+       2.2,
+       2.6
+      ]
+     },
+     {
+      "t": 1.1,
+      "x": -2,
+      "y": 28,
+      "z": -22,
+      "s": 1.5,
+      "c": [
+       2.5,
+       1.5,
+       0.4
+      ]
+     },
+     {
+      "t": 1.7,
+      "x": 8,
+      "y": 22,
+      "z": -20,
+      "s": 1.5,
+      "c": [
+       2.4,
+       2.4,
+       2.6
+      ]
+     },
+     {
+      "t": 2.3,
+      "x": -8,
+      "y": 26,
+      "z": -24,
+      "s": 1.5,
+      "c": [
+       2.5,
+       1.7,
+       0.4
+      ]
+     },
+     {
+      "t": 2.9,
+      "x": 3,
+      "y": 24,
+      "z": -18,
+      "s": 1.5,
+      "c": [
+       2.2,
+       2.2,
+       2.6
+      ]
+     },
+     {
+      "t": 3.5,
+      "x": -4,
+      "y": 29,
+      "z": -24,
+      "s": 1.5,
+      "c": [
+       2.5,
+       1.6,
+       0.4
+      ]
+     },
+     {
+      "t": 4.1,
+      "x": 7,
+      "y": 27,
+      "z": -22,
+      "s": 1.5,
+      "c": [
+       2.3,
+       2.3,
+       2.6
+      ]
+     }
+    ],
+    "glows": [
+     {
+      "at": "He's joining",
+      "lag": 0.0,
+      "x": 0,
+      "y": 1.2,
+      "z": 62,
+      "s": 3.4,
+      "dur": 0.7,
+      "c": [
+       5,
+       4.7,
+       4
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": 180,
+      "dust": false,
+      "untilAt": "He's joining",
+      "untilLag": 0.02,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0.0,
+        "z": 80.5,
+        "y": 0
+       },
+       {
+        "at": "He's joining",
+        "lag": -0.05,
+        "x": 0.0,
+        "z": 62.2,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "at": "He's joining",
+        "lag": 2.9,
+        "x": 0.0,
+        "z": 51.5,
+        "y": 0,
+        "ease": "out"
+       }
+      ]
+     },
+     {
+      "who": "jjw",
+      "id": "jjw",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#f6f7fa",
+        "shorts": "#f6f7fa",
+        "socks": "#f6f7fa",
+        "text": "#1b2340",
+        "trim": "#d8a93a"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": 180,
+      "fromAt": "He's joining",
+      "fromLag": 0.02,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0.0,
+        "z": 80.5,
+        "y": 0
+       },
+       {
+        "at": "He's joining",
+        "lag": -0.05,
+        "x": 0.0,
+        "z": 62.2,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "at": "He's joining",
+        "lag": 2.9,
+        "x": 0.0,
+        "z": 51.5,
+        "y": 0,
+        "ease": "out"
+       }
+      ],
+      "acts": [
+       {
+        "at": "Real Madrid",
+        "lag": 0.1,
+        "a": "arms",
+        "in": 0.35
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.65,
+       4.6
+      ],
+      "tgt": [
+       0,
+       1.25,
+       -3
+      ],
+      "fov": 50,
+      "on": "jj",
+      "fixTgt": false,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.1,
+       1.7,
+       4.3
+      ],
+      "tgt": [
+       0,
+       1.5,
+       -4
+      ],
+      "fov": 50,
+      "on": "jjw",
+      "at": "He's joining",
+      "lag": -0.05,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.5,
+       1.5,
+       4.9
+      ],
+      "tgt": [
+       0,
+       3.1,
+       -6
+      ],
+      "fov": 52,
+      "on": "jjw",
+      "t": 6.0
+     }
+    ]
+   },
+   "vo": "On New Year's Eve, both clubs confirmed it. He's joining Real Madrid."
+  },
+  {
+   "kicker": "UEFA Youth League rules",
+   "headline": "Here's the [weird part].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "vhs",
+   "vhsLabel": "REWIND",
+   "vhsDur": 1.5,
+   "accent": "#ff4d5e",
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "night",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 9,
+    "jump": 1.0,
+    "ball": [
+     {
+      "t": 0,
+      "x": 2.3,
+      "y": 1.7,
+      "z": -1.9
+     },
+     {
+      "t": 0.55,
+      "x": 2.3,
+      "y": 1.7,
+      "z": -1.9
+     },
+     {
+      "t": 1.35,
+      "x": 0.15,
+      "y": 0.13,
+      "z": 10.6,
+      "ease": "lin"
+     },
+     {
+      "t": 2.6,
+      "x": -0.6,
+      "y": 0.13,
+      "z": 13.4,
+      "ease": "lin"
+     }
+    ],
+    "spin": -9,
+    "nets": [
+     {
+      "t": -0.1,
+      "hit": [
+       2.3,
+       1.7
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": 188,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0.3,
+        "z": 10.0,
+        "y": 0
+       },
+       {
+        "t": 1.0,
+        "x": 0.0,
+        "z": 11.3,
+        "y": 0,
+        "ease": "lin"
+       },
+       {
+        "t": 2.6,
+        "x": -0.8,
+        "z": 14.2,
+        "y": 0,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "gk",
+      "id": "gk",
+      "look": {
+       "name": "",
+       "num": 1,
+       "skin": "#d9a57f",
+       "hair": "#2b1b12",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#f2c230",
+        "shorts": "#22252d",
+        "socks": "#f2c230",
+        "text": "#22252d",
+        "trim": "#22252d"
+       }
+      },
+      "yaw": 0,
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.9,
+        "z": 0.5,
+        "y": 0
+       },
+       {
+        "t": 1.3,
+        "x": 0.2,
+        "z": 0.7,
+        "y": 0,
+        "ease": "io"
+       }
+      ],
+      "pose": null,
+      "acts": [],
+      "roll": [
+       {
+        "t": 0.2,
+        "v": -62
+       },
+       {
+        "t": 1.0,
+        "v": 0
+       }
+      ]
+     },
+     {
+      "who": "d1",
+      "id": "d1",
+      "look": {
+       "name": "",
+       "num": 4,
+       "skin": "#e6b793",
+       "hair": "#2c1e15",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#2b6fd0",
+        "shorts": "#2b6fd0",
+        "socks": "#2b6fd0",
+        "text": "#ffffff",
+        "trim": "#ffffff"
+       }
+      },
+      "yaw": 20,
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.2,
+        "z": 7.2,
+        "y": 0
+       },
+       {
+        "t": 2.6,
+        "x": -2.2,
+        "z": 10.2,
+        "y": 0,
+        "ease": "lin"
+       }
+      ]
+     },
+     {
+      "who": "d2",
+      "id": "d2",
+      "look": {
+       "name": "",
+       "num": 5,
+       "skin": "#d9a988",
+       "hair": "#231810",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#2b6fd0",
+        "shorts": "#2b6fd0",
+        "socks": "#2b6fd0",
+        "text": "#ffffff",
+        "trim": "#ffffff"
+       }
+      },
+      "yaw": -10,
+      "pos": [
+       {
+        "t": 0,
+        "x": 2.2,
+        "z": 6.4,
+        "y": 0
+       },
+       {
+        "t": 2.6,
+        "x": 2.9,
+        "z": 9.0,
+        "y": 0,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -4.4,
+       1.6,
+       18.4
+      ],
+      "tgt": [
+       0.5,
+       1.5,
+       5.0
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       -4.2,
+       1.7,
+       20.6
+      ],
+      "tgt": [
+       0.2,
+       1.4,
+       8.0
+      ],
+      "fov": 46,
+      "t": 3,
+      "ease": "lin"
+     }
+    ]
+   },
+   "shots": [
+    {
+     "at": "That hat-trick",
+     "lag": -0.1,
+     "transition": "cut",
+     "scene": {
+      "type": "world3d"
+     },
+     "headline": "No Youth League [for Madrid].",
+     "world": {
+      "set": "stadium",
+      "ads": {
+       "text": [
+        "THEO6K"
+       ],
+       "colors": [
+        "#1b2340",
+        "#b8862a"
+       ],
+       "bg": "#eef0f5"
+      },
+      "mood": "tunnel",
+      "crowd": [
+       "#ffffff",
+       "#f2f3f6",
+       "#ffffff",
+       "#e6c25a",
+       "#dfe3ee"
+      ],
+      "shadow": 9,
+      "shadowAt": [
+       0,
+       1,
+       67
+      ],
+      "fill": 2.6,
+      "bloom": 0.85,
+      "tunnel": {
+       "z0": 60,
+       "z1": 84,
+       "from": "#a5152a",
+       "to": "#f2f3f6",
+       "words": [
+        "UNITED",
+        "MADRID"
+       ],
+       "shutter": {
+        "at": "can't play",
+        "lag": 0.1,
+        "z": 63.2,
+        "label": "YOUTH LEAGUE\nCLOSED",
+        "sub": "ONE CLUB PER SEASON"
+       }
+      },
+      "actors": [
+       {
+        "who": "jjw",
+        "id": "jjw",
+        "look": {
+         "name": "Gabriel",
+         "num": "",
+         "skin": "#e3b692",
+         "hair": "#3a2618",
+         "hairStyle": "long",
+         "kit": {
+          "shirt": "#f6f7fa",
+          "shorts": "#f6f7fa",
+          "socks": "#f6f7fa",
+          "text": "#1b2340",
+          "trim": "#d8a93a"
+         },
+         "boots": "#f4f4f4"
+        },
+        "yaw": 180,
+        "dust": false,
+        "pos": [
+         {
+          "t": 0,
+          "x": 0.0,
+          "z": 74.5,
+          "y": 0
+         },
+         {
+          "at": "can't play",
+          "lag": -0.1,
+          "x": 0.0,
+          "z": 66.6,
+          "y": 0,
+          "ease": "lin"
+         },
+         {
+          "at": "can't play",
+          "lag": 0.35,
+          "x": 0.0,
+          "z": 65.9,
+          "y": 0,
+          "ease": "out"
+         }
+        ],
+        "acts": [
+         {
+          "at": "can't play",
+          "lag": 0.15,
+          "a": "despair",
+          "in": 0.25,
+          "hold": 1.5,
+          "out": 0.4
+         },
+         {
+          "at": "One club",
+          "lag": 0.0,
+          "a": "shrug",
+          "in": 0.3
+         }
+        ]
+       }
+      ],
+      "shakes": [
+       {
+        "at": "can't play",
+        "lag": 0.1,
+        "amp": 0.3,
+        "dur": 0.7
+       }
+      ],
+      "cam": [
+       {
+        "pos": [
+         0.7,
+         2.1,
+         79.2
+        ],
+        "tgt": [
+         0,
+         1.5,
+         66
+        ],
+        "fov": 46,
+        "t": 0
+       },
+       {
+        "pos": [
+         0.45,
+         2.5,
+         72.6
+        ],
+        "tgt": [
+         0,
+         1.75,
+         63.4
+        ],
+        "fov": 48,
+        "at": "can't play",
+        "lag": 0.1,
+        "ease": "lin"
+       },
+       {
+        "pos": [
+         0.1,
+         2.5,
+         72.0
+        ],
+        "tgt": [
+         0,
+         1.72,
+         63.4
+        ],
+        "fov": 48,
+        "at": "One club",
+        "lag": -0.35,
+        "ease": "lin"
+       },
+       {
+        "pos": [
+         -1.35,
+         1.75,
+         63.75
+        ],
+        "tgt": [
+         0.05,
+         1.5,
+         66.4
+        ],
+        "fov": 62,
+        "at": "One club",
+        "lag": 0.55
+       },
+       {
+        "pos": [
+         -1.15,
+         1.7,
+         63.65
+        ],
+        "tgt": [
+         0.05,
+         1.52,
+         66.4
+        ],
+        "fov": 60,
+        "t": 9,
+        "ease": "lin"
+       }
+      ],
+      "labels": [
+       {
+        "x": 0,
+        "y": 2.45,
+        "z": 68,
+        "text": "Played for United",
+        "sub": "10 SEPTEMBER",
+        "at": "That hat-trick",
+        "lag": 0.35,
+        "untilAt": "can't play",
+        "untilLag": -0.1,
+        "color": "#ff5a66"
+       },
+       {
+        "x": 0,
+        "y": 0.75,
+        "z": 65.9,
+        "text": "One club",
+        "sub": "PER SEASON",
+        "at": "One club",
+        "lag": 0.45,
+        "color": "#ffd34d"
+       }
+      ]
+     }
+    }
+   ],
+   "vo": "But here's where it gets weird. That hat-trick game means he can't play in the Youth League for Madrid this season. One club per season."
+  },
+  {
+   "kicker": "Man United, 2012 and 2016",
+   "headline": "Remember [Pogba]?",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ffd34d",
+   "hold": 0.3,
+   "card": [
+    {
+     "type": "ledger",
+     "at": "Paul Pogba",
+     "lag": 0.0,
+     "y": 1570,
+     "title": "Pogba leaves United",
+     "sub": "Accounts · 2012",
+     "step": 0.35,
+     "rows": [
+      [
+       "Joins",
+       "Juventus"
+      ],
+      [
+       "Aged",
+       "19"
+      ]
+     ],
+     "total": {
+      "label": "Reported fee",
+      "value": 800000,
+      "prefix": "£"
+     },
+     "hideAt": "Four years later",
+     "hideLag": -0.05,
+     "clear": false
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "night",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 10,
+    "jump": 0.7,
+    "coins": [
+     {
+      "x": 0,
+      "z": 20,
+      "r": 0.95,
+      "h": 0.11,
+      "n": [
+       {
+        "t": -1,
+        "v": 1
+       },
+       {
+        "at": "Four years later",
+        "lag": 0.25,
+        "v": 1
+       },
+       {
+        "at": "to get him back",
+        "lag": 0.0,
+        "v": 112,
+        "ease": "io"
+       }
+      ],
+      "y": [
+       {
+        "t": 0,
+        "v": 5
+       },
+       {
+        "t": 0.42,
+        "v": 0,
+        "ease": "in"
+       }
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "t": 0.42,
+      "amp": 0.2,
+      "dur": 0.5
+     }
+    ],
+    "actors": [
+     {
+      "who": "pog",
+      "id": "pog",
+      "look": {
+       "name": "Pogba",
+       "num": 6,
+       "skin": "#7a4a30",
+       "hair": "#120e0d",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "beard": "#1a120e",
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "t": 0,
+        "v": -20
+       },
+       {
+        "t": 1.2,
+        "v": 0
+       }
+      ],
+      "dust": false,
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 5.11,
+        "z": 20
+       },
+       {
+        "t": 0.42,
+        "x": 0,
+        "y": 0.11,
+        "z": 20,
+        "ease": "in"
+       },
+       {
+        "at": "Four years later",
+        "lag": 0.25,
+        "v": 1,
+        "x": 0,
+        "z": 20,
+        "y": 0.11
+       },
+       {
+        "at": "to get him back",
+        "lag": 0.0,
+        "v": 112,
+        "ease": "io",
+        "x": 0,
+        "z": 20,
+        "y": 12.32
+       }
+      ],
+      "idle": "hips",
+      "acts": [
+       {
+        "at": "Four years later",
+        "lag": 0.35,
+        "a": "flail",
+        "in": 0.3,
+        "hold": 0.9,
+        "out": 0.4
+       },
+       {
+        "at": "to get him back",
+        "lag": -0.1,
+        "a": "arms",
+        "in": 0.35
+       }
+      ],
+      "tag": {
+       "text": "Pogba",
+       "color": "#d6283b",
+       "at": "Paul Pogba",
+       "lag": -0.1,
+       "scale": 1.05,
+       "untilAt": "Four years later",
+       "untilLag": 0.1
+      }
+     }
+    ],
+    "labels": [
+     {
+      "x": 0,
+      "y": 10.82,
+      "z": 21.2,
+      "text": "£89.3m",
+      "sub": "2016, A WORLD RECORD THEN",
+      "at": "eighty-nine",
+      "lag": 0.75,
+      "color": "#ffd34d",
+      "scale": 1.25
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       1.5,
+       1.5,
+       26.6
+      ],
+      "tgt": [
+       0,
+       0.95,
+       20
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.9,
+       1.3,
+       25.9
+      ],
+      "tgt": [
+       0,
+       0.75,
+       20
+      ],
+      "fov": 46,
+      "at": "Four years later",
+      "lag": 0.2,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.7,
+       13.22,
+       28.0
+      ],
+      "tgt": [
+       0,
+       12.870000000000001,
+       20
+      ],
+      "fov": 50,
+      "at": "to get him back",
+      "lag": 0.0,
+      "ease": "io"
+     },
+     {
+      "pos": [
+       -0.6,
+       13.82,
+       27.2
+      ],
+      "tgt": [
+       0,
+       13.02,
+       20
+      ],
+      "fov": 50,
+      "t": 12,
+      "ease": "out"
+     }
+    ]
+   },
+   "vo": "And United have been here before. Paul Pogba left in 2012, for a reported eight hundred thousand pounds. Four years later, they paid eighty-nine million to get him back."
+  },
+  {
+   "kicker": "Real Madrid, 2015 to 2021",
+   "headline": "So have [Real Madrid].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "sweep",
+   "accent": "#ffd34d",
+   "hold": 0.3,
+   "world": {
+    "set": "room",
+    "room": {
+     "color": "#c9962f",
+     "wall": "#d9dde6",
+     "plates": {
+      "-1": "REAL MADRID",
+      "4": "ARSENAL"
+     },
+     "plateY": 0.9,
+     "spot": {
+      "x": -0.9,
+      "z": 3.0,
+      "i": 5,
+      "tx": -1.0
+     }
+    },
+    "mood": "room",
+    "shadow": 6,
+    "bloom": 0.7,
+    "shirts": [
+     {
+      "id": "od",
+      "kit": {
+       "shirt": "#f6f7fa",
+       "shorts": "#f6f7fa",
+       "socks": "#f6f7fa",
+       "text": "#1b2340",
+       "trim": "#d8a93a"
+      },
+      "name": "Ødegaard",
+      "x": -1.25,
+      "y": 1.885,
+      "z": 0.36,
+      "sway": 1.6,
+      "keys": [
+       {
+        "at": "Martin",
+        "lag": -0.35,
+        "x": -1.05,
+        "y": 1.3,
+        "z": 4.6,
+        "spin": 40,
+        "rz": 18
+       },
+       {
+        "at": "Martin",
+        "lag": 0.2,
+        "x": -1.25,
+        "y": 1.885,
+        "z": 0.36,
+        "spin": 0,
+        "rz": 0,
+        "ease": "out"
+       }
+      ]
+     },
+     {
+      "id": "Heerenveen",
+      "kit": {
+       "shirt": "#1f4fa8",
+       "stripes": [
+        "#1f4fa8",
+        "#ffffff"
+       ],
+       "text": "#d6283b",
+       "trim": "#1f4fa8"
+      },
+      "name": "Ødegaard",
+      "x": 1.25,
+      "y": 1.885,
+      "z": 0.36
+     },
+     {
+      "id": "Vitesse",
+      "kit": {
+       "shirt": "#f5cf1b",
+       "stripes": [
+        "#f5cf1b",
+        "#15161c"
+       ],
+       "text": "#ffffff",
+       "trim": "#15161c"
+      },
+      "name": "Ødegaard",
+      "x": 2.5,
+      "y": 1.885,
+      "z": 0.36
+     },
+     {
+      "id": "R. Sociedad",
+      "kit": {
+       "shirt": "#1f5fc4",
+       "stripes": [
+        "#1f5fc4",
+        "#ffffff"
+       ],
+       "text": "#1b2340",
+       "trim": "#1f5fc4"
+      },
+      "name": "Ødegaard",
+      "x": 3.75,
+      "y": 1.885,
+      "z": 0.36
+     },
+     {
+      "id": "ars",
+      "kit": {
+       "shirt": "#e0202e",
+       "shorts": "#ffffff",
+       "socks": "#e0202e",
+       "text": "#ffffff",
+       "trim": "#ffffff",
+       "sleeve": "#ffffff",
+       "armband": "#ffd34d"
+      },
+      "name": "Ødegaard",
+      "num": 8,
+      "x": 5.0,
+      "y": 1.885,
+      "z": 0.36
+     },
+     {
+      "id": "w-3",
+      "kit": {
+       "shirt": "#f6f7fa",
+       "shorts": "#f6f7fa",
+       "socks": "#f6f7fa",
+       "text": "#1b2340",
+       "trim": "#d8a93a"
+      },
+      "num": 7,
+      "name": "",
+      "x": -3.75,
+      "y": 1.885,
+      "z": 0.36
+     },
+     {
+      "id": "w-2",
+      "kit": {
+       "shirt": "#f6f7fa",
+       "shorts": "#f6f7fa",
+       "socks": "#f6f7fa",
+       "text": "#1b2340",
+       "trim": "#d8a93a"
+      },
+      "num": 9,
+      "name": "",
+      "x": -2.5,
+      "y": 1.885,
+      "z": 0.36
+     }
+    ],
+    "drops": {
+     "at": "He played",
+     "lag": 0.0,
+     "step": 0.085,
+     "h": 2.3,
+     "spots": [
+      [
+       -1.35,
+       1.35
+      ],
+      [
+       -0.93,
+       1.35
+      ],
+      [
+       -0.51,
+       1.35
+      ],
+      [
+       -0.09,
+       1.35
+      ],
+      [
+       0.33,
+       1.35
+      ],
+      [
+       0.75,
+       1.35
+      ],
+      [
+       -1.35,
+       1.85
+      ],
+      [
+       -0.93,
+       1.85
+      ],
+      [
+       -0.51,
+       1.85
+      ],
+      [
+       -0.09,
+       1.85
+      ],
+      [
+       0.33,
+       1.85
+      ]
+     ]
+    },
+    "labels": [
+     {
+      "x": -0.35,
+      "y": 0.42,
+      "z": 2.0,
+      "text": "11 games",
+      "sub": "IN 6 YEARS AT MADRID",
+      "at": "eleven",
+      "lag": 0.25,
+      "untilAt": "Then he left",
+      "untilLag": 0.1,
+      "color": "#ffd34d"
+     },
+     {
+      "x": 1.25,
+      "y": 1.0,
+      "z": 0.7,
+      "text": "Heerenveen",
+      "sub": "LOAN",
+      "at": "Then he left",
+      "lag": 0.0,
+      "untilAt": "became Arsenal's",
+      "untilLag": 0.35,
+      "color": "#ffffff",
+      "scale": 0.8
+     },
+     {
+      "x": 2.5,
+      "y": 1.0,
+      "z": 0.7,
+      "text": "Vitesse",
+      "sub": "LOAN",
+      "at": "Then he left",
+      "lag": 0.0,
+      "untilAt": "became Arsenal's",
+      "untilLag": 0.35,
+      "color": "#ffffff",
+      "scale": 0.8
+     },
+     {
+      "x": 3.75,
+      "y": 1.0,
+      "z": 0.7,
+      "text": "R. Sociedad",
+      "sub": "LOAN",
+      "at": "Then he left",
+      "lag": 0.0,
+      "untilAt": "became Arsenal's",
+      "untilLag": 0.35,
+      "color": "#ffffff",
+      "scale": 0.8
+     }
+    ],
+    "actors": [
+     {
+      "who": "od",
+      "id": "od",
+      "look": {
+       "name": "Ødegaard",
+       "num": "",
+       "skin": "#f3cfb4",
+       "hair": "#a9793f",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#f6f7fa",
+        "shorts": "#f6f7fa",
+        "socks": "#f6f7fa",
+        "text": "#1b2340",
+        "trim": "#d8a93a"
+       },
+       "boots": "#f4f4f4"
+      },
+      "yaw": [
+       {
+        "at": "Martin",
+        "lag": 0.9,
+        "v": -90
+       },
+       {
+        "at": "Martin",
+        "lag": 1.25,
+        "v": 4
+       }
+      ],
+      "dust": false,
+      "pos": [
+       {
+        "at": "Martin",
+        "lag": -0.3,
+        "x": 1.75,
+        "z": 0.95,
+        "y": 0
+       },
+       {
+        "at": "Martin",
+        "lag": 1.0,
+        "x": -0.30000000000000004,
+        "z": 0.95,
+        "y": 0,
+        "ease": "lin"
+       }
+      ],
+      "acts": [
+       {
+        "at": "He played",
+        "lag": 0.3,
+        "a": "shrug",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Aged 16",
+       "color": "#ffd34d",
+       "at": "at sixteen",
+       "lag": -0.15,
+       "scale": 0.9
+      }
+     },
+     {
+      "who": "oda",
+      "id": "oda",
+      "look": {
+       "name": "Ødegaard",
+       "num": 8,
+       "skin": "#f3cfb4",
+       "hair": "#a9793f",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#e0202e",
+        "shorts": "#ffffff",
+        "socks": "#e0202e",
+        "text": "#ffffff",
+        "trim": "#ffffff",
+        "sleeve": "#ffffff"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 5.95,
+        "y": 0,
+        "z": 1.0
+       }
+      ],
+      "yaw": -8,
+      "dust": false,
+      "acts": [
+       {
+        "at": "became Arsenal's",
+        "lag": 0.15,
+        "a": "arms",
+        "in": 0.3
+       }
+      ],
+      "tag": {
+       "text": "Arsenal captain",
+       "color": "#ff5a66",
+       "at": "became Arsenal's",
+       "lag": 0.3,
+       "scale": 0.9
+      }
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       -0.35,
+       1.5,
+       5.4
+      ],
+      "tgt": [
+       -0.8300000000000001,
+       1.35,
+       0.5
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       -0.7,
+       1.45,
+       4.7
+      ],
+      "tgt": [
+       -0.8,
+       1.2,
+       0.6
+      ],
+      "fov": 46,
+      "at": "Then he left",
+      "lag": -0.05,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       5.3,
+       1.45,
+       5.3
+      ],
+      "tgt": [
+       5.5,
+       1.4,
+       0.6
+      ],
+      "fov": 46,
+      "at": "became Arsenal's",
+      "lag": 0.2,
+      "ease": "io"
+     },
+     {
+      "pos": [
+       5.6,
+       1.45,
+       4.9
+      ],
+      "tgt": [
+       5.55,
+       1.4,
+       0.6
+      ],
+      "fov": 46,
+      "t": 11,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "But Madrid have been here too. Martin Ødegaard also joined at sixteen. He played eleven games. Then he left, and became Arsenal's captain."
+  },
+  {
+   "kicker": "You decide",
+   "headline": "Next [Pogba]? Or next [Ødegaard]?",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ffd34d",
+   "hold": 0.6,
+   "card": [
+    {
+     "type": "stamp",
+     "text": "COMMENT YOUR PICK",
+     "at": "Ødegaard?",
+     "lag": 0.2,
+     "y": 1690,
+     "size": 76,
+     "color": "#ffd34d",
+     "rot": -0.03,
+     "plate": 0.85,
+     "clear": false
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "mood": "night",
+    "crowd": {
+     "left": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ],
+     "right": [
+      "#ffffff",
+      "#f2f3f6",
+      "#ffffff",
+      "#e6c25a",
+      "#dfe3ee"
+     ]
+    },
+    "shadow": 13,
+    "jump": 1.0,
+    "bloom": 0.85,
+    "fill": 1.5,
+    "shirts": [
+     {
+      "id": "p",
+      "kit": {
+       "shirt": "#d6283b",
+       "shorts": "#ffffff",
+       "socks": "#15161c",
+       "text": "#ffffff",
+       "trim": "#15161c"
+      },
+      "name": "Pogba",
+      "num": 6,
+      "x": -1.62,
+      "y": 5.15,
+      "z": 15,
+      "s": 3.5,
+      "sway": 0.8,
+      "hanger": false,
+      "keys": [
+       {
+        "at": "the next Pogba",
+        "lag": -0.35,
+        "x": -1.62,
+        "y": 12.0,
+        "z": 15,
+        "s": 3.5
+       },
+       {
+        "at": "the next Pogba",
+        "lag": 0.15,
+        "x": -1.62,
+        "y": 5.15,
+        "z": 15,
+        "s": 3.5,
+        "ease": "out"
+       }
+      ]
+     },
+     {
+      "id": "o",
+      "kit": {
+       "shirt": "#f6f7fa",
+       "shorts": "#f6f7fa",
+       "socks": "#f6f7fa",
+       "text": "#1b2340",
+       "trim": "#d8a93a"
+      },
+      "name": "Ødegaard",
+      "num": "",
+      "x": 1.62,
+      "y": 5.15,
+      "z": 15,
+      "s": 3.5,
+      "sway": 0.8,
+      "ph": 2,
+      "hanger": false,
+      "keys": [
+       {
+        "at": "or the next",
+        "lag": -0.1,
+        "x": 1.62,
+        "y": 12.0,
+        "z": 15,
+        "s": 3.5
+       },
+       {
+        "at": "or the next",
+        "lag": 0.4,
+        "x": 1.62,
+        "y": 5.15,
+        "z": 15,
+        "s": 3.5,
+        "ease": "out"
+       }
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "x": -1.62,
+      "y": 2.15,
+      "z": 15.6,
+      "text": "£89m back",
+      "sub": "UNITED BOUGHT HIM BACK",
+      "at": "the next Pogba",
+      "lag": 0.45,
+      "color": "#ff5a66",
+      "scale": 0.92
+     },
+     {
+      "x": 1.62,
+      "y": 2.15,
+      "z": 15.6,
+      "text": "11 games",
+      "sub": "THEN A STAR ELSEWHERE",
+      "at": "Ødegaard?",
+      "lag": 0.1,
+      "color": "#ffd34d",
+      "scale": 0.92
+     }
+    ],
+    "actors": [
+     {
+      "who": "jjw",
+      "id": "jjw",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#f6f7fa",
+        "shorts": "#f6f7fa",
+        "socks": "#f6f7fa",
+        "text": "#1b2340",
+        "trim": "#d8a93a"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 19.3
+       }
+      ],
+      "yaw": 180,
+      "acts": [
+       {
+        "t": 0,
+        "a": "hips",
+        "in": 0.2
+       }
+      ],
+      "lookYaw": [
+       {
+        "t": 0,
+        "v": 0
+       },
+       {
+        "at": "the next Pogba",
+        "lag": 0.0,
+        "v": 0
+       },
+       {
+        "at": "the next Pogba",
+        "lag": 0.45,
+        "v": 34
+       },
+       {
+        "at": "or the next",
+        "lag": 0.0,
+        "v": 34
+       },
+       {
+        "at": "or the next",
+        "lag": 0.55,
+        "v": -34
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.5,
+       25.4
+      ],
+      "tgt": [
+       0,
+       2.4,
+       17
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.2,
+       1.6,
+       26.6
+      ],
+      "tgt": [
+       0,
+       2.9,
+       15
+      ],
+      "fov": 50,
+      "at": "the next Pogba",
+      "lag": 0.2
+     },
+     {
+      "pos": [
+       0,
+       1.7,
+       27.3
+      ],
+      "tgt": [
+       0,
+       2.95,
+       15
+      ],
+      "fov": 50,
+      "t": 9,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "So is JJ the next Pogba... or the next Ødegaard?"
+  }
+ ],
+ "outroVo": "Follow for more.",
+ "hookPattern": "breaks",
+ "newBuild": "3D transfer story: a dressing room with shirts of real cloth that fall off the peg, a tunnel from United to Madrid with doors and a slamming shutter, a stadium screen, a tower of coins that lifts a player, fireworks",
+ "music": {
+  "style": "story",
+  "levels": [
+   3,
+   2,
+   4,
+   1,
+   4,
+   2,
+   3,
+   2,
+   3
+  ]
+ },
+ "outroDur": 2.4,
+ "ending": "split"
+}

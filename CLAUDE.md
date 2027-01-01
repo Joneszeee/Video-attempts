@@ -269,7 +269,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 - **Never invent stats**; `gen.py` asserts every number it uses.
 
 ## Tool index (keys, examples and test specs in `TOOLBOX.md`; a picture of each graphic in `videos/_gallery/`)
-- **Scenes:** stadium (big ground; `ground: "small"` = lower-league ground), stage, booth, studio, split screen, toy (unproven), **world3d** (real 3D: a mountain climb or a night stadium with physics, crowds, smoke and motion blur; first used in `videos/raphinha-messi`).
+- **Scenes:** stadium (big ground; `ground: "small"` = lower-league ground), stage, booth, studio, split screen, toy (unproven), **world3d** (real 3D: a mountain climb or a night stadium with physics, crowds, smoke and motion blur; first used in `videos/raphinha-messi`; transfer and story props, including a dressing room, in `videos/jj-gabriel`).
 - **Transitions and effects:** whip, vhs, polaroid, shatter (+ `crackAt`), tv dive, flytext `through`, sweep (golden light wipe); freeze frame, glitch, speed lines, letterbox drone replay, orbit, punch, shake, confetti, flashes, pixel vanish/appear, captions.
 - **Numbers:** dial (guess wheel), big, flip, stack, odometer, ballnumber, claynum, balls, rain, meter, orb, stopwatch, clock, coin.
 - **Comparisons:** tape, scales, photofinish, vs, bars, swing, xg, ladder, gauge, crown, ruler.
@@ -284,7 +284,7 @@ The user wants videos that look like a cartoon match, not numbers on a grey back
 ## Files
 - `engine/engine.js`: the canvas renderer (scenes, players, cards, text, timeline, SFX cue list)
 - `engine/render.js`: Playwright frame capture to ffmpeg
-- `engine/world3d.js`, `engine/world3d_sets.js`, `engine/world3d_league.js` (trophy, staircase, trapdoor, rating tags), `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
+- `engine/world3d.js`, `engine/world3d_sets.js`, `engine/world3d_league.js` (trophy, staircase, trapdoor, rating tags), `engine/world3d_story.js` (dressing room, cloth shirts, tunnel, big screen, coin tower, present, honey jars, bees), `engine/vendor/`: the real 3D scenes (three.js + cannon-es, bundled; loaded only when a beat uses `world3d`)
 - `engine/sfx.py`: synthesises the whoosh/tick/pop/impact/crowd track
 - `engine/music.py`: writes the original background track from the spec's beats (styles chase, phonk, story)
 - `build.py`: VO alignment, render, SFX and final mux. Outputs go to `videos/<slug>/out/` (gitignored).

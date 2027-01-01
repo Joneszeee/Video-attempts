@@ -2224,7 +2224,16 @@ CARDS.drawpot.noSlide = true;
 
 // Unbeaten streak that shatters: a grid of green ticks counts up to n, then on breakAt a red X slams into the next slot,
 // the frame shakes and every tick drops away. {type: "streak", n: 43, cols: 11, title, label: "games unbeaten", fill: seconds, breakAt|breakT}
+//   marks: [3, 0, 2, ...] = a game-by-game strip instead: one chip per game on a dark plate, gold with the goals scored, grey dash for a blank (title above, no counter).
 CARDS.streak = function (c, ct, cx, cy) {
+  if (c.marks) {
+    const M = c.marks, cell = c.cell || 86, w = M.length * cell, k = eOut(pr(ct, 0, 0.3)), f = c.fill != null ? c.fill : 1.2; if (k <= 0) return;
+    ctx.save(); ctx.globalAlpha *= k; ctx.translate(cx, cy); ctx.fillStyle = 'rgba(6,10,20,0.84)'; rrect(-w / 2 - 22, -cell / 2 - (c.title ? 64 : 18), w + 44, cell + (c.title ? 82 : 36), 26); ctx.fill();
+    ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; if (c.title) { font(600, 24, 'Mono', '4px'); ctx.fillStyle = '#e6e8ec'; ctx.fillText(c.title.toUpperCase(), 0, -cell / 2 - 32); }
+    M.forEach((m, i) => { const a = pr(ct, 0.1 + f * i / M.length, 0.22), x = -w / 2 + cell * (i + 0.5), r = cell * 0.41; ctx.save(); ctx.translate(x, 0); if (a <= 0) { ctx.strokeStyle = 'rgba(255,255,255,0.2)'; ctx.lineWidth = 3; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.stroke(); ctx.restore(); return; }
+      const z = lerp(m ? 1.7 : 1.25, 1, eOut(a)); ctx.scale(z, z); ctx.fillStyle = m ? (c.color || '#ffd34d') : '#454c5c'; ctx.beginPath(); ctx.arc(0, 0, r, 0, 7); ctx.fill(); ctx.fillStyle = m ? '#14171f' : '#c3c8d2'; font(900, cell * 0.5, 'Inter', '0px'); ctx.fillText(m ? String(m) : '–', 0, 2); ctx.restore(); });
+    ctx.restore(); return;
+  }
   const n = c.n, cols = c.cols || 11, cell = c.cell || 78, rows = Math.ceil((n + 1) / cols), w = cols * cell, fill = c.fill != null ? c.fill : 1.2, bt = c.breakT != null ? c.breakT : 99, k = eOut(pr(ct, 0, 0.35));
   if (k <= 0) return;
   const R = rng(c.seed || 5), broke = ct >= bt, shown = Math.min(n, Math.floor(n * clamp((ct - 0.1) / Math.max(0.01, fill), 0, 1)));
@@ -5194,7 +5203,7 @@ function cardEvents(c) {
     case 'ladder': (c.items || []).forEach(it => { const t = it.t != null ? it.t : 0.3; if (t < 90) ev.push({ t, type: 'whoosh' }, { t: t + (it.dur || 0.9), type: it.done ? 'pop' : 'impact' }); }); break;
     case 'timeline': (c.events || []).forEach(e => { const t = e.t != null ? e.t : 0.4; ev.push({ t: t + 0.35, type: 'impact' }); }); if (c.bracket && c.bracket.t != null) ev.push({ t: c.bracket.t, type: 'whoosh' }, { t: c.bracket.t + 0.5, type: 'impact' }); break;
     case 'drawpot': for (let t = 0.3; t < Math.min(c.pickT != null ? c.pickT : 2.5, 3); t += 0.22) ev.push({ t, type: 'tick' }); if (c.pickT != null) ev.push({ t: c.pickT, type: 'whoosh' }, { t: c.pickT + 0.45, type: 'pop' }); break;
-    case 'streak': { const f = c.fill != null ? c.fill : 1.2; for (let t = 0.1; t < f; t += 0.07) ev.push({ t, type: 'tick' }); if (c.breakT != null) ev.push({ t: c.breakT, type: 'impact' }, { t: c.breakT + 0.15, type: 'whoosh' }); break; }
+    case 'streak': { const f = c.fill != null ? c.fill : 1.2; if (c.marks) { c.marks.forEach((m, i) => ev.push({ t: 0.1 + f * i / c.marks.length, type: m ? 'pop' : 'tick' })); break; } for (let t = 0.1; t < f; t += 0.07) ev.push({ t, type: 'tick' }); if (c.breakT != null) ev.push({ t: c.breakT, type: 'impact' }, { t: c.breakT + 0.15, type: 'whoosh' }); break; }
     case 'scorebug': if (c.from) ev.push({ t: c.goalT != null ? c.goalT : 0.5, type: 'pop' }); break;
     case 'stopwatch': { const lt = c.lockT != null ? c.lockT : 0.3 + (c.dur || 1.6); for (let t = 0.3; t < lt - 0.05; t += 0.09) ev.push({ t, type: 'tick' }); ev.push({ t: lt, type: 'impact' }); break; }
     case 'rank': ev.push({ t: 0.2, type: 'impact' }); break;

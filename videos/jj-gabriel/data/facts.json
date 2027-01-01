@@ -1,0 +1,56 @@
+{
+ "checked": "2027-01-01",
+ "gabriel": {
+  "born": "2010-10-06",
+  "u18_goals": 23,
+  "u18_games": 23,
+  "u18_season": "2025-26",
+  "u18_note": "ESPN's count for the U18 Premier League; other outlets give 20 or 21 goals, so the screen credits ESPN",
+  "hattrick_date": "2026-09-10",
+  "opponent": "Sabah",
+  "competition": "UEFA Youth League",
+  "score": "5-0",
+  "minutes": [
+   45,
+   85,
+   87
+  ],
+  "record": "youngest United player to score a hat-trick in the UEFA Youth League",
+  "asked_to_leave_reported": "2026-09-15",
+  "reason": "reported: his path into the first team",
+  "united_view": "Sky Sports: United believe they offered him a clear route into the first team",
+  "never_played_again": true,
+  "confirmed": "2026-12-31",
+  "joins_from": "2027-01-01",
+  "joins": "Real Madrid academy",
+  "contract_years_reported": 3,
+  "fee_reported": [
+   "about 360,000 euros (training compensation)",
+   "just over 1 million euros (AS)"
+  ],
+  "subject_to": "international clearance and registration",
+  "youth_league_2026_27": "not allowed for Madrid: one club per season (UEFA Youth League rule 28.06, per SportBible, Goal, Sports Mole)"
+ },
+ "pogba": {
+  "left": 2012,
+  "compensation_gbp_reported": 800000,
+  "back": 2016,
+  "fee_gbp": 89300000,
+  "then_world_record": true,
+  "born": "1993-03-15",
+  "age_2012": 19,
+  "left_month": "2012-07"
+ },
+ "odegaard": {
+  "born": "1998-12-17",
+  "joined_madrid": "2015-01-22",
+  "madrid_games": 11,
+  "loans": [
+   "Heerenveen",
+   "Vitesse",
+   "Real Sociedad"
+  ],
+  "arsenal_permanent": 2021,
+  "arsenal_captain_since": 2022
+ }
+}

@@ -1,0 +1,1649 @@
+{
+ "title": "Haaland gave Beckham a Man City shirt",
+ "brand": "theo6k",
+ "accent": "#6cabdd",
+ "voSpeed": 1.08,
+ "beats": [
+  {
+   "kicker": "Haaland tells it on his YouTube channel",
+   "headline": "Haaland gave Beckham [THIS].",
+   "hookWords": true,
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#6cabdd",
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "shadow": 8,
+    "bloom": 0.9,
+    "jump": [
+     {
+      "t": 0,
+      "v": 0.8
+     },
+     {
+      "at": "A Man City",
+      "lag": 0,
+      "v": 1.5
+     }
+    ],
+    "gift": {
+     "at": "A Man City",
+     "lag": -0.2,
+     "shake": 9,
+     "x": 0,
+     "z": 20.9,
+     "s": 0.98,
+     "yaw": 14,
+     "colors": [
+      "#6cabdd",
+      "#d6283b"
+     ]
+    },
+    "shirts": [
+     {
+      "id": "s",
+      "fromAt": "A Man City",
+      "fromLag": -0.15,
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#ffffff",
+       "trim": "#1c2c5b",
+       "edge": "rgba(28,44,91,.55)"
+      },
+      "name": "Man City",
+      "num": "",
+      "hanger": false,
+      "sway": 1.3,
+      "keys": [
+       {
+        "at": "A Man City",
+        "lag": -0.15,
+        "x": 0,
+        "y": 1.1,
+        "z": 20.7,
+        "s": 0.5,
+        "spin": -200
+       },
+       {
+        "at": "A Man City",
+        "lag": 0.5,
+        "x": 0,
+        "y": 2.72,
+        "z": 20.4,
+        "s": 1.75,
+        "spin": 0,
+        "ease": "out"
+       },
+       {
+        "t": 9,
+        "x": 0,
+        "y": 2.76,
+        "z": 20.4,
+        "s": 1.8,
+        "spin": 6,
+        "ease": "lin"
+       }
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "A Man City",
+      "lag": -0.2,
+      "amp": 0.24,
+      "dur": 0.6
+     }
+    ],
+    "actors": [
+     {
+      "who": "haa",
+      "id": "haa",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#ffffff",
+        "trim": "#1c2c5b",
+        "edge": "rgba(28,44,91,.55)"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.0,
+        "y": 0,
+        "z": 19.9
+       }
+      ],
+      "yaw": 22,
+      "acts": [
+       {
+        "t": 0,
+        "a": "hips",
+        "in": 0.1,
+        "hold": 1.9,
+        "out": 0.2
+       },
+       {
+        "at": "A Man City",
+        "lag": -0.1,
+        "a": "arms",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "Haaland",
+       "color": "#6cabdd",
+       "t": -1
+      }
+     },
+     {
+      "who": "bec",
+      "id": "bec",
+      "look": {
+       "name": "Beckham",
+       "num": 7,
+       "skin": "#e6b996",
+       "hair": "#7a5632",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "beard": "#8a6a4a",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.0,
+        "y": 0,
+        "z": 19.9
+       }
+      ],
+      "yaw": -22,
+      "acts": [
+       {
+        "at": "A Man City",
+        "lag": 0.1,
+        "a": "despair",
+        "in": 0.25
+       }
+      ],
+      "tag": {
+       "text": "Beckham",
+       "color": "#ff5a66",
+       "t": -1
+      }
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.45,
+       26.3
+      ],
+      "tgt": [
+       0.02,
+       1.5,
+       20
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.2,
+       1.42,
+       25.5
+      ],
+      "tgt": [
+       0,
+       1.45,
+       20
+      ],
+      "fov": 46,
+      "at": "A Man City",
+      "lag": -0.25,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0,
+       1.5,
+       26.0
+      ],
+      "tgt": [
+       0,
+       1.72,
+       20
+      ],
+      "fov": 46,
+      "at": "A Man City",
+      "lag": 0.35,
+      "ease": "out"
+     },
+     {
+      "pos": [
+       -0.3,
+       1.5,
+       25.6
+      ],
+      "tgt": [
+       0,
+       1.74,
+       20
+      ],
+      "fov": 46,
+      "t": 6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Erling Haaland gave David Beckham a present. A Man City shirt."
+  },
+  {
+   "kicker": "Man United, 1992 to 2003",
+   "headline": "Yes, [that] Beckham.",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "polaroid",
+   "polaroidLabel": "1992–2003",
+   "accent": "#ff4d5e",
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "nightred",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 8,
+    "jump": 1.0,
+    "fill": 1.7,
+    "trophies": [
+     {
+      "glow": true,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": -0.35,
+        "x": -1.75,
+        "y": 7,
+        "z": 18.9,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.0,
+        "x": -1.75,
+        "y": 0,
+        "z": 18.9,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "glow": false,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": -0.17999999999999997,
+        "x": 1.75,
+        "y": 7,
+        "z": 18.9,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.17,
+        "x": 1.75,
+        "y": 0,
+        "z": 18.9,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "glow": false,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": -0.009999999999999953,
+        "x": -1.05,
+        "y": 7,
+        "z": 18.2,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.34,
+        "x": -1.05,
+        "y": 0,
+        "z": 18.2,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "glow": false,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": 0.16000000000000003,
+        "x": 1.05,
+        "y": 7,
+        "z": 18.2,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.51,
+        "x": 1.05,
+        "y": 0,
+        "z": 18.2,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "glow": false,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": 0.33000000000000007,
+        "x": -0.36,
+        "y": 7,
+        "z": 17.6,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.68,
+        "x": -0.36,
+        "y": 0,
+        "z": 17.6,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     },
+     {
+      "glow": false,
+      "slams": [],
+      "keys": [
+       {
+        "at": "Six league",
+        "lag": 0.5000000000000001,
+        "x": 0.36,
+        "y": 7,
+        "z": 17.6,
+        "s": 1.45,
+        "spin": -120
+       },
+       {
+        "at": "Six league",
+        "lag": 0.8500000000000001,
+        "x": 0.36,
+        "y": 0,
+        "z": 17.6,
+        "s": 1.45,
+        "spin": 0,
+        "ease": "in"
+       }
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "Six league",
+      "lag": 0.0,
+      "amp": 0.07,
+      "dur": 0.25
+     },
+     {
+      "at": "Six league",
+      "lag": 0.17,
+      "amp": 0.07,
+      "dur": 0.25
+     },
+     {
+      "at": "Six league",
+      "lag": 0.34,
+      "amp": 0.07,
+      "dur": 0.25
+     },
+     {
+      "at": "Six league",
+      "lag": 0.51,
+      "amp": 0.07,
+      "dur": 0.25
+     },
+     {
+      "at": "Six league",
+      "lag": 0.68,
+      "amp": 0.07,
+      "dur": 0.25
+     },
+     {
+      "at": "Six league",
+      "lag": 0.8500000000000001,
+      "amp": 0.07,
+      "dur": 0.25
+     }
+    ],
+    "labels": [
+     {
+      "x": 0,
+      "y": 0.35,
+      "z": 21.2,
+      "text": "6 league titles",
+      "sub": "ALL WITH MAN UNITED",
+      "at": "Six league",
+      "lag": 0.95,
+      "color": "#ffd34d"
+     }
+    ],
+    "actors": [
+     {
+      "who": "bec",
+      "id": "bec",
+      "look": {
+       "name": "Beckham",
+       "num": 7,
+       "skin": "#e6b996",
+       "hair": "#7a5632",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "beard": "#8a6a4a",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 20
+       }
+      ],
+      "yaw": [
+       {
+        "t": 0,
+        "v": 205
+       },
+       {
+        "at": "that David",
+        "lag": 0.15,
+        "v": 180,
+        "ease": "lin"
+       },
+       {
+        "at": "that David",
+        "lag": 0.7,
+        "v": 0
+       }
+      ],
+      "idle": "hips",
+      "acts": [
+       {
+        "at": "Manchester United",
+        "lag": 0.0,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.5,
+       24.3
+      ],
+      "tgt": [
+       0,
+       1.25,
+       20
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.2,
+       1.7,
+       26.2
+      ],
+      "tgt": [
+       0,
+       1.25,
+       19.4
+      ],
+      "fov": 46,
+      "at": "Six league",
+      "lag": 0.1
+     },
+     {
+      "pos": [
+       -0.5,
+       1.6,
+       25.6
+      ],
+      "tgt": [
+       0,
+       1.25,
+       19.4
+      ],
+      "fov": 46,
+      "t": 6,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Yes, that David Beckham. Six league titles with Manchester United."
+  },
+  {
+   "kicker": "The present swap",
+   "headline": "Beckham's gift: [honey].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "sweep",
+   "accent": "#ffd34d",
+   "world": {
+    "set": "room",
+    "mood": "room",
+    "shadow": 5,
+    "bloom": 0.75,
+    "room": {
+     "color": "#c9962f",
+     "wall": "#c9d2e2",
+     "spot": {
+      "x": 0.0,
+      "z": 3.0,
+      "i": 7,
+      "tx": 0.0,
+      "ty": 0.9
+     }
+    },
+    "jars": [
+     {
+      "at": "honey",
+      "lag": -0.05,
+      "x": 0.0,
+      "y": 0.465,
+      "z": 0.4,
+      "s": 0.86,
+      "h": 1.6,
+      "label": "HONEY",
+      "sub": "BECKHAM'S OWN BRAND",
+      "spin": 0
+     }
+    ],
+    "bees": {
+     "at": "honey",
+     "lag": 0.1,
+     "x": 0.0,
+     "y": 1.05,
+     "z": 0.75,
+     "r": 0.55,
+     "n": 16,
+     "s": 0.95
+    },
+    "shirts": [
+     {
+      "id": "s2",
+      "fromAt": "Haaland brought",
+      "fromLag": -0.1,
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#ffffff",
+       "trim": "#1c2c5b",
+       "edge": "rgba(28,44,91,.55)"
+      },
+      "name": "Man City",
+      "num": "",
+      "x": 1.25,
+      "y": 1.885,
+      "z": 0.36,
+      "sway": 1.7,
+      "keys": [
+       {
+        "at": "Haaland brought",
+        "lag": -0.1,
+        "x": 2.0,
+        "y": 1.3,
+        "z": 4.2,
+        "spin": 60,
+        "rz": 22
+       },
+       {
+        "at": "Haaland brought",
+        "lag": 0.45,
+        "x": 1.25,
+        "y": 1.885,
+        "z": 0.36,
+        "spin": 0,
+        "rz": 0,
+        "ease": "out"
+       }
+      ]
+     }
+    ],
+    "labels": [
+     {
+      "x": 0.0,
+      "y": 0.18,
+      "z": 0.9,
+      "text": "From Beckham",
+      "at": "his own",
+      "lag": -0.1,
+      "color": "#ffd34d",
+      "scale": 0.85
+     },
+     {
+      "x": 1.25,
+      "y": 0.18,
+      "z": 0.9,
+      "text": "From Haaland",
+      "at": "brought this",
+      "lag": 0.1,
+      "color": "#6cabdd",
+      "scale": 0.85
+     }
+    ],
+    "actors": [],
+    "shakes": [
+     {
+      "at": "honey",
+      "lag": -0.05,
+      "amp": 0.08,
+      "dur": 0.35
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.9,
+       1.45,
+       4.4
+      ],
+      "tgt": [
+       0.1,
+       1.3,
+       0.4
+      ],
+      "fov": 44,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.25,
+       1.35,
+       3.6
+      ],
+      "tgt": [
+       0.0,
+       1.18,
+       0.4
+      ],
+      "fov": 44,
+      "at": "honey",
+      "lag": 0.05,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.1,
+       1.3,
+       3.3
+      ],
+      "tgt": [
+       0.02,
+       1.15,
+       0.4
+      ],
+      "fov": 44,
+      "at": "Haaland brought",
+      "lag": -0.15,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.72,
+       1.4,
+       4.9
+      ],
+      "tgt": [
+       0.63,
+       1.28,
+       0.4
+      ],
+      "fov": 46,
+      "at": "Haaland brought",
+      "lag": 0.5
+     },
+     {
+      "pos": [
+       0.8,
+       1.4,
+       4.6
+      ],
+      "tgt": [
+       0.63,
+       1.28,
+       0.4
+      ],
+      "fov": 46,
+      "t": 7,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "They were swapping gifts. Beckham brought honey, from his own brand. Haaland brought this."
+  },
+  {
+   "kicker": "Haaland's account, 31 December 2026",
+   "headline": "[Not] a fan.",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "whipDir": -1,
+   "accent": "#ff4d5e",
+   "hold": 0.3,
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": [
+     "#d6283b",
+     "#ffffff",
+     "#d6283b",
+     "#15161c"
+    ],
+    "shadow": 6,
+    "jump": [
+     {
+      "t": 0,
+      "v": 0.5
+     },
+     {
+      "at": "he doesn't",
+      "lag": 0,
+      "v": 1.6
+     }
+    ],
+    "fill": 1.7,
+    "shirts": [
+     {
+      "id": "s3",
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#ffffff",
+       "trim": "#1c2c5b",
+       "edge": "rgba(28,44,91,.55)"
+      },
+      "name": "Man City",
+      "num": "",
+      "x": 0.46,
+      "y": 1.5,
+      "z": 20.12,
+      "s": 0.9,
+      "sway": 2.2
+     }
+    ],
+    "labels": [
+     {
+      "x": 0,
+      "y": 0.62,
+      "z": 20.6,
+      "text": "“He wasn't too happy with it”",
+      "sub": "HAALAND ON BECKHAM",
+      "at": "wasn't too",
+      "lag": 0.0,
+      "untilAt": "he doesn't",
+      "untilLag": -0.15,
+      "color": "#ffffff"
+     },
+     {
+      "x": 0,
+      "y": 0.62,
+      "z": 20.6,
+      "text": "“He doesn't like City”",
+      "sub": "HAALAND ON BECKHAM",
+      "at": "he doesn't",
+      "lag": 0.0,
+      "color": "#ff5a66",
+      "scale": 1.15
+     }
+    ],
+    "actors": [
+     {
+      "who": "bec",
+      "id": "bec",
+      "look": {
+       "name": "Beckham",
+       "num": 7,
+       "skin": "#e6b996",
+       "hair": "#7a5632",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "beard": "#8a6a4a",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -0.42,
+        "y": 0,
+        "z": 20
+       }
+      ],
+      "yaw": 78,
+      "lookYaw": [
+       {
+        "t": 0,
+        "v": 0
+       },
+       {
+        "at": "His words",
+        "lag": 0.1,
+        "v": 0
+       },
+       {
+        "at": "His words",
+        "lag": 0.5,
+        "v": -62
+       }
+      ],
+      "acts": [
+       {
+        "t": -1,
+        "a": "hold",
+        "pose": {
+         "sp": -9,
+         "nk": -4,
+         "shL": 84,
+         "shR": 10,
+         "szL": 5,
+         "szR": 16,
+         "elL": 6,
+         "elR": 30,
+         "tzL": 6,
+         "tzR": 8,
+         "brow": -7,
+         "mouth": 0.25
+        },
+        "in": 0.1
+       }
+      ]
+     }
+    ],
+    "shakes": [
+     {
+      "at": "he doesn't",
+      "lag": 0.05,
+      "amp": 0.06,
+      "dur": 0.3
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.6,
+       1.5,
+       24.3
+      ],
+      "tgt": [
+       0.05,
+       1.25,
+       20
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.1,
+       1.5,
+       23.7
+      ],
+      "tgt": [
+       0.05,
+       1.27,
+       20
+      ],
+      "fov": 46,
+      "at": "His words",
+      "lag": 0.0,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       0.35,
+       1.55,
+       23.5
+      ],
+      "tgt": [
+       0.06,
+       1.3,
+       20
+      ],
+      "fov": 46,
+      "at": "he doesn't",
+      "lag": 0.1
+     },
+     {
+      "pos": [
+       0.45,
+       1.55,
+       23.3
+      ],
+      "tgt": [
+       0.08,
+       1.31,
+       20
+      ],
+      "fov": 46,
+      "t": 7,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "And Haaland says Beckham wasn't too happy with it. His words: he doesn't like City."
+  },
+  {
+   "kicker": "Haaland v Man United, all competitions · ESPN",
+   "headline": "Why it [stings].",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "vhs",
+   "vhsLabel": "STING",
+   "vhsDur": 0.7,
+   "accent": "#ffd34d",
+   "hold": 0.3,
+   "card": [
+    {
+     "type": "streak",
+     "marks": [
+      3,
+      0,
+      0,
+      2,
+      1,
+      0,
+      0,
+      0,
+      2,
+      0,
+      1
+     ],
+     "title": "goals in each derby, 2022 to 2026",
+     "at": "In eleven",
+     "lag": -0.1,
+     "fill": 2.3,
+     "y": 1690,
+     "cell": 86,
+     "color": "#ffd34d",
+     "clear": false
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "nightgold",
+    "crowd": [
+     "#6cabdd",
+     "#ffffff",
+     "#6cabdd",
+     "#1c2c5b"
+    ],
+    "shadow": 8,
+    "jump": [
+     {
+      "t": 0,
+      "v": 0.7
+     },
+     {
+      "at": "nine goals",
+      "lag": 0,
+      "v": 1.6
+     }
+    ],
+    "fill": 1.5,
+    "bloom": 0.8,
+    "bees": {
+     "t": -1,
+     "x": -0.5,
+     "y": 2.15,
+     "z": 20.9,
+     "r": 0.8,
+     "n": 16,
+     "s": 1.15
+    },
+    "jars": [
+     {
+      "at": "In eleven",
+      "lag": 0.05,
+      "x": -1.272,
+      "y": 0.0,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 1",
+      "sub": "OCT 2022"
+     },
+     {
+      "at": "In eleven",
+      "lag": 0.32,
+      "x": -0.758,
+      "y": 0.0,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 2",
+      "sub": "OCT 2022"
+     },
+     {
+      "at": "In eleven",
+      "lag": 0.5900000000000001,
+      "x": -0.242,
+      "y": 0.0,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 3",
+      "sub": "OCT 2022"
+     },
+     {
+      "at": "In eleven",
+      "lag": 0.8600000000000001,
+      "x": 0.272,
+      "y": 0.0,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 4",
+      "sub": "OCT 2023"
+     },
+     {
+      "at": "In eleven",
+      "lag": 1.1300000000000001,
+      "x": -1.015,
+      "y": 0.552,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 5",
+      "sub": "OCT 2023"
+     },
+     {
+      "at": "In eleven",
+      "lag": 1.4000000000000001,
+      "x": -0.5,
+      "y": 0.552,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 6",
+      "sub": "MAR 2024"
+     },
+     {
+      "at": "In eleven",
+      "lag": 1.6700000000000002,
+      "x": 0.015,
+      "y": 0.552,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 7",
+      "sub": "SEPT 2025"
+     },
+     {
+      "at": "In eleven",
+      "lag": 1.9400000000000002,
+      "x": -0.758,
+      "y": 1.103,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 8",
+      "sub": "SEPT 2025"
+     },
+     {
+      "at": "In eleven",
+      "lag": 2.21,
+      "x": -0.242,
+      "y": 1.103,
+      "z": 20.6,
+      "s": 0.56,
+      "h": 2.4,
+      "label": "GOAL 9",
+      "sub": "SEPT 2026"
+     }
+    ],
+    "labels": [
+     {
+      "x": 0.0,
+      "y": 0.0,
+      "z": 22.1,
+      "text": "9 goals",
+      "sub": "IN 11 MANCHESTER DERBIES",
+      "at": "nine goals",
+      "lag": 0.15,
+      "color": "#ffd34d",
+      "scale": 1.25
+     }
+    ],
+    "confettiAt": "nine goals",
+    "confettiC": [
+     [
+      0.5,
+      1.2,
+      2.3
+     ],
+     [
+      2,
+      2,
+      2
+     ],
+     [
+      2.4,
+      1.7,
+      0.4
+     ]
+    ],
+    "confettiZ": 12,
+    "actors": [
+     {
+      "who": "haa",
+      "id": "haa",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#ffffff",
+        "trim": "#1c2c5b",
+        "edge": "rgba(28,44,91,.55)"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.1,
+        "y": 0,
+        "z": 20.0
+       }
+      ],
+      "yaw": -12,
+      "idle": "hips",
+      "acts": [
+       {
+        "at": "nine goals",
+        "lag": 0.0,
+        "a": "arms",
+        "in": 0.3
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       1.6,
+       1.5,
+       24.6
+      ],
+      "tgt": [
+       1.1,
+       1.45,
+       20.3
+      ],
+      "fov": 46,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.5,
+       1.5,
+       27.0
+      ],
+      "tgt": [
+       0.0,
+       1.2,
+       20.5
+      ],
+      "fov": 46,
+      "at": "In eleven",
+      "lag": 0.35
+     },
+     {
+      "pos": [
+       -0.2,
+       1.5,
+       27.4
+      ],
+      "tgt": [
+       -0.02,
+       1.2,
+       20.5
+      ],
+      "fov": 46,
+      "at": "nine goals",
+      "lag": 0.8,
+      "ease": "lin"
+     },
+     {
+      "pos": [
+       -0.5,
+       1.5,
+       27.0
+      ],
+      "tgt": [
+       -0.02,
+       1.2,
+       20.5
+      ],
+      "fov": 46,
+      "t": 8,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "Here's why it stings even more. In eleven Manchester derbies, Haaland has nine goals."
+  },
+  {
+   "kicker": "United fans, be honest",
+   "headline": "The [shirt]? Or the [honey]?",
+   "scene": {
+    "type": "world3d"
+   },
+   "transition": "whip",
+   "accent": "#ffd34d",
+   "hold": 0.6,
+   "card": [
+    {
+     "type": "stamp",
+     "text": "COMMENT A OR B",
+     "at": "take the honey",
+     "lag": 0.45,
+     "y": 1690,
+     "size": 84,
+     "color": "#ffd34d",
+     "rot": -0.03,
+     "plate": 0.85,
+     "clear": false
+    }
+   ],
+   "world": {
+    "set": "stadium",
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "mood": "night",
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "shadow": 12,
+    "jump": 1.0,
+    "bloom": 0.85,
+    "fill": 1.5,
+    "shirts": [
+     {
+      "id": "q",
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#ffffff",
+       "trim": "#1c2c5b",
+       "edge": "rgba(28,44,91,.55)"
+      },
+      "name": "Man City",
+      "num": "",
+      "hanger": false,
+      "sway": 0.9,
+      "keys": [
+       {
+        "at": "keep the shirt",
+        "lag": -0.35,
+        "x": -1.55,
+        "y": 9.5,
+        "z": 16,
+        "s": 3.0
+       },
+       {
+        "at": "keep the shirt",
+        "lag": 0.2,
+        "x": -1.55,
+        "y": 4.8,
+        "z": 16,
+        "s": 3.0,
+        "ease": "out"
+       }
+      ]
+     }
+    ],
+    "jars": [
+     {
+      "at": "take the honey",
+      "lag": 0.0,
+      "x": 1.5,
+      "y": 2.25,
+      "z": 16,
+      "s": 2.45,
+      "h": 4,
+      "label": "HONEY",
+      "sub": "FROM BECKHAM",
+      "spin": 0
+     }
+    ],
+    "bees": {
+     "at": "take the honey",
+     "lag": 0.15,
+     "x": 1.5,
+     "y": 3.5,
+     "z": 17.2,
+     "r": 1.5,
+     "n": 20,
+     "s": 2.2
+    },
+    "labels": [
+     {
+      "x": -1.5,
+      "y": 2.08,
+      "z": 16.6,
+      "text": "A: the shirt",
+      "at": "keep the shirt",
+      "lag": 0.25,
+      "color": "#6cabdd",
+      "scale": 0.85
+     },
+     {
+      "x": 1.45,
+      "y": 2.08,
+      "z": 16.6,
+      "text": "B: the honey",
+      "at": "take the honey",
+      "lag": 0.2,
+      "color": "#ffd34d",
+      "scale": 0.85
+     }
+    ],
+    "shakes": [
+     {
+      "at": "take the honey",
+      "lag": 0.0,
+      "amp": 0.12,
+      "dur": 0.45
+     }
+    ],
+    "actors": [
+     {
+      "who": "fan",
+      "id": "fan",
+      "look": {
+       "name": "",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "crop",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       }
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 20.6
+       }
+      ],
+      "yaw": 180,
+      "acts": [
+       {
+        "t": 0,
+        "a": "hips",
+        "in": 0.2,
+        "hold": 1.5,
+        "out": 0.3
+       },
+       {
+        "at": "or just",
+        "lag": 0.1,
+        "a": "shrug",
+        "in": 0.3
+       }
+      ],
+      "lookYaw": [
+       {
+        "t": 0,
+        "v": 0
+       },
+       {
+        "at": "keep the shirt",
+        "lag": 0.0,
+        "v": 0
+       },
+       {
+        "at": "keep the shirt",
+        "lag": 0.4,
+        "v": 32
+       },
+       {
+        "at": "or just",
+        "lag": 0.2,
+        "v": 32
+       },
+       {
+        "at": "or just",
+        "lag": 0.7,
+        "v": -32
+       }
+      ]
+     }
+    ],
+    "cam": [
+     {
+      "pos": [
+       0.5,
+       1.6,
+       26.2
+      ],
+      "tgt": [
+       0,
+       2.1,
+       17
+      ],
+      "fov": 50,
+      "t": 0
+     },
+     {
+      "pos": [
+       0.2,
+       1.7,
+       27.0
+      ],
+      "tgt": [
+       0,
+       2.6,
+       16
+      ],
+      "fov": 50,
+      "at": "keep the shirt",
+      "lag": 0.1
+     },
+     {
+      "pos": [
+       0,
+       1.7,
+       27.5
+      ],
+      "tgt": [
+       0,
+       2.65,
+       16
+      ],
+      "fov": 50,
+      "t": 8,
+      "ease": "lin"
+     }
+    ]
+   },
+   "vo": "So, United fans: would you keep the shirt... or just take the honey?"
+  }
+ ],
+ "outroVo": "Follow for more.",
+ "hookPattern": "rivalry",
+ "newBuild": "a 3D present that rattles and bursts, jars of honey that land and wobble, a swarm of bees",
+ "music": {
+  "style": "phonk",
+  "levels": [
+   3,
+   2,
+   2,
+   3,
+   4,
+   3
+  ]
+ },
+ "outroDur": 2.4,
+ "ending": "split"
+}

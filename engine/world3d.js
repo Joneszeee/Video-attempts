@@ -144,7 +144,7 @@ const W3 = { ready: false };
       c.fillStyle = k.trim || k.text; c.globalAlpha = 0.9; c.fillRect(0, h - 26, w, 26); c.globalAlpha = 1;
       c.textAlign = 'center'; c.textBaseline = 'middle'; c.fillStyle = k.text; c.strokeStyle = 'rgba(0,0,30,.55)'; c.lineJoin = 'round';
       c.font = '900 390px Inter'; c.lineWidth = 18; c.strokeText(num, w / 2, h * 0.56); c.fillText(num, w / 2, h * 0.56);
-      let fs = 124; c.font = `900 ${fs}px Inter`; while (c.measureText(name).width > 560 && fs > 40) { fs -= 4; c.font = `900 ${fs}px Inter`; } c.lineWidth = 12; c.strokeText(name, w / 2, h * 0.24); c.fillText(name, w / 2, h * 0.24);
+      let fs = 124; c.font = `900 ${fs}px Inter`; while (c.measureText(name).width > 560 && fs > 40) { fs -= 4; c.font = `900 ${fs}px Inter`; } c.lineWidth = 12; const ny = num === '' ? 0.4 : 0.24; c.strokeText(name, w / 2, h * ny); c.fillText(name, w / 2, h * ny);
       c.font = '900 120px Inter'; c.fillText(num, w * 0.045, h * 0.42);
     });
   }

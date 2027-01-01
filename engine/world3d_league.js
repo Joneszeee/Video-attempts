@@ -22,6 +22,7 @@
     if (env) return env; const pm = new T.PMREMGenerator(W3.R3), s = new T.Scene(); s.add(new T.Mesh(new T.SphereGeometry(50, 24, 16), new T.MeshBasicMaterial({ color: '#7f8ea8', side: T.BackSide })));
     const box = (x, y, z, w, h, c, k) => { const m = new T.Mesh(new T.BoxGeometry(w, h, 0.5), new T.MeshBasicMaterial({ color: new T.Color(c).multiplyScalar(k) })); m.position.set(x, y, z); m.lookAt(0, 0, 0); s.add(m); };
     box(-22, 18, -20, 14, 6, '#ffffff', 14); box(22, 18, -20, 14, 6, '#ffffff', 14); box(-26, 16, 20, 14, 6, '#dfe8ff', 12); box(26, 16, 20, 14, 6, '#ffe9c4', 12); box(0, -30, 0, 90, 90, '#53705a', 0.55); box(0, 2, -30, 80, 7, '#2b3a5c', 0.8); box(0, 3, 30, 80, 8, '#e8eefa', 1.3); box(-30, 6, 0, 8, 26, '#ffffff', 3.2); box(30, 6, 0, 8, 26, '#ffffff', 3.2); return env = pm.fromScene(s, 0.02).texture; }
+  W3.envMap = () => { T = W3.T; X = W3.X; return envMap(); };
   function cup() {
     const g = new T.Group(), silver = std({ color: '#eef2f8', metalness: 1, roughness: 0.17, envMap: envMap(), envMapIntensity: 1.5 }), gold = std({ color: '#ffcf52', metalness: 1, roughness: 0.22, envMap: envMap(), envMapIntensity: 1.5 }), dark = std({ color: '#0e1220', roughness: 0.4 });
     const add = (geo, m, x = 0, y = 0, z = 0, rx = 0, ry = 0, rz = 0) => { const q = new T.Mesh(geo, m); q.position.set(x, y, z); q.rotation.set(rx, ry, rz); q.castShadow = true; g.add(q); return q; };

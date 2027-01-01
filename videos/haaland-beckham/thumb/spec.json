@@ -1,0 +1,203 @@
+{
+ "brand": "theo6k",
+ "accent": "#6cabdd",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#6cabdd",
+   "world": {
+    "set": "stadium",
+    "mood": "night",
+    "shadow": 9,
+    "bloom": 0.85,
+    "fill": 1.6,
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#8fd0ff"
+     ],
+     "bg": "#04102c"
+    },
+    "crowd": {
+     "left": [
+      "#6cabdd",
+      "#ffffff",
+      "#6cabdd",
+      "#1c2c5b"
+     ],
+     "right": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ]
+    },
+    "gift": {
+     "t": 1.35,
+     "shake": 1,
+     "x": 0,
+     "z": 20.9,
+     "s": 0.98,
+     "yaw": 14,
+     "colors": [
+      "#6cabdd",
+      "#d6283b"
+     ]
+    },
+    "shirts": [
+     {
+      "id": "s",
+      "kit": {
+       "shirt": "#6cabdd",
+       "shorts": "#ffffff",
+       "socks": "#6cabdd",
+       "text": "#ffffff",
+       "trim": "#1c2c5b",
+       "edge": "rgba(28,44,91,.55)"
+      },
+      "name": "Man City",
+      "num": "",
+      "hanger": false,
+      "sway": 1.1,
+      "x": 0,
+      "y": 2.8,
+      "z": 20.4,
+      "s": 1.85
+     }
+    ],
+    "actors": [
+     {
+      "who": "haa",
+      "id": "haa",
+      "look": {
+       "name": "Haaland",
+       "num": 9,
+       "skin": "#f1cdb4",
+       "hair": "#e0bd72",
+       "hairStyle": "bun",
+       "kit": {
+        "shirt": "#6cabdd",
+        "shorts": "#ffffff",
+        "socks": "#6cabdd",
+        "text": "#ffffff",
+        "trim": "#1c2c5b",
+        "edge": "rgba(28,44,91,.55)"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": -1.0,
+        "y": 0,
+        "z": 19.9
+       }
+      ],
+      "yaw": 22,
+      "idle": "arms",
+      "tag": {
+       "text": "Haaland",
+       "color": "#6cabdd",
+       "t": -3
+      }
+     },
+     {
+      "who": "bec",
+      "id": "bec",
+      "look": {
+       "name": "Beckham",
+       "num": 7,
+       "skin": "#e6b996",
+       "hair": "#7a5632",
+       "hairStyle": "short",
+       "kit": {
+        "shirt": "#d6283b",
+        "shorts": "#ffffff",
+        "socks": "#15161c",
+        "text": "#ffffff",
+        "trim": "#15161c"
+       },
+       "beard": "#8a6a4a",
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 1.0,
+        "y": 0,
+        "z": 19.9
+       }
+      ],
+      "yaw": -22,
+      "acts": [
+       {
+        "t": -1,
+        "a": "despair",
+        "in": 0.1
+       }
+      ],
+      "tag": {
+       "text": "Beckham",
+       "color": "#ff5a66",
+       "t": -3
+      }
+     }
+    ],
+    "cam": [
+     {
+      "t": 0,
+      "pos": [
+       0.1,
+       1.45,
+       25.7
+      ],
+      "tgt": [
+       0,
+       1.7,
+       20
+      ],
+      "fov": 46
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "shout",
+     "text": "WORST GIFT EVER?",
+     "y": 330,
+     "size": 150,
+     "delay": -3,
+     "rot": -0.03,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "A MAN CITY SHIRT",
+     "sub": "For David Beckham",
+     "delay": -3,
+     "color": "#ffd34d",
+     "rot": -0.04,
+     "size": 88,
+     "y": 1690,
+     "clear": false,
+     "plate": 0.85
+    }
+   ]
+  }
+ ]
+}

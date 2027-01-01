@@ -1,0 +1,128 @@
+{
+ "source": "ESPN match feeds",
+ "fetched": "2027-01-01",
+ "matches": [
+  {
+   "id": 637903,
+   "date": "2022-10-02",
+   "competition": "English Premier League",
+   "city": 6,
+   "united": 3,
+   "played": true,
+   "goals": [
+    "34'",
+    "37'",
+    "64'"
+   ]
+  },
+  {
+   "id": 638015,
+   "date": "2023-01-14",
+   "competition": "English Premier League",
+   "city": 1,
+   "united": 2,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 668583,
+   "date": "2023-06-03",
+   "competition": "English FA Cup",
+   "city": 2,
+   "united": 1,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 671128,
+   "date": "2023-10-29",
+   "competition": "English Premier League",
+   "city": 3,
+   "united": 0,
+   "played": true,
+   "goals": [
+    "26'",
+    "49'"
+   ]
+  },
+  {
+   "id": 671292,
+   "date": "2024-03-03",
+   "competition": "English Premier League",
+   "city": 3,
+   "united": 1,
+   "played": true,
+   "goals": [
+    "90'+1'"
+   ]
+  },
+  {
+   "id": 702151,
+   "date": "2024-05-25",
+   "competition": "English FA Cup",
+   "city": 1,
+   "united": 2,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 702836,
+   "date": "2024-08-10",
+   "competition": "English FA Community Shield",
+   "city": 1,
+   "united": 1,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 704434,
+   "date": "2024-12-15",
+   "competition": "English Premier League",
+   "city": 1,
+   "united": 2,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 704581,
+   "date": "2025-04-06",
+   "competition": "English Premier League",
+   "city": 0,
+   "united": 0,
+   "played": false,
+   "goals": []
+  },
+  {
+   "id": 740630,
+   "date": "2025-09-14",
+   "competition": "English Premier League",
+   "city": 3,
+   "united": 0,
+   "played": true,
+   "goals": [
+    "53'",
+    "68'"
+   ]
+  },
+  {
+   "id": 740811,
+   "date": "2026-01-17",
+   "competition": "English Premier League",
+   "city": 0,
+   "united": 2,
+   "played": true,
+   "goals": []
+  },
+  {
+   "id": 401879278,
+   "date": "2026-09-13",
+   "competition": "English Premier League",
+   "city": 1,
+   "united": 0,
+   "played": true,
+   "goals": [
+    "60'"
+   ]
+  }
+ ]
+}

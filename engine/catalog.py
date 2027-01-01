@@ -27,7 +27,7 @@ PLAYER_FX = ['vanishAt', 'appearAt', 'vanishDelay', 'appearDelay']
 
 
 def defined_cards():
-    src = ''.join((ROOT / 'engine' / f).read_text() for f in ('engine.js', 'fx.js', 'toy.js', 'world3d_sets.js') if (ROOT / 'engine' / f).exists())
+    src = ''.join((ROOT / 'engine' / f).read_text() for f in ('engine.js', 'fx.js', 'toy.js', 'world3d_sets.js', 'world3d_story.js') if (ROOT / 'engine' / f).exists())
     return sorted(set(re.findall(r'CARDS\.(\w+)\s*=\s*function', src)))
 
 
@@ -105,7 +105,7 @@ def analyse(spec):
     if spec.get('captions'):
         for b in beats:
             b['fx'].add('captions')
-    return {'beats': beats, 'ending': ending, 'hook': spec.get('hookPattern'), 'newBuild': spec.get('newBuild'), 'vote': spec.get('vote')}
+    return {'beats': beats, 'ending': spec.get('ending') or ending, 'hook': spec.get('hookPattern'), 'newBuild': spec.get('newBuild'), 'vote': spec.get('vote')}
 
 
 def things(a):

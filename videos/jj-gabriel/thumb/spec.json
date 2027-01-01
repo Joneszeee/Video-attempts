@@ -1,0 +1,183 @@
+{
+ "brand": "theo6k",
+ "accent": "#d6283b",
+ "outro": false,
+ "tail": 0,
+ "hookZoom": false,
+ "timings": [
+  3
+ ],
+ "thumbAt": 2.0,
+ "beats": [
+  {
+   "kicker": "",
+   "headline": "",
+   "vo": "Thumbnail.",
+   "scene": {
+    "type": "world3d"
+   },
+   "accent": "#d6283b",
+   "world": {
+    "set": "stadium",
+    "mood": "night",
+    "shadow": 12,
+    "bloom": 0.85,
+    "fill": 1.6,
+    "noTags": true,
+    "ads": {
+     "text": [
+      "THEO6K"
+     ],
+     "colors": [
+      "#ffd34d",
+      "#ffffff"
+     ],
+     "bg": "#1a0508"
+    },
+    "crowd": {
+     "left": [
+      "#d6283b",
+      "#ffffff",
+      "#d6283b",
+      "#15161c"
+     ],
+     "right": [
+      "#ffffff",
+      "#f2f3f6",
+      "#e6c25a",
+      "#dfe3ee"
+     ]
+    },
+    "shirts": [
+     {
+      "id": "a",
+      "kit": {
+       "shirt": "#d6283b",
+       "shorts": "#ffffff",
+       "socks": "#15161c",
+       "text": "#ffffff",
+       "trim": "#15161c"
+      },
+      "name": "Gabriel",
+      "num": "",
+      "x": -1.08,
+      "y": 3.0,
+      "z": 18.4,
+      "s": 1.8,
+      "hanger": false,
+      "sway": 0.8,
+      "keys": [
+       {
+        "t": 0,
+        "x": -1.08,
+        "y": 3.0,
+        "z": 18.4,
+        "s": 1.8,
+        "rz": 7
+       }
+      ]
+     },
+     {
+      "id": "b",
+      "kit": {
+       "shirt": "#f6f7fa",
+       "shorts": "#f6f7fa",
+       "socks": "#f6f7fa",
+       "text": "#1b2340",
+       "trim": "#d8a93a"
+      },
+      "name": "Gabriel",
+      "num": "",
+      "x": 1.08,
+      "y": 3.0,
+      "z": 18.4,
+      "s": 1.8,
+      "hanger": false,
+      "sway": 0.8,
+      "ph": 2,
+      "keys": [
+       {
+        "t": 0,
+        "x": 1.08,
+        "y": 3.0,
+        "z": 18.4,
+        "s": 1.8,
+        "rz": -7
+       }
+      ]
+     }
+    ],
+    "actors": [
+     {
+      "who": "jj",
+      "id": "jj",
+      "look": {
+       "name": "Gabriel",
+       "num": "",
+       "skin": "#e3b692",
+       "hair": "#3a2618",
+       "hairStyle": "long",
+       "kit": {
+        "shirt": "#f6f7fa",
+        "shorts": "#f6f7fa",
+        "socks": "#f6f7fa",
+        "text": "#1b2340",
+        "trim": "#d8a93a"
+       },
+       "boots": "#f4f4f4"
+      },
+      "pos": [
+       {
+        "t": 0,
+        "x": 0,
+        "y": 0,
+        "z": 21.0
+       }
+      ],
+      "yaw": 6,
+      "idle": "hips"
+     }
+    ],
+    "cam": [
+     {
+      "t": 0,
+      "pos": [
+       0.25,
+       1.25,
+       25.6
+      ],
+      "tgt": [
+       0.03,
+       1.75,
+       20
+      ],
+      "fov": 46
+     }
+    ]
+   },
+   "card": [
+    {
+     "type": "shout",
+     "text": "HAT-TRICK. GONE.",
+     "y": 330,
+     "size": 150,
+     "delay": -3,
+     "rot": -0.03,
+     "clear": false
+    },
+    {
+     "type": "stamp",
+     "text": "MAN UNITED TO MADRID",
+     "sub": "JJ Gabriel, 16",
+     "delay": -3,
+     "color": "#ffd34d",
+     "rot": -0.04,
+     "size": 64,
+     "y": 1650,
+     "clear": false,
+     "plate": 0.85
+    }
+   ]
+  }
+ ]
+}

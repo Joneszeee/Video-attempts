@@ -62,13 +62,14 @@ B.append({"kicker": "Man United, 1992 to 2003", "headline": "Yes, [that] Beckham
     cam=[cm([0.5, 1.5, 24.3], [0, 1.25, 20], 46), cm([0.2, 1.7, 26.2], [0, 1.25, 19.4], 46, at="Six league", lag=0.1), cm([-0.5, 1.6, 25.6], [0, 1.25, 19.4], 46, t=6, ease="lin")])})
 
 # 3 the swap: a jar of honey lands on the bench with its bees; then the shirt swings onto the rail next to it
-B.append({"kicker": "The present swap", "headline": "Beckham's gift: [honey].", "scene": W3, "transition": "sweep", "accent": GOLD_,
+B.append({"kicker": "The present swap", "headline": "They [swapped] gifts.", "scene": W3, "transition": "sweep", "accent": GOLD_,
   "world": {"set": "room", "mood": "room", "shadow": 5, "bloom": 0.75, "room": {"color": '#c9962f', "wall": '#c9d2e2', "spot": {"x": 0.0, "z": 3.0, "i": 7, "tx": 0.0, "ty": 0.9}},
-    "jars": [{"at": "honey", "lag": -0.05, "x": 0.0, "y": 0.465, "z": 0.4, "s": 0.86, "h": 1.6, "label": "HONEY", "sub": "BECKHAM'S OWN BRAND", "spin": 0}], "bees": {"at": "honey", "lag": 0.1, "x": 0.0, "y": 1.05, "z": 0.75, "r": 0.55, "n": 16, "s": 0.95},
+    "gift": {"at": "honey", "lag": -0.05, "shake": 9, "x": 0.0, "y": 0.465, "z": 0.42, "s": 0.56, "yaw": 18, "gone": True, "colors": [GOLD_, '#fff3d0'], "ribbon": REDU},
+    "jars": [{"at": "honey", "lag": 0.0, "x": 0.0, "y": 0.465, "z": 0.4, "s": 0.86, "h": 0.05, "label": "HONEY", "sub": "BECKHAM'S OWN BRAND", "spin": 0}], "bees": {"at": "honey", "lag": 0.1, "x": 0.0, "y": 1.05, "z": 0.75, "r": 0.55, "n": 16, "s": 0.95},
     "shirts": [{"id": "s2", "fromAt": "Haaland brought", "fromLag": -0.1, "kit": K_CITY, "name": "Man City", "num": "", "x": 1.25, "y": HY, "z": 0.36, "sway": 1.7, "keys": [{"at": "Haaland brought", "lag": -0.1, "x": 2.0, "y": 1.3, "z": 4.2, "spin": 60, "rz": 22}, {"at": "Haaland brought", "lag": 0.45, "x": 1.25, "y": HY, "z": 0.36, "spin": 0, "rz": 0, "ease": "out"}]}],
     "labels": [{"x": 0.0, "y": 0.18, "z": 0.9, "text": "From Beckham", "at": "his own", "lag": -0.1, "color": GOLD_, "scale": 0.85}, {"x": 1.25, "y": 0.18, "z": 0.9, "text": "From Haaland", "at": "brought this", "lag": 0.1, "color": SKYB, "scale": 0.85}], "actors": [],
     "shakes": [{"at": "honey", "lag": -0.05, "amp": 0.08, "dur": 0.35}],
-    "cam": [cm([0.9, 1.45, 4.4], [0.1, 1.3, 0.4], 44), cm([0.25, 1.35, 3.6], [0.0, 1.18, 0.4], 44, at="honey", lag=0.05, ease="lin"), cm([-0.1, 1.3, 3.3], [0.02, 1.15, 0.4], 44, at="Haaland brought", lag=-0.15, ease="lin"), cm([0.72, 1.4, 4.9], [0.63, 1.28, 0.4], 46, at="Haaland brought", lag=0.5), cm([0.8, 1.4, 4.6], [0.63, 1.28, 0.4], 46, t=7, ease="lin")]}})
+    "cam": [cm([0.8, 1.35, 3.9], [0.05, 1.12, 0.4], 44), cm([0.25, 1.3, 3.3], [0.0, 1.06, 0.4], 44, at="honey", lag=0.05, ease="lin"), cm([-0.1, 1.3, 3.3], [0.02, 1.15, 0.4], 44, at="Haaland brought", lag=-0.15, ease="lin"), cm([0.72, 1.4, 4.9], [0.63, 1.28, 0.4], 46, at="Haaland brought", lag=0.5), cm([0.8, 1.4, 4.6], [0.63, 1.28, 0.4], 46, t=7, ease="lin")]}})
 
 # 4 the reaction, in Haaland's words only: Beckham holds the shirt at arm's length
 HOLD = dict(sp=-9, nk=-4, shL=84, shR=10, szL=5, szR=16, elL=6, elR=30, tzL=6, tzR=8, brow=-7, mouth=0.25)
@@ -91,7 +92,7 @@ B.append({"kicker": "Haaland v Man United, all competitions · ESPN", "headline"
     jars=[{"at": "In eleven", "lag": 0.05 + 0.27 * i, "x": round(x, 3), "y": round(r * JS * 0.985, 3), "z": 20.6, "s": JS, "h": 2.4, "label": f"GOAL {i + 1}", "sub": f"{MON[int(g[5:7]) - 1]} {g[:4]}"} for i, ((x, r), g) in enumerate(zip(PYR, GOALS))],
     labels=[{"x": 0.0, "y": 0.0, "z": 22.1, "text": "9 goals", "sub": "IN 11 MANCHESTER DERBIES", "at": "nine goals", "lag": 0.15, "color": GOLD_, "scale": 1.25}], confettiAt="nine goals", confettiC=[[0.5, 1.2, 2.3], [2, 2, 2], [2.4, 1.7, 0.4]], confettiZ=12,
     actors=[pl('haa', HAA, x=1.1, z=20.0, yaw=-12, idle="hips", acts=[{"at": "nine goals", "lag": 0.0, "a": "arms", "in": 0.3}])],
-    cam=[cm([1.6, 1.5, 24.6], [1.1, 1.45, 20.3], 46), cm([0.5, 1.5, 27.0], [0.0, 1.2, 20.5], 46, at="In eleven", lag=0.35), cm([-0.2, 1.5, 27.4], [-0.02, 1.2, 20.5], 46, at="nine goals", lag=0.8, ease="lin"), cm([-0.5, 1.5, 27.0], [-0.02, 1.2, 20.5], 46, t=8, ease="lin")])})
+    cam=[cm([0.95, 1.5, 25.3], [0.45, 1.6, 20.3], 46), cm([0.75, 1.5, 24.9], [0.4, 1.62, 20.3], 46, at="In eleven", lag=-0.35, ease="lin"), cm([0.5, 1.5, 27.0], [0.0, 1.2, 20.5], 46, at="In eleven", lag=0.35), cm([-0.2, 1.5, 27.4], [-0.02, 1.2, 20.5], 46, at="nine goals", lag=0.8, ease="lin"), cm([-0.5, 1.5, 27.0], [-0.02, 1.2, 20.5], 46, t=8, ease="lin")])})
 
 # 6 the question for United fans: the shirt or the honey
 B.append({"kicker": "United fans, be honest", "headline": "The [shirt]? Or the [honey]?", "scene": W3, "transition": "whip", "accent": GOLD_, "hold": 0.6,

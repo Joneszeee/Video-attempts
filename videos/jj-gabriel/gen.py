@@ -109,13 +109,13 @@ B.append({"kicker": "10 September 2026 · the same night", "headline": "Not on [
     cam=[cm([1.3, 1.5, 22.6], [0.15, 3.4, 4], 50), cm([0.7, 1.35, 21.6], [0.1, 4.9, 0], 50, at="the first team played", lag=0.1), cm([0.3, 1.35, 20.9], [0.05, 4.8, 0], 50, at="left him off", lag=0.2, ease="lin"), cm([0.15, 1.5, 19.6], [0.05, 4.0, 3], 50, t=8.4, ease="io")])})
 
 # 4 his dad: a dressing room in green, his Ireland shirt swings onto the rail, he walks in; on "JJ's agent" his son joins him
-B.append({"kicker": "Joe O'Cearuill · former defender", "headline": "Meet [his dad].", "scene": W3, "transition": "sweep", "accent": '#35c98a', "hold": 0.2,
+B.append({"kicker": "Joe O'Cearuill · former defender", "headline": "Meet [his dad].", "scene": W3, "transition": "sweep", "accent": '#35c98a', "hold": 0.5,
   "world": room('#12704a', mood="room", shadow=5, bloom=0.7, room={"wall": '#dfe6e2', "spot": {"x": 0.4, "z": 3.0, "i": 6, "tx": 0.4}},
     shirts=[{"id": "ire", "kit": K_IRE, "name": "O'Cearuill", "num": "", "x": 0, "y": HY, "z": 0.36, "sway": 1.6, "fromAt": "He played", "fromLag": -0.3, "keys": [{"at": "He played", "lag": -0.3, "x": 0.3, "y": 1.3, "z": 4.4, "spin": 50, "rz": 20}, {"at": "He played", "lag": 0.25, "x": 0, "y": HY, "z": 0.36, "spin": 0, "rz": 0, "ease": "out"}]}],
     labels=[{"x": 0.02, "y": 0.98, "z": 0.7, "text": "Ireland", "sub": "INTERNATIONAL", "at": "Ireland", "lag": 0.05, "color": '#35c98a', "scale": 0.8}],
     actors=[pl('joe', JOE, yaw=[{"t": 0, "v": -90}, {"t": 1.15, "v": -90}, {"t": 1.5, "v": 2}], dust=False, pos=ps((0, 2.5, 1.0), (1.15, 0.82, 1.0, "lin")), acts=[{"at": "He played", "lag": 0.1, "a": "hips", "in": 0.3}], tag=tg("Joe", '#35c98a', at="Joe", lag=-0.1, scale=0.95)),
-            pl('jj', JJ(K_MU), yaw=[{"at": "now he's", "lag": 0.8, "v": -90}, {"at": "now he's", "lag": 1.15, "v": -6}], fromAt="now he's", fromLag=-0.35, dust=False, pos=ps((("now he's", -0.35), 3.9, 0.95), (("now he's", 0.85), 1.62, 0.95, "lin")), tag=tg("JJ", '#ff5a66', at="JJ's agent", lag=0.0, scale=0.95))],
-    cam=[cm([0.9, 1.5, 4.9], [0.75, 1.35, 0.6], 46), cm([0.5, 1.45, 4.5], [0.42, 1.3, 0.6], 46, at="He played", lag=0.1), cm([0.95, 1.45, 5.2], [0.82, 1.28, 0.6], 46, at="now he's", lag=0.5), cm([0.9, 1.45, 4.9], [0.82, 1.28, 0.6], 46, t=7, ease="lin")])})
+            pl('jj', JJ(K_MU), yaw=[{"at": "now he's", "lag": 0.0, "v": -90}, {"at": "now he's", "lag": 0.35, "v": -6}], fromAt="now he's", fromLag=-1.1, dust=False, pos=ps((("now he's", -1.1), 3.1, 0.95), (("now he's", 0.05), 1.54, 0.95, "lin")), tag=tg("JJ", '#ff5a66', at="JJ's agent", lag=0.0, scale=0.95))],
+    cam=[cm([0.9, 1.5, 4.9], [0.75, 1.35, 0.6], 46), cm([0.5, 1.45, 4.5], [0.42, 1.3, 0.6], 46, at="He played", lag=0.1), cm([0.9, 1.45, 5.95], [0.78, 1.22, 0.6], 46, at="now he's", lag=-0.15), cm([0.85, 1.45, 5.7], [0.78, 1.22, 0.6], 46, t=7, ease="lin")])})
 
 # 5 the request: father and son in front of the FIRST TEAM doors. The doors open on his planned debut... and they turn round and walk away
 TUN = {"z0": 60, "z1": 84, "from": '#a5152a', "to": '#f2f3f6', "words": ["UNITED", "MADRID"]}

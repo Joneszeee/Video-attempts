@@ -13,7 +13,8 @@ Most football sites cannot be opened from here, so these come from search summar
 | United left him off their Champions League A list; at 15 he could only play from that list | BBC Sport and United in Focus via Yahoo | |
 | From 16 (6 October, 26 days later) he could have been added on the B list | United in Focus, BBC Sport via Yahoo | United in Focus called the family's frustration "premature" |
 | His dad, Joe O'Cearuill: ex-defender, Republic of Ireland international, now his agent | Yahoo Sports, balls.ie, SportBible | Two caps (Daily Mail) |
-| 15 September: the family asked United to cancel his registration | ESPN, BBC, Sports Illustrated, IBTimes, Independent | "Reports say". Some date the first request to 10 September |
+| 15 September: the family asked United to cancel his registration | ESPN, BBC, Sports Illustrated, IBTimes, Independent | "Reports say". Ground News: made on the Tuesday, the day before the Brighton game on the Wednesday; NBC Sports (from the Telegraph): "formal notice of intention to cancel his registration". Wikipedia dates the first announcement to 10 September, so the line gives the formal request's date |
+| United turned the request down | ground.news, streamlinefeed (smaller outlets) | Only in the description, as "reports say" |
 | The reported reason: unhappy with his path to the first team | ESPN, Sky, Daily Mail | United believe they offered a clear route (Sky): in the description |
 | 16 September: he was due to be in the squad v Brighton (Carabao Cup, lost 3-2) | ESPN, BBC via Yahoo; the date and score from ESPN feed 401914261 | Reported plan, so the line says he "could have made his debut" |
 | He never played for United again | RTE, Irish Examiner, Sky | |
@@ -44,3 +45,4 @@ Also left out: a second long X quote about talks with Carrick and Wilcox (flagge
 - The request: https://www.si.com/soccer/jj-gabriel-teen-prodigy-sudden-man-utd-exit-request/app/ , https://www.ibtimes.co.uk/manchester-united-jj-gabriel-registration-request-1819963
 - The satire post: https://x.com/Udewalter_/status/2124141384563110171
 - Shirt number: https://sports.yahoo.com/articles/man-united-release-official-squad-101500071.html
+- The request's date: https://ground.news/article/manchester-united-rocked-as-top-academy-prospect-jj-gabriel-asks-to-leave-club_447a0a , https://www.nbcsports.com/soccer/news/who-is-jj-gabriel-and-why-does-the-teenage-sensation-want-to-leave-manchester-united

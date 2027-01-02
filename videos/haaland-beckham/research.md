@@ -1,4 +1,4 @@
-# Haaland's present for Beckham. Facts, sources and choices (checked 1 January 2027)
+# Haaland's present for Beckham. Facts, sources and choices (checked 2 January 2027)
 
 | Fact in the video | Sources | Notes |
 |---|---|---|

@@ -1,4 +1,4 @@
-# JJ Gabriel: Man United to Real Madrid. Facts, sources and choices (checked 1 January 2027)
+# JJ Gabriel: Man United to Real Madrid. Facts, sources and choices (checked 2 January 2027)
 
 Most football sites cannot be opened from here, so these come from search summaries, each fact from two or more outlets unless it says otherwise.
 

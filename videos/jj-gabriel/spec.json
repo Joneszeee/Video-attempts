@@ -2340,7 +2340,7 @@
       "text": "Aged 15",
       "t": 0.3,
       "untilAt": "turned sixteen",
-      "untilLag": 0.3,
+      "untilLag": 0.0,
       "color": "#ffffff",
       "scale": 0.9
      },
@@ -2350,9 +2350,9 @@
       "z": 14.6,
       "text": "Aged 16",
       "at": "turned sixteen",
-      "lag": 0.3,
+      "lag": 0.0,
       "untilAt": "From then on",
-      "untilLag": 0.0,
+      "untilLag": 0.5,
       "color": "#ffd34d",
       "scale": 1.15
      }
